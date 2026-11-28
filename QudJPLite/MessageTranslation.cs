@@ -201,7 +201,7 @@ namespace QudJPLite
 
         private static readonly Regex ListSeparator = new Regex(@",\s*(?:and\s+)?|\s+and\s+", RegexOptions.CultureInvariant);
 
-        private static readonly Regex Article = new Regex(@"^(?:[Aa]n?|[Tt]he|[Ss]ome) ", RegexOptions.CultureInvariant);
+        private static readonly Regex Article = new Regex(@"^(?:[Aa]n?|[Tt]he|[Ss]ome|[Yy]our) ", RegexOptions.CultureInvariant);
 
         // 「A X, a Y, and a Z」のような名前の一覧を「X、Y、Z」にする。どの項目にも日本語が入っているときだけ
         private static string TranslateList(string v)

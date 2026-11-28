@@ -304,3 +304,33 @@
 ^Swarmer: This creature receives \+1 to hit in melee and \+1 to penetration rolls for each other hostile swarmer beyond the first who is in another square adjacent to (?:its|his|her|their|hir|xer) target\. \(currently ([+-]?\d+)\)$	群れる者: この生き物の標的に隣接する別のマスにいる、敵対的な群れる者が1体を超えるごとに、近接攻撃の命中と貫通のロールに+1を得る。（現在 {0}）
 ^Swarm Alpha: As long as this creature is adjacent to (?:its|his|her|their|hir|xer) target, (?:it|he|she|they|hir|xe) grants? (\d+) to the swarm bonuses of each other swarmer who is adjacent to (?:its|his|her|their|hir|xer) target\.$	群れの長: この生き物が標的に隣接している間、同じ標的に隣接しているほかの群れる者全員の群れボーナスを{0}増やす。
 ^The zealot yells \{\{W\|'(.+)'\}\}$	狂信者が叫んだ。{{W|「{0}」}}
+^PETTY MORTAL! BRING ME (.+?), AND I SHALL REWARD YOU WITH (.+?)\.$	矮小なる凡人よ！ {0}を捧げよ。さすれば{1}を授けよう。
+(?i)^three sets of (.+)$	{0}3組
+(?i)^four sets of (.+)$	{0}4組
+(?i)^five sets of (.+)$	{0}5組
+(?i)^six sets of (.+)$	{0}6組
+(?i)^three items (?:with|of) (.+)$	{0}のアイテム3個
+(?i)^four items (?:with|of) (.+)$	{0}のアイテム4個
+(?i)^five items (?:with|of) (.+)$	{0}のアイテム5個
+(?i)^six items (?:with|of) (.+)$	{0}のアイテム6個
+(?i)^three (.+?) items$	{0}のアイテム3個
+(?i)^four (.+?) items$	{0}のアイテム4個
+(?i)^five (.+?) items$	{0}のアイテム5個
+(?i)^six (.+?) items$	{0}のアイテム6個
+(?i)^three (.*[^\x00-\x7F])s?$	{0}3個
+(?i)^four (.*[^\x00-\x7F])s?$	{0}4個
+(?i)^five (.*[^\x00-\x7F])s?$	{0}5個
+(?i)^six (.*[^\x00-\x7F])s?$	{0}6個
+^Offer (?:the )?(\{\{\w\|[^{}]*\}\}|\S+) (\d+) out of (.+?) nearby and (.+?)\?$	{0}に、近くの{2}と{3}のうち{1}個を捧げる？
+^Offer (?:the )?(\{\{\w\|[^{}]*\}\}|\S+) (\d+) out of (.+?) nearby\?$	{0}に、近くの{2}のうち{1}個を捧げる？
+^Offer (?:the )?(\{\{\w\|[^{}]*\}\}|\S+) (\d+) out of (?:your )?(.+?)\?$	{0}に、手持ちの{2}のうち{1}個を捧げる？
+^Offer (?:the )?(\{\{\w\|[^{}]*\}\}|\S+) (.+?) nearby and (.+?)\?$	{0}に、近くの{1}と{2}を捧げる？
+^Offer (?:the )?(\{\{\w\|[^{}]*\}\}|\S+) (.+?) nearby\?$	{0}に、近くの{1}を捧げる？
+^Offer (?:the )?(\{\{\w\|[^{}]*\}\}|\S+) (?:your )?(.+?)\?$	{0}に、手持ちの{1}を捧げる？
+^The sparking baetyl gives you (.+?)!$	火花を散らすベテルから{0}を授かった！
+^(\d+) attribute points?$	能力値ポイント{0}
+^(\d+) mutation points?$	突然変異ポイント{0}
+^(\d+) skill points?$	スキルポイント{0}
+^(\d+) experience points?$	経験値{0}
+^(\d+) cybernetics license points?$	サイバネティクスのライセンスポイント{0}
+^(\d+) reputation with (.+)$	{1}との評判{0}
