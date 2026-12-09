@@ -29,6 +29,22 @@ namespace QudJPLite
         // 部品 → 訳（訳せなかったものは Miss を入れておく）
         private static readonly Dictionary<string, string> cache = new Dictionary<string, string>(StringComparer.Ordinal);
 
+        // descOrderComparison は通常版では public、DLC 版では protected virtual なので、リフレクションで呼ぶ
+        private static System.Reflection.MethodInfo orderMethod;
+
+        private static Comparison<string> OrderComparison(DescriptionBuilder db)
+        {
+            if (orderMethod == null)
+            {
+                orderMethod = AccessTools.Method(typeof(DescriptionBuilder), "descOrderComparison", new[] { typeof(string), typeof(string) });
+            }
+            if (orderMethod != null)
+            {
+                return (Comparison<string>)Delegate.CreateDelegate(typeof(Comparison<string>), db, orderMethod);
+            }
+            return (a, b) => db[a].CompareTo(db[b]);
+        }
+
         private const string Miss = "\u0000";
 
         private static bool errorLogged;
@@ -108,7 +124,7 @@ namespace QudJPLite
                 return null;
             }
             List<string> keys = new List<string>(db.Keys);
-            keys.Sort(db.descOrderComparison);
+            keys.Sort(OrderComparison(db));
 
             StringBuilder front = new StringBuilder();   // 形容詞・with 句
             string liquid = null;                        // 「Xの」

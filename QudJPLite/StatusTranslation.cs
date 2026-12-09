@@ -149,8 +149,9 @@ namespace QudJPLite
             MethodInfo monthDay = AccessTools.Method(typeof(StatusText), nameof(StatusText.MonthDay));
             MethodInfo empty = AccessTools.Method(typeof(StatusText), nameof(StatusText.Empty));
             IEnumerable<CodeInstruction> list = StatusText.TranslateAfter(instructions,
-                StatusText.Find(typeof(Stomach), nameof(Stomach.FoodStatus)),
-                StatusText.Find(typeof(Stomach), nameof(Stomach.WaterStatus)),
+                // DLC 版には FoodStatus / WaterStatus が無いので名前で探す（無ければ null で何もしない）
+                AccessTools.Method(typeof(Stomach), "FoodStatus"),
+                AccessTools.Method(typeof(Stomach), "WaterStatus"),
                 StatusText.Find(typeof(Calendar), nameof(Calendar.GetTime), Type.EmptyTypes));
             // 「時刻 日 of 月」を「時刻 月 日」に並べ替える: GetDay() → MonthDay()、" of " → ""、GetMonth() → ""
             foreach (CodeInstruction ins in list)
