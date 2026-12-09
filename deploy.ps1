@@ -94,6 +94,20 @@ if ($LASTEXITCODE -ne 0) { throw "会話の1文ごとの訳の生成に失敗し
 python -I (Join-Path $PSScriptRoot 'tools\term_replace.py') (Join-Path $PSScriptRoot 'tools\terms.tsv') $locDest
 if ($LASTEXITCODE -ne 0) { throw "訳語の一括置換に失敗しました" }
 
+# XML のタブを取り除く。DLC 版（Diaspora）は説明文の行頭の空白を削らず、タブが CP437 の 9 番（○）として
+# 「○○○○パーマデス…」のように表示されるため。行頭のタブは消し、それ以外は空白にする
+$utf8 = New-Object Text.UTF8Encoding $false
+$tabFixed = 0
+foreach ($f in Get-ChildItem $locDest -Recurse -Filter *.xml) {
+    $text = [IO.File]::ReadAllText($f.FullName)
+    if ($text.Contains("`t")) {
+        $text = [Text.RegularExpressions.Regex]::Replace($text, '(?m)^\t+', '').Replace("`t", ' ')
+        [IO.File]::WriteAllText($f.FullName, $text, $utf8)
+        $tabFixed++
+    }
+}
+Write-Host "XML のタブを除去: $tabFixed ファイル"
+
 # ライセンス表記（QudJP は MIT License）
 Copy-Item (Join-Path $QudJPPath 'LICENSE') (Join-Path $dest 'LICENSE-QudJP.txt')
 

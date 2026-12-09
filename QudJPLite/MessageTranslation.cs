@@ -358,6 +358,11 @@ namespace QudJPLite
     [HarmonyPatch]
     public static class PopupEntryPatch
     {
+        public static bool Prepare()
+        {
+            return System.Linq.Enumerable.Any(TargetMethods());
+        }
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             foreach (MethodInfo m in typeof(XRL.UI.Popup).GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.DeclaredOnly))
@@ -423,12 +428,23 @@ namespace QudJPLite
     [HarmonyPatch]
     public static class PopupOptionsPatch
     {
+        public static bool Prepare()
+        {
+            return System.Linq.Enumerable.Any(TargetMethods());
+        }
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
+            // null を返すと Harmony が例外を投げて MOD のパッチ全体が止まるので、見つかったものだけ返す
             Type t = typeof(XRL.UI.Popup);
-            yield return AccessTools.Method(t, nameof(XRL.UI.Popup.PickOption));
-            yield return AccessTools.Method(t, nameof(XRL.UI.Popup.PickOptionAsync));
-            yield return AccessTools.Method(t, nameof(XRL.UI.Popup.PickSeveral));
+            foreach (string name in new[] { nameof(XRL.UI.Popup.PickOption), nameof(XRL.UI.Popup.PickOptionAsync), nameof(XRL.UI.Popup.PickSeveral) })
+            {
+                MethodInfo m = AccessTools.Method(t, name);
+                if (m != null)
+                {
+                    yield return m;
+                }
+            }
         }
 
         // アイテムの操作メニューは "{{hotkey|d}}rop" のようにキーの色付けが単語の中に入っている。

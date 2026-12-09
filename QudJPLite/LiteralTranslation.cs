@@ -75,6 +75,12 @@ namespace QudJPLite
     [HarmonyPatch]
     public static class PopupButtonLiteralPatch
     {
+        // 対象が1つも無いと Harmony が例外を投げて MOD のパッチ全体が止まるので、その場合はこのパッチだけ飛ばす
+        public static bool Prepare()
+        {
+            return System.Linq.Enumerable.Any(TargetMethods());
+        }
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             foreach (PropertyInfo p in typeof(PopupMessage).GetProperties(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static))
@@ -191,6 +197,12 @@ namespace QudJPLite
     [HarmonyPatch]
     public static class AbilitySortLiteralPatch
     {
+        // DLC 版（Diaspora）には sortModeDescription が無い。空のままだと MOD のパッチ全体が止まるので飛ばす
+        public static bool Prepare()
+        {
+            return System.Linq.Enumerable.Any(TargetMethods());
+        }
+
         public static IEnumerable<MethodBase> TargetMethods()
         {
             foreach (Type t in new[] { typeof(AbilityManagerScreen), typeof(TradeScreen), typeof(BookScreen), typeof(PickGameObjectScreen) })
