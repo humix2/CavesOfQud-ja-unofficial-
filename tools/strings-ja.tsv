@@ -1,0 +1,4 @@
+# DLC 版の文字列テーブル（Strings.ja.xml）用の手訳。「英文 ID<TAB>訳」。UI 辞書より優先される。
+# ID はゲームの ExampleLanguage/Strings.example.xml の ID そのまま（=var= の変数も含めて一字一句同じに）。
+# 訳には ID の変数をすべて残す。改行は \n と書く。
+# 未訳の一覧は deploy_lang.ps1 が tools/strings-untranslated.tsv に書き出す。

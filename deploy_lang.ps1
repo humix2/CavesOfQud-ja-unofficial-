@@ -46,7 +46,21 @@ $baseConv = Join-Path $GamePath 'CoQ_Data\StreamingAssets\Base\Conversations.xml
 python -I (Join-Path $PSScriptRoot 'tools\conv_tool.py') apply $baseConv (Join-Path $locDest 'Conversations.jp.xml') (Join-Path $PSScriptRoot 'tools\conv')
 if ($LASTEXITCODE -ne 0) { throw "会話の自作訳の適用に失敗しました" }
 
-# 訳語の一括置換（tools/terms.tsv）
+# 文字列テーブル（コードの中の文。ゲームの雛形 Strings.example.xml の ID を QudJP Lite の訳資産で引く）
+$exDir = Join-Path $GamePath 'CoQ_Data\StreamingAssets\Base\ExampleLanguage'
+$work = Join-Path ([IO.Path]::GetTempPath()) 'qudjplang-build'
+New-Item -ItemType Directory -Force $work | Out-Null
+python -I (Join-Path $PSScriptRoot 'tools\build_lite_dict.py') $QudJPPath (Join-Path $work 'ui-dictionary.tsv')
+if ($LASTEXITCODE -ne 0) { throw "UI辞書の生成に失敗しました" }
+python -I (Join-Path $PSScriptRoot 'tools\build_message_patterns.py') $QudJPPath (Join-Path $work 'ui-messages.tsv')
+if ($LASTEXITCODE -ne 0) { throw "メッセージのパターンの生成に失敗しました" }
+$tpl = Get-ChildItem (Join-Path $PSScriptRoot 'tools') -Filter 'ui-templates*.tsv' | Sort-Object Name | ForEach-Object { [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8) }
+[IO.File]::WriteAllText((Join-Path $work 'ui-templates.tsv'), ($tpl -join "`n"), (New-Object Text.UTF8Encoding $false))
+$dicts = (Join-Path $PSScriptRoot 'tools\strings-ja.tsv') + ';' + (Join-Path $work 'ui-dictionary.tsv')
+python -I (Join-Path $PSScriptRoot 'tools\build_strings_ja.py') $exDir $dicts (Join-Path $work 'ui-messages.tsv') (Join-Path $work 'ui-templates.tsv') (Join-Path $locDest 'Strings.ja.xml') (Join-Path $PSScriptRoot 'tools\strings-untranslated.tsv')
+if ($LASTEXITCODE -ne 0) { throw "文字列テーブルの生成に失敗しました" }
+
+# 訳語の一括置換（tools/terms.tsv）。QudJP の訳と自作訳で呼び名をそろえる（文字列テーブルも対象）
 python -I (Join-Path $PSScriptRoot 'tools\term_replace.py') (Join-Path $PSScriptRoot 'tools\terms.tsv') $locDest
 if ($LASTEXITCODE -ne 0) { throw "訳語の一括置換に失敗しました" }
 
