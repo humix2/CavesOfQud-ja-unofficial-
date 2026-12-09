@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ゲーム本体に「日本語」を言語として登録する（メインメニューの Language で選べるようになる）。
+  FontFamily は指定しない: 英字はゲームの既定フォントのまま、漢字・かなは MOD が登録する
+  Windows の日本語フォント（JapaneseFont.cs、フォールバックの先頭）で描く。
+  ゲーム内蔵の Source Han Mono SC は中国語の字形なので、日本語フォントより後ろに回る。
+-->
+<languages>
+  <lang Code="ja" DisplayName="日本語" />
+</languages>
