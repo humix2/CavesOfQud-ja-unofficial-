@@ -1,0 +1,109 @@
+# 文字列テーブルの手訳 10: 確認ポップアップ・液体へ入る確認・体の説明・変異動物の能力・部品の状態・装置の説明など
+# 訳さないもの: 英語の文法に渡す動詞・名詞・形容詞（use / item / grabbed / by / fabricate / beep など）、能力の分類名（Items）、技術スキャンの識別名（CamelCase）
+=subject.Does:are:single= important. Are you sure you want to =verb= them =extra=?	=subject.T=は重要な物です。本当によろしいですか？
+=subject.Possessive= base rank in =mutation.name= increases to =mutation.baseLevel|rules=	=mutation.name=の基本ランクが=mutation.baseLevel|rules=に上がった
+There =pool.is= a dangerous-looking =pool.short= that way. Do you want to go =direction.toward= and start swimming?	その先には危険そうな=pool.short=がある。そちらへ進んで泳ぎますか？
+There =pool.is= =pool.a.name= that way. Do you want to go =direction.toward= and start swimming?	その先には=pool.a.name=がある。そちらへ進んで泳ぎますか？
+There =pool.is= a dangerous-looking =pool.short= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.	その先には危険そうな=pool.short=がある。もう一度=direction.expandedDirection=へ移動すると、中に入って泳ぎはじめる。
+There =pool.is= =pool.a.name= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.	その先には=pool.a.name=がある。もう一度=direction.expandedDirection=へ移動すると、中に入って泳ぎはじめる。
+You will no longer autoget any type of =object.name:single=.	今後、=object.name:single=は自動で拾わない。
+You will now autoget =object.pluralName:single= again.	今後、=object.pluralName:single=を再び自動で拾う。
+While leading a small army through =zone.prosaic=, =name= demanded that a local baetyl use its powers to transmute =demand= into =reward|lower=.	小さな軍を率いて=zone.prosaic=を進んでいたとき、=name=は土地のベテルに、その力で=demand=を=reward|lower=に変えるよう求めた。
+I ACCEPT YOUR OFFERING!\n\n=subject.Does:give:withTitles= you =reward=!	汝の供物を受け入れよう！\n\n=subject.T=は=reward=を授けた！
+Dried =subject.bleedLiquid= crusts on the severed =limb.name= of =subject.a.name:single:withTitles|strip=.	=subject.a.name:single:withTitles|strip=の切断された=limb.name=に、乾いた=subject.bleedLiquid=がこびりついている。
+=subject.It.is= missing =mainSummary.andList=, and so =subject.it.does:do= not have the use of =abstractSummary.orList=.	=mainSummary.andList=が欠けているため、=abstractSummary.orList=が使えない。
+=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:an engraving:engravings= of =descriptions.andList|ensureEndMark=	=part.name=には=descriptions.andList|ensureEndMark=の彫刻がある。
+=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:a tattoo:tattoos= of =descriptions.andList|ensureEndMark=	=part.name=には=descriptions.andList|ensureEndMark=の入れ墨がある。
+There is a =chance=% chance when hit by a melee attack that the attack is absorbed by the tangle with no damage.	近接攻撃を受けたとき、=chance=% の確率で攻撃が絡まりに吸収され、ダメージを受けない。
+=subject.The.name's= =weapon.name= =weapon.verb:get= caught in =object.the.name's= =tangle.name=! =weapon.It.does:fail= to harm =object.objective=.	=subject.The.name's=の=weapon.name=が=object.the.name's=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
+=subject.The.name's= attack gets caught in =object.the.name's= =tangle.name=! It fails to harm =object.objective=.	=subject.The.name's=の攻撃が=object.the.name's=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
+The jolly befriend =object.a.name=!	陽気な者たちは=object.a.name=と仲良くなった！
+Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.	ふむ、お前の遺物はどうした？ 聖なる井戸のシェキナーに捧げるがいい。
+Grab Target	つかむ相手
+=subject.T= =verb:take= hold of =object.t= too.	=subject.T=は=object.t=もつかんだ。
+=subject.T= =verb:part= in half and =object.t= passes through harmlessly.	=subject.T=は二つに分かれ、=object.t=は何事もなく通り抜けた。
+Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= attacked =name=, =object.its= water-sib, and =name= was forced to slay =object.them=. Deep in grief, =name= wept for one year.	冒涜にも、裏切り者=object.refname:withIndefiniteArticle:withTitles=は水の兄弟たる=name=に襲いかかり、=name=はやむなくそれを討った。深い悲しみに沈み、=name=は一年のあいだ泣き暮らした。
+=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute	各能力値 {{rules|=value=}}
+=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:rank= of =mutation=	=mutation=のランク {{rules|=value=}}
+Famished	飢餓
+Swarm Alpha: As long as =subject.thisCreature= =subject.verb:are= adjacent to =subject.its= target, =subject.it.does:grant= =bonus= to the swarm bonuses of each other swarmer who is adjacent to =subject.its= target.	群れの頭: 標的に隣接している間、同じ標的に隣接する他の群れる者それぞれの群れのボーナスに =bonus= を加える。
+Swarmer: =subject.ThisCreature= =subject.verb:receive= +1 to hit in melee and +1 to penetration rolls for each other hostile swarmer beyond the first who is in another square adjacent to =subject.its= target. (currently =bonus.signed=)	群れる者: 標的に隣接する別のマスにいる敵対的な群れる者が、1体目を超えて1体増えるごとに、近接の命中と貫通の判定に +1。（現在 =bonus.signed=）
+Change Domecast Orientation	ドームキャストの向きを変える
+The antenna is oriented for =eastWestMode.if:east/west:north/south= scanning.	アンテナは=eastWestMode.if:東西:南北=方向の走査に向いている。
+By astronomical calculation, you discover =mapNote.text= =dir.to.the.direction=!	天文計算により、=dir.to.the.direction=に=mapNote.text=を見つけた！
+Select Orientation	向きを選ぶ
+Choose an orientation for the Domecast antenna	ドームキャストのアンテナの向きを選んでください
+Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.\nReputation costs in the water ritual are reduced by =ritualCostReduction=%.\nYou may Proselytize =proselytizeLimitBonus.things:additional creature=.\nCompute power on the local lattice increases this implant's effectiveness.	初めての相手と水の儀式を行うたびに、評判を追加で =repBonus= 得る。相手と初めて交渉したあとにこのインプラントを取り付けた場合は、次にその相手と交渉したときに評判を =repBonus= 得る。\n水の儀式で消費する評判が =ritualCostReduction=% 減る。\n布教できる相手が =proselytizeLimitBonus= 体増える。\n周囲の格子の演算力が多いほど、このインプラントの効果が高まる。
+On the auspicious =day= of =month=, =player.name= arrived in =villageName= and began =player.their= prodigious odyssey through Qud.	吉兆の=month=の=day=、=player.name=は=villageName=に着き、クッドをめぐる驚異の旅を始めた。
+On the =day= of =month=, a fallen cherub gifted his broken wings to the traveler =name=.	=month=の=day=、堕ちた智天使が旅人=name=に折れた翼を授けた。
+On the =day= of =month=, =name= stumbled upon the flattened remains of a vainglorious humanoid. From that day forth, =name= always kept some mechanical wings on =player.their= person.	=month=の=day=、=name=は虚栄に満ちた人型の潰れた亡骸に行き当たった。その日から、=name=は常に機械の翼を身に着けていた。
+Painted: This object is painted with a scene from the history of the village {{M|=villageName=}}:\n\n=event=	絵: {{M|=villageName=}}の村の歴史の一場面が描かれている:\n\n=event=
+Engraved: This object is engraved with a scene from the history of the village {{M|=villageName=}}:\n\n=event=	彫刻: {{M|=villageName=}}の村の歴史の一場面が彫られている:\n\n=event=
+This object is a monument to a scene from the history of the village {{M|=villageName=}}:\n\n=event=	{{M|=villageName=}}の村の歴史の一場面を記念する碑:\n\n=event=
+Holographic: This hologram depicts a scene from the history of the village {{M|=villageName=}}:\n\n=event=	ホログラム: {{M|=villageName=}}の村の歴史の一場面を映し出している:\n\n=event=
+=style|capitalize=: This object bears =style|article= commemorating a scene from the history of the village {{M|=villageName=}}:\n\n=event=	=style|capitalize=: {{M|=villageName=}}の村の歴史の一場面を記念する=style=がある:\n\n=event=
+=subject.Does:are= not hungry enough to bring =subject.itself= to eat =object.indicativeDistal=.	=subject.T=はそれを食べる気になるほど空腹ではない。
+The shrine depicts a significant event from the life of the ancient sultan =sultanName=:\n\n=gospel=	この祠には、古のスルタン=sultanName=の生涯における重要な出来事が描かれている:\n\n=gospel=
+In an excavation at a site of deep history near =location=, =name= recovered =relic=, the historic relic once thought lost to the sands of time.	=location=の近くにある悠久の歴史の地を発掘し、=name=は時の砂に失われたと思われていた歴史的な遺物、=relic=を取り戻した。
+Taunt	挑発
+=subject.Does:beat= =subject.their= chest and =subject.verb:taunt= =subject.their= opponents!	=subject.T=は胸を叩いて敵を挑発した！
+=object.Does:rush= =subject.the.name= in rage!	=object.T=は怒り狂って=subject.the.name=に突進した！
+{{R|taunted}}	{{R|挑発された}}
+=subject.Does:maul= =object.the.name= and =object.they= =object.verb:remain:afterpronoun= prone.	=subject.T=は=object.the.name=を引き裂いた。=object.T=は倒れたままだ。
+Roar	咆哮
+=subject.Does:roar= ferociously!	=subject.T=は猛々しく吠えた！
+Trim Self	自分を刈り込む
+Choose a faction to look like.	どの勢力に似せるか選んでください。
+=subject.Does:trim= into a shape pleasing to =faction.formattedName=.	=subject.T=は=faction.formattedName=好みの形に自分を刈り込んだ。
+=object.The.name= loses track of =subject.the.name=.	=object.The.name=は=subject.the.name=を見失った。
+=object.Does:sniff= =subject.the.name= out!	=object.T=は=subject.the.name=を嗅ぎつけた！
+=object.Does:hear= =subject.the.name= move!	=object.T=は=subject.the.name=の動く音を聞きつけた！
+=subject.Does:rifle= through =object.the.name=, and find =item.a.name=.	=subject.T=は=object.the.name=をあさり、=item.a.name=を見つけた。
+Growl	うなる
+=subject.They= can now subdue up to {{rules|=value=}} creatures by growling	うなって従えられる生き物が {{rules|=value=}} 体までになる
+Who would you like to growl at?	誰にうなりますか？
+You can't growl at =subject.itself=!	自分にはうなれない！
+You scare =object.the.name= away with your growl. =object.They= will no longer follow you.	うなり声で=object.the.name=を追い払った。もうついてこない。
+=object.Does:are= unconvinced by your growls.	=object.T=はうなり声に屈しなかった。
+You are already at your maximum number of canine followers.	従えられる犬の数はすでに上限だ。
+=subject.Does:subdue= =object.the.name= into joining =subject.them=.	=subject.T=は=object.the.name=を従えて仲間にした。
+Kick	蹴る
+Gallop	駆ける
+You do not have anything to kick with.	蹴るのに使えるものがない。
+=subject.Does:trample= =object.the.name= out of =subject.their= way.	=subject.T=は行く手の=object.the.name=を踏みつけてどかした。
+=subject.Does:are= stopped short by =object.a.name=.	=subject.T=は=object.a.name=に阻まれて止まった。
+=subject.They= gain {{rules|=value=}} jump distance	跳躍距離 {{rules|=value=}}
+You cannot eat food.	食べ物を食べられない。
+You cannot digest food.	食べ物を消化できない。
+Choose new growth to put out	新しく伸ばすものを選んでください
+Choose new growth to put out - =parent.name=	新しく伸ばすものを選んでください - =parent.name=
+NeedsSubject	対象なし
+EMP	EMP
+NotHanging	吊られていない
+SwitchedOff	スイッチオフ
+RealityStabilized	現実安定化
+LimbIncompatible	部位が合わない
+PrimarySystemOffline	主系統停止
+ProcessInputInvalid	入力が不適切
+LocallyDefinedFailure	局所的な不具合
+When =conditions.andList=, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=	=conditions.andList=とき、半径 =radius= に=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
+When =conditions.andList=, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens=	=conditions.andList=とき、=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
+While operational, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=	作動中は半径 =radius= に=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
+While operational, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens=	作動中は=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
+Opening the ark will expose its nondeterministic core to the chamber's ambient normality and irrevocably damage Resheph. Continue?\n\nType =prompt= to confirm.	方舟を開くと、その非決定性の核が部屋に満ちる正常性にさらされ、レシェフは取り返しのつかない損傷を受ける。続けますか？\n\n確認のため =prompt= と入力してください。
+Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.	これが見える=factionId.factionName=に{{|=effect.name=}}の効果を与える。
+=subject.Its= readout indicates that =subject.its= startup sequence will take an estimated =timeLeft.cardinal= more =timeLeft.pluralize:round=.	表示によると、起動シーケンスはあと約 =timeLeft= ラウンドかかる。
+When activated, =chance=% chance of stopping ranged attacks. =part.statusSummary|when#notTinkering|addParens=	起動中は =chance=% の確率で遠隔攻撃を止める。=part.statusSummary|when#notTinkering|addParens=
+=chance=% chance of stopping ranged attacks. =part.statusSummary|when#notTinkering|addParens=	=chance=% の確率で遠隔攻撃を止める。=part.statusSummary|when#notTinkering|addParens=
+When implanted and powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	埋め込まれて電力が供給されているとき、周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
+When implanted, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	埋め込まれているとき、周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
+When powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	電力が供給されているとき、周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
+Provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
+Light stammers in parallax to form the image of an object. =subject.description.short=	光が視差の中で揺らぎ、物の姿を形づくっている。=subject.description.short=
+Take =received.abs=% =received.threshold:0:more:less= damage =bothSignsAreSame.if:and:but= deal =dealt.abs=% =dealt.threshold:0:more:less= damage	受けるダメージ =received.threshold:0:+:-==received.abs=%、与えるダメージ =dealt.threshold:0:+:-==dealt.abs=%
+=usesCharge.if:When powered, destroys:Destroys= walls after =hitCount.things:penetrating hit=.	=usesCharge.if:電力が供給されているとき、==hitCount=回貫通すると壁を壊す。
+There are too many engravings on =object.the.name's= =part.ordinalName= to add more.	=object.the.name's=の=part.ordinalName=には彫刻が多すぎて、これ以上彫れない。
+=object.The.name's= =part.ordinalName= can't be engraved because =part.ifPlural:they aren't:it isn't= a hard enough body part.	=object.The.name's=の=part.ordinalName=は十分に硬い部位ではないので、彫刻できない。
+=object.Does:are= not owned by you, and using =object.them= will consume =object.them=. Are you sure you want to do so?	=object.T=はあなたの物ではなく、使うとなくなってしまいます。本当に使いますか？
+=container.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?	=container.T=はあなたの物ではなく、=object.the.name=を使うとなくなってしまいます。本当に使いますか？
+=chance=% chance for hostile creatures to wander away disinterestedly when they first notice you	敵対的な生き物があなたに初めて気づいたとき、=chance=% の確率で興味を失って立ち去る

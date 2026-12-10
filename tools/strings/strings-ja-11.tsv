@@ -1,0 +1,100 @@
+# 文字列テーブルの手訳 11: 装置の説明の型（クールダウン・行動コストの増減、道に迷う確率、ガスを払う）。scratchpad の生成スクリプトで作り、手で確認したもの
+Chance of becoming lost reduced by =min.range#max=%. =part.statusSummary|addParens=	道に迷う確率が =min.range#max=% 下がる。=part.statusSummary|addParens=
+Chance of becoming lost in other terrain reduced by =min.range#max=%. =part.statusSummary|addParens=	その他の地形で道に迷う確率が =min.range#max=% 下がる。=part.statusSummary|addParens=
+Chance of becoming lost in certain terrain reduced by =min.range#max=%. =part.statusSummary|addParens=	特定の地形で道に迷う確率が =min.range#max=% 下がる。=part.statusSummary|addParens=
+Chance of becoming lost in =skill.terrain= reduced by =min.range#max=%. =part.statusSummary|addParens=	=skill.terrain=で道に迷う確率が =min.range#max=% 下がる。=part.statusSummary|addParens=
+Chance of becoming lost increased by =min.range#max=%. =part.statusSummary|addParens=	道に迷う確率が =min.range#max=% 上がる。=part.statusSummary|addParens=
+Chance of becoming lost in other terrain increased by =min.range#max=%. =part.statusSummary|addParens=	その他の地形で道に迷う確率が =min.range#max=% 上がる。=part.statusSummary|addParens=
+Chance of becoming lost in certain terrain increased by =min.range#max=%. =part.statusSummary|addParens=	特定の地形で道に迷う確率が =min.range#max=% 上がる。=part.statusSummary|addParens=
+Chance of becoming lost in =skill.terrain= increased by =min.range#max=%. =part.statusSummary|addParens=	=skill.terrain=で道に迷う確率が =min.range#max=% 上がる。=part.statusSummary|addParens=
+Chance of becoming lost adjusted by =min.range: to #max=%. =part.statusSummary|addParens=	道に迷う確率が =min.range: to #max=% 変わる。=part.statusSummary|addParens=
+Chance of becoming lost in other terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=	その他の地形で道に迷う確率が =min.range: to #max=% 変わる。=part.statusSummary|addParens=
+Chance of becoming lost in certain terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=	特定の地形で道に迷う確率が =min.range: to #max=% 変わる。=part.statusSummary|addParens=
+Chance of becoming lost in =skill.terrain= adjusted by =min.range: to #max=%. =part.statusSummary|addParens=	=skill.terrain=で道に迷う確率が =min.range: to #max=% 変わる。=part.statusSummary|addParens=
+Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=	=part.operationalScope=から半径 =radius.a.number= マス以内のガスを払いのける。=part.statusSummary|addParens=
+Repels gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=	=part.operationalScope=から =radius= マス以内のガスを払いのける。=part.statusSummary|addParens=
+=chance=% chance per turn to repel gases near =part.operationalScope=. =part.statusSummary|addParens=	毎ターン =chance=% の確率で、=part.operationalScope=の近くのガスを払いのける。=part.statusSummary|addParens=
+=chance=% chance per turn to repel gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=	毎ターン =chance=% の確率で、=part.operationalScope=から半径 =radius.a.number= マス以内のガスを払いのける。=part.statusSummary|addParens=
+=chance=% chance per turn to repel gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=	毎ターン =chance=% の確率で、=part.operationalScope=から =radius= マス以内のガスを払いのける。=part.statusSummary|addParens=
+When powered, provides =min.range#max=% reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=のクールダウンを =min.range#max=% 短縮する。
+When powered, provides =min.range#max=% reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=以外の起動型能力のクールダウンを =min.range#max=% 短縮する。
+When powered, provides =min.range#max=% reduction in the cooldowns of activated abilities.	電力が供給されているとき、起動型能力のクールダウンを =min.range#max=% 短縮する。
+Provides =min.range#max=% reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	=abilities.andList|strip=のクールダウンを =min.range#max=% 短縮する。
+Provides =min.range#max=% reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.	=abilities.andList|strip=以外の起動型能力のクールダウンを =min.range#max=% 短縮する。
+When powered, causes =min.range: to #max=% increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=のクールダウンが =min.range: to #max=% 延びる。
+When powered, causes =min.range: to #max=% increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range: to #max=% 延びる。
+When powered, causes =min.range#max=% increase in the cooldowns of activated abilities.	電力が供給されているとき、起動型能力のクールダウンが =min.range#max=% 延びる。
+Causes =min.range#max=% increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	=abilities.andList|strip=のクールダウンが =min.range#max=% 延びる。
+Causes =min.range#max=% increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range#max=% 延びる。
+When powered, confers =min.range#max=% reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=のクールダウンが =min.range#max=% 増減する。
+When powered, confers =min.range#max=% reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range#max=% 増減する。
+When powered, confers =min.range#max=% reduction/increase in the cooldowns of activated abilities.	電力が供給されているとき、起動型能力のクールダウンが =min.range#max=% 増減する。
+Confers =min.range#max=% reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	=abilities.andList|strip=のクールダウンが =min.range#max=% 増減する。
+Confers =min.range#max=% reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range#max=% 増減する。
+Confers =min.range#max=% reduction/increase in the cooldowns of activated abilities.	起動型能力のクールダウンが =min.range#max=% 増減する。
+When powered, provides =min.range#max= =number.isplural:points:point= of reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=のクールダウンを =min.range#max= ポイント短縮する。
+When powered, provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=以外の起動型能力のクールダウンを =min.range#max= ポイント短縮する。
+When powered, provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities.	電力が供給されているとき、起動型能力のクールダウンを =min.range#max= ポイント短縮する。
+Provides =min.range#max= =number.isplural:points:point= of reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	=abilities.andList|strip=のクールダウンを =min.range#max= ポイント短縮する。
+Provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.	=abilities.andList|strip=以外の起動型能力のクールダウンを =min.range#max= ポイント短縮する。
+Provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities.	起動型能力のクールダウンを =min.range#max= ポイント短縮する。
+When powered, causes =min.range#max= =number.isplural:points:point= of increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=のクールダウンが =min.range#max= ポイント延びる。
+When powered, causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range#max= ポイント延びる。
+When powered, causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities.	電力が供給されているとき、起動型能力のクールダウンが =min.range#max= ポイント延びる。
+Causes =min.range#max= =number.isplural:points:point= of increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	=abilities.andList|strip=のクールダウンが =min.range#max= ポイント延びる。
+Causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range#max= ポイント延びる。
+Causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities.	起動型能力のクールダウンが =min.range#max= ポイント延びる。
+When powered, confers =min.range#max= =number.isplural:points:point= of reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=のクールダウンが =min.range#max= ポイント増減する。
+When powered, confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range#max= ポイント増減する。
+When powered, confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities.	電力が供給されているとき、起動型能力のクールダウンが =min.range#max= ポイント増減する。
+Confers =min.range#max= =number.isplural:points:point= of reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	=abilities.andList|strip=のクールダウンが =min.range#max= ポイント増減する。
+Confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.	=abilities.andList|strip=以外の起動型能力のクールダウンが =min.range#max= ポイント増減する。
+Confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities.	起動型能力のクールダウンが =min.range#max= ポイント増減する。
+When powered, provides =min.range#max=% reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.	電力が供給されているとき、=included.andList=の行動（=excluded.andList=を除く）の行動コストを =min.range#max=% 減らす。
+When powered, provides =min.range#max=% reduction in the action costs of =included.andList= actions.	電力が供給されているとき、=included.andList=の行動の行動コストを =min.range#max=% 減らす。
+When powered, provides =min.range#max=% reduction in the action costs of actions other than =excluded.andList=.	電力が供給されているとき、=excluded.andList=以外の行動の行動コストを =min.range#max=% 減らす。
+Provides =min.range#max=% reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.	=included.andList=の行動（=excluded.andList=を除く）の行動コストを =min.range#max=% 減らす。
+Provides =min.range#max=% reduction in the action costs of =included.andList= actions.	=included.andList=の行動の行動コストを =min.range#max=% 減らす。
+Provides =min.range#max=% reduction in the action costs of actions other than =excluded.andList=.	=excluded.andList=以外の行動の行動コストを =min.range#max=% 減らす。
+When powered, causes =min.range#max=% increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	電力が供給されているとき、=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max=% 増える。
+When powered, causes =min.range#max=% increase in the action costs of =included.andList= actions.	電力が供給されているとき、=included.andList=の行動の行動コストが =min.range#max=% 増える。
+When powered, causes =min.range#max=% increase in the action costs of actions other than =excluded.andList=.	電力が供給されているとき、=excluded.andList=以外の行動の行動コストが =min.range#max=% 増える。
+Causes =min.range#max=% increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max=% 増える。
+Causes =min.range#max=% increase in the action costs of =included.andList= actions.	=included.andList=の行動の行動コストが =min.range#max=% 増える。
+Causes =min.range#max=% increase in the action costs of actions other than =excluded.andList=.	=excluded.andList=以外の行動の行動コストが =min.range#max=% 増える。
+When powered, confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	電力が供給されているとき、=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max=% 増減する。
+When powered, confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions.	電力が供給されているとき、=included.andList=の行動の行動コストが =min.range#max=% 増減する。
+When powered, confers =min.range#max=% reduction/increase in the action costs of actions other than =excluded.andList=.	電力が供給されているとき、=excluded.andList=以外の行動の行動コストが =min.range#max=% 増減する。
+Confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max=% 増減する。
+Confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions.	=included.andList=の行動の行動コストが =min.range#max=% 増減する。
+Confers =min.range#max=% reduction/increase in the action costs of actions other than =excluded.andList=.	=excluded.andList=以外の行動の行動コストが =min.range#max=% 増減する。
+When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction =scopedescription=.	電力が供給されているとき、行動コストを =min.range#max= ポイント減らす（=scopedescription=）。
+When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.	電力が供給されているとき、=included.andList=の行動（=excluded.andList=を除く）の行動コストを =min.range#max= ポイント減らす。
+When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions.	電力が供給されているとき、=included.andList=の行動の行動コストを =min.range#max= ポイント減らす。
+When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of actions other than =excluded.andList=.	電力が供給されているとき、=excluded.andList=以外の行動の行動コストを =min.range#max= ポイント減らす。
+When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in action costs.	電力が供給されているとき、行動コストを =min.range#max= ポイント減らす。
+Provides =min.range#max= =number.ifPlural:points:point= of reduction =scopedescription=.	行動コストを =min.range#max= ポイント減らす（=scopedescription=）。
+Provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.	=included.andList=の行動（=excluded.andList=を除く）の行動コストを =min.range#max= ポイント減らす。
+Provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions.	=included.andList=の行動の行動コストを =min.range#max= ポイント減らす。
+Provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of actions other than =excluded.andList=.	=excluded.andList=以外の行動の行動コストを =min.range#max= ポイント減らす。
+Provides =min.range#max= =number.ifPlural:points:point= of reduction in action costs.	行動コストを =min.range#max= ポイント減らす。
+When powered, causes =min.range#max= =number.ifPlural:points:point= of increase =scopedescription=.	電力が供給されているとき、行動コストが =min.range#max= ポイント増える（=scopedescription=）。
+When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	電力が供給されているとき、=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max= ポイント増える。
+When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions.	電力が供給されているとき、=included.andList=の行動の行動コストが =min.range#max= ポイント増える。
+When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of actions other than =excluded.andList=.	電力が供給されているとき、=excluded.andList=以外の行動の行動コストが =min.range#max= ポイント増える。
+When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in action costs.	電力が供給されているとき、行動コストが =min.range#max= ポイント増える。
+Causes =min.range#max= =number.ifPlural:points:point= of increase =scopedescription=.	行動コストが =min.range#max= ポイント増える（=scopedescription=）。
+Causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max= ポイント増える。
+Causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions.	=included.andList=の行動の行動コストが =min.range#max= ポイント増える。
+Causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of actions other than =excluded.andList=.	=excluded.andList=以外の行動の行動コストが =min.range#max= ポイント増える。
+Causes =min.range#max= =number.ifPlural:points:point= of increase in action costs.	行動コストが =min.range#max= ポイント増える。
+When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase =scopedescription=.	電力が供給されているとき、行動コストが =min.range#max= ポイント増減する（=scopedescription=）。
+When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	電力が供給されているとき、=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max= ポイント増減する。
+When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions.	電力が供給されているとき、=included.andList=の行動の行動コストが =min.range#max= ポイント増減する。
+When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of actions other than =excluded.andList=.	電力が供給されているとき、=excluded.andList=以外の行動の行動コストが =min.range#max= ポイント増減する。
+When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in action costs.	電力が供給されているとき、行動コストが =min.range#max= ポイント増減する。
+Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase =scopedescription=.	行動コストが =min.range#max= ポイント増減する（=scopedescription=）。
+Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.	=included.andList=の行動（=excluded.andList=を除く）の行動コストが =min.range#max= ポイント増減する。
+Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions.	=included.andList=の行動の行動コストが =min.range#max= ポイント増減する。
+Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of actions other than =excluded.andList=.	=excluded.andList=以外の行動の行動コストが =min.range#max= ポイント増減する。
+Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in action costs.	行動コストが =min.range#max= ポイント増減する。

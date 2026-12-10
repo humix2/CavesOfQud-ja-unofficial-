@@ -1,0 +1,111 @@
+# 文字列テーブルの手訳 15: 棍棒・叱責・槍・野営・跳ね返し・墓の壁画・乗り物・巨大化の説明・キャラクター作成の遺伝型
+# 訳さないもの: 冠詞（the / some）、名前の部品（Urist・リングゲートの接頭辞と語）、キー名、英語の文法に渡す名詞・動詞（throw / perch / item）
+=subject.The.name's.item#weapon= =weapon.verb:lop= off =object.the.name's= =limb.ordinalName=!	=subject.The.name's.item#weapon=が=object.the.name's=の=limb.ordinalName=をはね飛ばした！
+=subject.The.name's.item#weapon= =weapon.verb:chop= off =object.the.name's= =limb.ordinalName=!	=subject.The.name's.item#weapon=が=object.the.name's=の=limb.ordinalName=を切り落とした！
+You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=messages.join:\n=}}	食事の代謝が始まり、今日一日次の効果を得た:\n\n{{W|=messages.join:\n=}}
+=subject.Does:don't= have anything like a head to conk.	=subject.T=には殴りつけられるような頭がない。
+Are you sure you want to conk =subject.reflexive= on =subject.conkLocation=?	本当に自分の=subject.conkLocation=を殴りますか？
+=subject.Does:attempt= to conk =object.the.name= on =object.conkLocation=.	=subject.T=は=object.the.name=の=object.conkLocation=を殴りつけようとした。
+=subject.Does:slam= through =object.the.name=.	=subject.T=は=object.the.name=を叩き壊して突き抜けた。
+=subject.Does:are= destroyed!	=subject.T=は壊れた！
+=subject.Does:are= destroyed.	=subject.T=は壊れた。
+You cannot slam =object.the.name:single=.	=object.the.name:single=は叩きつけられない。
+You cannot reach =object.the.name:single= to slam =object.objective=.	=object.the.name:single=に届かず、叩きつけられない。
+There's nothing there to slam.	そこには叩きつけるものがない。
+You have no weapon!	武器がない！
+=subject.Does:try= to slam =object.the.name= but =subject.the.name's:withTitles= attack passes through =object.objective= harmlessly.	=subject.T=は=object.the.name=を叩きつけようとしたが、攻撃はすり抜けてしまった。
+Are you sure you want to slam =subject.reflexive=?	本当に自分を叩きつけますか？
+You aren't strong enough to slam through =object.the.name:single=.	=object.the.name:single=を叩き壊して突き抜けるほどの力がない。
+=subject.Does:are= open.	=subject.T=は開いている。
+You must have a cudgel equipped in order to use slam.	叩きつけを使うには棍棒を装備している必要がある。
+You can't Demolish until =slam.name= is off cooldown.	=slam.name=のクールダウンが終わるまで破壊はできない。
+You prepare =subject.reflexive= for demolition.	破壊に向けて身構えた。
+your =propertydescriptions[Horrifying].name=	あなたの=propertydescriptions[Horrifying].name=
+You cannot berate without a tongue.	舌がないと叱りつけられない。
+You cannot berate =object.the.name= without a tongue.	舌がないと=object.the.name=を叱りつけられない。
+You cannot berate =object.the.name= while frozen.	凍っている間は=object.the.name=を叱りつけられない。
+You cannot make telepathic contact with =object.the.name=.	=object.the.name=とテレパシーでつながれない。
+=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but =object.subjective= =object.verb:are:afterpronoun= already shamed.	=subject.T=は言葉で=object.the.name=を辱めようとしたが、すでに恥じ入っている。
+=subject.Does:shame= =object.the.name= with =subject.possessive= words.	=subject.T=は言葉で=object.the.name=を辱めた。
+=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but they have no effect.	=subject.T=は言葉で=object.the.name=を辱めようとしたが、効き目はなかった。
+=subject.The.name= =verb:beat= =subject.their= chest!	=subject.The.name=は胸を叩いた！
+=subject.The.name= =verb:assume= an intimidating posture.	=subject.The.name=は威圧の構えをとった。
+=subject.Does:resist= becoming afraid.	=subject.T=は恐怖に耐えた。
+Without a tongue, you cannot proselytize =object.t=, as you cannot make telepathic contact with =object.them=.	舌がなく、テレパシーでもつながれないので、=object.t=に布教できない。
+You have already proselytized =object.the.name=.	=object.the.name=にはすでに布教した。
+=object.Does:are= already your follower. Do you want to proselytize =object.them= anyway?	=object.T=はすでにあなたの仲間です。それでも布教しますか？
+Long Reach	長い間合い
+You must have a spear equipped in your primary hand to swipe.	薙ぎ払うには利き手に槍を装備している必要がある。
+The Hedgehog	ハリネズミ
+{{C|hedgehogging}}	{{C|ハリネズミの構え}}
+Impale	串刺し
+There's nothing there to impale.	そこには串刺しにするものがない。
+You can't impale =object.the.name=.	=object.the.name=は串刺しにできない。
+{{R|*impaled*}}	{{R|*串刺し*}}
+=subject.Does:impale= =object.the.name= on =subject.their= spear.	=subject.T=は=object.the.name=を槍で串刺しにした。
+=subject.Does:stop= impaling =object.the.name=.	=subject.T=は=object.the.name=の串刺しをやめた。
+=subject.Does:push= =object.the.name= backwards.	=subject.T=は=object.the.name=を押し返した。
+=subject.Does:swipe= =subject.their= spear in the air, pushing =subject.their= foes backward.	=subject.T=は槍を宙で薙ぎ払い、敵を押し返した。
+There =campfire.is= already =campfire.a.name= =subject.to.its.direction#campfire=. Do you want to go to =campfire.them=?	=subject.to.its.direction#campfire=にすでに=campfire.a.name=があります。そこへ行きますか？
+You aren't hungry.	お腹は空いていない。
+=subject.Does:scrounge= around and find =ingredients.andList=.	=subject.T=はあたりをあさって=ingredients.andList=を見つけた。
+You cannot juke into =object.the.name=.	=object.the.name=の方へはかわし動けない。
+You cannot juke =object.the.name= out of your way.	=object.the.name=をよけて進めない。
+You cannot juke both =object.the.name= and =otherObject.the.name= out of your way.	=object.the.name=と=otherObject.the.name=の両方をよけては進めない。
+=subject.Does:juke= =dir.to.the.direction=, moving =object.the.name= out of =subject.their= way.	=subject.T=は=dir.to.the.direction=へ身をかわし、=object.the.name=を押しのけた。
+=subject.Does:kick= at =object.the.name=, but the kick passes through =object.them=.	=subject.T=は=object.the.name=を蹴ったが、すり抜けてしまった。
+=subject.Does:kick= at =object.the.name=, but =object.it.does:hold= =object.their= ground.	=subject.T=は=object.the.name=を蹴ったが、=object.T=は踏みとどまった。
+=subject.Does:kick= =object.the.name= backwards.	=subject.T=は=object.the.name=を蹴り飛ばした。
+It would take {{C|=needed=}} =bits.bitString= =needed.ifplural:bits:bit= to fully recharge =object.the.name:single=. You have {{C|=available=}}. How many do you want to use?	=object.the.name:single=を満充電するには=bits.bitString=のビットが {{C|=needed=}} 個要ります。手持ちは {{C|=available=}} 個です。いくつ使いますか？
+It looks like an awfully long fall. Are you sure you want to jump into the shaft?	ずいぶん深く落ちそうだ。本当に縦穴に飛び込みますか？
+Your =subject.pluralize.word:companion=, =subject.a.name:withTitles=, =subject.verb:have= fallen =object.tag:FallPreposition:down= =object.the.or.a.name#useDefinite= =object.to.the.direction=!	仲間の=subject.a.name:withTitles=が=object.to.the.direction=の=object.the.or.a.name#useDefinite=に落ちた！
+=bonus.signed= move speed while swimming	泳いでいるときの移動速度 =bonus.signed=
+Removes the movement speed penalty when swimming.	泳いでいるときに移動が遅くならなくなる。
+=bonus.signed= move speed while swimming with the swimming skill.	水泳スキルで泳いでいるときの移動速度 =bonus.signed=。
+At the center of a particularly thick copse, the vegetation clears. Flower-bedecked huts huddle in the clearing within, surrounded by phalanxes of tidy watervine rows and carefully-tended lah.	ひときわ深い木立の中心で、草木が途切れている。その空き地に花で飾られた小屋が寄り集まり、整然と並ぶウォーターヴァインの畝と丹念に手入れされたラーに囲まれている。
+As the prism shatters, =numClones.ifPlural:reflections:a reflection= of =subject.the.name:baseOnly= =numClones.ifPlural:are:is= caught on the limen of realities and =numClones.ifPlural:appear:appears= out of nowhere.	プリズムが砕けると、=subject.the.name:baseOnly=の映し身が現実の閾に捕らえられ、どこからともなく現れた。
+In =year=, =name= won a decisive victory against the combined force of =hatedFaction.the.name= from =subject.terrain.t= at the bloody Battle of =locName=.	=year=年、=name=は血塗られた=locName=の戦いで、=subject.terrain.t=から来た=hatedFaction.the.name=の連合軍に決定的な勝利を収めた。
+=subject.Does:pluck= =object.name|when.confused:coral polyp|article= off the strut =subject.to.its.direction#object= and =subject.verb:toss= it aside.	=subject.T=は=subject.to.its.direction#object=の支柱から=object.name|when.confused:coral polyp|article=をむしり取り、脇へ放った。
+The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=, but it's no longer legible.	この墓の壁画には古のスルタン=sultanName|withCognomen#cognomen=の生涯における重要な出来事が描かれているが、もう判読できない。
+The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=:\n\n=tombInscription=	この墓の壁画には古のスルタン=sultanName|withCognomen#cognomen=の生涯における重要な出来事が描かれている:\n\n=tombInscription=
+Herododicus says '{{W|I'm finished, Moloch! Praise =name= Resheph, all who canter in this House!}}'	ヘロドディクスが言った。「{{W|終わったぞ、モロク！ この館を駆ける者はみな、=name=レシェフを讃えよ！}}」
+The tomb mural depicts a significant event from the life of the sultan =name|withCognomen#cognomen=:\n\n=tombInscription=	この墓の壁画にはスルタン=name|withCognomen#cognomen=の生涯における重要な出来事が描かれている:\n\n=tombInscription=
+=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip= and =unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=	=object.the.name:baseOnly|strip=と組んでいるとき=stat.title= =paired.signed=、組んでいないとき=stat.title= =unpaired.signed=
+=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip=	=object.the.name:baseOnly|strip=と組んでいるとき=stat.title= =paired.signed=
+=unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=	=object.the.name:baseOnly|strip=と組んでいないとき=stat.title= =unpaired.signed=
+=paired.signed= =stat.title= when you are paired with the golem and =unpaired.signed= =stat.title= when you are unpaired with the golem	ゴーレムと組んでいるとき=stat.title= =paired.signed=、組んでいないとき=stat.title= =unpaired.signed=
+{{g|=power.name=}} [{{C|=power.cost=}}sp]	{{g|=power.name=}} [{{C|=power.cost=}}sp]
+{{g|=power.name=}} [{{R|=power.cost=}}sp]	{{g|=power.name=}} [{{R|=power.cost=}}sp]
+{{K|=power.name=}} [{{K|=power.cost=}}sp]	{{K|=power.name=}} [{{K|=power.cost=}}sp]
+=optionalIt==subject.verb:hold= twice as much liquid	液体を2倍入れられる
+=optionalIt==subject.verb:have= twice the energy capacity	電気の容量が2倍
+=optionalIt==subject.verb:have= twice as large a radius of effect	効果の半径が2倍
+=optionalIt==subject.verb:contain= double the tonic dosage	トニックの量が2倍
+=optionalIt==subject.verb:are= much more valuable	ずっと価値が高い
+much heavier than usual	ふつうよりずっと重い
+=optionalIt==subject.verb:are= much heavier than usual	ふつうよりずっと重い
+=optionalIt==subject.verb:have= +3 damage	ダメージ +3
+=optionalIt==subject.verb:are= twice as effective when you Slam with =subject.them=	これで叩きつけると効果が2倍
+=optionalIt==subject.verb:cleave= for -3 AV	切り裂きで AV -3
+=subject.they= must be wielded =twoSlots.if:four:two=-handed by non-gigantic creatures	巨大でない生き物は=twoSlots.if:4:2=本の手で持たなければならない
+=optionalIt=can only be equipped by gigantic creatures	巨大な生き物しか装備できない
+=optionalIt==subject.verb:dig= twice as fast	掘る速さが2倍
+the =head.name=	=head.name=
+one of =subject.its= =heads.orList=	=heads.orList=のどれか
+A tinker must have detected it and then recorded it onto the data disk you brought us. However, we've known about since it went live over a year ago.	ティンカーの誰かがそれを見つけ、あなたが持ってきたデータディスクに記録したのだろう。もっとも、それが動き出した一年以上前から、我々は知っていたがね。
+=mb:0.00= MB	=mb:0.00= MB
+=kb:0= KB	=kb:0= KB
+{{K|| Liquid |}}	{{K|| 液体 |}}
+Whoever stole Kindrish didn't steal from the village stores. These chests are simply packed with dried lah, vinewafers, and waterskins.	キンドリシュを盗んだ者は、村の蓄えには手をつけていない。この箱には干したラーとヴァインウェハーと水袋がぎっしり詰まっているだけだ。
+Remember the kindness of =name=, who absolved =player.possessive= treacherous brother of sin and steered him to salvation!	裏切った兄弟の罪を赦し、救いへと導いた=name=の優しさを忘れるな！
+In a moss-caked tomb under the light of the Spindle, =name= cemented their relationship with enigmatic beings by marrying the entity =entityName=.	スピンドルの光の下、苔むした墓で、=name=は存在=entityName=と結婚し、謎めいた者たちとの絆を固めた。
+The ceiling collapses and rocks come pouring in!	天井が崩れ、岩がなだれ込んできた！
+First and foremost, let us lament the =killedList.pluralize:death= of our =killedList.pluralize:friend=: =killedList.andList:noSerial=. The loss to us is incalculable.\n\nBeyond that,	何よりもまず、友の死を悼もう――=killedList.andList:noSerial=。我々の失ったものは計り知れない。\n\nそのほかには、
+=chromelings.cardinal.no|initCap.if#noKilled= =chromelings.pluralize:robot= perished, =books.cardinal.no= =books.pluralize:book was:books were= burned, =bookshelves.cardinal.no= =bookshelves.pluralize:bookshelf was:bookshelves were= destroyed, =crops.cardinal.no= =crops.pluralize:crop was:crops were= ruined, =gadgets.cardinal.no= =gadgets.pluralize:gadget was:gadgets were= shattered, and =furniture.cardinal.no= =furniture.pluralize:piece= of furniture =furniture.pluralize:was:were= destroyed.	ロボットが =chromelings= 体倒れ、本が =books= 冊焼け、本棚が =bookshelves= 台壊れ、作物が =crops= 株だめになり、道具が =gadgets= 個砕け、家具が =furniture= 点壊れた。
+Moderate starting attributes	初期能力値は中程度
+-600 reputation with {{C|the Putus Templar}}	{{C|プトゥス聖堂騎士団}}からの評判 -600
+High starting attributes	初期能力値が高い
+Access to cybernetics	サイバネティクスを使える
+{{C|20}} bonus skill points each level	レベルごとにスキルポイント +{{C|20}}
+Bonus resistances based on arcology of origin	出身のアーコロジーに応じた耐性ボーナス
+May rebuke robots	ロボットを叱責できる

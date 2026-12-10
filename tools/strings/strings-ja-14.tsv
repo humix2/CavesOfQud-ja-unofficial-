@@ -1,0 +1,112 @@
+# 文字列テーブルの手訳 14: 装備の改造（続き）・変異のメッセージ・スピンドルの評議会・跳躍
+# 訳さないもの: 英語の文法に渡す語（sense / hear / smell / carapace / paralyzing / refract / pounce / 種吐きのモード名）、=verb= を英語で差し込む文の一部
+Scaled: This item grants the wearer reputation with unshelled reptiles.	鱗張り: 着けた者の、殻のない爬虫類からの評判が上がる。
+Scaled: This item grants the wearer =bonus.signed= reputation with unshelled reptiles.	鱗張り: 着けた者の、殻のない爬虫類からの評判 =bonus.signed=。
+Scoped: This weapon has increased accuracy.	スコープ付き: 命中精度が上がる。
+Serene visage: This item grants bonus Willpower, and reduces the cooldown of Meditate by 40 rounds. It requires both the head and face to wear.	穏やかな面相: 意志力にボーナスを与え、瞑想のクールダウンを40ラウンド短縮する。着けるには頭と顔の両方が要る。
+Serrated: This weapon has a chance to dismember opponents.	鋸刃: 一定の確率で相手の部位を切断する。
+Sharp: +1 to penetration rolls	鋭利: 貫通の判定 +1
+Slender: This item weighs less than normal.	細身: ふつうより軽い。
+Spiked: This item causes additional bleeding damage.	スパイク付き: 出血ダメージを追加で与える。
+Spiked: This item adds bonus damage to Shield Slam equal to your Strength modifier and causes your target to bleed.	スパイク付き: 盾の体当たりのダメージに筋力修正と同じだけ加え、相手を出血させる。
+Spiked: Unarmed attacks performed while this item is equipped cause bleeding.	スパイク付き: 装備している間の素手攻撃で相手を出血させる。
+Sturdy: This item cannot break or crack, though it can still be destroyed.	頑丈: 壊れたりひびが入ったりしない。ただし破壊はされうる。
+Sturdy: This item cannot break or crack.	頑丈: 壊れたりひびが入ったりしない。
+Terrifying visage: This item reduces the cooldowns of =berateName=, =intimidateName=, and =menacingStareName= by 10 rounds. It requires both the head and face to wear.	恐ろしい面相: =berateName=・=intimidateName=・=menacingStareName=のクールダウンを10ラウンド短縮する。着けるには頭と顔の両方が要る。
+Two-faced: This item grants an additional face slot.	二つ顔: 顔の装備欄が1つ増える。
+Visored: +1 DV	バイザー付き: DV +1
+Willowy: This item weighs much less than normal.	しなやか: ふつうよりずっと軽い。
+Wired: Has electrical wiring.	配線: 電気の配線が組み込まれている。
+Wooly: This item grants resistance to heat and cold.	羊毛: 熱と冷気への耐性を与える。
+Grants you =mutationName= at level =tier=. If you already have =mutationName=, its level is increased by =tier=.	レベル=tier=の=mutationName=を得る。すでに=mutationName=を持っている場合は、レベルが=tier=上がる。
++ This trait's rank is increased by =bonus= through advancement.	+ この特性のランクは成長により =bonus= 上がっている。
++ This =possessiveTerm= rank is increased by =bonus= through advancement.	+ この=possessiveTerm=のランクは成長により =bonus= 上がっている。
+=mutation.name= is incompatible with =exclusion.name=.	=mutation.name=は=exclusion.name=と両立しない。
+=object.Does:are|strip= already your follower. Do you want to beguile =object.them= anyway?	=object.T=はすでにあなたの仲間です。それでも魅了しますか？
+=subject.Does:shift= spacetime in the local region.	=subject.T=は周囲の時空をずらした。
+Psionic Hand Autoattack	サイオニックの手で自動攻撃
+=object.This= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= function.	この遺物は複雑すぎて、働きを読み解けない。
+You flush with understanding of the =object.isplural:artifacts':artifact's= past and determine =object.them= to be =object.a.name:single=.	遺物の過去が理解とともに押し寄せ、それが=object.a.name:single=だとわかった。
+=object.This:single= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= method of construction.	この遺物は複雑すぎて、作り方を読み解けない。
+You abide the memory of =object.a.or.the==object.shortsingle's= creation. You learn to build =sample.pluralize=.	=object.shortsingle's=が作られたときの記憶に身をゆだねた。=sample.pluralize=の作り方を覚えた。
+To use Psychometry, interact with an artifact and then choose 'read history with Psychometry.	サイコメトリーを使うには、遺物を調べて「サイコメトリーで来歴を読む」を選んでください。
+You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but you are too confused.	=object.the.name:single=にサイコメトリーを使おうと時の帳を開こうとしたが、混乱していてできない。
+You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but your psyche is too exhausted.	=object.the.name:single=にサイコメトリーを使おうと時の帳を開こうとしたが、精神が疲れ切っている。
+Your concentration slips and the channel between you and =object.the.name= dissipates into aether.	集中が途切れ、=object.the.name=との間の通い路は霊気の中に消えた。
+You burrow a channel through the psychic aether to =object.the.name= and begin to sunder =object.its= mind!	サイキックの霊気を掘り進んで=object.the.name=への通い路を開き、その精神を引き裂きはじめた！
+=subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!	=subject.to.the.direction=の=subject.The.name=がサイキックの霊気を掘り進んで通い路を開き、あなたの精神を引き裂きはじめた！
+=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!	=subject.T=は=object.the.name's:withTitles=の精神を引き裂き=pens.pens=、%d のダメージを与えた！
+=subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.	=subject.T=はサイキックの霊気を掘り進んで=object.the.name's=の精神を引き裂こうとしたが、効果はなかった。
+Teleport Others	他者テレポート
+=subject.Does:are= too tenuously anchored in this time to be temporally duplicated in it.	=subject.T=はこの時にあまりにかすかにしか繋ぎ留められておらず、時間的に複製できない。
+That is out of range! (8 squares)	射程外だ！（8マス）
+=subject.Does:spit= a stream of corrosive acid.	=subject.T=は腐食性の酸を吐きかけた。
+=subject.Does:assume= a menacing pose.	=subject.T=は威嚇の構えをとった。
+=subject.Does:emit= a powerful magnetic pulse!	=subject.T=は強力な磁気パルスを放った！
+=subject.does:have= been ripped from =object.their= body	=subject.the.name=が体からもぎ取られた
+=subject.Does:are= ripped from =object.its= body!	=subject.T=が体からもぎ取られた！
+your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body	仲間の=subject.a.name:withTitles=が体から=object.a.name=をもぎ取られた
+Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body!	仲間の=subject.a.name:withTitles=が体から=object.a.name=をもぎ取られた！
+=subject.Does:are= pulled toward =object.the.name=.	=subject.T=は=object.the.name=のほうへ引き寄せられた。
+=subject.Does:are= pulled toward something.	=subject.T=は何かのほうへ引き寄せられた。
+=subject.Does:try= to pull =object.the.name= toward =subject.them=, but cannot!	=subject.T=は=object.the.name=を引き寄せようとしたが、できなかった！
+=subject.Does:pull= =object.the.name= to =subject.them=!	=subject.T=は=object.the.name=を引き寄せた！
+=subject.Does:pull= =object.the.name= toward =subject.them=!	=subject.T=は=object.the.name=を手前へ引き寄せた！
+=subject.Does:dash= through a tunnel in spacetime =subject.to.the.direction=.	=subject.T=は時空のトンネルを抜けて=subject.to.the.direction=へ駆けた。
+Must have a natural weapon on a hand or foot.	手か足に生まれつきの武器が必要。
+Your =carapace.name= =carapace.verb:loosen=. =subject.The.name's= AV decreases by {{R|=tightFactor=}}.	=carapace.name=がゆるんだ。=subject.The.name's=の AV が {{R|=tightFactor=}} 下がった。
+Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.	内蔵電源: 装備していると、発電でこれに電力を送れる。
+=subject.Does:recharge= =amount.things:unit= of electrical charge from the damage.	=subject.T=はダメージから電気を =amount= 単位充電した。
+That is out of range! (12 squares)	射程外だ！（12マス）
+=gas.name|title= Generation	=gas.name|title=生成
+You lack a liquid to spit!	吐き出す液体がない！
+Spit	吐く
+=subject.Does:spit= a puddle of =liquidName=!	=subject.T=は=liquidName=の水たまりを吐き出した！
+Unroot	根を抜く
+=subject.Does:bask= in the sunlight and =subject.verb:absorb= the nourishing rays.	=subject.T=は日の光を浴び、滋養ある光線を吸収した。
+You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=effect.details=}}	食事の代謝が始まり、今日一日次の効果を得た:\n\n{{W|=effect.details=}}
+Wilted	しおれ
+=subject.Does:impale= =subject.itself= on =object.the.name's= =quillsName= and =subject.verb:take= =damage= damage!	=subject.T=は=object.the.name's=の=quillsName=に刺さり、=damage=のダメージを受けた！
+=subject.Poss#head= =head.isPlural:help:helps= =subject.them= shake off =effect.being.effected#definite=!	=subject.Poss#head=のおかげで=effect.being.effected#definite=を振り払った！
+It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?	真下の=object.the.name=はずいぶん深そうだ。本当に飛ぶのをやめますか？
+Worn around Wings	翼に着ける
+=subject.Does:pick= =fruit.a.name= from =object.the.name=.	=subject.T=は=object.the.name=から=fruit.a.name=をもいだ。
+=subject.Does:begin= radiating a pungent perfume!	=subject.T=は刺激的な香りを放ちはじめた！
+Emit Fragrance	香りを放つ
+{{M|intoxicated}}	{{M|香りに酔った}}
+Intoxicated by fragrance.\nCannot be traded with.	香りに酔っている。\n取引できない。
+=subject.Does:become= intoxicated by =object.the.name's= scent.	=subject.T=は=object.the.name's=の香りに酔った。
+=subject.Does:shake= off =object.the.name's= scent.	=subject.T=は=object.the.name's=の香りを振り払った。
+You don't have enough seeds.	種が足りない。
+You have no seeds.	種がない。
+Must be a plant.	植物でなければならない。
+=subject.Does:pop= =object.the.name:notAsPossessed= out of =device.the.name:itsSubjectPossessor=.	=subject.T=は=device.the.name:itsSubjectPossessor=から=object.the.name:notAsPossessed=を抜き出した。
+=object.IndicativeDistal= =object.is= not owned by you. Are you sure you want to access =object.its= energy cell?	それはあなたの物ではありません。本当にエネルギーセルに手を出しますか？
+=subject.Does:flicker= and =subject.possessive= worldline through spacetime snaps back to its canonical path. =subject.The.name= =subject.verb:vanish=.	=subject.T=が明滅し、時空を通る世界線が本来の道筋へ跳ね戻った。=subject.The.name=は消えた。
+Share the burden across all allies. [-{{C|50}} reputation with each attending faction]	負担をすべての同盟者で分け合う。[出席したすべての勢力からの評判 -{{C|50}}]
+Share the burden between two allies. [-{{C|100}} reputation with two attending factions of your choice]	負担を2つの同盟者で分け合う。[出席した勢力のうち選んだ2つからの評判 -{{C|100}}]
+Spare one faction of all obligation by betraying a second faction and selling their secrets to Asphodel. [-{{C|800}} with the betrayed faction, +{{C|200}} reputation with the spared faction + a faction heirloom]	別の勢力を裏切ってその秘密をアスフォデルに売り、1つの勢力をすべての義務から救う。[裏切った勢力からの評判 -{{C|800}}、救った勢力からの評判 +{{C|200}}＋勢力の家宝]
+Invoke the Chaos Spiel. [????????, +{{C|300}} reputation with {{C|highly entropic beings}}]	混沌の弁舌をふるう。[????????、{{C|エントロピーの高い存在}}からの評判 +{{C|300}}]
+Take time to weigh the options.	時間をかけて選択肢を考える。
+The First Council of Omonporch has begun. Choose how to appease Asphodel.	第一回オモンポーチ評議会が始まった。アスフォデルをどうなだめるか選んでください。
+Choose a faction to share the burden. [-{{C|100}} reputation]	負担を分け合う勢力を選んでください。[評判 -{{C|100}}]
+Choose a faction to betray. [-{{C|800}} reputation]	裏切る勢力を選んでください。[評判 -{{C|800}}]
+Choose a faction to spare from obligation to Asphodel. [+{{C|200}} reputation and a faction heirloom]	アスフォデルへの義務から救う勢力を選んでください。[評判 +{{C|200}}と勢力の家宝]
+The delegate for =faction.formattedName= says, 'Live and drink, =player.formalAddressTerm=. We won't forget this.'	=faction.formattedName=の代表が言った。「生きて飲め、=player.formalAddressTerm=。このことは忘れない」
+The delegate for =faction.formattedName= gives you =object.a.name=!	=faction.formattedName=の代表から=object.a.name=を贈られた！
+The delegate for =faction.formattedName= says, 'Betrayer! May you choke on your own spittle! We won't forget this.'	=faction.formattedName=の代表が言った。「裏切り者め！ 己の唾で喉を詰まらせるがいい！ このことは忘れない」
+You yell, 'I cannot believe =faction1.formattedName|color:C= don't despise =faction2.getFormattedName|color:C= for =hateReason=.	あなたは叫んだ。「=faction1.formattedName|color:C=が=hateReason=ゆえに=faction2.getFormattedName|color:C=を憎んでいないなんて信じられない！」
+Due to your revelation, =faction1.formattedName= change their opinion of =faction2.formattedName=.	あなたの暴露により、=faction1.formattedName=は=faction2.formattedName=への見方を変えた。
+The council will be convened! Come back in =days.things:day=.	評議会が招集される！ =days=日後に戻ってきてください。
+You can only =verb= into empty spaces.	何もない場所にしか跳べない。
+You can't =verb= over =object.the.name:single=.	=object.the.name:single=は跳び越えられない。
+You cannot =verb= while flying.	飛んでいる間は跳べない。
+You cannot =verb= without feet.	足がないと跳べない。
+You may not =verb= more than =range.cardinal.things:square=!	=range=マスより遠くへは跳べない！
+You must =verb= at least =range.cardinal.things:square=!	少なくとも=range=マスは跳ばなければならない！
+=subject.Does#verb= over =object.the.name=.	=subject.T=は=object.the.name=を跳び越えた。
+=subject.The.name= =play.if:playfully= =subject.verb:pounce= on =object.the.name=!	=subject.The.name=は=play.if:じゃれて=、=object.the.name=に飛びかかった！
+=subject.The.name= =play.if:playfully= =subject.verb:pounce= over =object.the.name=.	=subject.The.name=は=play.if:じゃれて=、=object.the.name=を飛び越えた。
+Pounce	飛びかかる
+Play Pounce	じゃれて飛びかかる
+The momentum from your charge causes your =weapon.name:single:withTitles= to cleave deeper through =object.the.name's:withTitles= =cleaveTarget=.	突撃の勢いで、=weapon.name:single:withTitles=が=object.the.name's:withTitles=の=cleaveTarget=をさらに深く切り裂いた。

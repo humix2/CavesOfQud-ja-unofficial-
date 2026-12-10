@@ -76,7 +76,7 @@ python tools/check_strings_ja.py "<Mods>\QudJPLang\Localization\Strings.ja.xml" 
 
 ### 現在の状況と制約（2026-12 時点、ビルド 2.0.213.19）
 
-- 文字列テーブルは約5,440件中、約4,290件が訳済みです
+- 文字列テーブルは約5,440件中、約5,010件が訳済みです。残りの多くは、スルタンの歴史文（`=spice:...=` が英語の語句を差し込む）と、英語の文法に渡す動詞・冠詞・識別名で、わざと訳していません
 - **名前は英語の文法のまま**：`=subject.T=` などで入る名前には、英語の冠詞や代名詞（`the …`、`You`）が付きます。日本語用の文法クラス（LanguageProvider）を作れば直ります。旧 QudJA の [TranslatorJapanese.cs](legacy/QudJA/TranslatorJapanese.cs) を流用する予定です
 - 比較や解析に使われる文字列（キー名・パーツ名など）は訳しません。訳すとゲームの動きが壊れます
 

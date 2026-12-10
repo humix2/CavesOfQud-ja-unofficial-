@@ -1,0 +1,134 @@
+# 文字列テーブルの手訳 09: 導入文・スキル画面・終了確認・サイキックハンター・照準・料理の効果・病気の記録・現実安定化など
+# 訳さないもの: 入力と照合する語（RETIRE / END GAME）、英語の文法に渡す動詞の原形（perceive / appear など）、冠詞 the、and / or（文法クラスで扱う）
+On the =day= of =month=, you scuttle down a dark shaft at the edge of a sunken trade path and arrive at a caravanserai. It's powdered in salt and dust from across the ribbon of time.	=month=の=day=、あなたは沈んだ交易路のはずれにある暗い縦穴を這い下り、隊商宿にたどり着く。そこは時の帯の彼方から吹き寄せた塩と砂塵にまみれている。
+{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown, astrally tethered]	{{K|=key=}}) =ability.name= [クールダウン {{C|=ability.cooldown=}} ラウンド、星界に係留中]
+:: {{C|=skill.cost=}} SP ::	:: {{C|=skill.cost=}} SP ::
+:: {{R|=skill.cost=}} SP ::	:: {{R|=skill.cost=}} SP ::
+:: {{C|=power.cost=}} SP ::	:: {{C|=power.cost=}} SP ::
+:: {{R|=power.cost=}} SP ::	:: {{R|=power.cost=}} SP ::
+{{K|[{{g|on}}]}}	{{K|[{{g|オン}}]}}
+{{K|[{{y|off}}]}}	{{K|[{{y|オフ}}]}}
+{{W|[Esc]}} {{y|=text=}}	{{W|[Esc]}} {{y|=text=}}
+=modname= contains scripts and has been permanently disabled in the options.\n{{K|(=options[OptionAllowCSMods].path=)}}	=modname=にはスクリプトが含まれていますが、オプションでスクリプトの使用が無効にされています。\n{{K|(=options[OptionAllowCSMods].path=)}}
+HP: =hp=	HP: =hp=
+Acting against a prohibition on the practice of worshipping the stars, Resheph led an army to the gates of Omonporch. There he defeated his brothers in battle and liberated its citizens, and they crowned him the sultan of Qud.	星々を崇める慣習の禁止に抗い、レシェフは軍を率いてオモンポーチの門へ迫った。そこで彼は兄弟たちを戦いで打ち破って市民を解放し、市民は彼をクッドのスルタンに戴いた。
+After conferring with mysterious strangers, Resheph convinced them to help him found a harborage for the purpose of receiving visitors from across the clustered cosmos. They named it Starfarer's Quay.	謎めいた異邦人たちと語らったのち、レシェフは彼らを説き伏せ、群れなす宇宙の彼方からの訪問者を迎えるための港を共に築いた。彼らはそれを星渡りの波止場と名付けた。
+While traveling alone through the Rust Wells, Resheph came across a trove of gleaming stars in a bottle. From that day forth, he always kept some stardust on his person.	錆の井戸をひとり旅していたとき、レシェフは瓶に詰められたきらめく星々の宝を見つけた。その日から、彼は常に星屑を身に着けていた。
+One starry evening, a babe was found swaddled with its mouth full of circuits by a group of baetyls in Red Rock. They took him into their fold and fostered him, and he became known as Resheph, the Coiled Lamb of Baetyls.	ある星降る夕べ、レッドロックで、口いっぱいに回路を含んだ産着の赤子がベテルの一団に見つけられた。彼らは赤子を仲間に迎えて育て、彼はベテルの巻かれし仔羊、レシェフとして知られるようになった。
+At Starfarer's Quay, Resheph consulted with mysterious strangers and learned the secret of the Gyre. By cause of the misdeeds of the elder saads and sultans, star beings had levied a curse on Qud. Resheph vowed to make right from this wrong and redeem our doomed world.	星渡りの波止場で、レシェフは謎めいた異邦人たちに教えを請い、ジャイアの秘密を知った。古きサアドとスルタンたちの悪行ゆえに、星の存在がクッドに呪いを課していたのだ。レシェフはこの過ちを正し、滅びゆく我らの世界を贖うと誓った。
+While traveling near Bethesda Susa, Resheph lost control of his chariot and drove it off a cliff. Luckily, a local physician named Rebekah came to his rescue. Moved by her kindness, Resheph enrolled at a nearby hospice as her apprentice.	ベセスダ・スーサの近くを旅していたとき、レシェフは戦車の制御を失い、崖から転落した。幸いにも、土地の医師レベカが彼を救った。彼女の優しさに心打たれたレシェフは、近くの療養所に彼女の弟子として入った。
+At twilight in the shadow of the Spindle, the people of Omonporch saw an image on the horizon that looked like a ghost bathed in cerulean. It was Resheph, and after he came and left Omonporch, the people built a monument to him, and thenceforth called him Ghost-in-Cerulean.	スピンドルの影に包まれた黄昏、オモンポーチの人々は地平線に、紺碧に浴した亡霊のような姿を見た。それはレシェフであった。彼がオモンポーチを訪れて去ったのち、人々は彼の記念碑を建て、以来彼を紺碧の亡霊と呼んだ。
+If you quit without saving, you will lose all your progress and your character will be lost. Are you sure you want to QUIT and LOSE YOUR PROGRESS?\n\nType '=abandonConfirm=' to confirm.	保存せずに終了すると、これまでの進行はすべて失われ、キャラクターも失われます。本当に{{R|終了して進行を失い}}ますか？\n\n確認のため「=abandonConfirm=」と入力してください。
+If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?\n\nType '=abandonConfirm=' to confirm.	保存せずに終了すると、保存していない進行はすべて失われます。本当に{{R|終了して進行を失い}}ますか？\n\n確認のため「=abandonConfirm=」と入力してください。
+Type 'RETIRE' to confirm.	確認のため「RETIRE」と入力してください。
+If you retire this character, your score will be recorded and your character will be lost. Are you sure you want to RETIRE THIS CHARACTER FOREVER?	このキャラクターを引退させると、スコアが記録され、キャラクターは失われます。本当に{{R|このキャラクターを永久に引退}}させますか？
+=subject.Does:sense= =number.pluralize:a psychic presence:psychic presences= foreign to this place and time.	=subject.T=はこの時と場所にそぐわないサイキックの気配を感じ取った。
+Your psychic glimmer represents how noticeable you are in the vast psychic aether. As your mental mutations increase in level, so does your psychic glimmer and the frequency, strength, and number of those who desire to absorb your mind.	サイキックの輝きは、広大なサイキックの霊気の中であなたがどれほど目立つかを表す。精神変異のレベルが上がるほど輝きも増し、あなたの精神を吸い取ろうとする者たちの現れる頻度・強さ・数も増す。
+Currently, you are being watched and pursued by ospreys, Ptoh's servants and birds of psychic prey who pluck larval espers from their egg sacs.	現在あなたを見張り、追っているのはミサゴ――プトーの僕にして、幼生のエスパーを卵嚢から摘み取るサイキックの猛禽だ。
+Currently, you are being watched and pursued by harriers, Ptoh's servants and birds of psychic prey who pluck fledgling espers from the shallows.	現在あなたを見張り、追っているのはチュウヒ――プトーの僕にして、駆け出しのエスパーを浅瀬から摘み取るサイキックの猛禽だ。
+Currently, you are being watched and pursued by owls, Ptoh's servants and birds of psychic prey who snatch espers from the nighted weald.	現在あなたを見張り、追っているのはフクロウ――プトーの僕にして、夜の森からエスパーをさらうサイキックの猛禽だ。
+Currently, you are being watched and pursued by condors, Ptoh's servants and birds of psychic prey who snatch thriving espers from the vast wood.	現在あなたを見張り、追っているのはコンドル――プトーの僕にして、大森林から力をつけたエスパーをさらうサイキックの猛禽だ。
+Currently, you are being watched and pursued by strixes, Ptoh's servants and birds of psychic prey who drink the blood of mature espers.	現在あなたを見張り、追っているのはストリクス――プトーの僕にして、成熟したエスパーの血をすするサイキックの猛禽だ。
+Currently, you are being watched and pursued by eagles, Ptoh's servants and birds of psychic prey who seize powerful espers from their roosts.	現在あなたを見張り、追っているのはワシ――プトーの僕にして、強大なエスパーをねぐらから捕らえるサイキックの猛禽だ。
+Currently, you are being watched and pursued by rukhs, Ptoh's most powerful servants and birds of psychic prey who seize masterful espers from their belfries.	現在あなたを見張り、追っているのはルフ――プトーの最も強大な僕にして、熟達したエスパーを鐘楼から捕らえるサイキックの猛禽だ。
+Suffers no movement penalty for swimming	泳いでも移動が遅くならない
+Can sprint and charge in deep water	深い水の中でも疾走と突撃ができる
+=glyph:ChargenBullet= Forelegged: Armor worn on the forefeet averages its AV and DV separately from armor worn on the hindfeet.	=glyph:ChargenBullet= 前脚持ち: 前足に着けた防具の AV と DV は、後ろ足の防具とは別に平均される。
+Taking =number.all.these= =number.isplural:objects:object= will put you over your weight limit. Are you sure you want to do it?	これを取ると重量の上限を超えます。本当に取りますか？
+entire map	マップ全体
+radius =radius|color:C=	半径 =radius|color:C=
+=commandKey:V Negative= smaller  =commandKey:V Positive= larger	=commandKey:V Negative= 小さく  =commandKey:V Positive= 大きく
+{{K|[Space]/[5]}} Start =what= - =number= =number.pluralize:square= left - {{W|Escape}}-Cancel	{{K|[Space]/[5]}} =what=の始点 - 残り =number= マス - {{W|Escape}}-キャンセル
+{{W|[Space]/[5]}} Start =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Cancel	{{W|[Space]/[5]}} =what=の始点 - 残り =number|color:C= マス - {{W|Escape}}-キャンセル
+{{W|[Space]/[5]}} End =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Clear	{{W|[Space]/[5]}} =what=の終点 - 残り =number|color:C= マス - {{W|Escape}}-消去
+{{W|=skill.name=}} [{{C|=skill.cost=}}sp]	{{W|=skill.name=}} [{{C|=skill.cost=}}sp]
+{{W|=skill.name=}} [{{R|=skill.cost=}}sp]	{{W|=skill.name=}} [{{R|=skill.cost=}}sp]
+{{w|=skill.name=}} [{{C|=skill.cost=}}sp]	{{w|=skill.name=}} [{{C|=skill.cost=}}sp]
+{{w|=skill.name=}} [{{R|=skill.cost=}}sp]	{{w|=skill.name=}} [{{R|=skill.cost=}}sp]
+=subject.The.name's= irritable genome acts up.	=subject.T=の過敏なゲノムが暴れだした。
+=subject.Does:gain= gain =mutation.name=!	=subject.T=は=mutation.name=を得た！
+OK	OK
+Are you sure you want to spend =cost= mutation points to buy a new =subject.mutationTerm=?	変異ポイントを=cost=使って、新しい=subject.mutationTerm=を得ますか？
+While exploring =player.zone.name=, =player.name= recovered the fabled artifact called =item.refname:withDefiniteArticle=.	=player.zone.name=を探索中、=player.name=は=item.refname:withDefiniteArticle=と呼ばれる伝説の遺物を取り戻した。
+You cannot go to the world map while you are on fire.	燃えている間はワールドマップに出られない。
+Time in =locale= has altered =pronouns.possessive= features -- =fragments.commaList= -- and given them =cast=.	=locale=で過ごした時がその姿を変えた――=fragments.commaList=――そして=cast=を帯びさせた。
+In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.	=year=年=month=の月、=player.name=は無垢なるままに自らを産み落とした。
+In =year=, while traveling near =landmark.nearest=, =name= created a simulacrum of =player.reflexive= for the purpose of faking chariot accidents.	=year=年、=landmark.nearest=の近くを旅していた=name=は、戦車の事故を装うために自らの写し身を作った。
+=subject.Does:roll= on the ground!	=subject.T=は地面を転げ回った！
+=subject.Does:try= to beat at the flames on =object.the.name=, but =object.it.does:dodge=!	=subject.T=は=object.the.name=の火を叩き消そうとしたが、かわされた！
+=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!	=subject.T=は=object.the.name=の火を叩き消そうとしたが、=hands.name=がすり抜けてしまった！
+=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!	=subject.T=は=hands.name=で=object.the.name=の火を叩いた！
+bleeding	出血
+You do not have =amount.threshold:2:enough ==object.name|strip|amount.pluralize=.	=object.name|strip=が足りない。
+whenever =subject.thisCreature= =subject.verb:suffer= =tier|article=X or greater physical penetration,	=tier=X 以上の物理的な貫通を受けるたびに、
+While traveling through =terrain.t=, =name= stopped at a tavern near =landmark.nearest=. There =subject.they= wisely declined to play a game of dice and instead supped on a nourishing serving of Eaters' nectar.	=terrain.t=を旅する途中、=name=は=landmark.nearest=の近くの酒場に立ち寄った。そこで賢明にも賽の勝負を断り、代わりに滋養ある喰らう者の蜜をすすった。
+=message=\n\n{{W|=amount.signed= =amount.pluralize:hit point= for the rest of the day}}	=message=\n\n{{W|今日一日 HP =amount.signed=}}
+whenever =subject.thisCreature= =subject.verb:deal= cold damage, there's a 25% chance	冷気ダメージを与えるたびに、25% の確率で
+On the =day= of =month=, =name= uncorked the cosmic wine and imbibed the forbidden starjuice. O, the mass within!	=month=の=day=、=name=は宇宙の酒の栓を抜き、禁じられた星の果汁を飲み干した。おお、内なる質量よ！
+=subject.it.does:release= an electrical discharge per Electrical Generation at rank =tier=.	ランク=tier=の発電と同じ放電を行う。
+=subject.it.does:release= an electrical discharge per Electrical Generation at rank 5-6.	ランク5～6の発電と同じ放電を行う。
+whenever =subject.thisCreature= =subject.verb:take= electric damage, there's a 50% chance	電撃ダメージを受けるたびに、50% の確率で
+whenever =subject.thisCreature= =subject.verb:deal= electric damage, there's a 25% chance	電撃ダメージを与えるたびに、25% の確率で
+Can use =skillName=. If =subject.they= =subject.verb:already:have= =skillName=, gain a =bonus.signed= bonus on the Ego roll when using =skillName=.	=skillName=を使える。すでに=skillName=を持っている場合は、=skillName=を使うときの自我の判定に =bonus.signed= のボーナスを得る。
+whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance	ダメージを受けるたびに、=tier=% の確率で
+whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance	ダメージを受けるたびに、8～10% の確率で
+whenever =subject.thisCreature= =subject.verb:take= damage, there's a 12-15% chance	ダメージを受けるたびに、12～15% の確率で
+=subject.it.does:beguile= a creature as per Beguiling at rank 7-8 for the duration of this effect.	この効果の間、ランク7～8の魅了と同じように生き物を魅了する。
+=subject.does:feel= like =subject.they= might be fighting off any ailments =subject.it.does:have=.	=subject.T=は体の不調を追い払えそうな気がした。
+=subject.thisCreature= only =subject.verb:get= Ill for 1/10th the usual length of time.	病気の期間が通常の 1/10 になる。
+whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance =subject.they= start phasing for 8-10 turns.	ダメージを受けるたびに、=tier=% の確率で 8～10ターンの間位相がずれる。
+whenever =subject.thisCreature= =subject.verb:take= damage, there's a 15-20% chance =subject.they= start phasing for 8-10 turns.	ダメージを受けるたびに、15～20% の確率で 8～10ターンの間位相がずれる。
+Can use =mutationName= at rank =addedTier=. If =subject.they= already =subject.verb:have= =mutationName=, it's enhanced by =bonusTier= ranks.	ランク=addedTier=の=mutationName=を使える。すでに=mutationName=を持っている場合は、ランクが=bonusTier=上がる。
+=subject.it.does:reflect= 100% damage the next time =subject.it.does:take= damage within 50 turns.	50ターン以内に次にダメージを受けたとき、そのダメージを 100% 跳ね返す。
+=subject.it.does:reflect= 100% damage the next 3 times =subject.it.does:take= damage within 50 turns.	50ターン以内に次の3回ダメージを受けたとき、そのダメージを 100% 跳ね返す。
+whenever =subject.thisCreature= =subject.verb:reflect= damage, there's a 50% chance	ダメージを跳ね返すたびに、50% の確率で
+whenever =subject.thisCreature= =subject.verb:reflect= damage, there's a 100% chance	ダメージを跳ね返すたびに、100% の確率で
+whenever =subject.thisCreature= =subject.verb:take= damage, there's a 16-20% chance	ダメージを受けるたびに、16～20% の確率で
+one of =subject.their= major negative status effects is removed at random. If no major effects, then a minor effect is removed instead.	重い悪い状態異常のうち1つがランダムに取り除かれる。重いものがなければ、代わりに軽いものが取り除かれる。
+whenever =subject.thisCreature= =subject.verb:take= damage, there's a 30-40% chance	ダメージを受けるたびに、30～40% の確率で
+whenever =subject.thisCreature= =subject.verb:use= a salve or ubernostrum injector,	軟膏かウーバーノストラム注射器を使うたびに、
+Whenever =subject.thisCreature= =subject.verb:jump=, =subject.they= may immediately jump again.	跳ぶたびに、すぐにもう一度跳べる。
+Whenever =subject.thisCreature= =subject.verb:jump=, =subject.they= may immediately jump two more times.	跳ぶたびに、すぐにあと2回跳べる。
+Slugform! Slugform! On the =day= of =month= in the year =year=, =subject.name= underwent the divine transformation and assumed the Slugform.	ナメクジの姿！ ナメクジの姿！ =year=年=month=の=day=、=subject.name=は神聖なる変身を遂げ、ナメクジの姿となった。
+Crystalform! Crystalform! On the =day= of =month=, in the year =year=, =subject.name= underwent the divine transformation and became a crystal being.	結晶の姿！ 結晶の姿！ =year=年=month=の=day=、=subject.name=は神聖なる変身を遂げ、結晶の存在となった。
+=subject.it.does:have= a 50% chance to Dismember or Slam =subject.their= opponent.	50% の確率で相手を切断するか叩きつける。
+Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's =tier.a.number=% chance =subject.it.does:teleport= to a random space on the map instead.	回避できるダメージを受けるたびに、=tier=% の確率で代わりにマップ上のランダムな場所へテレポートする。
+Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's a 20-25% chance =subject.it.does:teleport= to a random space on the map instead.	回避できるダメージを受けるたびに、20～25% の確率で代わりにマップ上のランダムな場所へテレポートする。
+=subject.it.does:shoot= out up to three sticky tongues per Sticky Tongue at rank 10.	ランク10の粘着舌と同じように、粘つく舌を最大3本まで伸ばす。
+You contracted =object.name= on your =part.ordinalName=, endearing =subject.reflexive= to fungi across Qud.	=part.ordinalName=に=object.name=がうつり、クッド中の菌類に好かれるようになった。
+Bless the =day= of =month=, when =name= cemented a historic alliance with fungi by contracting =object.name= on =player.their= =part.ordinalName=!	=month=の=day=を祝福せよ。この日=name=は=part.ordinalName=に=object.name=を宿し、菌類と歴史的な同盟を結んだ！
+While traveling around =player.terrain.t=, =name= discovered =player.landmark.nearest=. There =player.subjective= befriended fungi and contracted =object.name= on =player.their= =part.ordinalName=.	=player.terrain.t=を旅する途中、=name=は=player.landmark.nearest=を見つけた。そこで菌類と親しくなり、=part.ordinalName=に=object.name=を宿した。
+Woe to the scoundrels and dastards who conspired to have =name= contract the rotting tongue!	=name=に腐れ舌を患わせようと企んだ悪党どもに災いあれ！
+Near the location of Golgotha, =name= was captured by bandits. =player.Subjective= languished in captivity for =captivityTime= years, eventually contracting glotrot before escaping to =player.terrain.t=.	ゴルゴタの近くで、=name=は盗賊に捕らえられた。=captivityTime=年のあいだ囚われの身でやつれ、ついにはグロットロットにかかったのち、=player.terrain.t=へ逃れた。
+Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of the rotting tongue!	=year=年=month=の=day=は祝福されし日。この日=name=の腐れ舌が癒えた！
+Remember the =day= of =month=, in the year of =year=, when through sheer strength of will =name= regrew =player.their= tongue.	=year=年=month=の=day=を忘れるな。この日=name=は意志の力だけで舌を再び生やした。
+One auspicious eve while exploring the chutes of Golgotha, =name= dreamed that =player.subjective= contracted a rotting disease and that =player.their= tongue festered and fell out. From then on, =name= vowed to always keep =player.their= tongue on =player.their= person.	ゴルゴタのシュートを探索していたある吉兆の夕べ、=name=は腐る病にかかり、舌が膿んで抜け落ちる夢を見た。それ以来、=name=は舌を常に肌身離さず持つと誓った。
+On =day= of =month=, in the year of =year=, =name= took a vow of silence and removed =player.their= own tongue.	=year=年=month=の=day=、=name=は沈黙の誓いを立て、自らの舌を取り去った。
+Woe to the scoundrels and dastards who conspired to have =name= contract Stiff Leg!	=name=に硬直脚を患わせようと企んだ悪党どもに災いあれ！
+Near the location of Golgotha, =name= was captured by bandits. =player.Subjective= languished in captivity for =captivityTime= years, eventually contracting ironshank before escaping to =player.terrain.t=.	ゴルゴタの近くで、=name=は盗賊に捕らえられた。=captivityTime=年のあいだ囚われの身でやつれ、ついにはアイアンシャンクにかかったのち、=player.terrain.t=へ逃れた。
+Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of ironing leg!	=year=年=month=の=day=は祝福されし日。この日=name=の鉄の脚が癒えた！
+Woe to the scoundrels and dastards who conspired to have =name= contract univision!	=name=に単色視を患わせようと企んだ悪党どもに災いあれ！
+Near the location of Omonporch, =name= was captured by bandits. =player.Subjective= languished in captivity for =captivityTime= years, eventually contracting monochrome before escaping to =player.terrain.t=.	オモンポーチの近くで、=name=は盗賊に捕らえられた。=captivityTime=年のあいだ囚われの身でやつれ、ついにはモノクロームにかかったのち、=player.terrain.t=へ逃れた。
+Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of greying eye!	=year=年=month=の=day=は祝福されし日。この日=name=の灰色の目が癒えた！
+[{{W|EMP}}]	[{{W|EMP}}]
+The troubadour-hero =name= rode the tides of =player.their= passions and shipwrecked on the shores of =object.a.name=.	吟遊の英雄=name=は情熱の潮に乗り、=object.a.name=という岸辺に難破した。
+The call of the sea rang through the troubadour-hero =name= once again, and =player.they= set sail from the familiar shore of =object.a.name=.	海の呼び声が再び吟遊の英雄=name=の胸に響き、=name=は=object.a.name=という慣れ親しんだ岸辺から船出した。
+You try to push through the normality lattice, but it snaps back into place. You wince in pain.	正常性の格子を押し通ろうとしたが、格子は元に跳ね戻った。痛みに顔をしかめた。
+You feel a psychic thud as =object.does:push= against the structure of spacetime and =object.verb:fail= to break through.	=object.the.name=が時空の構造を押し破ろうとして果たせず、サイキックの鈍い衝撃が伝わってきた。
+You feel a psychic thud as someone pushes against the structure of spacetime and fails to break through.	何者かが時空の構造を押し破ろうとして果たせず、サイキックの鈍い衝撃が伝わってきた。
+You feel a psychic whiff as =object.does:push= past resistance in the structure of spacetime.	=object.the.name=が時空の構造の抵抗を押し通り、サイキックのかすかな気配が伝わってきた。
+You feel a psychic whiff as someone pushes past resistance in the structure of spacetime.	何者かが時空の構造の抵抗を押し通り、サイキックのかすかな気配が伝わってきた。
+=subject.The.name:notAsPossessed:includeAdjunctNoun= =subject.verb:shower= sparks everywhere.	=subject.The.name:notAsPossessed:includeAdjunctNoun=があたり一面に火花を散らした。
+=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:emit= a shower of sparks!	=user.The.name's.item:includeAdjunctNoun#subject=が火花を噴き出した！
+=user.The.name's:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.	=user.The.name's:includeAdjunctNoun#subject=があたり一面に火花を散らした。
+=subject.the.name= {{electrical|=subject.verb:spark= and =subject.verb:buzz=}} for a moment, but nothing else happens.	=subject.the.name=は一瞬{{electrical|火花を散らしてうなった}}が、それ以上は何も起こらない。
+=subject.the.name= {{C|=subject.verb:shift= and =subject.verb:waver=}} for a moment, but nothing else happens.	=subject.the.name=は一瞬{{C|ずれて揺らいだ}}が、それ以上は何も起こらない。
+=subject.Does:take= root.	=subject.T=は根を張った。
+{{c|shrunken}}	{{c|縮小}}
+Shrunken: can be walked over and seen over.	縮小: 上を歩いて越えられ、向こうも見通せる。
+Shrunken	縮小
+No longer gigantic. -75% Strength\n+25% Agility\n-25% move speed	巨大ではなくなった。筋力 -75%\n敏捷 +25%\n移動速度 -25%
+Shrunken -75% Strength\n+25% Agility\n-25% move speed	縮小 筋力 -75%\n敏捷 +25%\n移動速度 -25%
+=subject.Does:return= to =subject.its= normal size.	=subject.T=は元の大きさに戻った。
+One auspicious evening, =name= had a dream that =player.subjective= =player.verb:were:afterPronoun= not =name= but =player.verb:were:afterPronoun= instead the =objectblueprint.name|strip= =object.name=. After a full otherlife, =player.subjective= woke from the dream in a state of deep peace.	ある吉兆の夕べ、=name=は自分が=name=ではなく、=objectblueprint.name|strip=の=object.name=である夢を見た。別の生をまるごと生きたのち、深い安らぎのうちに夢から覚めた。
+One auspicious evening, =name= had a dream that =player.subjective= =player.verb:were:afterPronoun= not =name= but =player.verb:were:afterPronoun= instead the =objectblueprint.name|strip= =object.name=. After a full otherlife, =player.subjective= woke from the dream in a state of deep horror.	ある吉兆の夕べ、=name=は自分が=name=ではなく、=objectblueprint.name|strip=の=object.name=である夢を見た。別の生をまるごと生きたのち、深い恐怖のうちに夢から覚めた。

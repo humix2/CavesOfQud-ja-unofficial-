@@ -1,0 +1,104 @@
+# 文字列テーブルの手訳 13: 工具箱・液体・弾薬の装填・飛び道具の性能・装備の改造（Mod）の説明
+# 改造名は QudJP の訳にそろえる（帯電・燃え盛る・凍結した・漆仕上げ など）。技術スキャンの識別名（CamelCase）と英語の文法に渡す動詞（whiz）は訳さない
+There are too many tattoos on =object.the.name's= =part.ordinalName= to add more.	=object.the.name's=の=part.ordinalName=には入れ墨が多すぎて、これ以上彫れない。
+=object.The.name's= =part.ordinalName= can't be tattooed because =part.ifPlural:they don't:it doesn't= have flesh.	=object.The.name's=の=part.ordinalName=には肉がないので、入れ墨を彫れない。
+Your domination is broken!	支配が解けた！
+{{=color=|=value.signed=% to the intensity of your cooling effects}} =part.statusSummary|addParens=	{{=color=|冷却効果の強さ =value.signed=%}} =part.statusSummary|addParens=
+=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= full benefits?	=subject.The.name=に電力が来ていません。効果を十分に得られないまま続けますか？
+=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= benefits?	=subject.The.name=に電力が来ていません。効果を得られないまま続けますか？
+=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= full benefits?	=subject.The.name=はまだ起動中です。効果を十分に得られないまま続けますか？
+=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= benefits?	=subject.The.name=はまだ起動中です。効果を得られないまま続けますか？
+=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= full benefits?	=subject.The.name=は動作していません。効果を十分に得られないまま続けますか？
+=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= benefits?	=subject.The.name=は動作していません。効果を得られないまま続けますか？
+You cannot light =object.the.name= because of the liquid =object.it.is= covered in.	=object.the.name=は液体にまみれていて火がつかない。
+You cannot light =object.the.name= because of the liquid =object.it.is= submerged in.	=object.the.name=は液体に浸かっていて火がつかない。
+=subject.Does:collect= =transfer.things:dram= of =snapshotLiquidName= =subject.from.container.direction#volume#snapshotDir= =containers.ifAny:in ==containers.properAndList=.	=subject.T=は=snapshotLiquidName=を =transfer= ドラム集めた。
+It isn't clear what kind of liquid would be appropriate for =object.the.name= to collect. Pour a pure liquid into it, and then enable auto-collect.	=object.the.name=にどの液体を集めればよいのかわからない。純粋な液体を注いでから、自動収集を有効にすること。
+=subject.Does:cause= several plants to germinate with the force of =subject.its.item#object=!	=subject.T=の=subject.its.item#object=の力で、いくつもの植物が芽吹いた！
+Since =subject.does:are= still latched onto =object.the.name=, releasing =subject.them= leaves =subject.them= in =object.their= possession!	=subject.T=はまだ=object.the.name=に食らいついているので、手放すと=object.the.name=のものになってしまう！
+Since =subject.does:are= still latched onto you, =object.the.name= releasing =subject.them= leaves =subject.them= in your possession!	=subject.T=はまだあなたに食らいついているので、=object.the.name=が手放すとあなたのものになる！
+Since =subject.does:are= still latched onto you, =object.their= releasing =subject.them= leaves =subject.them= in your possession!	=subject.T=はまだあなたに食らいついているので、手放されるとあなたのものになる！
+=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= =statistics[Strength].title= bonus.	この種類は=statistics[Strength].title=のボーナスに =amount.signed=。
+=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage die size.	この種類はダメージダイスの大きさに =amount.signed=。
+=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage rolls.	この種類はダメージの判定に =amount.signed=。
+=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= penetration rolls.	この種類は貫通の判定に =amount.signed=。
+Shrinks the target.	相手を縮める。
+Heal for =percent=% of damage dealt vs. organic creatures, -=reduction=, max =maximum=	有機生物に与えたダメージの =percent=% を回復する（-=reduction=、最大 =maximum=）
+Compute power on the local lattice decreases the time needed for this item to generate ammunition.	周囲の格子の演算力が多いほど、弾薬の生成にかかる時間が短くなる。
+Compute power on the local lattice increases the time needed for this item to generate ammunition.	周囲の格子の演算力が多いほど、弾薬の生成にかかる時間が長くなる。
+Supply =object.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)	=object.the.name=に=liquid.name|strip=を何ドラム入れますか？（最大=equals==amount=）
+=subject.Does:transfer= =liquid.cardinal.drams.of.liquid#amount|strip= to =object.aForNPCSubject.name=.	=subject.T=は=object.aForNPCSubject.name=に=liquid.cardinal.drams.of.liquid#amount|strip=を移した。
+Supply =host.the.name= with how many of =ammo.name:single=? (max=equals==amount=)	=host.the.name=に=ammo.name:single=をいくつ込めますか？（最大=equals==amount=）
+=subject.Does:transfer= =amount.a.or.cardinal.names#ammo= to =host.aForNPCSubject.name=.	=subject.T=は=host.aForNPCSubject.name=に=amount.a.or.cardinal.names#ammo=を込めた。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.	電力が供給されているとき、貫通の判定に =modifier.signed=。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.	貫通の判定に =modifier.signed=。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.	電力が供給されているとき、貫通の判定の上限に =modifier.signed=。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.	貫通の判定の上限に =modifier.signed=。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.	電力が供給されているとき、ダメージダイスの大きさに =modifier.signed=。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.	ダメージダイスの大きさに =modifier.signed=。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.	電力が供給されているとき、ダメージの判定に =modifier.signed=。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.	ダメージの判定に =modifier.signed=。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.	電力が供給されているとき、貫通力が相手の装甲に合わせて変わらなくなる。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.	貫通力が相手の装甲に合わせて変わらない。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.	電力が供給されているとき、飛翔体から=attribute=の特性を取り除く。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.	飛翔体から=attribute=の特性を取り除く。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.	電力が供給されているとき、貫通力が相手の装甲に合わせて変わる。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.	貫通力が相手の装甲に合わせて変わる。
+When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.	電力が供給されているとき、飛翔体に=attribute=の特性を加える。
+=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.	飛翔体に=attribute=の特性を加える。
+Airfoil: This item can be thrown at +4 throwing range.	翼型: 投げたときの射程 +4。
+Fitted with beamsplitter: This weapon has =split.a.number=-way spread with each shot at -1 penetration roll.	ビームスプリッタ装着: 1回の射撃が =split= 方向に分かれ、それぞれ貫通の判定に -1。
+Biomech: Has biomechanical power transmission systems.	バイオメック: 生体機械式の動力伝達系を備えている。
+Smart Nock	スマートノック
+Homing Nock	ホーミングノック
+{{W|smart-nock}}	{{W|スマートノック}}
+Smart-nock: Arrows fired from this bow home in on hostiles. Can be switched off.	スマートノック: この弓で放った矢は敵を追尾する。切ることもできる。
+{{R|homing-nock}}	{{R|ホーミングノック}}
+Homing-nock: When toggled on you keep sight of your current target while it is on the map and arrows home in on your target.	ホーミングノック: オンにすると、現在の標的がマップ上にいる間は見失わず、矢が標的を追尾する。
+{{M|seeking-nock}}	{{M|シーキングノック}}
+Seeking-nock: When toggled on you keep sight of your current target while it is on the map and arrows seek your target around obstacles.	シーキングノック: オンにすると、現在の標的がマップ上にいる間は見失わず、矢が障害物を回り込んで標的を追う。
+Seeking Nock	シーキングノック
+Co-Processor: When powered, this item grants bonus =stat.Name= and provides compute power to the local lattice.	コプロセッサ: 電力が供給されているとき、=stat.Name=にボーナスを与え、周囲の格子に演算力をもたらす。
+Co-Processor: When powered, this item grants =bonus.signed= =stat.Name= and provides =compute.things:unit= of compute power to the local lattice.	コプロセッサ: 電力が供給されているとき、=stat.Name= =bonus.signed=、周囲の格子に演算力を =compute= 単位もたらす。
+Co-processor: When powered, this item grants =attributeBonus.signed= =stat.Name= and provides =computePower= units of compute power to the local lattice.	コプロセッサ: 電力が供給されているとき、=stat.Name= =attributeBonus.signed=、周囲の格子に演算力を =computePower= 単位もたらす。
+Cybrid: Can draw power from biomechanical power transmission systems in addition to an electrical power grid.	サイブリッド: 電力網に加えて、生体機械式の動力伝達系からも電力を取れる。
+Desecrated: This object has been desecrated by vandals.	冒涜された: 心ない者たちに汚されている。
+Disguise: This item changes its wearer's appearance and improves their reputation with the faction of the mimicked creature.	変装: 着けた者の見た目を変え、まねた生き物の勢力からの評判を上げる。
+Displacer: When powered, this weapon randomly teleports its target =min=-=max= tiles away on a successful hit.	位相転移: 電力が供給されているとき、命中した相手を =min=～=max= マス離れたランダムな場所へテレポートさせる。
+Drum-loaded: This weapon may hold 20% additional ammo.	ドラム弾倉: 装弾数が 20% 増える。
+Electrified: When powered, this weapon deals an additional =damageRange= electrical damage on hit.	帯電: 電力が供給されているとき、命中時に電撃ダメージを =damageRange= 追加で与える。
+Electrified: When powered, this weapon deals additional electrical damage on hit.	帯電: 電力が供給されているとき、命中時に電撃ダメージを追加で与える。
+Engraved: This item is engraved with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:\n\n=engraving=	彫刻: 古の=sultanTerm={{magenta|=sultan=}}の生涯の一場面が彫られている:\n\n=engraving=
+Extradimensional: This item recently materialized in this dimension having inherited some properties from its home dimension, {{O|=dimensionName=}}.\n	異次元: 最近この次元に実体化した品で、元の次元{{O|=dimensionName=}}の性質をいくらか受け継いでいる。\n
+Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.	燃え盛る: 電力が供給されているとき、命中時に熱ダメージを =damageRange= 追加で与える。
+Flaming: When powered, this weapon deals additional heat damage on hit.	燃え盛る: 電力が供給されているとき、命中時に熱ダメージを追加で与える。
+Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.	凍結した: 電力が供給されているとき、命中時に冷気ダメージを =damageRange= 追加で与える。
+Freezing: When powered, this weapon deals additional cold damage on hit.	凍結した: 電力が供給されているとき、命中時に冷気ダメージを追加で与える。
+Gearbox: Has mechanical power transmission components installed.	ギアボックス: 機械式の動力伝達部品が組み込まれている。
+Gesticulating: This item grants +=bonus= =strength.Name= but disallows the use of the Floating Nearby equipment slot.	蠢く: =strength.Name= +=bonus=。ただし「近くに浮遊」の装備欄が使えなくなる。
+Gigantic: This item is much heavier than usual and can only be equipped by gigantic creatures.	巨大な: ふつうよりずっと重く、巨大な生き物しか装備できない。
+Illuminated: This book is adorned with decorative marginalia and illustrations. It's worth 30% more.	輝く: この本は余白の装飾と挿絵で飾られている。価値が 30% 高い。
+Induction: This item may be charged at induction charging stations.	誘導: 誘導充電所で充電できる。
+Jacked: When equipped by a robot, cyborg, or mutant with the ability to generate electricity or access to grid power, this item can draw power.	ジャック付き: ロボット、サイボーグ、または発電できるか電力網につながったミュータントが装備すると、電力を取れる。
+Lacquered: This item repels liquids and cannot rust.	漆仕上げ: 液体をはじき、錆びない。
+Lanterned: This item provides light.	灯り付き: 明かりをもたらす。
+Liquid-cooled: This weapon's rate of fire is increased, but it requires pure water to function. When fired, there's a one in =chance= chance that 1 dram is consumed.	液冷式: 連射速度が上がるが、動作には純粋な水が要る。撃つたびに =chance= 分の1の確率で 1ドラム消費する。
+Liquid-cooled: This weapon's rate of fire is increased by =fireBonus=, but =subject.it.does:require= =mustBePure.if:pure :==liquid.name|strip= to function. When fired, there's a one in =chance= chance that 1 dram is consumed.	液冷式: 連射速度が =fireBonus= 上がるが、動作には=mustBePure.if:純粋な==liquid.name|strip=が要る。撃つたびに =chance= 分の1の確率で 1ドラム消費する。
+Magnetized: This item floats around you.	磁化した: あなたの周りに浮かぶ。
+Metered: This item has a readout displaying its charge percentage.	計量式: 充電の割合を示す表示がある。
+Nanon: This weapon has a chance to dismember on penetration.	ナノ刃: 貫通したとき、一定の確率で部位を切断する。
+Nav: When powered and booted up, this item enhances navigation.	航法: 電力が供給されて起動していると、道を見つけやすくなる。
+Nulling: When powered on a weapon, this item astrally burdens its target on hit. When powered on a piece of armor or shield, this item astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.	無効化: 武器の場合、電力が供給されていると命中した相手に星界の重荷を負わせる。防具か盾の場合、電力が供給されていると着けた者に星界の重荷を負わせる。周囲の格子の演算力が多いほど効果が高まる。
+Nulling: When powered, this armor astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.	無効化: 電力が供給されていると、着けた者に星界の重荷を負わせる。周囲の格子の演算力が多いほど効果が高まる。
+Nulling: When powered, this shield astrally burdens its wielder. Compute power on the local lattice increases the effectiveness of this effect.	無効化: 電力が供給されていると、構えた者に星界の重荷を負わせる。周囲の格子の演算力が多いほど効果が高まる。
+Nulling: When powered, this weapon astrally burdens its target on hit. Compute power on the local lattice increases the effectiveness of this effect.	無効化: 電力が供給されていると、命中した相手に星界の重荷を負わせる。周囲の格子の演算力が多いほど効果が高まる。
+Overloaded: This item has increased performance but consumes extra charge, generates heat when used, and has a chance to break relative to its charge draw.	過負荷: 性能が上がるが、充電を余分に消費し、使うと熱を出し、消費電力に応じて壊れることがある。
+Padded: This item grants =protectionChance.a.number=% chance to prevent daze or stun effects, and it doubles the chance for the wearer to shake off daze and stun effects with the Shake It Off skill power.	パッド入り: =protectionChance=% の確率で朦朧と気絶を防ぎ、スキル「振り払う」で朦朧と気絶を振り払う確率が2倍になる。
+Painted: This item is painted with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:\n\n=painting=	絵: 古の=sultanTerm={{magenta|=sultan=}}の生涯の一場面が描かれている:\n\n=painting=
+Piping: Has hydraulic pipes installed.	配管: 油圧の配管が組み込まれている。
+Polarized: The item offers protection against visual flash effects.	偏光性: 閃光による視覚への影響を防ぐ。
+Psionic: This weapon uses the wielder's Ego modifier for penetration bonus instead of Strength mod and attacks MA instead of AV.	サイオニック: 貫通のボーナスに筋力修正ではなく使い手の自我修正を使い、AV ではなく MA を攻撃する。
+Psionic: This weapon uses the wielder's Ego modifier for penetration bonus instead of Strength mod and attacks MA instead of AV. It will dissipate from the corporeal realm after some use.	サイオニック: 貫通のボーナスに筋力修正ではなく使い手の自我修正を使い、AV ではなく MA を攻撃する。何度か使うと物質界から消え去る。
+Recycling: This item collects, purifies, and stores up to =max.cardinal.things:dram= of the wearer's wastewater.	再生処理: 着けた者の排水を集めて浄化し、最大 =max= ドラムまでためる。
+Refractive: This item has =refractChance.a.number=% chance to refract light-based attacks.	屈折性: =refractChance=% の確率で光による攻撃を屈折させる。
+Reinforced: +1 AV	補強: AV +1
