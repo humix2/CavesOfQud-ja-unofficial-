@@ -242,6 +242,42 @@ def translate_string(ctx, sid, overrides, qdict, qnorm, extra):
     return None
 
 
+EXTRA_WS = {}  # id(extra) → {空白をつぶした英文: 訳}
+
+
+def collapse_ws(s):
+    return " ".join(s.split())
+
+
+def add_conv_overrides(conv_map, convdir):
+    """会話の自作訳（tools/conv/*.txt）を会話の対応表に入れる（QudJP の訳より優先）。
+    DLC 版では、1つの <text> に「~」区切りで入っていた別案が入れ子の <text> に分かれたり、
+    文中の空白が改行に変わったりして、conv_tool.py apply の照合から外れるものがある。
+    英文と訳を「~」で分けて1案ずつ入れ、照合は空白の違いを無視する"""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import conv_tool
+    by_ws = {}
+    for k in conv_map:
+        by_ws.setdefault(collapse_ws(k), []).append(k)
+    n = 0
+    for f in sorted(glob.glob(os.path.join(convdir, "*.txt"))):
+        for k, (en, ja) in conv_tool.read_blocks(f).items():
+            if not ja or not en:
+                continue
+            ens, jas = en.split("~"), ja.split("~")
+            if len(ens) != len(jas):
+                continue
+            for e, j in zip(ens, jas):
+                e, j = norm_lines(e), norm_lines(j)
+                if e and has_ja(j) and vars_ok(e, j, k):
+                    conv_map[e] = j
+                    for other in by_ws.get(collapse_ws(e), ()):
+                        conv_map[other] = j
+                    n += 1
+    EXTRA_WS[id(conv_map)] = {collapse_ws(k): v for k, v in conv_map.items()}
+    return n
+
+
 def lookup_qudjp(sid, qdict, qnorm, extra):
     if sid in qdict:
         return qdict[sid]
@@ -249,6 +285,10 @@ def lookup_qudjp(sid, qdict, qnorm, extra):
         n = norm_lines(sid)
         if n in extra:
             return extra[n]
+        # 空白と改行の違いだけなら同じ文とみなす（DLC 版で文中の空白が改行に変わったものがある）
+        ws = EXTRA_WS.get(id(extra))
+        if ws is not None and collapse_ws(n) in ws:
+            return ws[collapse_ws(n)]
         if "~" in n:
             parts = [extra.get(norm_lines(p)) for p in n.split("~")]
             if all(parts):
@@ -533,6 +573,7 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
             if vars_ok(s.get("ID"), ja, ctx):
                 overrides[0][(s.get("Context"), s.get("ID"))] = ja
     conv_map = build_conversation_map(game, qudjp, loc_in)
+    add_conv_overrides(conv_map, os.path.join(os.path.dirname(os.path.abspath(__file__)), "conv"))
     report = []
     build_strings(os.path.join(example, "Strings.Conversations.example.xml"),
                   os.path.join(loc_out, "Strings.Conversations.ja.xml"),
