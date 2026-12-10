@@ -102,6 +102,9 @@ if ($LASTEXITCODE -ne 0) {
     throw "文字列テーブルの訳に、ID に無い変数があります（上の一覧）"
 }
 
+# 原文と訳の比較表（tools/report/compare.html。未訳・英語のままの項目を見比べる）
+Invoke-Py '比較表の作成' (Join-Path $tools 'compare_xml.py') (Join-Path $base 'ExampleLanguage') $locDest (Join-Path $tools 'report\compare.html')
+
 # ライセンス表記（QudJP は MIT License）
 Copy-Item (Join-Path $QudJPPath 'LICENSE') (Join-Path $dest 'LICENSE-QudJP.txt')
 
