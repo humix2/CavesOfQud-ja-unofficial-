@@ -1,0 +1,104 @@
+# 文字列テーブルの手訳 16: 動詞が変数の中にあるメッセージ（=subject.Does:drop= など）
+# 生成側で「英語の語が無いので訳不要」と判定されていた文。日本語の語順に組み直す
+Mods	MOD
+Add how many =subject.name= to trade.	=subject.name=をいくつ取引に加えるか。
+OK	OK
+I =verb.pastTense= =item.the.basename|strip=.	=item.the.basename|strip=を=verb.pastTense=。
+=subject.does:stiffen=.	=subject.T=はこわばった。
++10% hit points	HP +10%
+=subject.it.does:teleport=.	=subject.T=はテレポートした。
+=subject.Does:begin= =effect.name|strip=!	=subject.T=は=effect.name|strip=を始めた！
+=subject.Does:wince=.	=subject.T=は顔をしかめた。
+=subject.Does:unroot=.	=subject.T=は根を引き抜いた。
+=subject.Does:begin= =message=!	=subject.T=は=message=を始めた！
+=subject.Does:stop= =message=.	=subject.T=は=message=をやめた。
+=subject.Does:shrink=!	=subject.T=は縮んだ！
+=subject.The.name= =subject.directionIfAny= =subject.verb:explode=.	=subject.directionIfAny==subject.The.name=が爆発した。
+=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=.	=subject.directionIfAny==subject.The.name=が消えた。
+=subject.Does:regenerate= =subject.their= =limb.ordinalName=!	=subject.T=の=limb.ordinalName=が再生した！
+=subject.Does:dust= =object.a.name=.	=subject.T=は=object.a.name=のほこりを払った。
+=subject.Does:ignore= =object.the.name=.	=subject.T=は=object.the.name=を無視した。
+=subject.Does:yell=, {{W|'=message='}}	=subject.T=は叫んだ。{{W|「=message=」}}
+=subject.Does:desecrate= =object.the.name=.	=subject.T=は=object.the.name=を冒涜した。
+=subject.Does:detonate=!	=subject.T=が起爆した！
+=subject.Does:explode=!	=subject.T=が爆発した！
+=subject.Does:implode=!	=subject.T=が内側へ崩壊した！
+=subject.Does:discorporate=!	=subject.T=の肉体が霧散した！
+=subject.Does:equip= =object.indefiniteForOthers#subject=.	=subject.T=は=object.indefiniteForOthers#subject=を装備した。
+=subject.Does:take= =object.the.name= =subject.from.its.direction#direction=.	=subject.T=は=subject.from.its.direction#direction==object.the.name=を取った。
+=subject.Does:take= =object.the.name=.	=subject.T=は=object.the.name=を取った。
+=subject.Does:drop= =object.the.name=.	=subject.T=は=object.the.name=を落とした。
+=subject.Does:unequip= =subject.its.item#object=.	=subject.T=は=subject.its.item#object=を外した。
+=subject.Does:raise= =object.the.name=.	=subject.T=は=object.the.name=を掲げた。
+=subject.Does:break=.	=subject.T=が壊れた。
+=subject.Does:plop=.	=subject.T=がぽとりと落ちた。
+=subject.Does:light= =object.the.name=.	=subject.T=は=object.the.name=に火をつけた。
+=subject.Does:are= =engraver.statusPhrase=.	=subject.T=は=engraver.statusPhrase=。
+=subject.A.name= =subject.verb:appear= =subject.to.the.direction=.	=subject.to.the.direction==subject.A.name=が現れた。
+=subject.A.name= =subject.verb:disappear= =subject.to.the.direction=.	=subject.to.the.direction==subject.A.name=が消えた。
+=subject.Does:leak= =volume.drams.of.liquid:noRules=.	=subject.T=から=volume.drams.of.liquid:noRules=が漏れた。
+=subject.Does:dissipate=.	=subject.T=は消散した。
+=subject.Does:disappear= =subject.to.the.direction=.	=subject.T=は=subject.to.the.direction=消えた。
+=subject.Does:activate= =object.the.name=.	=subject.T=は=object.the.name=を起動した。
+=subject.Does:appear=.	=subject.T=が現れた。
+=subject.Does:intercept= =object.the.name:notAsPossessed=!	=subject.T=が=object.the.name:notAsPossessed=を迎撃した！
+=subject.Does:hiss=.	=subject.T=はシューッと音を立てた。
+=subject.Does:extrude= =object.a.name=!	=subject.T=は=object.a.name=を押し出した！
+=subject.Does:incense= =object.the.name=.	=subject.T=は=object.the.name=に香を焚きしめた。
+=subject.Does:seal= =object.the.name=.	=subject.T=は=object.the.name=を封じた。
+=subject.Does:unseal= =object.the.name=.	=subject.T=は=object.the.name=の封を開けた。
+=subject.Does:destabilize=.	=subject.T=が不安定になった。
+=subject.Does:are= =statusphrase=.	=subject.T=は=statusphrase=。
+=subject.Does:shatter=.	=subject.T=が砕け散った。
+=subject.Does:are= =statusPhrase=.	=subject.T=は=statusPhrase=。
+=subject.Does:disappear=.	=subject.T=が消えた。
+=subject.A.name= =subject.verb:appear=.	=subject.A.name=が現れた。
+=subject.A.name= =subject.verb:appear= =subject.to.the.direction=!	=subject.to.the.direction==subject.A.name=が現れた！
+=subject.Does:multiply=.	=subject.T=が増殖した。
+=subject.The.name= =subject.directionIfAny= =subject.verb:cohere=.	=subject.directionIfAny==subject.The.name=が形をなした。
+=subject.Does:spin= =object.a.name=.	=subject.T=は=object.a.name=を紡いだ。
+=subject.Does:tighten= =subject.possessive= =carapace.name=.	=subject.T=は=carapace.name=を締めた。
+=subject.The.name's= =carapace.name= =carapace.verb:loosen=.	=subject.The.name=の=carapace.name=がゆるんだ。
+=subject.Does:touch= =object.the.name=.	=subject.T=は=object.the.name=に触れた。
+=subject.Does:touch= =object.a.name=.	=subject.T=は=object.a.name=に触れた。
+=subject.Does:fling= =subject.its= =quillsName=!	=subject.T=は=quillsName=を放った！
+=subject.Does:grow= =fruit.a.name=.	=subject.T=は=fruit.a.name=を実らせた。
+=subject.Does:pick= =fruit.a.name=.	=subject.T=は=fruit.a.name=を摘んだ。
+=subject.The.name's.item#weapon= =weapon.verb:crush= =fruit.a.name=.	=subject.The.name's.item#weapon=が=fruit.a.name=を押しつぶした。
+=subject.Does:crush= =fruit.a.name=.	=subject.T=は=fruit.a.name=を押しつぶした。
+=subject.Basename|strip= =subject.verb:yell=, {{W|'=shoutMessage='}}	=subject.Basename|strip=は叫んだ。{{W|「=shoutMessage=」}}
+=subject.The.name= =play.if:playfully= =subject.verb:pounce=.	=subject.The.name=が=play.if:じゃれるように=飛びかかった。
+=subject.Does:extinguish= =object.the.name=.	=subject.T=は=object.the.name=の火を消した。
+=subject.Does:howl=!	=subject.T=が遠吠えした！
+=subject.Does:charge= =object.the.name=!	=subject.T=は=object.the.name=に突撃した！
+=subject.Does:juke= =dir.to.the.direction=.	=subject.T=は=dir.to.the.direction=身をかわした。
+=subject.Does:fall= =object.tag:FallPreposition:down= =object.the.or.a.name#useDefinite=.	=subject.T=は=object.the.or.a.name#useDefinite=に落ちた。
+=subject.Does:reveal= =object.a.name=.	=subject.T=は=object.a.name=をあらわにした。
+=subject.Does:destabilize=!	=subject.T=が不安定になった！
+=subject.Does:infiltrate= =object.the.name=!	=subject.T=は=object.the.name=に侵入した！
+the =head.name=	=head.name=
+DEBUG: Do you really want to die?	DEBUG: 本当に死にますか？
+RETIRE	引退
+END GAME	ゲームを終える
+Seed Spitter: =mode=	種吐き: =mode=
+Seed Spitter: spray	種吐き: 散布
+=subject.Does:set= =subject.its= seed spitter to =mode=.	=subject.T=は種吐きを=mode=に切り替えた。
+Supply =host.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)	=host.the.name=に=liquid.name|strip=を何ドラム補給しますか？（最大=equals==amount=）
+slug	単発
+spray	散布
+off	オフ
+=subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= from =source=.	=subject.T=は=source=から=number.a.or.cardinal.names#sample=を作り出した。
+=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.	=subject.This==subject.descriptiveCategory|pluralize#subject=には=names.andList=の銘が刻まれている。
+=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =amount.cardinal= =result.name|pluralize=.	=subject.T=は=subject.formatDirection:ifAny#direction==object.the.name=を解体し、=amount.cardinal=個の=result.name=にした。
+=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.	=subject.T=は=subject.formatDirection:ifAny#direction==object.the.name=を解体し、=result.a.name=にした。
+=subject.Does#verb= =count==byCountSuffix=.	=subject.T=は=count==byCountSuffix=を設置した。
+=subject.Does#verb= =object.the.name:single=.	=subject.T=は=object.the.name:single=を設置した。
+=subject.Does#verb= =object.a.name:single=.	=subject.T=は=object.a.name:single=を設置した。
+=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.	=subject.T=は=subject.formatDirection:ifAny#direction==object.a.name=から=result.a.name=を収穫した。
+=subject.Does#verb= =result.a.name= =subject.from.its.direction:ifAny#direction=.	=subject.T=は=subject.from.its.direction:ifAny#direction==result.a.name=を収穫した。
+=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =amount.a.or.cardinal.names#result=.	=subject.T=は=subject.formatDirection:ifAny#direction==object.a.name=から=amount.a.or.cardinal.names#result=を収穫した。
+=subject.Does#verb= =amount.a.or.cardinal.names#result= =subject.from.its.direction:ifAny#direction=.	=subject.T=は=subject.from.its.direction:ifAny#direction==amount.a.or.cardinal.names#result=を収穫した。
+=subject.Does#verb= =liquid.drams.of.liquid#volume=.	=subject.T=から=liquid.drams.of.liquid#volume=が漏れた。
+=subject.Does#verb= the laser beam!	=subject.T=はレーザー光線を屈折させた！
+@BootSequence Boot Message	=subject.Does#verb=.	=subject.T=が音を立てた。
+@Jump subject does jump	=subject.Does#verb=.	=subject.T=は跳んだ。

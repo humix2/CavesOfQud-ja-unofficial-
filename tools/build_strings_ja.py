@@ -26,6 +26,13 @@ LATIN_RE = re.compile(r"[A-Za-z]")
 MARKUP_RE = re.compile(r"(\{\{[^|{}]+\||\}\})")
 
 
+# 動詞が変数の中にある文（=subject.Does:drop= =object.the.name=. など）。英語の語順で組み立てられるので訳が要る
+VERB_VAR_RE = re.compile(r"=[^=\s]*(?:[Dd]oes[:#]|verb[:#]|\.verb=)")
+
+
+CTX_DICT = {}  # (文脈, 英文) → 訳
+
+
 def unescape_tsv(s):
     return s.replace("\\n", "\n").replace("\\t", "\t")
 
@@ -44,6 +51,11 @@ def load_dict(path):
         for line in f:
             line = line.rstrip("\r\n")
             if not line or line.startswith("#") or "\t" not in line:
+                continue
+            if line.startswith("@") and line.count("\t") >= 2:
+                # 「@文脈<TAB>英文<TAB>訳」: 同じ英文でも、その文脈（Context）にだけ使う訳
+                ctx, en, ja = line[1:].split("\t", 2)
+                CTX_DICT.setdefault((ctx, unescape_tsv(en)), unescape_tsv(ja))
                 continue
             en, ja = line.split("\t", 1)
             d.setdefault(unescape_tsv(en), unescape_tsv(ja))
@@ -248,9 +260,12 @@ def main():
             continue
         seen.add(key)
         bare = MARKUP_RE.sub("", VAR_RE.sub("", sid))
-        if not re.search(r"[A-Za-z]{2,}", bare):
+        if not re.search(r"[A-Za-z]{2,}", bare) and not VERB_VAR_RE.search(sid):
             continue  # 訳す語が無い（記号・色指定・変数・"A-Z" のような 1 文字だけ）
-        ja, how = translate(sid, d, msg_pats, tpl_pats, lower)
+        if (ctx, sid) in CTX_DICT:
+            ja, how = CTX_DICT[(ctx, sid)], "dict"
+        else:
+            ja, how = translate(sid, d, msg_pats, tpl_pats, lower)
         if ja is None:
             misses.append((ctx or "", sid))
             continue

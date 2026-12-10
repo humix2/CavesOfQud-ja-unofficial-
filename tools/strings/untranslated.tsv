@@ -212,9 +212,6 @@ FactionInterest (should never be used except mods, and tagList is untranslated)	
 Stat Debug Penetration Summary	Penning Bonus: =bonus= Max: =maxbonus= Used: =used= Target: =target= (Penned =pens.things:time=)
 Stat RollSave SavingThrowDebug	=who= rolled =naturalroll= =roll|wrap:modified to = on =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= with difficulty =basediff= =moddiff|wrap:modified to =
 Stat MakeSave SavingThrowDebug	=who= =success.if:made:failed= =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = on =reallynatural.if:natural= =naturalroll= =roll|wrap:modified to = with difficulty =basediff= =moddiff|wrap:modified to = =godmode.if:(godmode)=
-CheckpointingSystem ReallyWantToDie	DEBUG: Do you really want to die?
-CheckpointingSystem RETIRE	RETIRE
-CodaSystem - Prompt to leave village - Required Response	END GAME
 DynamicQuestConversationHelper reward choice dialog	=spice:quests.thanks.!random|capitalize=. Our village owes you a debt. For now, please choose a reward from our stockpile as payment for your service.
 DynamicQuestConversationHelper village zero main quest dialog	=spice:quests.thanks.!random|capitalize=. You've proven =player.reflexive= a friend to our village. Take this recoiler and return whenever your throat is dry.
 FindASiteDynamicQuestTemplate Completion muralText	Through the use of =player.their= divinely =spice:elements.$element.adjectives.!random= eyes, =player.name= discovered the lost location of =sitename=.
@@ -269,7 +266,6 @@ activated ability classes	Items
 treasure grass grabbed	grabbed
 treasure grass by	by
 FabricateFromSelf Default FabricateVerb	fabricate
-FabricateFromSelf MessageLog	=subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= from =source=.
 GivesRep DeathCurse Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender before tragically realizing =spice:pronouns.subject.!random= was =player.possessiveAdjective= water-sib.
 GivesRep Death Mural Text	In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.
 GivesRep Death Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender =spice:elements.$domain.murdermethods.!random=.
@@ -277,8 +273,8 @@ Grabber Default StuckAdjective	grabbed
 Grabber Default StuckPreposition	by
 hostile perception verb	detect
 CyberneticsSocialCoprocessor Tech-Scanning Status Name	SocialCoprocessor
-MakersMark - Description message	=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.
 OpeningStory Gospel	At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =villageName= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =player.name=, and after =player.subjective= came and left, the people of =villageName= built a monument to =name= and thenceforth called =player.objective= =elementNoun|title=-in-=color|title=.
+Examiner Partial Success snapshotDoesSeem	=item.It.does:seem=
 Rebekahs tombstone engraving	=spice:tombstones.intro.!random=\n\n=name=\n\nSuccumbed to glotrot.\n\n=stringgamestate:MarkOfDeath=
 SultanShrine Relic Discovery Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= recovered =relic=, a historic relic once thought lost to the sands of time.
 TeleportGate DisplayName Base	secant
@@ -290,8 +286,6 @@ AnimateObject Gospel	While traveling in =zone.prosaic=, =name= performed a sacre
 BootSequence Default VerbOnBootInitialized	beep
 BootSequence Default VerbOnBootDone	click
 BootSequence Default VerbOnBootAborted	bloop
-Butcherable Butcher Message	=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =amount.cardinal= =result.name|pluralize=.
-Butcherable Butcher Message Amount 1	=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.
 DeployableInfrastructure Default Noun	tech
 DeployableInfrastructure Default Verb	deploy
 DismemberAdjacentHostiles Techscanning NameForStatus	AntipersonnelSystems
@@ -299,8 +293,6 @@ Displacer Techscanning NameForStatus	SpatialTransposer
 Engraver NameForStatus	PrecisionEngraver
 FungalInfection Cure Accomplishment Gospel	While traveling around =player.terrain.t=, =name= stumbled upon a clan of fungi performing a secret ritual. Because of =name|'s= =spice:elements.$domain.quality.!random=, they furiously rebuked =player.objective= and dissolved the =object.name|strip= infection on =name|'s= =part.ordinalName=.
 GasTumbler NameForStatus TechScanning	GasDensifier
-Harvestable FromRandomTable ShowSource	=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.
-Harvestable ShowSource	=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =amount.a.or.cardinal.names#result=.
 HologramProjector NameForStatus TechScanning	Holography
 ITeleporter FailureDescription FAIL_WORLD	RelativityCompensationFailure
 ITeleporter FailureDescription FAIL_PLANE	QuantumPhaseMismatch
@@ -342,7 +334,6 @@ ModGigantic Techscanning NameForStatus	MassEnhancement
 ModHardened Techscanning NameForStatus	ElectromagneticShielding
 ModHighCapacity Techscanning NameForStatus	HighCapacityStorage
 ModLiquidCooled Techscanning NameForStatus	CoolantSystem
-ModLiquidCooled Ask Amount Popup	Supply =host.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)
 ModMagnetized Techscanning NameForStatus	MagLev
 ModMercurial Techscanning NameForStatus	ReactiveTeleporter
 ModMetered Techscanning NameForStatus	ChargeMeter
@@ -361,18 +352,11 @@ ModTerrifyingVisage Techscanning NameForStatus	TerrifyingVisage
 ModVisor Techscanning NameForStatus	Visor
 ModWired Techscanning NameForStatus	Wiring
 ModImprovedBlock Techscanning NameForStatus	ImprovedBlock
-LightManip Lase Fail refracted	=subject.Does#verb= the laser beam!
 SensePsychic hostile perception verb	sense
 Carapace noun default	carapace
 HeightenedHearing hostile perception verb	hear
 HeightenedSmell hostile perception verb	smell
 Stinger VenomType	paralyzing
-SeedSpitter Mode Slug	slug
-SeedSpitter Mode Off	off
-SeedSpitter Mode Spray	spray
-SeedSpitter Mode Set	=subject.Does:set= =subject.its= seed spitter to =mode=.
-SeedSpitter Ability Name	Seed Spitter: =mode=
-SeedSpitter Ability Name Initial	Seed Spitter: spray
 shock damage message (TODO)	from %t electrical discharge!
 RefractLight default verb	refract
 RefractLight Always	=verb.ThirdPerson= light-based attacks.
