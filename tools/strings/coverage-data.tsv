@@ -6,7 +6,7 @@ Books.example.xml	248	263
 ChiliadFactions.example.xml	77	77
 Creatures.example.xml	1860	2257
 DamageTypes.example.xml	92	97
-Data.example.xml	147	194
+Data.example.xml	174	194
 EffectsDetails.example.xml	62	67
 EmbarkModules.example.xml	65	68
 Factions.example.xml	69	73
@@ -23,10 +23,10 @@ Mods.example.xml	145	145
 Mutations.example.xml	340	340
 Options.example.xml	383	434
 Origins.example.xml	17	17
-PhysicalPhenomena.example.xml	54	87
+PhysicalPhenomena.example.xml	82	87
 PronounSets.example.xml（手作り）	0	0
 PropertyDescriptions.example.xml	16	16
-Quests.example.xml	214	256
+Quests.example.xml	218	256
 Relics.example.xml	27	57
 Skills.example.xml	431	432
 SparkingBaetyls.example.xml	8	8
@@ -34,8 +34,8 @@ Statistics.example.xml	148	198
 Subtypes.example.xml	31	31
 Templates.example.xml	0	2
 TutorialStaging.example.xml	1	1
-Walls.example.xml	257	333
+Walls.example.xml	286	333
 Widgets.example.xml	16	18
 WorldTerrain.example.xml	94	163
-Worlds.example.xml	335	503
-ZoneTerrain.example.xml	206	250
+Worlds.example.xml	412	503
+ZoneTerrain.example.xml	211	250

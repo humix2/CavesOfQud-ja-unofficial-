@@ -1,0 +1,28 @@
+# 物理現象（ガス）の手訳。英文<TAB>訳
+# GasGenerationName は変異名、LevelEffectDescription は変異の効果文「{{rules|〜が上がる}}」に入る
+Poison Gas Generation	毒ガス生成
+poison save difficulty and damage	毒のセーブ難易度とダメージ
+Osseous Ash Generation	骨灰生成
+asphyxiation save difficulty and damage	窒息のセーブ難易度とダメージ
+Plasma Emission	プラズマ放出
+damage and duration of plasma adhesion	プラズマ付着のダメージと持続時間
+Steam Generation	蒸気生成
+Steam Gas Generation	蒸気ガス生成
+Cryogenic Mist Generation	極低温の霧生成
+Stable Cryogenic Mist Generation	安定した極低温の霧生成
+Corrosive Gas Generation	腐食性ガス生成
+damage	ダメージ
+Stun Gas Generation	気絶ガス生成
+Sleep Gas Generation	睡眠ガス生成
+sleep save difficulty	睡眠のセーブ難易度
+Confusion Gas Generation	混乱ガス生成
+confusion save difficulty	混乱のセーブ難易度
+Miasma Generation	瘴気生成
+disease save difficulty	病気のセーブ難易度
+Normality Gas Generation	正常性ガス生成
+astral tethering and damage versus extradimensional beings	星幽のつなぎ止めと異次元存在へのダメージ
+sea breath	海の息吹
+Sea breath gas.	海の息吹のガス。
+Defoliant Generation	枯れ葉剤生成
+Fungicide Generation	殺菌剤生成
+Glitter Dust Generation	きらめく粉生成
