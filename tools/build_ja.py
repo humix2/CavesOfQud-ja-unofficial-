@@ -305,6 +305,26 @@ QDICT = {}  # 変異の説明文などデータ XML の補助に使う QudJP 辞
 # QudJP の XML に訳が無い項目（スキル名の DisplayName、InventoryActions、Statistics など）を埋める
 UIDICT = {}
 
+# 言語パック用: データ XML の手訳（tools/data/<雛形名>.tsv、英文 → 訳）。QudJP の訳より優先する。
+# 生成中のファイルの分だけが入る（build_data が読み替える）
+HAND = {}
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+
+
+def load_hand(name):
+    d = {}
+    path = os.path.join(DATA_DIR, name + ".tsv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                line = line.rstrip("\n")
+                if "\t" not in line or line.startswith("#"):
+                    continue
+                k, v = line.split("\t", 1)
+                if k and v:
+                    d[k.replace("\\n", "\n")] = v.replace("\\n", "\n")
+    return d
+
 
 def load_ui_dict(path):
     d = {}
@@ -322,6 +342,29 @@ def load_ui_dict(path):
     return d
 
 
+def fix_nested(ex, out):
+    """混在コンテンツを丸ごと訳したあと、中の要素（statline の欄名・単位など）の訳す属性を埋める。
+    QudJP の訳は古い形で、こうした属性が英語のままか欠けていることがある"""
+    for e in ex.iter():
+        if e is ex:
+            continue
+        tr = {k: strip_mark(v) for k, v in e.attrib.items() if is_tr(v)}
+        if not tr:
+            continue
+        for o in out.iter(e.tag):
+            if e.get("Name") is not None and o.get("Name") != e.get("Name"):
+                continue
+            for k, en in tr.items():
+                cur = o.get(k)
+                if has_ja(cur):
+                    continue
+                tv = HAND.get(en) or UIDICT.get(en)
+                if has_ja(tv):
+                    o.set(k, tv)
+                elif cur is None:
+                    o.set(k, en)
+
+
 def convert_element(ex, q, stats, owner=None):
     """見本要素 ex と QudJP 側の対応要素 q から、日本語訳だけを持つ要素を作る。訳が無ければ None"""
     out = ET.Element(ex.tag, {k: v for k, v in ex.attrib.items() if not is_tr(v)})
@@ -329,7 +372,9 @@ def convert_element(ex, q, stats, owner=None):
     for k, v in ex.attrib.items():
         if is_tr(v):
             stats[1] += 1
-            qv = fix_qudjp(q.get(k)) if q is not None else None
+            qv = HAND.get(strip_mark(v))
+            if not has_ja(qv):
+                qv = fix_qudjp(q.get(k)) if q is not None else None
             if not has_ja(qv):
                 qv = UIDICT.get(strip_mark(v))
             if has_ja(qv) and vars_ok(strip_mark(v), qv, f"{ex.tag} {k}"):
@@ -341,7 +386,14 @@ def convert_element(ex, q, stats, owner=None):
         stats[1] += 1
         english = strip_mark(ex.text) + "".join(ET.tostring(c, encoding="unicode") for c in ex)
         done = False
-        if q is not None:
+        hv = HAND.get(english)
+        if has_ja(hv) and vars_ok(english, hv, ex.tag):
+            frag = ET.fromstring("<x>" + hv + "</x>")
+            out.text = frag.text
+            for c in frag:
+                out.append(c)
+            done = True
+        if not done and q is not None:
             inner = fix_qudjp((q.text or "") + "".join(ET.tostring(c, encoding="unicode") for c in q))
             if has_ja(inner) and vars_ok(english, inner, ex.tag):
                 out.text = fix_qudjp(q.text)
@@ -362,6 +414,8 @@ def convert_element(ex, q, stats, owner=None):
             if has_ja(jt) and vars_ok(english, jt, "mutation " + owner):
                 out.text = jt
                 done = True
+        if done and len(ex):
+            fix_nested(ex, out)
         if done:
             stats[0] += 1
             has = True
@@ -399,6 +453,8 @@ def build_data(example_path, out_path, qroots, report):
     ex = load_xml(example_path)
     if ex is None:
         return
+    HAND.clear()
+    HAND.update(load_hand(os.path.basename(example_path).replace(".example.xml", "")))
     merged = ET.Element(ex.tag)
     for r in qroots.get(ex.tag, []):
         merged.extend(list(r))

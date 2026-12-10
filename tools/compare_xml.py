@@ -22,6 +22,12 @@ KEY_NAMES = ["Name", "ID", "Command", "Class", "Part", "Tags", "WillBuy", "WillS
              "MatchAny", "Inverse", "Level", "x", "y", "name", "Type", "Context", "Key"]
 
 
+# 雛形で ▶ が付いていても訳さないもの（操作のキー、キーの位置を決める英単語）
+NO_TRANSLATE = {"key", "preferToHighlight"}
+# 比較しないファイル（名前の自動生成の音節など。訳すと名前が壊れる）
+SKIP_FILES = {"Naming.example.xml"}
+
+
 def load(path):
     try:
         return ET.parse(path).getroot()
@@ -81,7 +87,7 @@ def data_rows(fname, ex, ja):
         for k, v in e.attrib.items():
             if v.startswith(MARK):
                 rows.append((fname, p, k, v[1:], j.get(k) if j is not None else None))
-        if e.text and e.text.startswith(MARK):
+        if e.text and e.text.startswith(MARK) and e.tag not in NO_TRANSLATE:
             en = inner(e)[1:]
             jv = inner(j) if j is not None and (j.text or len(j)) else None
             rows.append((fname, p, "(text)", en, jv))
@@ -100,6 +106,8 @@ def main():
     rows = []
     for p in sorted(glob.glob(os.path.join(example, "*.example.xml"))):
         name = os.path.basename(p)
+        if name in SKIP_FILES:
+            continue
         ex = load(p)
         if ex is None:
             continue

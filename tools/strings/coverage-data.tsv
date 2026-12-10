@@ -1,6 +1,6 @@
 file	translated	total
 Strings.Conversations.example.xml	2153	4569
-ActivatedAbilities.example.xml	183	187
+ActivatedAbilities.example.xml	186	187
 Biomes.example.xml	17	21
 Books.example.xml	248	263
 ChiliadFactions.example.xml	77	77
@@ -15,7 +15,7 @@ Furniture.example.xml	778	972
 Genotypes.example.xml	2	2
 HiddenMutations.example.xml	85	162
 HiddenObjects.example.xml	562	657
-InventoryActions.example.xml	182	413
+InventoryActions.example.xml	204	413
 Items.example.xml	1830	2122
 Liquids.example.xml	178	282
 Manual.example.xml	7	24
@@ -30,7 +30,7 @@ Quests.example.xml	214	256
 Relics.example.xml	27	57
 Skills.example.xml	431	432
 SparkingBaetyls.example.xml	8	8
-Statistics.example.xml	44	198
+Statistics.example.xml	148	198
 Subtypes.example.xml	31	31
 Templates.example.xml	0	2
 TutorialStaging.example.xml	1	1

@@ -1,0 +1,24 @@
+# 操作メニュー（InventoryActions）の手訳。英文<TAB>訳。
+# key（操作キーの1文字）と preferToHighlight（キーの位置を決める英単語）は訳さない
+direct to engage defensively	守りの交戦を指示する
+show attitude {{K|[debug]}}	態度を表示 {{K|[デバッグ]}}
+enable think out loud {{K|[debug]}}	思考の表示を有効にする {{K|[デバッグ]}}
+disable think out loud {{K|[debug]}}	思考の表示を無効にする {{K|[デバッグ]}}
+{{R|destroy}}	{{R|破壊する}}
+resupply [1 dram of cloning draught]	補充する［クローン薬液 1ドラム］
+add custom ability	カスタムアビリティを追加
+edit custom ability	カスタムアビリティを編集
+deploy =deployNoun=	=deployNoun=を設置する
+activate [{{C|=turns=}} turn cooldown]	起動する［クールダウン {{C|=turns=}} ターン］
+fill =subject.basename|strip=	=subject.basename|strip=を満たす
+stop auto-collect liquid	液体の自動採取をやめる
+add to current equipment set	今の装備セットに加える
+remove from current equipment set	今の装備セットから外す
+create equipment set	装備セットを作る
+swap out	取り替える
+show internals {{K|[debug]}}	内部情報を表示 {{K|[デバッグ]}}
+recharge =subject.basename|strip=	=subject.basename|strip=を充電する
+recall =vehicleTerm=	=vehicleTerm=を呼び戻す
+repair =vehicleTerm=	=vehicleTerm=を修理する
+start autogetting	自動で拾い始める
+stop autogetting	自動で拾うのをやめる

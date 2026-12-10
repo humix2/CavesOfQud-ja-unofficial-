@@ -1,0 +1,25 @@
+# アビリティ（ActivatedAbilities）の手訳。英文<TAB>訳。説明の <p> などはそのまま残す（改行は \n）
+Duration	持続時間
+Cooldown	クールダウン
+Damage	ダメージ
+Range	射程
+Area	範囲
+Radius	半径
+Loadout	装備セット
+Destination	行き先
+Bonus duration	追加の持続時間
+Copies	分身の数
+SpinDuration	糸を紡ぐ時間
+round	ラウンド
+rounds	ラウンド
+turn	ターン
+space	マス
+tile	マス
+move action	移動行動
+degree	度
+day	日
+per round	毎ラウンド
+\n          <p>Expose your <stat Name="Fruits" /> to incoming melee attacks.</p>        \n        	\n          <p><stat Name="Fruits" />を近接攻撃にさらす。</p>        \n
+\n        <p>You release a burst of sea breath around yourself.</p>\n        <br />\n        <p>Releases sea breath for <stat Name="Duration" />.</p>\n        <statline Name="Cooldown" DisplayName="▶Cooldown" />\n      	\n        <p>周囲に海の息吹を放つ。</p>\n        <br />\n        <p><stat Name="Duration" />の間、海の息吹を放ち続ける。</p>\n        <statline Name="Cooldown" DisplayName="クールダウン" />\n
+\n            <p>Pick your active equipment set and/or manage your equipment sets.</p>\n            <br />\n            <p>Equipment sets let you quickly put on multiple pieces of equipment all at once, and switch between sets of equipment quickly.</p>\n            <br />\n            <p>You can create equipment sets and add equipment to sets on the Equipment Screen.</p>\n        	\n            <p>使う装備セットを選ぶ、または装備セットを管理する。</p>\n            <br />\n            <p>装備セットを使うと、複数の装備を一度に身に着けたり、装備の組み合わせをすばやく切り替えたりできる。</p>\n            <br />\n            <p>装備セットの作成や、装備のセットへの追加は装備画面で行う。</p>\n
+Timer	タイマー

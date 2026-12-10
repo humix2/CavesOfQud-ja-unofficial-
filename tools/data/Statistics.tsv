@@ -1,0 +1,59 @@
+# 能力値（Statistics）の手訳。英文<TAB>訳。略称（STR・AV など）は表示幅に合わせて英語のままにする
+strength	筋力
+toughness	頑健
+intelligence	知力
+willpower	意志力
+ego	自我
+Your {{W|Armor Value (AV)}} measures how well protected you are against physical attacks that hit you. The higher your score, the fewer times an opponent's attack will penetrate your armor and do damage to you.	{{W|装甲値（AV）}}は、命中した物理攻撃からどれだけ身を守れるかを表す。値が高いほど、敵の攻撃が装甲を貫通してダメージを与える回数が減る。
+Your {{W|Dodge Value (DV)}} measures how likely you are to be hit by physical attacks. The higher your score, the less likely an opponent's attack will hit you. Your DV is modified by your Agility modifier.	{{W|回避値（DV）}}は、物理攻撃の当たりにくさを表す。値が高いほど、敵の攻撃が当たりにくくなる。DV は敏捷の修正値で増減する。
+Your {{W|Mental Armor (MA)}} measures how well protected you are against mental attacks. The higher your score, the less likely an opponent's mental attack will penetrate your defenses and harm you. Your MA is modified by your Willpower modifier.	{{W|精神装甲（MA）}}は、精神攻撃からどれだけ身を守れるかを表す。値が高いほど、敵の精神攻撃が防御を破って害を与えにくくなる。MA は意志力の修正値で増減する。
+quickness	クイックネス
+Quickness	クイックネス
+Your {{W|Quickness}} measures the speed you perform every action you take.	{{W|クイックネス}}は、あらゆる行動を行う速さを表す。
+move speed	移動速度
+Move Speed	移動速度
+Your {{W|Move Speed}} measures how fast you walk or fly.	{{W|移動速度}}は、歩いたり飛んだりする速さを表す。
+temperature	温度
+Temperature	温度
+acid resistance	酸耐性
+Acid Resistance	酸耐性
+Your {{W|Acid Resist}} determines how much acid damage you ablate. At 100, you are immune to acid damage.	{{W|酸耐性}}は、酸ダメージをどれだけ軽減するかを決める。100 で酸ダメージを受けなくなる。
+cold resistance	冷気耐性
+Cold Resistance	冷気耐性
+Your {{W|Cold Resist}} determines how much cold damage you ablate and how insulated you are from effects that reduce your temperature. At 100, you are immune to cold damage and your temperature cannot be reduced.	{{W|冷気耐性}}は、冷気ダメージをどれだけ軽減するか、体温を下げる効果をどれだけ防ぐかを決める。100 で冷気ダメージを受けなくなり、体温も下がらなくなる。
+electric resistance	電撃耐性
+Electric Resistance	電撃耐性
+Your {{W|Electrical Resist}} determines how much electrical damage you ablate and how resistive you are to electric current. At 100, you are immune to electrical damage and you do not conduct electricity.	{{W|電撃耐性}}は、電撃ダメージをどれだけ軽減するか、電流をどれだけ通しにくいかを決める。100 で電撃ダメージを受けなくなり、電気を通さなくなる。
+heat resistance	熱耐性
+Heat Resistance	熱耐性
+Your {{W|Heat Resist}} determines how much heat damage you ablate and how insulated you are from effects that increase your temperature. At 100, you are immune to heat damage and your temperature cannot be increased.	{{W|熱耐性}}は、熱ダメージをどれだけ軽減するか、体温を上げる効果をどれだけ防ぐかを決める。100 で熱ダメージを受けなくなり、体温も上がらなくなる。
+hit points	HP
+hit point	HP
+Hit Points	HP
+Hit Point	HP
+attribute points	能力値ポイント
+attribute point	能力値ポイント
+Attribute Points	能力値ポイント
+Attribute Point	能力値ポイント
+mutation points	変異ポイント
+mutation point	変異ポイント
+Mutation Points	変異ポイント
+Mutation Point	変異ポイント
+skill points	スキルポイント
+skill point	スキルポイント
+Skill Points	スキルポイント
+Skill Point	スキルポイント
+experience points	経験値
+experience point	経験値
+Experience Points	経験値
+Experience Point	経験値
+experience value	獲得経験値
+Experience Value	獲得経験値
+level	レベル
+Level	レベル
+energy	エネルギー
+Energy	エネルギー
+nutrition	栄養
+Nutrition	栄養
+hydration	水分
+Hydration	水分
