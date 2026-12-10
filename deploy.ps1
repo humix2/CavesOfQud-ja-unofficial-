@@ -59,6 +59,16 @@ New-Item -ItemType Directory -Force $work | Out-Null
 $locDest = Join-Path $dest 'Localization'
 New-Item -ItemType Directory -Force $locDest | Out-Null
 
+# UI 辞書・メッセージのパターン・数値入りの文の型（QudJP の辞書＋自作分）。
+# データ XML・文字列テーブルの生成に使い、実行時の取りこぼし対策（Fallback.cs）用に Data/ にも置く
+Invoke-Py 'UI辞書の生成' (Join-Path $tools 'build_lite_dict.py') $QudJPPath (Join-Path $work 'ui-dictionary.tsv')
+Invoke-Py 'メッセージのパターンの生成' (Join-Path $tools 'build_message_patterns.py') $QudJPPath (Join-Path $work 'ui-messages.tsv')
+$tpl = Get-ChildItem $tools -Filter 'ui-templates*.tsv' | Sort-Object Name | ForEach-Object { [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8) }
+[IO.File]::WriteAllText((Join-Path $work 'ui-templates.tsv'), ($tpl -join "`n"), (New-Object Text.UTF8Encoding $false))
+$dataDest = Join-Path $dest 'Data'
+New-Item -ItemType Directory -Force $dataDest | Out-Null
+foreach ($n in 'ui-dictionary.tsv','ui-messages.tsv','ui-templates.tsv') { Copy-Item (Join-Path $work $n) (Join-Path $dataDest $n) }
+
 # QudJP の翻訳 XML は通常版向けの「データ定義を丸ごと上書きする」形式なので、そのまま置かない
 # （Lang="ja" で読ませると、DLC 版では開始地点や遺伝型が壊れてワールド生成が止まる）。
 # 作業用にコピーして会話の自作訳（tools/conv）を適用し、ゲームの雛形（ExampleLanguage）に沿って訳の部分だけを取り出す。
@@ -70,13 +80,9 @@ foreach ($f in Get-ChildItem $locSrc -Recurse -Filter *.xml) {
     Copy-Item $f.FullName $to
 }
 Invoke-Py '会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'Conversations.xml') (Join-Path $qudjpWork 'Conversations.jp.xml') (Join-Path $tools 'conv')
-Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --qudjp $QudJPPath --pack-in $qudjpWork --pack-out $locDest --pack-report (Join-Path $tools 'strings\coverage-data.tsv')
+Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --qudjp $QudJPPath --pack-in $qudjpWork --pack-out $locDest --pack-report (Join-Path $tools 'strings\coverage-data.tsv') --pack-ui-dict (Join-Path $work 'ui-dictionary.tsv')
 # 文字列テーブル。ゲームの雛形 ExampleLanguage/Strings*.example.xml の ID（英文）を、次の順で引く:
 #   tools/strings/strings-ja-*.tsv（手訳） > tools/overrides/*.xml（旧 QudJA の訳） > UI 辞書（QudJP の辞書＋ui-overrides）
-Invoke-Py 'UI辞書の生成' (Join-Path $tools 'build_lite_dict.py') $QudJPPath (Join-Path $work 'ui-dictionary.tsv')
-Invoke-Py 'メッセージのパターンの生成' (Join-Path $tools 'build_message_patterns.py') $QudJPPath (Join-Path $work 'ui-messages.tsv')
-$tpl = Get-ChildItem $tools -Filter 'ui-templates*.tsv' | Sort-Object Name | ForEach-Object { [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8) }
-[IO.File]::WriteAllText((Join-Path $work 'ui-templates.tsv'), ($tpl -join "`n"), (New-Object Text.UTF8Encoding $false))
 $dicts = @(Get-ChildItem (Join-Path $tools 'strings') -Filter 'strings-ja-*.tsv' | Sort-Object Name | ForEach-Object FullName) +
          @(Get-ChildItem (Join-Path $tools 'overrides') -Filter '*.xml' | Sort-Object Name | ForEach-Object FullName) +
          @(Join-Path $work 'ui-dictionary.tsv')

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DLC Diaspora で増えたスキル（StreamingAssets/DLC/Diaspora/Skills/*.xml）の手訳。
+  DLC 側のデータはゲームの雛形（ExampleLanguage）に入っていないので、雛形の Skills と同じ形（Name をキーに
+  DisplayName・Description・Snippet）で書く。
+-->
+<skills Lang="ja" Encoding="utf-8">
+  <skill Name="Spear" DisplayName="槍" Description="槍を両手で扱う技に長けている。" Snippet="槍">
+    <power Name="Proficiency" DisplayName="槍の習熟" Description="2マス先まで槍で攻撃できる。" Snippet="槍" />
+    <power Name="Phalanx" DisplayName="密集陣形" Description="隣接する味方越しに槍で攻撃できる。" Snippet="密集陣形" />
+    <power Name="Swipe" DisplayName="薙ぎ払い" Description="起動・クールダウン15。隣接するクリーチャーをすべて1マス押し返し、敵の転倒を試みる。" Snippet="薙ぎ払い" />
+    <power Name="Repel" DisplayName="押し返し" Description="隣接する敵に槍で攻撃するたび、25%の確率で1マス押し返す。" Snippet="押し返し" />
+    <power Name="Vault" DisplayName="棒高跳び" Description="利き手に槍を装備していると、ジャンプの射程が+1され、クリーチャーを跳び越えられる。" Snippet="棒高跳び" />
+    <power Name="Impale" DisplayName="串刺し" Description="起動・クールダウン25。PV+2で槍攻撃する。命中かつ貫通すると、相手を槍で串刺しにする。串刺しにされた相手は毎ラウンド累積する出血ダメージを受ける。串刺しにしている武器で攻撃すると自動的に命中し、通常より1段階多く貫通する。自分が別の相手を攻撃するか、自分か相手が移動すると串刺しは解ける。" Snippet="串刺し" />
+    <power Name="ImprovedRepel" DisplayName="押し返し強化" Description="敵を押し返す確率が40%に上がる。" Snippet="押し返し強化" />
+    <power Name="Joust" DisplayName="突撃槍" Description="突撃中または全力疾走中に槍で敵に命中させるたび、自動的に串刺しを試みる。" Snippet="突撃槍" />
+    <power Name="Hedgehog" DisplayName="ハリネズミの陣" Description="起動・クールダウン100。10ラウンドの間、《薙ぎ払い》と《串刺し》のクールダウンが1になる。さらに、離れたマスから敵が隣に移動してくるたび、利き手の槍で無償の攻撃を行う。" Snippet="ハリネズミの陣" />
+  </skill>
+  <skill Name="Polearm" DisplayName="長柄武器" Description="長柄の武器の扱いに長けている。" Snippet="長柄武器">
+    <power Name="Long Reach" DisplayName="長い間合い" Description="2マス先までのクリーチャーを攻撃できる。" Snippet="長い間合い" />
+  </skill>
+  <skill Name="Acrobatics">
+    <power Name="Pounce" DisplayName="飛びかかり" Description="射程3以内のマスかクリーチャーへ飛びかかる。" Snippet="飛びかかり" />
+  </skill>
+  <skill Name="Wayfaring">
+    <power Name="Scrounge" DisplayName="食べ物あさり" Description="空腹のとき、あたりを探って食べ物を見つける。" Snippet="食べ物あさり" />
+  </skill>
+</skills>

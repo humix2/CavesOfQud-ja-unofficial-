@@ -301,6 +301,26 @@ class Index:
 
 QDICT = {}  # 変異の説明文などデータ XML の補助に使う QudJP 辞書
 
+# 言語パック用: UI 辞書（英文の完全一致 → 訳。QudJP の辞書＋自作分）。
+# QudJP の XML に訳が無い項目（スキル名の DisplayName、InventoryActions、Statistics など）を埋める
+UIDICT = {}
+
+
+def load_ui_dict(path):
+    d = {}
+    if path and os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                line = line.rstrip("\n")
+                if "\t" not in line or line.startswith("#"):
+                    continue
+                k, v = line.split("\t", 1)
+                k = k.replace("\\n", "\n")
+                v = v.replace("\\n", "\n")
+                if k and v and k not in d:
+                    d[k] = v
+    return d
+
 
 def convert_element(ex, q, stats, owner=None):
     """見本要素 ex と QudJP 側の対応要素 q から、日本語訳だけを持つ要素を作る。訳が無ければ None"""
@@ -310,6 +330,8 @@ def convert_element(ex, q, stats, owner=None):
         if is_tr(v):
             stats[1] += 1
             qv = fix_qudjp(q.get(k)) if q is not None else None
+            if not has_ja(qv):
+                qv = UIDICT.get(strip_mark(v))
             if has_ja(qv) and vars_ok(strip_mark(v), qv, f"{ex.tag} {k}"):
                 out.set(k, qv)
                 stats[0] += 1
@@ -329,6 +351,11 @@ def convert_element(ex, q, stats, owner=None):
                         e.text = fix_qudjp(e.text)
                         e.tail = fix_qudjp(e.tail)
                     out.append(cc)
+                done = True
+        if not done and not len(ex):
+            jt = UIDICT.get(strip_mark(ex.text))
+            if has_ja(jt) and vars_ok(english, jt, ex.tag):
+                out.text = jt
                 done = True
         if not done and ex.tag == "description" and owner:
             jt = QDICT.get("mutation:" + owner)
@@ -396,7 +423,7 @@ def write_xml(root, path):
         f.write("\n")
 
 
-def build_lang_pack(game, qudjp, loc_in, loc_out, report_path):
+def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
     """言語パック（QudJP Lang）用: ゲームの雛形をもとに、訳の部分だけを持つ Lang="ja" の XML を作る。
     QudJP の XML（通常版向けにデータ定義を丸ごと上書きする形式）はそのまま置かず、訳を取り出すだけに使う。
       - データ XML（アイテム・クリーチャー・変異など）: <雛形名>.ja.xml
@@ -407,6 +434,7 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path):
     example = os.path.join(game, "ExampleLanguage")
     qdict = load_qudjp_dict(qudjp)
     QDICT.update(qdict)
+    UIDICT.update(load_ui_dict(ui_dict))
     qnorm = {}
     for k, v in qdict.items():
         qnorm.setdefault(norm_key(k), v)
@@ -444,9 +472,10 @@ def main():
     ap.add_argument("--pack-in", help="言語パック用: QudJP の Localization（会話の自作訳を適用済み）")
     ap.add_argument("--pack-out", help="言語パック用: 出力先の Localization フォルダ")
     ap.add_argument("--pack-report", help="言語パック用: カバー率の出力先 TSV")
+    ap.add_argument("--pack-ui-dict", help="言語パック用: UI 辞書（XML に訳が無い項目を英文の完全一致で埋める）")
     a = ap.parse_args()
     if a.pack_out:
-        build_lang_pack(a.game, a.qudjp, a.pack_in, a.pack_out, a.pack_report)
+        build_lang_pack(a.game, a.qudjp, a.pack_in, a.pack_out, a.pack_report, a.pack_ui_dict)
         return
 
     example = os.path.join(a.game, "ExampleLanguage")
