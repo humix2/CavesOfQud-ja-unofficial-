@@ -92,6 +92,9 @@ Invoke-Py '文字列テーブルの生成' (Join-Path $tools 'build_strings_ja.p
 # 訳語の一括置換（tools/terms.tsv）。QudJP の訳と自作訳で呼び名をそろえる（文字列テーブルも対象）
 Invoke-Py '訳語の一括置換' (Join-Path $tools 'term_replace.py') (Join-Path $tools 'terms.tsv') $locDest
 
+# クエストは読み直すとステップが作り直されるので、元の XP などの属性と抜けたステップを補う
+Invoke-Py 'クエストの属性の補完' (Join-Path $tools 'fix_quests_xml.py') (Join-Path $locDest 'Quests.ja.xml') (Join-Path $base 'Quests.xml')
+
 # 仕上げ: タブの除去と Lang="ja" の付与（全 XML）
 Invoke-Py '翻訳 XML の仕上げ' (Join-Path $tools 'finalize_xml.py') $locDest
 
