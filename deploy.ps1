@@ -6,7 +6,8 @@
 param(
     [string]$QudJPPath = "D:\Program Files (x86)\Steam\steamapps\workshop\content\333640\3718988020",
     [string]$ModsPath  = "$env:USERPROFILE\AppData\LocalLow\Freehold Games\CavesOfQud\Mods",
-    [string]$GamePath  = "D:\Program Files (x86)\Steam\steamapps\common\Caves of Qud"
+    [string]$GamePath  = "D:\Program Files (x86)\Steam\steamapps\common\Caves of Qud",
+    [switch]$SkipCompileCheck
 )
 $ErrorActionPreference = 'Stop'
 
@@ -28,11 +29,27 @@ function Invoke-Py {
     if ($LASTEXITCODE -ne 0) { throw "$What に失敗しました" }
 }
 
+# 配置前のコンパイル確認（文法クラス・フォント登録の C#）。エラーがあれば配置しない（壊れた MOD を Mods フォルダに入れないため）
+$managed = Join-Path $GamePath 'CoQ_Data\Managed'
+$checkProj = Join-Path $tools 'compile-check\QudJPLang.Check.csproj'
+if ($SkipCompileCheck) {
+    Write-Warning "コンパイル確認を省略しました (-SkipCompileCheck)"
+} elseif (-not (Get-Command dotnet -ErrorAction SilentlyContinue)) {
+    Write-Warning "dotnet が見つからないため、コンパイル確認を省略しました（.NET SDK を入れると配置前に確認できます）"
+} else {
+    $out = & dotnet build $checkProj -v q -nologo "-p:GameManaged=$managed" 2>&1
+    if ($LASTEXITCODE -ne 0) {
+        $out | Select-String 'error' | Select-Object -First 20 | ForEach-Object { Write-Host $_.Line -ForegroundColor Red }
+        throw "コンパイルエラーがあるため配置を中止しました（今の配置はそのまま残っています）。"
+    }
+    Write-Host "コンパイル確認: OK"
+}
+
 # 古い配置を消してから作り直す（このフォルダは本スクリプト専用）
 if (Test-Path $dest) { Remove-Item $dest -Recurse -Force }
 New-Item -ItemType Directory -Force $dest | Out-Null
 
-# MOD 本体（manifest・言語の登録・日本語フォントの登録）
+# MOD 本体（manifest・言語の登録・日本語フォントの登録・文法クラス・プレイヤーの代名詞の訳）
 Copy-Item (Join-Path $src '*') $dest -Recurse
 
 # 翻訳 XML（QudJP）

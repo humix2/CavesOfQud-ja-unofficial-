@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-namespace QudJPLite
+namespace QudJPLang
 {
     // ツールチップで日本語が透明になる問題の修正。
     //

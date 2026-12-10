@@ -1,11 +1,11 @@
 # 文字列テーブルの手訳 12: 装置・感染症・テレポーター・遺物などの説明とメッセージ
 # 訳さないもの: 技術スキャンの識別名・失敗コード（CamelCase）、英語の文法に渡す動詞（reflect など）
 Offers protection against visual flash effects. =part.statusSummary|when#notTinkering|addParens=	閃光による視覚への影響を防ぐ。=part.statusSummary|when#notTinkering|addParens=
-The infected crust of skin on =subject.the.name's:withTitles= body loosens and breaks away.	=subject.the.name's:withTitles=の体を覆っていた感染した皮膚のかさぶたがゆるみ、剥がれ落ちた。
+The infected crust of skin on =subject.the.name's:withTitles= body loosens and breaks away.	=subject.the.name:withTitles=の体を覆っていた感染した皮膚のかさぶたがゆるみ、剥がれ落ちた。
 Bless the =day= of =month=, when =name= dissolved a sham alliance with the treacherous fungi by curing the =object.name|strip= infection on =player.their= =part.ordinalName=.	=month=の=day=を祝福せよ。この日=name=は=part.ordinalName=の=object.name|strip=を癒やし、裏切り者の菌類との偽りの同盟を解いた。
 The mouths on your skin begin to mumble coherently, revealing the wisdom of a trillion microbes:\n\n=secret.revealed.text=	肌の口たちが筋の通った言葉をつぶやきはじめ、一兆の微生物の知恵を明かした:\n\n=secret.revealed.text=
-=subject.The.name's:withTitles= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.	=subject.The.name's:withTitles=の=limb.ordinalName=が胞子の雲を噴き出した。
-=subject.The.name's:withTitles|colorSafe= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.	=subject.The.name's:withTitles|colorSafe=の=limb.ordinalName=が胞子の雲を噴き出した。
+=subject.The.name's:withTitles= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.	=subject.The.name:withTitles=の=limb.ordinalName=が胞子の雲を噴き出した。
+=subject.The.name's:withTitles|colorSafe= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.	=subject.The.name:withTitles|colorSafe=の=limb.ordinalName=が胞子の雲を噴き出した。
 On activation, this item obliterates all nearby members of a faction chosen from among those that existed during the time of the sultanate.	起動すると、スルタン時代に存在した勢力の中から選んだ1つについて、近くにいるその構成員をすべて消し去る。
 A loud buzz is emitted. The failure glyph flashes on the side of =object.the.name=.	大きなブザー音が鳴った。=object.the.name=の側面に失敗の記号が点滅している。
 A loud buzz is emitted. The low power glyph flashes on the side of =object.the.name=.	大きなブザー音が鳴った。=object.the.name=の側面に電力不足の記号が点滅している。
@@ -29,7 +29,7 @@ It looks like a long way down =object.the.name= you're above. Are you sure you w
 =subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:fail= to affect =object.them=!	=subject.T=は=object.the.name:notAsPossessed=を迎撃したが、効かなかった！
 In a chivalric rite of thanks to their creator, the first slynth transformed into a star and gifted itself to =name=.	創り主への騎士道的な感謝の儀として、最初のスリンスは星へと姿を変え、自らを=name=に捧げた。
 Atop an overgrown recoming pad deep in the wilds of the Palladium Reef, =subject.name= met with an artisan plant and commissioned a token that looked like an asterisk of =points.cardinal= points. They called it =object.the.name:asIfKnown|strip=.	パラジウムの礁の奥地、草に覆われた再臨のパッドの上で、=subject.name=は職人の植物と会い、=points=本の尖りを持つアスタリスクのような徽章を作らせた。それは=object.the.name:asIfKnown|strip=と呼ばれた。
-=subject.Does:impale= =subject.itself= on =object.the.name's:withTitles= psychic barbs.	=subject.T=は=object.the.name's:withTitles=のサイキックの棘に自ら刺さった。
+=subject.Does:impale= =subject.itself= on =object.the.name's:withTitles= psychic barbs.	=subject.T=は=object.the.name:withTitles=のサイキックの棘に自ら刺さった。
 You are quickened with creative energy! The =cooldowns.pluralize:cooldown= on =cooldowns.andList= =cooldowns.pluralize:is= refreshed.	創造の力がみなぎる！ =cooldowns.andList=のクールダウンがリセットされた。
 When activated, =chance=% chance of being randomly long-range teleported when taking =avoidable.if:avoidable= damage.	起動中は、=avoidable.if:回避できる=ダメージを受けたとき、=chance=% の確率で遠くのランダムな場所へテレポートする。
 =chance=% chance of being randomly long-range teleported when taking =avoidable.if:avoidable= damage.	=avoidable.if:回避できる=ダメージを受けたとき、=chance=% の確率で遠くのランダムな場所へテレポートする。

@@ -1,7 +1,7 @@
 # 文字列テーブルの手訳 15: 棍棒・叱責・槍・野営・跳ね返し・墓の壁画・乗り物・巨大化の説明・キャラクター作成の遺伝型
 # 訳さないもの: 冠詞（the / some）、名前の部品（Urist・リングゲートの接頭辞と語）、キー名、英語の文法に渡す名詞・動詞（throw / perch / item）
-=subject.The.name's.item#weapon= =weapon.verb:lop= off =object.the.name's= =limb.ordinalName=!	=subject.The.name's.item#weapon=が=object.the.name's=の=limb.ordinalName=をはね飛ばした！
-=subject.The.name's.item#weapon= =weapon.verb:chop= off =object.the.name's= =limb.ordinalName=!	=subject.The.name's.item#weapon=が=object.the.name's=の=limb.ordinalName=を切り落とした！
+=subject.The.name's.item#weapon= =weapon.verb:lop= off =object.the.name's= =limb.ordinalName=!	=subject.The.name's.item#weapon=が=object.the.name=の=limb.ordinalName=をはね飛ばした！
+=subject.The.name's.item#weapon= =weapon.verb:chop= off =object.the.name's= =limb.ordinalName=!	=subject.The.name's.item#weapon=が=object.the.name=の=limb.ordinalName=を切り落とした！
 You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=messages.join:\n=}}	食事の代謝が始まり、今日一日次の効果を得た:\n\n{{W|=messages.join:\n=}}
 =subject.Does:don't= have anything like a head to conk.	=subject.T=には殴りつけられるような頭がない。
 Are you sure you want to conk =subject.reflexive= on =subject.conkLocation=?	本当に自分の=subject.conkLocation=を殴りますか？

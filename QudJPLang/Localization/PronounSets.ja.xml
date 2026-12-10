@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  プレイヤー（二人称）の代名詞。ゲームの雛形 ExampleLanguage/PronounSets.example.xml の訳。
+  「=subject.T=は〜」のような文でプレイヤーが主語のとき「あなたは〜」になる。
+  所有形は「あなたの」まで含める（名前の前に付けて「あなたの盾」とするため）。
+-->
+<pronounsets Lang="ja" Encoding="utf-8">
+  <pronounset Name="player" Subjective="あなた" Objective="あなた" PossessiveAdjective="あなたの" SubstantivePossessive="あなたのもの" Reflexive="自分" />
+  <pronounset Name="plural/player" Subjective="あなたたち" Objective="あなたたち" PossessiveAdjective="あなたたちの" SubstantivePossessive="あなたたちのもの" Reflexive="自分たち" />
+</pronounsets>

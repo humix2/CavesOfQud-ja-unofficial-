@@ -27,6 +27,7 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
      ```
 
    - 出力を `| Select-Object` などで途中で切らないでください。スクリプトごと止まります
+   - .NET SDK（`dotnet`）があれば、配置の前に C# のコンパイル確認をします（[tools/compile-check/](tools/compile-check/)）。エラーがあれば配置しません
 3. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする（「QudJP Lite」「QudJP」は無効）
 4. メインメニューの **Language** で「日本語」を選ぶ
 
@@ -41,6 +42,8 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 | 言語の登録 | [QudJPLang/Languages.xml](QudJPLang/Languages.xml)。Language の一覧に「日本語」を出します |
 | 日本語フォント | [QudJPLang/JapaneseFont.cs](QudJPLang/JapaneseFont.cs)。Windows 標準の日本語フォントを起動時に登録します。[SubMeshAlphaFix.cs](QudJPLang/SubMeshAlphaFix.cs) は、ツールチップで日本語が透明になる問題を直します |
 | データの訳（アイテム・クリーチャー・変異・書物など） | QudJP の翻訳 XML をそのまま使います |
+| 文法 | [QudJPLang/TranslatorJapanese.cs](QudJPLang/TranslatorJapanese.cs)。ゲームが言語「日本語」のときに使う文法クラスです。冠詞を付けない、持ち主を「〇〇の」で前に付ける、列挙を「A、B、C」「AとB」にする、数を算用数字にする、日本語の文字の前後でも改行する、を受け持ちます。この文法クラスを通らない英語の規則（所有格の 's・不定冠詞 a/an・複数形の -s）は [GrammarPatches.cs](QudJPLang/GrammarPatches.cs) で、日本語のときだけ差し替えます |
+| プレイヤーの代名詞 | [QudJPLang/Localization/PronounSets.ja.xml](QudJPLang/Localization/PronounSets.ja.xml)。プレイヤーが主語の文で you → あなた になります |
 | 会話 | QudJP の訳を [tools/conv/](tools/conv/) の自作訳で差し替えます |
 | コードの中の文（メニュー・メッセージ・ポップアップなど） | 文字列テーブル `Strings.ja.xml` を生成します（下記） |
 
@@ -77,7 +80,7 @@ python tools/check_strings_ja.py "<Mods>\QudJPLang\Localization\Strings.ja.xml" 
 ### 現在の状況と制約（2026-12 時点、ビルド 2.0.213.19）
 
 - 文字列テーブルは約5,440件中、約5,010件が訳済みです。残りの多くは、スルタンの歴史文（`=spice:...=` が英語の語句を差し込む）と、英語の文法に渡す動詞・冠詞・識別名で、わざと訳していません
-- **名前は英語の文法のまま**：`=subject.T=` などで入る名前には、英語の冠詞や代名詞（`the …`、`You`）が付きます。日本語用の文法クラス（LanguageProvider）を作れば直ります。旧 QudJA の [TranslatorJapanese.cs](legacy/QudJA/TranslatorJapanese.cs) を流用する予定です
+- **プレイヤー以外の代名詞は英語のまま**：he / she / it などはゲームの雛形に訳す場所がありません。訳文では代名詞の変数を使わずに書きます
 - 比較や解析に使われる文字列（キー名・パーツ名など）は訳しません。訳すとゲームの動きが壊れます
 
 ---

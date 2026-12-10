@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.TextCore.LowLevel;
 using XRL;
 
-namespace QudJPLite
+namespace QudJPLang
 {
     // Windows に入っている日本語フォントを TextMeshPro のフォールバックに登録するだけの最小構成。
     // ゲーム処理への割り込み（Harmony）は一切行わない。
@@ -55,7 +55,7 @@ namespace QudJPLite
                 string path = FindFont();
                 if (path == null)
                 {
-                    Debug.LogError("[QudJPLite] 日本語フォントが見つかりません: " + string.Join(", ", Candidates));
+                    Debug.LogError("[QudJPLang] 日本語フォントが見つかりません: " + string.Join(", ", Candidates));
                     return;
                 }
 
@@ -63,10 +63,10 @@ namespace QudJPLite
                 fontAsset = TMP_FontAsset.CreateFontAsset(path, 0, 64, 6, GlyphRenderMode.SDFAA, 2048, 2048);
                 if (fontAsset == null)
                 {
-                    Debug.LogError("[QudJPLite] フォントアセットの作成に失敗しました: " + path);
+                    Debug.LogError("[QudJPLang] フォントアセットの作成に失敗しました: " + path);
                     return;
                 }
-                fontAsset.name = "QudJPLite-" + Path.GetFileNameWithoutExtension(path);
+                fontAsset.name = "QudJPLang-" + Path.GetFileNameWithoutExtension(path);
                 RaiseAscent(fontAsset);
                 fontAsset.atlasPopulationMode = AtlasPopulationMode.Dynamic;
                 fontAsset.isMultiAtlasTexturesEnabled = true;
@@ -99,11 +99,11 @@ namespace QudJPLite
 
                 SubMeshAlphaFix.Install();
 
-                Debug.Log("[QudJPLite] 日本語フォントを登録しました: " + path + " (既存フォント " + patched + " 件に追加)");
+                Debug.Log("[QudJPLang] 日本語フォントを登録しました: " + path + " (既存フォント " + patched + " 件に追加)");
             }
             catch (Exception ex)
             {
-                Debug.LogError("[QudJPLite] フォント登録エラー: " + ex);
+                Debug.LogError("[QudJPLang] フォント登録エラー: " + ex);
             }
         }
 
@@ -134,11 +134,11 @@ namespace QudJPLite
                 face.ascentLine = before + extra;
                 face.lineHeight += extra + face.pointSize * LineGap;
                 asset.faceInfo = face;
-                Debug.Log("[QudJPLite] 日本語フォントの上端: " + before + " → " + face.ascentLine + " (文字の上端 " + top + ", 行の高さ " + face.lineHeight + ")");
+                Debug.Log("[QudJPLang] 日本語フォントの上端: " + before + " → " + face.ascentLine + " (文字の上端 " + top + ", 行の高さ " + face.lineHeight + ")");
             }
             catch (Exception ex)
             {
-                Debug.LogError("[QudJPLite] 日本語フォントの上端の調整エラー: " + ex);
+                Debug.LogError("[QudJPLang] 日本語フォントの上端の調整エラー: " + ex);
             }
         }
 

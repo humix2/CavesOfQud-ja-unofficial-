@@ -15,8 +15,8 @@ Dried =subject.bleedLiquid= crusts on the severed =limb.name= of =subject.a.name
 =subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:an engraving:engravings= of =descriptions.andList|ensureEndMark=	=part.name=には=descriptions.andList|ensureEndMark=の彫刻がある。
 =subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:a tattoo:tattoos= of =descriptions.andList|ensureEndMark=	=part.name=には=descriptions.andList|ensureEndMark=の入れ墨がある。
 There is a =chance=% chance when hit by a melee attack that the attack is absorbed by the tangle with no damage.	近接攻撃を受けたとき、=chance=% の確率で攻撃が絡まりに吸収され、ダメージを受けない。
-=subject.The.name's= =weapon.name= =weapon.verb:get= caught in =object.the.name's= =tangle.name=! =weapon.It.does:fail= to harm =object.objective=.	=subject.The.name's=の=weapon.name=が=object.the.name's=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
-=subject.The.name's= attack gets caught in =object.the.name's= =tangle.name=! It fails to harm =object.objective=.	=subject.The.name's=の攻撃が=object.the.name's=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
+=subject.The.name's= =weapon.name= =weapon.verb:get= caught in =object.the.name's= =tangle.name=! =weapon.It.does:fail= to harm =object.objective=.	=subject.The.name=の=weapon.name=が=object.the.name=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
+=subject.The.name's= attack gets caught in =object.the.name's= =tangle.name=! It fails to harm =object.objective=.	=subject.The.name=の攻撃が=object.the.name=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
 The jolly befriend =object.a.name=!	陽気な者たちは=object.a.name=と仲良くなった！
 Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.	ふむ、お前の遺物はどうした？ 聖なる井戸のシェキナーに捧げるがいい。
 Grab Target	つかむ相手
@@ -102,8 +102,8 @@ Provides =power.things:unit= of compute power to the local lattice. =part.status
 Light stammers in parallax to form the image of an object. =subject.description.short=	光が視差の中で揺らぎ、物の姿を形づくっている。=subject.description.short=
 Take =received.abs=% =received.threshold:0:more:less= damage =bothSignsAreSame.if:and:but= deal =dealt.abs=% =dealt.threshold:0:more:less= damage	受けるダメージ =received.threshold:0:+:-==received.abs=%、与えるダメージ =dealt.threshold:0:+:-==dealt.abs=%
 =usesCharge.if:When powered, destroys:Destroys= walls after =hitCount.things:penetrating hit=.	=usesCharge.if:電力が供給されているとき、==hitCount=回貫通すると壁を壊す。
-There are too many engravings on =object.the.name's= =part.ordinalName= to add more.	=object.the.name's=の=part.ordinalName=には彫刻が多すぎて、これ以上彫れない。
-=object.The.name's= =part.ordinalName= can't be engraved because =part.ifPlural:they aren't:it isn't= a hard enough body part.	=object.The.name's=の=part.ordinalName=は十分に硬い部位ではないので、彫刻できない。
+There are too many engravings on =object.the.name's= =part.ordinalName= to add more.	=object.the.name=の=part.ordinalName=には彫刻が多すぎて、これ以上彫れない。
+=object.The.name's= =part.ordinalName= can't be engraved because =part.ifPlural:they aren't:it isn't= a hard enough body part.	=object.The.name=の=part.ordinalName=は十分に硬い部位ではないので、彫刻できない。
 =object.Does:are= not owned by you, and using =object.them= will consume =object.them=. Are you sure you want to do so?	=object.T=はあなたの物ではなく、使うとなくなってしまいます。本当に使いますか？
 =container.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?	=container.T=はあなたの物ではなく、=object.the.name=を使うとなくなってしまいます。本当に使いますか？
 =chance=% chance for hostile creatures to wander away disinterestedly when they first notice you	敵対的な生き物があなたに初めて気づいたとき、=chance=% の確率で興味を失って立ち去る

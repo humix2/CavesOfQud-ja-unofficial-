@@ -1,7 +1,7 @@
 # 文字列テーブルの手訳 13: 工具箱・液体・弾薬の装填・飛び道具の性能・装備の改造（Mod）の説明
 # 改造名は QudJP の訳にそろえる（帯電・燃え盛る・凍結した・漆仕上げ など）。技術スキャンの識別名（CamelCase）と英語の文法に渡す動詞（whiz）は訳さない
-There are too many tattoos on =object.the.name's= =part.ordinalName= to add more.	=object.the.name's=の=part.ordinalName=には入れ墨が多すぎて、これ以上彫れない。
-=object.The.name's= =part.ordinalName= can't be tattooed because =part.ifPlural:they don't:it doesn't= have flesh.	=object.The.name's=の=part.ordinalName=には肉がないので、入れ墨を彫れない。
+There are too many tattoos on =object.the.name's= =part.ordinalName= to add more.	=object.the.name=の=part.ordinalName=には入れ墨が多すぎて、これ以上彫れない。
+=object.The.name's= =part.ordinalName= can't be tattooed because =part.ifPlural:they don't:it doesn't= have flesh.	=object.The.name=の=part.ordinalName=には肉がないので、入れ墨を彫れない。
 Your domination is broken!	支配が解けた！
 {{=color=|=value.signed=% to the intensity of your cooling effects}} =part.statusSummary|addParens=	{{=color=|冷却効果の強さ =value.signed=%}} =part.statusSummary|addParens=
 =subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= full benefits?	=subject.The.name=に電力が来ていません。効果を十分に得られないまま続けますか？

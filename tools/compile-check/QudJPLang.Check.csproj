@@ -1,0 +1,27 @@
+<!--
+  配置前のコンパイル確認用（deploy.ps1 が使う）。QudJPLang/*.cs をゲームの DLL に対してコンパイルするだけで、出力は使わない。
+  ゲームの場所は GameManaged（CoQ_Data\Managed のパス）で渡す:
+    dotnet build tools/compile-check/QudJPLang.Check.csproj -p:GameManaged="<Caves of Qud>\CoQ_Data\Managed"
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>CS0618;CS1701;CS1702</NoWarn>
+    <!-- 標準ライブラリもゲームのもの（mscorlib など）を使う。ReadOnlySpan などの型をゲームの DLL と一致させるため -->
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)..\..\QudJPLang\*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <GameDll Include="$(GameManaged)\*.dll" />
+    <Reference Include="@(GameDll)">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -15,3 +15,5 @@ jp-localization-skill/
 # コンパイル確認の出力
 legacy/compile-check/bin/
 legacy/compile-check/obj/
+tools/compile-check/bin/
+tools/compile-check/obj/

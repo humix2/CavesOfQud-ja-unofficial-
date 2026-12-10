@@ -120,7 +120,7 @@ You feel a psychic whiff as =object.does:push= past resistance in the structure 
 You feel a psychic whiff as someone pushes past resistance in the structure of spacetime.	何者かが時空の構造の抵抗を押し通り、サイキックのかすかな気配が伝わってきた。
 =subject.The.name:notAsPossessed:includeAdjunctNoun= =subject.verb:shower= sparks everywhere.	=subject.The.name:notAsPossessed:includeAdjunctNoun=があたり一面に火花を散らした。
 =user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:emit= a shower of sparks!	=user.The.name's.item:includeAdjunctNoun#subject=が火花を噴き出した！
-=user.The.name's:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.	=user.The.name's:includeAdjunctNoun#subject=があたり一面に火花を散らした。
+=user.The.name's:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.	=user.The.name:includeAdjunctNoun#subject=があたり一面に火花を散らした。
 =subject.the.name= {{electrical|=subject.verb:spark= and =subject.verb:buzz=}} for a moment, but nothing else happens.	=subject.the.name=は一瞬{{electrical|火花を散らしてうなった}}が、それ以上は何も起こらない。
 =subject.the.name= {{C|=subject.verb:shift= and =subject.verb:waver=}} for a moment, but nothing else happens.	=subject.the.name=は一瞬{{C|ずれて揺らいだ}}が、それ以上は何も起こらない。
 =subject.Does:take= root.	=subject.T=は根を張った。
