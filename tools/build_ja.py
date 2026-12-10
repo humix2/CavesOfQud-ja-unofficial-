@@ -350,6 +350,12 @@ def convert_element(ex, q, stats, owner=None):
         if r is not None:
             out.append(r)
             has = True
+    if has:
+        # 要素を出すときは、訳の無い属性も英語のまま残す。Name のように訳す対象で
+        # しかも必須の属性があり（pregen など）、落とすと読み込みで欠ける
+        for k, v in ex.attrib.items():
+            if is_tr(v) and k not in out.attrib:
+                out.set(k, strip_mark(v))
     return out if has else None
 
 
