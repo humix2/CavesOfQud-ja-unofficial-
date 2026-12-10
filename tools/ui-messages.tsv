@@ -92,15 +92,15 @@
 ^(.+?), 1 stratum deep, (.+)$	{0}、地下1層、{1}
 ^(.+?), (\d+) strata deep(.*)$	{0}、地下{1}層{2}
 ^(.+?), 1 stratum deep(.*)$	{0}、地下1層{1}
-^You critically hit (\{\{\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	会心の一撃！ {2}で{0}{1}ダメージを与えた！ [{3}]
-^You hit (\{\{\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	{2}で{0}{1}ダメージを与えた！ [{3}]
-^You (?:critically )?hit (\{\{\w+\|\(x\d+\)\}\}) with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	{1}で{0}命中したが、ダメージは与えられなかった。 [{2}]
+^You critically hit (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	会心の一撃！ {2}で{0}{1}ダメージを与えた！ [{3}]
+^You hit (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	{2}で{0}{1}ダメージを与えた！ [{3}]
+^You (?:critically )?hit (\{\{&?\w+\|\(x\d+\)\}\}) with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	{1}で{0}命中したが、ダメージは与えられなかった。 [{2}]
 ^You (?:critically )?hit for (\d+) damage with (?:your |the |a |an )?(.+?)!$	{1}で{0}ダメージを与えた！
-^(?:The |the )?(.+?) critically hits? (\{\{\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{3}による会心の一撃！ {1}{2}ダメージを受けた。 [{4}]
-^(?:The |the )?(.+?) hits? (\{\{\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{3}が命中した。{1}{2}ダメージを受けた。 [{4}]
-^(?:The |the )?(.+?) (?:critically )?hits? (\{\{\w+\|\(x\d+\)\}\}) for (\d+) damage barehanded\. \[(\d+)\]$	{0}の素手の攻撃が命中した。{1}{2}ダメージを受けた。 [{3}]
-^(?:The |the )?(.+?) (?:critically )?hits? (\{\{\w+\|\(x\d+\)\}\}) with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{2}が命中したが、ダメージはなかった。{1} [{3}]
-^(?:The |the )?(.+?) (?:critically )?hits? (\{\{\w+\|\(x\d+\)\}\}) barehanded\. \[(\d+)\]$	{0}の素手の攻撃が命中したが、ダメージはなかった。{1} [{2}]
+^(?:The |the )?(.+?) critically hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{3}による会心の一撃！ {1}{2}ダメージを受けた。 [{4}]
+^(?:The |the )?(.+?) hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{3}が命中した。{1}{2}ダメージを受けた。 [{4}]
+^(?:The |the )?(.+?) (?:critically )?hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage barehanded\. \[(\d+)\]$	{0}の素手の攻撃が命中した。{1}{2}ダメージを受けた。 [{3}]
+^(?:The |the )?(.+?) (?:critically )?hits? (\{\{&?\w+\|\(x\d+\)\}\}) with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{2}が命中したが、ダメージはなかった。{1} [{3}]
+^(?:The |the )?(.+?) (?:critically )?hits? (\{\{&?\w+\|\(x\d+\)\}\}) barehanded\. \[(\d+)\]$	{0}の素手の攻撃が命中したが、ダメージはなかった。{1} [{2}]
 ^\{\{r\|You miss with (?:your |the |a |an )?(.+?)!\}\} \[(\d+) vs (\d+)\]$	{{r|{0}の攻撃は外れた！}} [{1} vs {2}]
 ^You miss!$	攻撃は外れた！
 ^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? to each attribute\.?$	全能力値が{0}上がった
@@ -334,3 +334,6 @@
 ^(\d+) experience points?$	経験値{0}
 ^(\d+) cybernetics license points?$	サイバネティクスのライセンスポイント{0}
 ^(\d+) reputation with (.+)$	{1}との評判{0}
+^You are fleeing from (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?)!$	{0}から逃げている！
+^You are overwhelmed with terror!$	あなたは恐怖に圧倒された！
+^(?:The |the |[Aa]n? )?(.+?) (?:is|are) overwhelmed with terror!$	{0}は恐怖に圧倒された！

@@ -182,7 +182,7 @@
   <string Context="ContainedStaticGlitching Effect DisplayName" ID="{{entropic|glitching}}">{{entropic|グリッチ中}}</string>
   <string Context="Container Fail Cannot Trade" ID="You cannot trade with =object.the.name=.">=object.the.name=とは取引できない。</string>
   <string Context="Container Opening Picker Title" ID="=isIn.if:Opening:Examining= =object.a.name|strip=">=object.a.name|strip=を=isIn.if:開いている:調べている=</string>
-  <string Context="Container Has Nothing, Confirm Store" ID="There's nothing =preposition= that. Would you like to store an item?">=preposition=には何もない。アイテムを収納しますか？</string>
+  <string Context="Container Has Nothing, Confirm Store" ID="There's nothing =preposition= that. Would you like to store an item?">中には何もない。アイテムを入れますか？</string>
   <string Context="Converation GiveReshephSecret XP popup" ID="You gain {{C|=xp=}} XP.">{{C|=xp=}} XPを獲得した。</string>
   <string Context="Conversation Choice - End tag" ID="{{K|[End]}}">{{K|[終了]}}</string>
   <string Context="Conversation GlotrotFilter" ID="=GlotrotWord=.">=GlotrotWord=。</string>

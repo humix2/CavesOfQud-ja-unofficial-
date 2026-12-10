@@ -103,3 +103,7 @@ off	オフ
 @BootSequence Boot Message	=subject.Does#verb=.	=subject.T=が音を立てた。
 @Jump subject does jump	=subject.Does#verb=.	=subject.T=は跳んだ。
 @XML stat / statline node - Unit pluralization template	=unit|value.pluralize=	=unit=
+@Liquid Volume - Description clause (unsealed, with preposition, no amount)	=preposition= =volume.liquid.name=	（=volume.liquid.name=）
+@Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, hide seal)	=preposition= =volume.liquid.name=	（=volume.liquid.name=）
+@Liquid Volume - Description clause (unsealed, with preposition, amount)	=preposition= =volume.drams.of.liquid#forSort=	（=volume.drams.of.liquid#forSort=）
+@Liquid Volume - Description clause (sealed, with preposition, amount, hide seal)	=preposition= =volume.drams.of.liquid#forSort=	（=volume.drams.of.liquid#forSort=）

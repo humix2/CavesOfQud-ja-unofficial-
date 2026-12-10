@@ -57,8 +57,8 @@
   <string Context="Liquid Volume - pour menu option" ID="Pour it into another container.">別の容器に注ぐ。</string>
   <string Context="Liquid Volume - no containers to fill" ID="You have no containers to fill.">満たせる容器を持っていない。</string>
   <string Context="Liquid Volume - Description Tag (empty, sealed)" ID="{{y|[{{K|empty, {{c|sealed}}}}]}}">{{y|[{{K|空、{{c|密封}}}}]}}</string>
-  <string Context="Liquid Volume - Description clause (unsealed, with preposition, no amount)" ID="=preposition= =volume.liquid.name=">=preposition= =volume.liquid.name=</string>
-  <string Context="Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, hide seal)" ID="=preposition= =volume.liquid.name=">=preposition= =volume.liquid.name=</string>
+  <string Context="Liquid Volume - Description clause (unsealed, with preposition, no amount)" ID="=preposition= =volume.liquid.name=">（=volume.liquid.name=）</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, hide seal)" ID="=preposition= =volume.liquid.name=">（=volume.liquid.name=）</string>
   <string Context="Liquid Volume - seal message" ID="=subject.Does:seal= =object.the.name=.">=subject.T=は=object.the.name=を密封した。</string>
   <string Context="Liquid Volume - Description tag (unsealed, show amount)" ID="{{y|[=volume.drams.of.liquid#forSort=]}}">{{y|[=volume.drams.of.liquid#forSort=]}}</string>
   <string Context="Liquid Volume - Description tag (sealed, show amount, hide seal)" ID="{{y|[=volume.drams.of.liquid#forSort=]}}">{{y|[=volume.drams.of.liquid#forSort=]}}</string>
@@ -74,16 +74,16 @@
   <string Context="Liquid Volume - ask empty target container" ID="Do you want to empty =object.the.name= first?">先に=object.the.name=を空にしますか？</string>
   <string Context="Liquid Volume - pour popup dialog title" ID="How many drams? (max=equals==pourableVolume=)">何ドラム注ぐ？（最大=equals==pourableVolume=）</string>
   <string Context="Liquid Volume - pour but empty error" ID="There's nothing in =object.the.name= to pour.">=object.the.name=には注げるものが入っていない。</string>
-  <string Context="Liquid Volume - Description clause (unsealed, with preposition, amount)" ID="=preposition= =volume.drams.of.liquid#forSort=">=preposition= =volume.drams.of.liquid#forSort=</string>
-  <string Context="Liquid Volume - Description clause (sealed, with preposition, amount, hide seal)" ID="=preposition= =volume.drams.of.liquid#forSort=">=preposition= =volume.drams.of.liquid#forSort=</string>
-  <string Context="Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, show seal)" ID="=preposition= =volume.liquid.name=, {{c|sealed}}">=preposition= =volume.liquid.name=、{{c|密封}}</string>
+  <string Context="Liquid Volume - Description clause (unsealed, with preposition, amount)" ID="=preposition= =volume.drams.of.liquid#forSort=">（=volume.drams.of.liquid#forSort=）</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, amount, hide seal)" ID="=preposition= =volume.drams.of.liquid#forSort=">（=volume.drams.of.liquid#forSort=）</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, show seal)" ID="=preposition= =volume.liquid.name=, {{c|sealed}}">（=volume.liquid.name=、{{c|密封}}）</string>
   <string Context="Liquid Volume - Auto collecting description tag" ID="{{y|[{{c|auto-collecting =volume.liquid.name=}}]}}">{{y|[{{c|=volume.liquid.name=を自動収集中}}]}}</string>
   <string Context="Liquid Volume - Warn drain" ID="Are you sure you want to drain =subject.the.name=?">本当に=subject.the.name=の中身を抜きますか？</string>
   <string Context="Liquid Volume - pour error" ID="You can't pour from a container into =object.itself=.">容器からその容器自体には注げない。</string>
   <string Context="Liquid Volume - can't pour on itself error" ID="You can't pour from a container into =object.itself=.">容器からその容器自体には注げない。</string>
   <string Context="Liquid Volume - Description tag (sealed, show amount, show seal)" ID="{{y|[=volume.drams.of.liquid#forSort=, {{c|sealed}}]}}">{{y|[=volume.drams.of.liquid#forSort=、{{c|密封}}]}}</string>
   <string Context="Liquid Volume - drams of liquid template (no rules)" ID="=amount= =amount.pluralize:dram= of =container.liquid.name=">=container.liquid.name= =amount=ドラム</string>
-  <string Context="Liquid Volume - Description clause (sealed, with preposition, amount, show seal)" ID="=preposition= =volume.drams.of.liquid#forSort=, {{c|sealed}}">=preposition= =volume.drams.of.liquid#forSort=、{{c|密封}}</string>
+  <string Context="Liquid Volume - Description clause (sealed, with preposition, amount, show seal)" ID="=preposition= =volume.drams.of.liquid#forSort=, {{c|sealed}}">（=volume.drams.of.liquid#forSort=、{{c|密封}}）</string>
   <string Context="Liquid Volume - drink failure message" ID="You cannot seem to interact with =object.the.name= in any way.">=object.the.name=とはどうやっても関われないようだ。</string>
   <string Context="Liquid Volume - statis error" ID="You cannot seem to interact with =object.the.name= in any way.">=object.the.name=とはどうやっても関われないようだ。</string>
   <string Context="Liquid Volume - drams of liquid template (for sorting)" ID="=amount:D6= =amount.pluralize:dram= of =container.liquid.name=">=container.liquid.name= =amount:D6=ドラム</string>
