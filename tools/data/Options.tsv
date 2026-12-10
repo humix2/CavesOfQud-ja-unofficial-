@@ -34,3 +34,4 @@ Enable extra strings xml loading checks	文字列 XML の読み込み時に追�
 Log warnings when loading strings XML if string is not present in current Strings-example.xml	文字列 XML の読み込み時、今の Strings-example.xml に無い文字列があれば警告を記録します
 Enable example language selection	見本の言語を選べるようにする
 Enables selecting the Examples language files from the language picker.	言語の選択で、見本（Examples）の言語ファイルを選べるようにします。
+Mods	MOD 設定

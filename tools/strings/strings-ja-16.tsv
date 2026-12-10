@@ -107,3 +107,6 @@ off	オフ
 @Liquid Volume - Description clause (sealed, with preposition, show liquid, no amount, hide seal)	=preposition= =volume.liquid.name=	（=volume.liquid.name=）
 @Liquid Volume - Description clause (unsealed, with preposition, amount)	=preposition= =volume.drams.of.liquid#forSort=	（=volume.drams.of.liquid#forSort=）
 @Liquid Volume - Description clause (sealed, with preposition, amount, hide seal)	=preposition= =volume.drams.of.liquid#forSort=	（=volume.drams.of.liquid#forSort=）
+@activated ability classes	Items	アイテム
+=verb.ThirdPerson= light-based attacks.	光による攻撃をそらす。
+Has =chance.a.number=% chance to =verb= light-based attacks.	=chance.a.number=% の確率で光による攻撃をそらす。

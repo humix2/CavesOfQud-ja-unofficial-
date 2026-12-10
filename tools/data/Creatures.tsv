@@ -82,3 +82,25 @@ the Penitent	悔悛者
 cyclopean merchant	一つ目の商人
 Shomer	ショーメル
 servant of Ptoh in the Cosmic Wood	宇宙の森のプトーの僕
+# 職人の好感・反感の理由（「〇〇に敬われている（理由: …）」に入る）
+crafting them artisan shoes	見事な靴を仕立てた
+refusing to craft them artisan shoes	靴の仕立てを断った
+crafting them artisan hats	見事な帽子を仕立てた
+refusing to craft them artisan hats	帽子の仕立てを断った
+crafting them artisan gloves	見事な手袋を仕立てた
+refusing to craft them artisan gloves	手袋の仕立てを断った
+crafting them artisan cloaks	見事な外套を仕立てた
+refusing to craft them artisan cloaks	外套の仕立てを断った
+crafting them artisan armor	見事な鎧を鍛えた
+refusing to craft them artisan armor	鎧の鍛造を断った
+crafting them an artisan gun	見事な銃をこしらえた
+refusing to craft them an artisan gun	銃の製作を断った
+illuminating their manuscripts	写本に彩飾を施した
+refusing to illuminate their manuscripts	写本の彩飾を断った
+refusing to cook for them	料理を作るのを断った
+distilling a rare liquid	珍しい液体を蒸留した
+refusing to distill a rare liquid	珍しい液体の蒸留を断った
+depicting them favorably in figurine form	小像で好ましく描いた
+depicting them unfavorably in figurine form	小像で悪しざまに描いた
+stocking a rare implant	珍しいインプラントを仕入れた
+refusing to sell a rare implant	珍しいインプラントを売るのを断った
