@@ -1,7 +1,7 @@
 <!--
-  配置前のコンパイル確認用（deploy.ps1 が使う）。QudJPLite/*.cs をゲームの DLL に対してコンパイルするだけで、出力は使わない。
+  配置前のコンパイル確認用（legacy/deploy-lite.ps1 が使う）。QudJPLite/*.cs をゲームの DLL に対してコンパイルするだけで、出力は使わない。
   ゲームの場所は GameManaged（CoQ_Data\Managed のパス）で渡す:
-    dotnet build tools/compile-check/QudJPLite.Check.csproj -p:GameManaged="<Caves of Qud>\CoQ_Data\Managed"
+    dotnet build legacy/compile-check/QudJPLite.Check.csproj -p:GameManaged="<Caves of Qud>\CoQ_Data\Managed"
 -->
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
@@ -13,7 +13,7 @@
     <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)obj\</BaseIntermediateOutputPath>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="$(MSBuildThisFileDirectory)..\..\QudJPLite\*.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)..\QudJPLite\*.cs" />
   </ItemGroup>
   <ItemGroup>
     <!-- .NET 標準ライブラリ（System.* / Microsoft.* / mscorlib / netstandard）はゲーム側のものを使わない -->

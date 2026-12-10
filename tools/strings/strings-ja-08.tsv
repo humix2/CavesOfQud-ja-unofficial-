@@ -1,0 +1,114 @@
+# 文字列テーブルの手訳 08: 戦闘スキル・突撃・乗り物・スキルの購入条件・分解・村の歴史など
+=subject.Does:amputate= =object.the.name's= =limb.ordinalName= with =weapon.the.name=.	=subject.T=は=weapon.the.name=で=object.the.name=の=limb.ordinalName=を切断した。
+=subject.Does:draw= a bead on =object.the.name=. =object.Does:are:withTitles= marked.	=subject.T=は=object.the.name=に狙いを定めた。=object.T=に印が付いた。
+=subject.Does:draw= a bead on =object.the.name= =object.to.the.direction=. =object.Does:are:withTitles= marked.	=subject.T=は=object.the.name=に狙いを定めた。=object.T=に印が付いた。
+=modification=d2+shield AV	=modification=d2+盾の AV
+shield AV	盾の AV
+high strength	高い筋力
+low strength	低い筋力
+=subject.Does:slam= into =object.the.name= with =subject.its.item#shield=!	=subject.T=は=subject.its.item#shield=で=object.the.name=に体当たりした！
+=subject.Does:try= to shield slam =object.the.name=, but =subject.its.item#shield= =shield.verb:pass= through =object.objective=!	=subject.T=は=object.the.name=に盾で体当たりしようとしたが、盾がすり抜けてしまった！
+*resisted*	*抵抗された*
+=object.Does:resist= =subject.the.name's:withTitles= shield slam.	=object.T=は=subject.the.name:withTitles=の盾の体当たりに耐えた。
+You must have a shield equipped to perform a shield slam.	盾の体当たりをするには盾を装備している必要がある。
+You cannot reach =object.the.name= to shield slam =object.objective=.	=object.the.name=に届かず、盾で体当たりできない。
+There's nothing there you can shield slam.	そこには盾で体当たりできるものがない。
+You cannot shield slam =subject.reflexive=.	自分に盾で体当たりはできない。
+=subject.Does:are= hobbled!	=subject.T=は足を痛めた！
+=subject.Does:find:withTitles= a weakness in =object.the.name's:withTitles= defenses.	=subject.T=は=object.the.name:withTitles=の守りの弱点を見つけた。
+=subject.Does:attempt= to hobble =object.the.name=.	=subject.T=は=object.the.name=の足を狙った。
+=subject.Does:attempt= to take advantage of =object.the.name's:withTitles= misfortune and shank =object.objective=.	=subject.T=は=object.the.name:withTitles=の隙に乗じて刺そうとした。
+=subject.Does:take= advantage of =subject.their= opponent's reaction to =subject.their= attack! =skills.andList|capitalize= =skills.pluralize:is:are= refreshed.	=subject.T=は攻撃に対する相手の反応を利用した！ =skills.andList|capitalize=が再使用可能になった。
+Are you sure you want to force attack =object.the.name=?	=object.the.name=を強制的に攻撃しますか？
+=subject.Does:eat= the meal.	=subject.T=は食事をとった。
+You cannot charge while flying.	飛んでいる間は突撃できない。
+You cannot charge while overburdened.	荷物が重すぎて突撃できない。
+You must charge at least =minRange.cardinal.things:space=.	少なくとも=minRange=マスは突撃しなければならない。
+You can't charge more than =maxRange.cardinal.things:space=.	=maxRange=マスより遠くへは突撃できない。
+You cannot charge while in melee combat.	白兵戦の最中は突撃できない。
+You cannot charge a flying target.	飛んでいる相手には突撃できない。
+You must charge at a target!	突撃する相手を選ばなければならない！
+=subject.Does:are= stopped in =subject.their= tracks by =object.the.name=!	=subject.T=は=object.the.name=に行く手を阻まれた！
+=subject.Does:charge= right through =object.the.name=!	=subject.T=は=object.the.name=を突き抜けて突撃した！
+=subject.Does:charge= right past =object.the.name=!	=subject.T=は=object.the.name=のすぐ横を突撃していった！
+=subject.Does:charge= =object.the.name=, but =subject.verb:fail= to make contact!	=subject.T=は=object.the.name=に突撃したが、当たらなかった！
+=subject.Does:charge=, but =subject.verb:are= brought up short!	=subject.T=は突撃したが、途中で止められた！
+You have a flash of insight and scribe =object.a.name:long=.	ひらめきが訪れ、=object.a.name:long=を書き上げた。
+You cannot trade with =object.the.name=.	=object.the.name=とは取引できない。
+The air =subject.generalDirectionIfAny= bursts into a field of frigid mist!	空気が一気に凍てつく霧に変わった！
+The frigid mist =subject.generalDirectionIfAny= dissipates.	凍てつく霧が消えた。
+=subject.Does:resist= being blown back by =object.the.name=.	=subject.T=は=object.the.name=に吹き飛ばされずに踏みとどまった。
+=subject.Does:start= to fizz hungrily.	=subject.T=は飢えたように泡立ち始めた。
+The air =subject.generalDirectionIfAny= starts to shimmer with heat!	空気が熱でゆらめき始めた！
+The air =subject.generalDirectionIfAny= ceases shimmering with heat.	空気の熱によるゆらめきが収まった。
+=subject.Does:collapse= under the pressure of normality.	=subject.T=は正常性の圧力に押しつぶされた。
+=subject.The.name= =subject.directionIfAny= =subject.verb:are= sucked into =object.a.name=!	=subject.The.name=が=object.a.name=に吸い込まれた！
+Your companion, =subject.a.name:withTitles=, =subject.verb:have= been sucked into =object.the.name= =subject.to.the.direction=!	仲間の=subject.a.name:withTitles=が=object.the.name=に吸い込まれた！
+=subject.Does:climb:withIndefiniteArticle= through =object.the.name= =object.to.the.direction=!	=subject.T=は=object.the.name=を通って登っていった！
+=subject.Does:fall:withIndefiniteArticle= through =object.the.name= =object.to.the.direction=!	=subject.T=は=object.the.name=を通って落ちていった！
+=subject.Does:throw= =items.andList:noSecondPerson= down =object.the.name=.	=subject.T=は=items.andList:noSecondPerson=を=object.the.name=に投げ落とした。
+On the =day= of =month=, =name= died peacefully and was laid to rest in the Tomb of Sultans.	=month= =day=、=name=は安らかに息を引き取り、スルタンの墓所に葬られた。
+=subject.Does:eject= with =object.the.name=!	=subject.T=は=object.the.name=ごと脱出した！
+=subject.Does:eject= with =object.the.name= =subject.to.the.direction=!	=subject.T=は=object.the.name=ごと脱出した！
+=subject.Does:eject= from =object.the.name=!	=subject.T=は=object.the.name=から脱出した！
+=subject.Does:eject= from =object.the.name= =subject.to.the.direction=!	=subject.T=は=object.the.name=から脱出した！
+=subject.Does:lock= in place.	=subject.T=は固定された。
+=object.Does:are= occupied.\n\nAttempting to enter is a hostile action and will function as an attack with =chance=% infiltration chance per penetration.\n\nAre you sure you want to proceed?	=object.T=には誰かが乗っています。\n\n乗り込もうとするのは敵対行為で、貫通1回ごとに=chance=%の確率で侵入できる攻撃として扱われます。\n\nそれでも進めますか？
+=subject.The.name= merely =subject.verb:click=.	=subject.The.name=はカチッと鳴っただけだった。
+{{R|destroyed}} =vehicle.name=\n    {{C|1 dram of =liquid.name= to reshape}}	{{R|破壊}} =vehicle.name=\n    {{C|作り直しに=liquid.name=1ドラム}}
+Choose a =vehicleTerm= to recall	呼び戻す=vehicleTerm=を選ぶ
+=subject.Does:are= reshaped at =object.the.name=!	=subject.T=は=object.the.name=で作り直された！
+=subject.Does:are= transported to =object.the.name=!	=subject.T=は=object.the.name=へ転送された！
+Claystuff is reprinted across the fissures and scars on =object.the.name=.	=object.the.name=の割れ目や傷に粘土質が刷り直された。
+=subject.Does:are= not operational.	=subject.T=は動かない。
+Accessing the pilot console requires the permanent insertion of =object.a.name:single=.\n\nAre you sure you want to proceed?	操縦席を使うには=object.a.name:single=を永久に差し込む必要があります。\n\nそれでも進めますか？
+Accessing the pilot console requires the permanent insertion of =blueprint.name|article=.	操縦席を使うには=blueprint.name|article=を永久に差し込む必要がある。
+=subject.Does:are= not bound to you.	=subject.T=はあなたに結びついていない。
+You now have =total= feet of copper wire.	銅線が=total=フィートになった。
+You may not learn this skill if you already have =skill.name=.	=skill.name=を持っていると、このスキルは覚えられない。
+You may not learn this skill if you have =mutation.name=.	=mutation.name=を持っていると、このスキルは覚えられない。
+You may not learn this skill until you have =skillname=.	=skillname=を覚えるまで、このスキルは覚えられない。
+You may not learn this skill until you have =mutation.name=.	=mutation.name=を得るまで、このスキルは覚えられない。
+Your =attribute.statCapDisplayName= isn't high enough to buy =powerEntry.name=!	=attribute.statCapDisplayName=が足りず、=powerEntry.name=を買えない！
+=object.does:are= no longer within your reach	=object.T=にもう手が届かない
+you can no longer interact with =object.the.name=	=object.the.name=をもう操作できない
+=object.the.name= can no longer be disassembled	=object.the.name=はもう分解できない
+You start disassembling =object.the.name=.	=object.the.name=の分解を始めた。
+build =object.pluralize:direct=	=object.pluralize:direct=を作る
+mod items with the =mods.andList= =mods.pluralize:mod=	品物に=mods.andList=の改造を施す
+Eureka! You may now =fragments.andList=.	ひらめいた！ これで=fragments.andList=ことができる。
+Eureka! You may now =fragments.andList=... and were able to work out how without needing to destroy =object.isplural:these:this one=!	ひらめいた！ これで=fragments.andList=ことができる…しかも、壊さずにやり方を突き止められた！
+Eureka! You may now =fragments.andList=... and were able to work out how without needing to destroy =object.the.name=!	ひらめいた！ これで=fragments.andList=ことができる…しかも、=object.the.name=を壊さずにやり方を突き止められた！
+Disassembled =done.things:item= of =wanted=...	=wanted=個のうち=done=個を分解した…
+You disassemble =items.andList=.	=items.andList=を分解した。
+That is out of range! (=range.things:square=)	範囲外だ！（=range=マス）
+=volume|rules= =volume.pluralize:dram= of =liquid.name=	=liquid.name= =volume|rules=ドラム
+You have nothing that meets the requirement of the =selection=.	=selection=の条件を満たす物を持っていない。
+It will be finished in =duration.cardinal= =duration.pluralize:day=.	=duration=日で完成する。
+With the help of Pax Klanq and the Barathrumites, you constructed =golem.a.name= to climb the Spindle.	パックス・クランクとバラサラム派の助けを借りて、スピンドルを登るための=golem.a.name=を造り上げた。
+Choose =selection|article=	=selection|article=を選ぶ
+The location of =secret.text|initLowerIfArticle=	=secret.text|initLowerIfArticle=の場所
+=amount:D6= =amount.pluralize:dram= of =container.liquid.name=	=container.liquid.name= =amount:D6=ドラム
+=amount|rules= =amount.pluralize:dram= of =container.liquid.name=	=container.liquid.name= =amount|rules=ドラム
+=amount= =amount.pluralize:dram= of =container.liquid.name=	=container.liquid.name= =amount=ドラム
+=subject.T= =verb:split= in two!	=subject.T=は2つに分裂した！
+What a savory smell! Teach me to cook the favorite dish of =villageName=.\n	いい匂いだ！ =villageName=の名物料理の作り方を教えてくれ。\n
+Tell me about {{=mainColor=|=snippet=}}...	{{=mainColor=|=snippet=}}について教えてくれ…
+History of =villageName=, Vol. =num.roman=	=villageName=の歴史 第=num.roman=巻
+{{w|This book recounts a tale from the history of the village =villageName=.}}\n\n=story=	{{w|この本は、=villageName=村の歴史の一幕を語っている。}}\n\n=story=
+History of =villageName=	=villageName=の歴史
+{{w|This book recounts a tale from the history of the village =villageName=.}}\n\n=stories.join:\n=	{{w|この本は、=villageName=村の歴史の一幕を語っている。}}\n\n=stories.join:\n=
+villagers of =spice.entity:name=	=spice.entity:name=の村人たち
+=name=, I've assessed the losses we suffered in the attack.	=name=、襲撃で受けた被害をまとめた。
+=goatfolkvillagename=, goatfolk village	=goatfolkvillagename=、ヤギ人の村
+=villagename=, goatfolk haunt	=villagename=、ヤギ人のたまり場
+ {{K|-learned from =factionname=}}	 {{K|-=factionname=から学んだ}}
+You discover =regionName=.	=regionName=を発見した。
+ {{K|-known by =faction.t:Joppa=}}	 {{K|-=faction.t:Joppa=が知っている}}
+the lair of =subject.refname:long:withTitles:LairName|strip=	=subject.refname:long:withTitles:LairName|strip=の巣
+A sudden butte cuts a dark bevel in the horizon. Would you like to investigate?	突然、ビュートが地平線に黒い斜面を刻んだ。調べてみますか？
+The wind intensifies to =newWindDesc=, blowing from the from the =new.direction.expanded=.	風が強まって=newWindDesc=になり、=new.direction.expanded=から吹いている。
+{{R|WARNING: You have the Disable Zone Caching option enabled, this will cause massive memory use over time.}}	{{R|警告: 「ゾーンのキャッシュを無効にする」オプションが有効です。時間とともに大量のメモリを使います。}}
+=name=, surface=inside.if: level=	=name=、地上=inside.if: 階=
+Starts with trade goods	交易品を持って始まる
+Starts with random cooking ingredients	ランダムな料理の材料を持って始まる

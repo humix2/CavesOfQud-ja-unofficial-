@@ -1,4 +1,4 @@
-# build_ja.py の出力（いつでも再生成できる。保存用の版は snapshots/ に置く）
+# legacy/tools/build_ja.py の出力（いつでも再生成できる。保存用の版は snapshots/ に置く）
 dist/
 
 # Python
@@ -9,6 +9,9 @@ __pycache__/
 reference/
 snapshots/
 
+# 他から持ってきた skill（このリポジトリでは管理しない）
+jp-localization-skill/
+
 # コンパイル確認の出力
-tools/compile-check/bin/
-tools/compile-check/obj/
+legacy/compile-check/bin/
+legacy/compile-check/obj/

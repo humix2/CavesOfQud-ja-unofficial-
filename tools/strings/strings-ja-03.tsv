@@ -1,0 +1,128 @@
+# 文字列テーブルの手訳 03: 画面の操作案内・ジャーナル・セーブ一覧・クエスト・派閥・睡眠など
+[=commandKeyShort:CmdMoveN=-Up =commandKeyShort:CmdMoveS=-Down =commandKeyShort:CmdMoveW=-Collapse =commandKeyShort:CmdMoveE=-Expand =commandKeyShort:Accept=-Buy]	[=commandKeyShort:CmdMoveN=-上 =commandKeyShort:CmdMoveS=-下 =commandKeyShort:CmdMoveW=-たたむ =commandKeyShort:CmdMoveE=-広げる =commandKeyShort:Accept=-買う]
+ [=navLeft=]-Previous Page [=navRight=]-Next Page [=commandKey:Cancel=]-Exit 	 [=navLeft=]-前のページ [=navRight=]-次のページ [=commandKey:Cancel=]-終了
+[ Page {{C|=page=}} of {{C|=pagecount=}} ]	[ {{C|=page=}} / {{C|=pagecount=}} ページ ]
+{{y|[=commandKeyConsole:CmdDelete=] Accept}}	{{y|[=commandKeyConsole:CmdDelete=] 決定}}
+{{y|=commandKeyConsole:Take All= Deselect All}}	{{y|=commandKeyConsole:Take All= すべて選択解除}}
+{{y|=commandKeyConsole:Take All= Select All}}	{{y|=commandKeyConsole:Take All= すべて選択}}
+You cannot select more than =amount.cardinal= options!	選べるのは=amount=個までだ！
+=preview= (no coloring)	=preview=（色なし）
+[Yes] [No]	[はい] [いいえ]
+[{{W|Y}}es] [{{W|N}}o]	[{{W|Y}}:はい] [{{W|N}}:いいえ]
+[=commandKeyConsole:Accept=-Yes] [=commandKeyConsole:V Negative=-No] [=commandKeyConsole:Cancel=-Cancel]	[=commandKeyConsole:Accept=-はい] [=commandKeyConsole:V Negative=-いいえ] [=commandKeyConsole:Cancel=-キャンセル]
+[Yes] [No] [ESC-Cancel]	[はい] [いいえ] [ESC-キャンセル]
+[{{W|Y}}es] [{{W|N}}o] [{{W|ESC}}-Cancel]	[{{W|Y}}:はい] [{{W|N}}:いいえ] [{{W|ESC}}-キャンセル]
+There =errorCount.ifPlural:were:was= =errorCount.things:error= while loading this =loadable=.	この=loadable=の読み込み中に=errorCount=件のエラーがあった。
+< =commandKeyConsole:Page Left|color:W= Journal | Skills =commandKeyConsole:Page Right|color:W= >	< =commandKeyConsole:Page Left|color:W= ジャーナル | スキル =commandKeyConsole:Page Right|color:W= >
+=commandKeyConsole:Accept= Mod Item  =commandKeyConsole:CmdInsert= List Mods  =commandKeyConsole:Cancel= Exit	=commandKeyConsole:Accept= 品物を改造  =commandKeyConsole:CmdInsert= 改造の一覧  =commandKeyConsole:Cancel= 終了
+=commandKeyConsole:Accept= Build  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= Scroll  =commandKeyConsole:Cancel= Exit	=commandKeyConsole:Accept= 製作  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= スクロール  =commandKeyConsole:Cancel= 終了
+You can't craft with that =object=.	その=object=では製作できない。
+=required.Cardinal.things:dram= of =liquid.name= =required.isplural:are:is= required, but you =amount.sign:::only= have =amount=!	=liquid.name=が=required=ドラム必要だが、=amount=ドラムしか持っていない！
+You don't have the required <=bitcost=> bits! You have:\n\n=bits=	必要なビット <=bitcost=> が足りない！ 手持ち:\n\n=bits=
+You can't unequip =object.the.name=.	=object.the.name=は外せない。
+You mod =oldname= to be =modtype|color:C=.	=oldname=を=modtype|color:C=に改造した。
+=subject.Does:seem= to have taken on new qualities.	=subject.T=は新たな性質を帯びたようだ。
+You don't have the required skill: =skill=!	必要なスキルを持っていない: =skill=！
+The location of =note.text|lowerArticles=	=note.text|lowerArticles=の場所
+Last visited on =time.day= of =time.month=	最後に訪れた日: =time.month= =time.day=
+You note the location of =note.text= in the {{W|=locationPath= > Artifacts}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > アーティファクト}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Historic Sites}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|=locationPath= > 史跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Lairs}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 巣穴}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Merchants}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 商人}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Natural Features}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 自然の地形}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Oddities}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 奇妙なもの}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Baetyls}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > ベテル}}に記録した。
+You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|=locationPath= > 遺跡}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|=locationPath= > 遺跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Settlements}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 集落}}に記録した。
+You note the location of =note.text.plain= in the {{W|=locationPath= > Named Locations}} section of your journal.	=note.text.plain=の場所をジャーナルの{{W|=locationPath= > 名のある場所}}に記録した。
+You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|=locationPath= > 生成の小部屋のある遺跡}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|=locationPath= > 生成の小部屋のある遺跡}}に記録した。
+While on fire, =text|initLower=	燃えている間、=text|initLower=
+While frozen solid, =text|initLower=	凍りついている間、=text|initLower=
+Total size: =size=mb	合計サイズ: =size=MB
+Level =level= =subtype= =gamemode=	レベル=level= =subtype= =gamemode=
+=location=, =ingametime= turn =turn=	=location=、=ingametime= ターン=turn=
+{{R|Older Version (=version=)}} =savename=	{{R|古いバージョン（=version=）}} =savename=
+Directory: =path=	フォルダ: =path=
+Caves of Qud will exit now since we cannot save games. Please check your directory's permissions.	ゲームを保存できないため、Caves of Qud を終了します。フォルダのアクセス権を確認してください。
+They are disciples of Barathrum. Mostly they are Urshiib, like their mentor. Mutant albino cave bears. With quills to boot! A thousand years ago Barathrum and his kin crossed the Homs Delta into the heart of Qud. He has spent centuries fiddling with the tokens of antiquity in his underground workshops.	バラサラムの弟子たちだ。多くは師と同じアーシーブ、つまり白子の変異した洞窟熊だよ。しかも針毛つきだ！ 千年前、バラサラムと一族はホムス・デルタを越えて Qud の中心へやって来た。それから何世紀も、地下の工房で古代の遺物をいじり続けている。
+Are you seeking more work, =player.formalAddressTerm=? Recently we came into possession of a data disk bearing a peculiar stamp and encoded with a strange signal. The signal means nothing to us, but there's a sect of tinkers called the Barathrumites who might be interested in it. They are friends to our village and often trade for the scrap we tow out of the earth. Would you carry the disk to their enclave at Grit Gate, along the western rim of the jungle? In exchange for the delivery, you might seek an apprenticeship with them.\n\nIf you are interested, take the disk now, and travel safely.	もっと仕事を探しているのか、=player.formalAddressTerm=？ 最近、妙な刻印があって奇妙な信号が記録されたデータディスクが手に入った。我々には何の意味もないが、バラサラム派という職人の一派なら興味を持つかもしれない。彼らはこの村の友人で、我々が地中から掘り出すくず鉄をよく買っていく。ジャングルの西の縁にある彼らの拠点、グリット・ゲートまでディスクを届けてくれないか？ 届けた見返りに、弟子入りを頼めるかもしれない。\n\nその気があるなら、ディスクを持っていってくれ。道中気をつけてな。
+My thanks, =pronouns.formalAddressTerm=.	ありがとう、=pronouns.formalAddressTerm=。
+You located =sitename=.	=sitename=を見つけた。
+Yes. I will locate =targetLocation.text|colorSafe= as you ask.	わかった。言われた通り=targetLocation.text|colorSafe=を探し出そう。
+I already know where =targetLocation.text|colorSafe= is.	=targetLocation.text|colorSafe=の場所なら、もう知っている。
+I've located =targetLocation.text|colorSafe=.	=targetLocation.text|colorSafe=を見つけた。
+I haven't located =targetLocation.text|colorSafe= yet.	=targetLocation.text|colorSafe=はまだ見つかっていない。
+Locate =targetLocation.text=, located within =max= parasangs of =landmarkLocation.text|initLowerIfArticle=.	=landmarkLocation.text|initLowerIfArticle=から=max=パラサング以内にある=targetLocation.text=を見つける。
+Locate =targetLocation.text=, located next to =landmarkLocation.text|initLowerIfArticle=.	=landmarkLocation.text|initLowerIfArticle=のそばにある=targetLocation.text=を見つける。
+Locate =targetLocation.text=, located =direction.expandedDirection= along the =path= that runs through =landmarkLocation.text|initLowerIfArticle=.	=landmarkLocation.text|initLowerIfArticle=を通る=path=沿いの=direction.expandedDirection=にある=targetLocation.text=を見つける。
+You recovered =item.refname:withDefiniteArticle=.	=item.refname:withDefiniteArticle=を取り戻した。
+Yes. I will find =item.the.name= as you ask.	わかった。言われた通り=item.the.name=を見つけよう。
+I've found =item.the.name=.	=item.the.name=を見つけた。
+I don't have =item.the.name= yet.	=item.the.name=はまだ持っていない。
+Locate =item.the.name:includeAdjunctNoun|strip= at =deliveryTarget|initLowerIfArticle=.	=deliveryTarget|initLowerIfArticle=で=item.the.name:includeAdjunctNoun|strip=を見つける。
+Yes. I will =verb= =item.the.basename|strip= as you ask.	わかった。言われた通り=item.the.basename|strip=を=verb=。
+Travel to =deliveryTargetName= and =verb= =item.the.basename|strip=.	=deliveryTargetName=へ行き、=item.the.basename|strip=を=verb=。
+You receive =item.a.name=.	=item.a.name=を受け取った。
+=villageName= recoiler	=villageName=のリコイラー
+pray at	祈る
+{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:despise:despises= you. Even docile =faction.ifPlural:ones:members= will attack you.	{{C|=faction.formattedName|capitalize=}}はあなたをひどく嫌っている。おとなしい者でも襲ってくる。
+{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:dislike:dislikes= you, but docile =faction.ifPlural:ones:members= won't attack you.	{{C|=faction.formattedName|capitalize=}}はあなたを嫌っているが、おとなしい者は襲ってこない。
+{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:favor:favors= you. Aggressive =faction.ifPlural:ones:members= won't attack you.	{{C|=faction.formattedName|capitalize=}}はあなたに好意を持っている。攻撃的な者も襲ってこない。
+{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:revere:reveres= you and =faction.ifPlural:consider:considers= you one of their own.	{{C|=faction.formattedName|capitalize=}}はあなたを敬い、仲間の一人とみなしている。
+{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:don't:doesn't= care about you, but aggressive =faction.ifPlural:ones:members= will attack you.	{{C|=faction.formattedName|capitalize=}}はあなたに関心がないが、攻撃的な者は襲ってくる。
+{{C|=faction.formattedName|capitalize=}} will usually let you pet them.	{{C|=faction.formattedName|capitalize=}}はたいてい撫でさせてくれる。
+{{C|=faction.formattedName|capitalize=}} won't usually let you pet them.	{{C|=faction.formattedName|capitalize=}}はたいてい撫でさせてくれない。
+You hold the =faction.rankTerm= of =rank= among them.	あなたは彼らの中で=rank=の=faction.rankTerm=にある。
+the =sultanTerm= they worship	彼らが崇める=sultanTerm=
+=sultanTerm|plural= they admire or despise	彼らが敬う、あるいは蔑む=sultanTerm=
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =both.andList=.	=faction.FormattedName|rules=は=both.andList=についての秘密の交換に関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sell.andList=.	=faction.FormattedName|rules=は=sell.andList=についての秘密を明かすことに関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =buy.andList=.	=faction.FormattedName|rules=は=buy.andList=について知ることに関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.	=faction.FormattedName|rules=は、彼らが敬う、あるいは蔑む=sultanTerm=についての秘密の交換と、自分たちについての噂話に関心がある。
+They're also interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.	彼らはまた、自分たちが敬う、あるいは蔑む=sultanTerm=についての秘密の交換と、自分たちについての噂話にも関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.	=faction.FormattedName|rules=は、彼らが敬う、あるいは蔑む=sultanTerm=について知ることと、自分たちについての噂話に関心がある。
+They're also interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.	彼らはまた、自分たちが敬う、あるいは蔑む=sultanTerm=について知ることと、自分たちについての噂話にも関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.	=faction.FormattedName|rules=は、彼らが敬う、あるいは蔑む=sultanTerm=についての秘密を明かすことと、自分たちについての噂話に関心がある。
+They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.	彼らはまた、自分たちが敬う、あるいは蔑む=sultanTerm=についての秘密を明かすことと、自分たちについての噂話にも関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in hearing gossip that's about them.	=faction.FormattedName|rules=は自分たちについての噂話に関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise.	=faction.FormattedName|rules=は、彼らが敬う、あるいは蔑む=sultanTerm=についての秘密の交換に関心がある。
+They're also interested in trading secrets about =sultanTerm|plural= they admire or despise.	彼らはまた、自分たちが敬う、あるいは蔑む=sultanTerm=についての秘密の交換にも関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise.	=faction.FormattedName|rules=は、彼らが敬う、あるいは蔑む=sultanTerm=について知ることに関心がある。
+They're also interested in learning about =sultanTerm|plural= they admire or despise.	彼らはまた、自分たちが敬う、あるいは蔑む=sultanTerm=について知ることにも関心がある。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise.	=faction.FormattedName|rules=は、彼らが敬う、あるいは蔑む=sultanTerm=についての秘密を明かすことに関心がある。
+They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise.	彼らはまた、自分たちが敬う、あるいは蔑む=sultanTerm=についての秘密を明かすことにも関心がある。
+You installed =cybernetic.isPlural:some:a= cybernetic =cybernetic.basename= and came one step closer to the Grand Unification.	サイバネティクス「=cybernetic.basename=」を取り付け、大統一に一歩近づいた。
+You need =hasAny.if:another:a= free =slotType= slot to equip that!	それを装備するには、=hasAny.if:もう1つ:1つ=空いた=slotType=枠が必要だ！
+You need another =shortBy.cardinal= free =slotType= slots to equip that!	それを装備するには、空いた=slotType=枠があと=shortBy=つ必要だ！
+You need another free =bodyPartType.type= slot to equip that!	それを装備するには、空いた=bodyPartType.type=枠がもう1つ必要だ！
+You need another =shortBy.cardinal= free =bodyPartType.type= slots to equip that!	それを装備するには、空いた=bodyPartType.type=枠があと=shortBy=つ必要だ！
+You stop =autoActDescription= because =because=.	=because=ので、=autoActDescription=のをやめた。
+you cannot keep =object.the.name= open	=object.the.name=を開けたままにできない
+you cannot open =object.the.name=	=object.the.name=を開けられない
+=subject.does:are= in the way	=subject.T=が邪魔をしている
+=subject.A.name= =subject.verb:detach= from =object.the.name=!	=subject.A.name=が=object.the.name=から離れた！
+=subject.Does:disarm= =object.the.name= of =object.its.item#weapon=!	=subject.T=が=object.the.name=の=object.its.item#weapon=を叩き落とした！
+Om nom nom! =mutation.name:withAnnotations= is gone! {{w|*belch*}}	むしゃむしゃ！ =mutation.name:withAnnotations=は消えた！ {{w|*げっぷ*}}
+=subject.Does:gain= =xp|rules= XP!	=subject.T=は =xp|rules= の経験値を得た！
+ {{K|-learned from =faction.the.name=}}	 {{K|-=faction.the.name=から学んだ}}
+=sanctuary|capitalize= =plural.if:are:is= now a sanctuary option for the slynth.	=sanctuary|capitalize=がスリンスの避難先の候補になった。
+You muse over the =numShared.pluralize:secret= with =object.name|strip= and gain some insight.	=object.name|strip=と秘密について思いを巡らし、いくらかの洞察を得た。
+You don't have a high enough reputation with =faction.the.name=.	=faction.the.name=との評判が足りない。
+choking on ash	灰にむせている
+=subject.Does:enter= {{C|sleep mode}}.	=subject.T=は{{C|スリープモード}}に入った。
+=subject.Does:fall= {{C|asleep}}.	=subject.T=は{{C|眠り}}に落ちた。
+=subject.Does:exit= sleep mode.	=subject.T=はスリープモードから復帰した。
+=subject.Does:wake= up.	=subject.T=は目を覚ました。
+asleep	睡眠
+=subject.Does:press= =object.the.name's:withTitles= activation panel.	=subject.T=は=object.the.name:withTitles=の起動パネルを押した。
+=subject.Doesly:gently:shake= =object.the.name= awake.	=subject.T=は=object.the.name=をそっと揺すって起こした。
+You can't figure out how to wake =object.the.name=.	=object.the.name=の起こし方がわからない。
+=subject.Does:exit= sleep mode by emergency interrupt.	=subject.T=は緊急割り込みでスリープモードから復帰した。
+=subject.Does:wake= up in a daze.	=subject.T=はぼんやりと目を覚ました。
+=subject.Does:are= utterly unresponsive.	=subject.T=はまったく反応しない。
+=subject.Does:snore= loudly.	=subject.T=は大いびきをかいている。
+=subject.Does:ogle= =object.the.name= lovingly.	=subject.T=は=object.the.name=をうっとりと見つめた。
+=beguiled.A.name= ogled you lovingly after you employed your charm.	あなたが魅力を振りまくと、=beguiled.A.name=はうっとりとあなたを見つめた。
+The storied eroticism of =player.name= became intimately known to =beguiled.a.name=.	=player.name=の名高い色香を、=beguiled.a.name=は身をもって知った。

@@ -1,0 +1,130 @@
+# 文字列テーブルの手訳 04: 状態変化・戦闘・会話の拒否・装備セットなど
+=subject.Does:lose= interest in =object.the.name=.	=subject.T=は=object.the.name=への関心を失った。
+=duration.things:turn remains:turns remain= until your berserker rage ends.	狂戦士の怒りが収まるまで、あと=duration=ターン。
+The =tonic.description= burns out of your system.	=tonic.description=の効き目が体から抜けた。
+Your =stat.title= increases.	=stat.title=が上がった。
+Your =stat.title= decreases.	=stat.title=が下がった。
+Your =stat.title= returns to normal.	=stat.title=が元に戻った。
+You can't equip =object.the.name=, =object.itis= broken!	=object.the.name=は壊れていて装備できない！
+A grotesque protuberance swells from =subject.poss#back= as =subject.it.does:begin= to bud!	=subject.poss#back=からグロテスクなこぶが膨れ上がり、出芽が始まった！
+A grotesque protuberance swells from =subject.the.name= as =subject.it.does:begin= to bud!	=subject.the.name=からグロテスクなこぶが膨れ上がり、出芽が始まった！
+The grotesque protuberance on =subject.poss#back= subsides.	=subject.poss#back=のグロテスクなこぶが引いた。
+=subject.Poss:grotesque protuberance= subsides.	=subject.T=のグロテスクなこぶが引いた。
+confused	混乱
+=subject.The.name's:withTitles= mind is in disarray.	=subject.The.name:withTitles=の心は乱れている。
+=subject.Does:don't= seem to understand you.	=subject.T=はあなたの言うことが分からないようだ。
+=subject.it.does:identify= all artifacts on the local map.	このマップにあるアーティファクトをすべて鑑定する。
+=subject.Does:flush= with understanding of =object.a.name=.	=subject.T=は=object.a.name=のことを一気に理解した。
+=subject.it.does:don't= thirst for the next 12 hours.	この先12時間、渇かない。
+=subject.it.does:don't= thirst.	渇かない。
+whenever =subject.thisCreature= =subject.verb:drink= freshwater, there's a 25% chance	=subject.thisCreature=が真水を飲むたび、25%の確率で
+=subject.thisCreature= =subject.verb:thirst= at half rate.	=subject.thisCreature=の渇きの速さが半分になる。
+whenever =subject.thisCreature= =subject.verb:eat= a dreadroot tuber or lah petal,	=subject.thisCreature=がドレッドルートの塊茎かラーの花びらを食べるたび、
+=subject.it.does:emit= a ray of flame per Flaming Ray at rank 5-6.	ランク5～6の火炎光線と同じ炎の光線を放つ。
+=subject.does:emit= a powerful ray of flame.	=subject.T=は強力な炎の光線を放った。
+=subject.it.does:toast= an area per Pyrokinesis at rank 5-6.	ランク5～6のパイロキネシスと同じように一帯を焼く。
+=subject.does:toast= an area with pyrokinesis.	=subject.T=はパイロキネシスで一帯を焼いた。
+=subject.it.does:gain= 40-50 Heat Resist for 6 hours.	6時間、熱耐性が40～50上がる。
+=subject.does:become= fortified against the heat.	=subject.T=は熱に強くなった。
+=subject.it.does:gain= 125-175 Heat Resist for 50 turns.	50ターンの間、熱耐性が125～175上がる。
+=subject.does:become= impervious to the heat.	=subject.T=は熱をまったく受け付けなくなった。
+whenever =subject.thisCreature= =subject.verb:are= set on fire,	=subject.thisCreature=に火が付くたび、
+whenever =subject.thisCreature= =subject.verb:deal= fire damage, there's a 10% chance	=subject.thisCreature=が火炎ダメージを与えるたび、10%の確率で
+whenever =subject.thisCreature= =subject.verb:eat= an unfermented yuckwheat stem,	=subject.thisCreature=が発酵していないユックウィートの茎を食べるたび、
+whenever =subject.thisCreature= =subject.verb:drink= honey,	=subject.thisCreature=がハチミツを飲むたび、
+=tier.signed= =tier.pluralize:rank= to =mutationName=.	=mutationName=のランク =tier.signed=。
+=subject.Does:reflect= =amount= damage back at =object.the.name=	=subject.T=は=object.the.name=に=amount=ダメージを跳ね返した
+Fate intervenes and you deal no damage to =object.the.name=.	運命が介入し、=object.the.name=にダメージを与えられなかった。
+A trio of tongues vegetate from =subject.the.name's= =bodypart:Face=!	=subject.the.name=の=bodypart:Face=から3枚の舌が生えてきた！
+=subject.The.name's:withTitles= mind seems to be elsewhere.	=subject.The.name:withTitles=の心はどこか別の所にあるようだ。
+Your =stat.name= =stat.ifplural:return:returns= to normal.	=stat.name=が元に戻った。
+=subject.Does:clasp= =subject.their= =object.displayNameOnlyDirect|strip= eagerly.	=subject.T=は=object.displayNameOnlyDirect|strip=をしっかりと握りしめた。
+=subject.Does:clasp= =subject.their= pistols eagerly.	=subject.T=は拳銃をしっかりと握りしめた。
+=subject.Does:loosen= =subject.their= pistol grip.	=subject.T=は拳銃を握る手をゆるめた。
+=subject.The.name's:withTitles= mind is present, but doesn't seem to be responding to you at all.	=subject.The.name:withTitles=の意識はあるが、あなたにまったく反応しないようだ。
+=subject.Does:stare= at you dully.	=subject.T=はぼんやりとあなたを見つめている。
+You're going to collapse from exhaustion in =duration.things:round=.	あと=duration=ラウンドで疲労のあまり倒れてしまう。
+=subject.Does:feel|strip= a little queasy.	=subject.T=は少し気分が悪くなった。
+=subject.The.name's:withTitles= queasiness passes.	=subject.The.name:withTitles=の気分の悪さが治まった。
+=subject.Does:begin= healing.	=subject.T=の傷が治り始めた。
+=subject.Does:begin= =effect.name|strip= from another wound!	=subject.T=は別の傷から=effect.name|strip=し始めた！
+=subject.Does:begin= acting like =subject.it.is= =effect.name|strip= from another wound.	=subject.T=は別の傷から=effect.name|strip=しているかのように振る舞い始めた。
+=subject.Does:begin= acting like =subject.it.is= =effect.name|strip=.	=subject.T=は=effect.name|strip=しているかのように振る舞い始めた。
+=subject.Does:break= free from the hook maneuver!	=subject.T=は引っかけから逃れた！
+=subject.Does:break= free from =object.the.name=!	=subject.T=は=object.the.name=から逃れた！
+=subject.Does:are= no longer ill.	=subject.T=の病気が治った。
+=subject.Does:are= immobilized!	=subject.T=は動けなくなった！
+=subject.Does:are= no longer immobilized.	=subject.T=は動けるようになった。
+=subject.The.name's:withTitles= rind softens while =subject.they= =subject.verb:recrystallize:afterpronoun=!	=subject.The.name:withTitles=の外皮が、再結晶する間やわらかくなった！
+=subject.The.name's:withTitles= rind recrystallizes and hardens once more.	=subject.The.name:withTitles=の外皮が再結晶し、ふたたび硬くなった。
+=subject.Does:fall= in love with =object.the.name=!	=subject.T=は=object.the.name=に恋をした！
+You cannot alter spacetime through the normality lattice in the local region, in order to =purpose=.	この地域の正常格子に阻まれ、=purpose=ために時空を変えることができない。
+You cannot alter spacetime through either the normality lattice in your local region or the local region you're trying to interact with.	今いる地域か、働きかけようとしている地域の正常格子に阻まれ、時空を変えることができない。
+You cannot alter spacetime through either the normality lattice in your local region or the local region you're trying to interact with, in order to =purpose=.	今いる地域か、働きかけようとしている地域の正常格子に阻まれ、=purpose=ために時空を変えることができない。
+Is ended by attacking in melee, by effects that interfere with movement, and by most other actions that have action costs, other than using physical mutations.	近接攻撃、移動を妨げる効果、身体変異の使用以外の行動時間のかかるほとんどの行動で解除される。
+=subject.name's= dream collapsed	=subject.name=の夢が崩れ去った
+see	見る
+=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.	=subject.generalDirection:noHere#object=に=object.an:withTitles=がいるので、=autoActDescription=のを控えた。
+=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= and stop =autoActDescription=.	=subject.generalDirection:noHere#object=に=object.an:withTitles=がいるので、=autoActDescription=のをやめた。
+=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.	=subject.generalDirection:noHere#object=に=object.an:withTitles:notvisible=がいるので、=autoActDescription=のを控えた。
+=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= and stop =autoActDescription=.	=subject.generalDirection:noHere#object=に=object.an:withTitles:notvisible=がいるので、=autoActDescription=のをやめた。
+=items.AndList:definiteArticles:asPossessed= =items.pluralize:was:were= unequipped.	=items.AndList:definiteArticles:asPossessed=の装備が外れた。
+=subject.The.name's= mind starts to fluctuate in and out of coherence.	=subject.The.name=の心は、まとまったり乱れたりし始めた。
+You appeased a baetyl with =demand= and in return received =reward=.	=demand=でベテルをなだめ、見返りに=reward=を受け取った。
+Your =limb.ordinalName= =limb.ifPlural:are:is= dismembered!	=limb.ordinalName=が切断された！
+In the month of =month= of =year=, =name= penned the influential book, =title=.	=year=年=month=の月、=name=は影響力のある本『=title=』を著した。
+At a remote library near =landmark.nearest=, =name= met with a group of blind scribes and together they penned the beloved codex =title=.	=landmark.nearest=の近くの人里離れた図書館で、=name=は盲目の写字生たちと出会い、ともに愛される写本『=title=』を著した。
+=title=, Vol. =volume.roman=	=title= 第=volume.roman=巻
+=title=: Unabridged	=title=（完全版）
+=title=, =edition.ordinal.digits= Edition	=title=（第=edition=版）
+{{C|Editor's note:}} =note=\n\n	{{C|編者注:}} =note=\n\n
+{{C|Author's note:}} =note=\n\n	{{C|著者注:}} =note=\n\n
+You can't seem to make out what =subject.the.name= =subject.is= saying.	=subject.the.name=が何を言っているのか聞き取れない。
+=subject.the.name= =subject.is= utterly unresponsive.	=subject.the.name=はまったく反応しない。
+=subject.The.name= =subject.verb:refuse= to speak to you.	=subject.The.name=はあなたと話そうとしない。
+=subject.Does:are= engaged in hand-to-hand combat and =subject.is= too busy to have a conversation with you.	=subject.T=は白兵戦の最中で、話どころではない。
+=subject.Does:are= on fire and =subject.is= too busy to have a conversation with you.	=subject.T=は燃えていて、話どころではない。
+You cannot seem to engage =subject.the.name= in conversation.	=subject.the.name=とは話ができないようだ。
+You can sense nothing from =subject.the.name=.	=subject.the.name=からは何も感じ取れない。
+You sense only hostility from =subject.the.name=.	=subject.the.name=からは敵意しか感じ取れない。
+You cannot seem to make contact with =subject.the.name=	=subject.the.name=とは交信できないようだ
+=subject.Does:have= nothing to say.	=subject.T=は何も言うことがないようだ。
+You and =subject.the.name= exchange pronouns; =subject.its= are =subject.pronouns=.	あなたと=subject.the.name=は代名詞を教え合った。相手の代名詞は=subject.pronouns=だ。
+=subject.The.name= =subject.verb:give= you =subject.its= pronouns, which are =subject.pronouns=.	=subject.The.name=が自分の代名詞を教えてくれた。=subject.pronouns=だ。
+You give =subject.the.name= your =isNew.if:new :=pronouns.	=subject.the.name=に自分の=isNew.if:新しい:=代名詞を教えた。
+(press =commandKey:CmdAbilities= to use activated abilities)	（=commandKey:CmdAbilities= でアビリティを使う）
+=subject.Does:blink= away from the danger.	=subject.T=は瞬間移動で危険から逃れた。
+=subject.Does:burn= off =object.a.name=.	=subject.T=は=object.a.name=を焼き払った。
+{{r|=subject.Does:miss= with =subject.its.item#weapon=!}} [=hitResult= vs. =dv=]	{{r|=subject.T=の=subject.its.item#weapon=による攻撃は外れた！}} [=hitResult= vs. =dv=]
+{{r|You miss!}} [=hitResult= vs. =dv=]	{{r|攻撃は外れた！}} [=hitResult= vs. =dv=]
+=subject.Does:miss= you!	=subject.T=の攻撃は外れた！
+=subject.Does:miss= you with =subject.its.item#weapon=! [=hitResult= vs. =dv=]	=subject.T=の=subject.its.item#weapon=による攻撃は外れた！ [=hitResult= vs. =dv=]
+=subject.Does:miss= you! [=hitResult= vs. =dv=]	=subject.T=の攻撃は外れた！ [=hitResult= vs. =dv=]
+=subject.Does:lose= grip of =subject.its.item#weapon= in =object.the.name's= =tangle.name=! =object.Does:recover= =weapon.the.name=.	=subject.T=は=object.the.name=の=tangle.name=に=subject.its.item#weapon=を取られた！ =object.T=が=weapon.the.name=を手に入れた。
+=subject.Does:lose= grip of =subject.its.item#weapon= in =object.the.name's= =tangle.name=!	=subject.T=は=object.the.name=の=tangle.name=に=subject.its.item#weapon=を取られた！
+Release Sea Breath	海の息吹を放つ
+=subject.Does:stop= releasing =gas.name=.	=subject.T=は=gas.name=を出すのをやめた。
+=subject.Does:start= releasing =gas.name=.	=subject.T=は=gas.name=を出し始めた。
+=subject.Does:lapse= back into hibernation.	=subject.T=はふたたび冬眠に入った。
+{{Y|NO =partName=}}	{{Y|=partName=なし}}
+{{R|MISSING =equipmentName=}}	{{R|=equipmentName=がない}}
+{{W|=bodypart.cardinal=: Empty}}	{{W|=bodypart.cardinal=: 空き}}
+{{G|=bodypart.cardinal=: {{y|Empty}}}}	{{G|=bodypart.cardinal=: {{y|空き}}}}
+{{G|Update{{y|: =loadoutname=}}}}	{{G|更新{{y|: =loadoutname=}}}}
+{{P|Manage =set=}}	{{P|=set=を管理}}
+Are you sure you want to delete =loadoutname=?	=loadoutname= を削除しますか？
+=loadoutname= equipment set deleted.	装備セット =loadoutname= を削除した。
+Currently saved =number= parts\n=listofparts=	保存中の部位 =number=か所\n=listofparts=
+{{c|==== Created new equipment set: {{C|=loadoutname=}} ====}}	{{c|==== 装備セットを作成: {{C|=loadoutname=}} ====}}
+{{c|==== Updated your {{C|=loadoutname=}} equipment set ====}}	{{c|==== 装備セット {{C|=loadoutname=}} を更新した ====}}
+{{c|==== You switch to your {{C|=loadoutname=}} equipment set. ====}}	{{c|==== 装備セット {{C|=loadoutname=}} に切り替えた ====}}
+{{R|[Equipment Set] Missing Body Part: {{y|=partName=}}}}	{{R|[装備セット] 部位がない: {{y|=partName=}}}}
+{{R|[Equipment Set] Missing Equipment for {{W|=bodypart.cardinal=}}}}	{{R|[装備セット] {{W|=bodypart.cardinal=}}の装備がない}}
+{{K|=bodypart.cardinal=: Empty}}	{{K|=bodypart.cardinal=: 空き}}
+from using =sourceShort= as raw materials.	=sourceShort=を原料にして。
+You are water-bonded with =object.objective=.	あなたは=object.objective=と水の契りを結んでいる。
+You slew your bonded kith =object.refname:withIndefiniteArticle:withTitles=, violating the covenant of the water ritual and earning the enmity of all.	契りを結んだ同胞=object.refname:withIndefiniteArticle:withTitles=を殺め、水の儀式の誓いを破って皆の敵意を買った。
+You slew =object.refname:withIndefiniteArticle:withTitles=.	=object.refname:withIndefiniteArticle:withTitles=を倒した。
+Access your =subject.name:single=	=subject.name:single=を使う
+You are too confused to remember what =item.a.name= =item.is=.	混乱していて、=item.a.name=が何だったか思い出せない。
+Delete custom ability	カスタムアビリティを削除

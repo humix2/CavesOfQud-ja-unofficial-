@@ -1,0 +1,128 @@
+# 文字列テーブルの手訳 02: 自動行動・休息・キャラ作成・セーブ・取引・方向など
+=immigrant.FormalAddressTerm=, why did you come to this village?	=immigrant.FormalAddressTerm=、なぜこの村に来たのだ？
+=immigrant.basename|strip= set up a shop for their trade	=immigrant.basename|strip=が商いの店を開いた
+Why are there =pet.plural= here?	なぜここに=pet.plural=がいるのだ？
+Why =pet.is= there =pet.a.name= here?	なぜここに=pet.a.name=がいるのだ？
+Why is this village populated with =faction.formattedName=?	なぜこの村には=faction.formattedName=が住んでいるのだ？
+You cannot find a path toward the =direction.expandedDirection=.	=direction.expandedDirection=への経路が見つからない。
+There are no =stairways= nearby.	近くに=stairways=はない。
+Resting until morning... (=num.things:turn=)	朝まで休んでいる…（=num=ターン）
+Resting until party healed... Turn: =num=	仲間が回復するまで休んでいる… ターン: =num=
+Resting until healed... Turn: =num=	回復するまで休んでいる… ターン: =num=
+You will not auto-attack =target.the.name= because =target.it.is= not hostile to you.	=target.the.name=は敵対していないので、自動攻撃しない。
+You can't find a way to navigate to =target.the.name=.	=target.the.name=までの道が見つからない。
+You are unable to attack =target.the.name=.	=target.the.name=を攻撃できない。
+You can't seem to find a way to reach =target.the.name=.	=target.the.name=にたどり着く方法が見つからないようだ。
+Waiting for =num.things:turn=...	=num=ターン待機中…
+Waiting for =remaining.things:round=...	=remaining=ラウンド待機中…
+Invalid inventory object: =object.toString=	無効な所持品: =object.toString=
+ABANDON	放棄する
+Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)	どの端へ移動する？（=glyph:Up==glyph:Down==glyph:Right==glyph:Left=）
+Waiting for =turns.things:turn=...	=turns=ターン待機中…
+=turns= is not a valid number of turns to wait.	=turns= は待機するターン数として正しくない。
+Resting until morning... (=turns.things:turn=)	朝まで休んでいる…（=turns=ターン）
+You do not autoattack =object.the.name= because =object.it.is= not hostile to you.	=object.the.name=は敵対していないので、自動攻撃しない。
+You can't find a way to flee from =object.the.name=.	=object.the.name=から逃げる道が見つからない。
+You can't find a way to reach =object.the.name=.	=object.the.name=にたどり着く道が見つからない。
+On the =day= of =month=, you abandoned all hope.	=month= =day=、あなたはすべての望みを捨てた。
+=decor= Game summary for {{W|=player.name=}} =decor=	=decor= {{W|=player.name=}}の冒険の記録 =decor=
+You scored {{C|=score=}} =score.pluralize:point=.	スコアは{{C|=score=}}点だった。
+You survived for {{C|=turns=}} =turns.pluralize:turn=.	{{C|=turns=}}ターン生き延びた。
+You found {{C|=lairs=}} =lairs.pluralize:lair=.	{{C|=lairs=}}か所の巣穴を見つけた。
+You named {{C|=items=}} =items.pluralize:item=.	{{C|=items=}}個のアイテムに名前を付けた。
+You generated {{C|=artifacts=}} storied =artifacts.pluralize:item=.	{{C|=artifacts=}}個の由緒ある品を生み出した。
+=decor= Chronology for {{W|=player.name=}} =decor=	=decor= {{W|=player.name=}}の年代記 =decor=
+=decor= Final Messages for {{W|=player.name=}} =decor=	=decor= {{W|=player.name=}}の最後のメッセージ =decor=
+=warnings=\n\nContinue anyway?	=warnings=\n\nそれでも続けますか？
+Points Remaining: =ap=	残りポイント: =ap=
+=bonus.signed= from =source=	=source=による =bonus.signed=
+Name: 	名前:
+Gender: 	性別:
+Pet: 	ペット:
+Minimum =minimum= from {{important|=genotype=}} =noun=	{{important|=genotype=}}の=noun=による最低値 =minimum=
+Choose =genotype=	=genotype=を選ぶ
+:choose =genotype|lower=:	:=genotype|lower=を選択:
+choose locomotive mode	移動方法を選ぶ
+locomotion	移動方法
+Points Remaining: =mp=	残りポイント: =mp=
+[=apToRaise=pts]	[=apToRaise=ポイント]
+That save file appears to be corrupt, you can try to restore the backup in your save directory (=path=.sav.gz.bak) by removing the 'bak' file extension.	このセーブデータは壊れているようです。セーブフォルダにあるバックアップ（=path=.sav.gz.bak）の拡張子「.bak」を外すと、復元できるかもしれません。
+That save file is likely not loading because of a mod error from =mod= (=name=), make sure the correct mods are enabled or contact the mod author.	このセーブデータは、MOD =mod=（=name=）のエラーのせいで読み込めないようです。正しい MOD が有効になっているか確かめるか、MOD の作者に問い合わせてください。
+That save file looks like it's from an older save format revision (=version=). Sorry!\n\nYou can probably change to a previous branch in your game client and get it to load if you want to finish it off.	このセーブデータは古い形式（=version=）のようです。申し訳ありません！\n\n最後まで遊びたい場合は、ゲームクライアントで以前のブランチに切り替えれば読み込めるはずです。
+That save file looks like it's from a newer save format revision (=version=).\n\nYou can probably change to a newer branch in your game client and get it to load if you want to finish it off.	このセーブデータは新しい形式（=version=）のようです。\n\n最後まで遊びたい場合は、ゲームクライアントで新しいブランチに切り替えれば読み込めるはずです。
+to the =dir.direction.expanded=	=dir.direction.expanded=に
+below =subject.them=	下に
+above =subject.them=	上に
+near =subject.them=	近くに
+to =subject.its= =dir.direction.expanded=	=dir.direction.expanded=に
+from the =dir.direction.expanded=	=dir.direction.expanded=から
+from below =subject.them=	下から
+from above =subject.them=	上から
+from near =subject.them=	近くから
+from =subject.their= =dir.direction.expanded=	=dir.direction.expanded=から
+NW	北西
+NE	北東
+SW	南西
+SE	南東
+=questName=, attempt #=number=	=questName=（=number=回目の挑戦）
+=glyph:ChargenBullet= =reputation.signed= reputation with =faction.formattedName=	=glyph:ChargenBullet= =faction.formattedName=との評判 =reputation.signed=
+=glyph:ChargenBullet= minimum =min= =stat.Title=	=glyph:ChargenBullet= =stat.Title= 最低 =min=
+=glyph:ChargenBullet= maximum =max= =stat.Title=	=glyph:ChargenBullet= =stat.Title= 最高 =max=
+ {{C|=total1:0.???=}} drams <-> {{C|=total2:0.???=}} drams ── {{W|$=freeDrams=}} 	 {{C|=total1:0.???=}} ドラム <-> {{C|=total2:0.???=}} ドラム ── {{W|$=freeDrams=}}
+transfer	受け渡し
+=trader.T= =trader.is= engaged in melee combat and =trader.is= too busy to trade with you.	=trader.T=は白兵戦の最中で、取引どころではない。
+=trader.T= =trader.is= on fire and =trader.is= too busy to trade with you.	=trader.T=は燃えていて、取引どころではない。
+=trader.T= will not trade with you until you pay =trader.them= the {{C|=owed=}} =owed.pluralize:dram= of {{B|fresh water}} you owe =trader.them=.	=trader.T=は、借りている{{B|真水}}{{C|=owed=}}ドラムを返すまで取引に応じない。
+=trader.T= will not trade with you until you pay =trader.them= the {{C|=owed=}} =owed.pluralize:dram= of {{B|fresh water}} you owe =trader.them=. Do you want to give =trader.them= your {{C|=available=}} =available.pluralize:dram= now?	=trader.T=は、借りている{{B|真水}}{{C|=owed=}}ドラムを返すまで取引に応じない。手持ちの{{C|=available=}}ドラムを今渡しますか？
+=trader.T= will not trade with you until you pay =trader.them= the {{C|=owed=}} =owed.pluralize:dram= of {{B|fresh water}} you owe =trader.them=. Do you want to give it to =trader.them= now?	=trader.T=は、借りている{{B|真水}}{{C|=owed=}}ドラムを返すまで取引に応じない。今渡しますか？
+=subject.Does:have|strip= nothing to trade.	=subject.T=には取引できる物がない。
+[{{W|=commandKey:CmdTradeAdd=}}/{{W|=commandKey:CmdTradeRemove=}} Add/Remove]	[{{W|=commandKey:CmdTradeAdd=}}/{{W|=commandKey:CmdTradeRemove=}} 追加/取り消し]
+[{{W|=commandKey:CmdTradeOffer=}} Offer]	[{{W|=commandKey:CmdTradeOffer=}} 申し出る]
+[ =subject.the.name's:withTitles|color:W= inventory ]	[ =subject.the.name:withTitles|color:W=の持ち物 ]
+[{{W|=commandKey:Cancel=}} Exit]	[{{W|=commandKey:Cancel=}} 終了]
+[{{W|=commandKey:CmdTradeOffer=}} Transfer]	[{{W|=commandKey:CmdTradeOffer=}} 受け渡し]
+[{{W|=commandKey:CmdVendorActions=}} Actions]	[{{W|=commandKey:CmdVendorActions=}} 行動]
+ {{=color=|=effectiveWeight=/=maxWeight= lbs.}} 	 {{=color=|=effectiveWeight=/=maxWeight= ポンド}}
+=trader.T= =trader.verb:do= not have the skill to repair items.	=trader.T=には品物を修理する技能がない。
+=trader.T= =trader.verb:do= not have the skill to recharge items.	=trader.T=には品物を充電する技能がない。
+You can't understand =trader.the.name's|strip= explanation.	=trader.the.name|strip=の説明が理解できない。
+You do not have the required {{C|=cost=}} =cost.pluralize:dram= to identify this item.	この品を鑑定するのに必要な{{C|=cost=}}ドラムを持っていない。
+You may identify this for =cost= =cost.pluralize:dram= of fresh water.	真水=cost=ドラムでこれを鑑定してもらえる。
+=trader.Does:identify= =object.the.name:long:notAsPossessed= as =object.a.name:asIfKnown=.	=trader.T=が=object.the.name:long:notAsPossessed=を鑑定した。=object.a.name:asIfKnown=だった。
+=trader.Does:don't|strip= have the skill to identify artifacts.	=trader.T=にはアーティファクトを鑑定する技能がない。
+=multiple.if:These items are:This item is= too complex for =trader.t= to repair.	=multiple.if:これらの品:この品=は複雑すぎて、=trader.t=には修理できない。
+You need {{C|=cost=}} =cost.pluralize:dram= of fresh water to repair =multiple.if:those:that=.	=multiple.if:それら:それ=を修理するには真水{{C|=cost=}}ドラムが必要だ。
+You may repair =multiple.if:those:this= for {{C|=cost=}} =cost.pluralize:dram= of fresh water.	真水{{C|=cost=}}ドラムで=multiple.if:それら:これ=を修理してもらえる。
+=multiple.if:Those items aren't:That item isn't= broken!	=multiple.if:それらの品:その品=は壊れていない！
+You pony up =difference= =difference.pluralize:dram= of fresh water to even up the trade	差額として真水=difference=ドラムを支払った
+You'll have to pony up =difference= =difference.pluralize:dram= of fresh water to even up the trade. Agreed?	差額として真水=difference=ドラムを支払う必要がある。よろしいですか？
+You pony up =available= =available.pluralize:dram= of fresh water, and now owe =trader.the.name|strip= =owe= =owe.pluralize:dram=.	真水=available=ドラムを支払い、=trader.the.name|strip=に=owe=ドラムの借りができた。
+You now owe =trader.t= =owe= =owe.pluralize:dram= of fresh water.	=trader.t=に真水=owe=ドラムの借りができた。
+You don't have =difference= =difference.pluralize:dram= of fresh water to even up the trade!	差額の真水=difference=ドラムを持っていない！
+=trader.The.name= =trader.verb:pony= up =give= =give.pluralize:dram= of fresh water to even up the trade.	=trader.The.name=が差額として真水=give=ドラムを支払った。
+=trader.T= will have to pony up =give= =give.pluralize:dram= of fresh water to even up the trade. Agreed?	=trader.T=が差額として真水=give=ドラムを支払うことになる。よろしいですか？
+=trader.T= =trader.verb:don't= have =give= =give.pluralize:dram= of fresh water to even up the trade!	=trader.T=は差額の真水=give=ドラムを持っていない！
+=trader.T= =trader.verb:don't= have =give= =give.pluralize:dram= of fresh water to even up the trade! Do you want to complete the trade anyway?	=trader.T=は差額の真水=give=ドラムを持っていない！ それでも取引しますか？
+You don't have enough water containers to carry that many drams! You can store =storable= =storable.pluralize:dram=.	それだけの水を入れる容器がない！ 入れられるのは=storable=ドラムまでだ。
+You don't have enough water containers to carry that many drams! Do you want to complete the trade for the =storable= =storable.pluralize:dram= you can store?	それだけの水を入れる容器がない！ 入れられる=storable=ドラム分で取引しますか？
+You need {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water to charge =object.isplural:one of :==object.indicativeDistal=.	=object.indicativeDistal=を充電するには真水{{C|=cost=}}ドラムが必要だ。
+You may recharge =object.isplural:one of :==object.indicativeDistal= for {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water.	真水{{C|=cost=}}ドラムで=object.indicativeDistal=を充電してもらえる。
+=object.T= =object.verb:are= fully charged!	=object.T=は満充電だ！
+You rename the recipe to '=originalname='.	レシピの名前を「=originalname=」に変えた。
+You rename the recipe to '=newname='.	レシピの名前を「=newname=」に変えた。
+Look [{{C|=num=}}/{{C|=count=}}] |	調べる [{{C|=num=}}/{{C|=count=}}] |
+=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) {{W|U}}nlock	=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) ロック解除
+=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) {{W|L}}ock	=commandKey:Cancel= | (=commandKey:CmdLockUnlock=) ロック
+| =commandKey:V Positive=/=commandKey:V Negative= Change Selection	| =commandKey:V Positive=/=commandKey:V Negative= 選択を切り替え
+| =commandKey:Accept= Interact	| =commandKey:Accept= 操作
+| =commandKey:CmdWalk= Walk	| =commandKey:CmdWalk= 歩く
+=commandKey:CmdLook= points of interest	=commandKey:CmdLook= 注目地点
+=label|addPipe= [Select a direction]	=label|addPipe= [方向を選択]
+=commandKeyConsole:Accept=-Select	=commandKeyConsole:Accept=-選択
+You must select a location within =range.things:tile=!	=range=マス以内の場所を選ばなければならない！
+ =commandKeyConsole:Cancel= to exit 	 =commandKeyConsole:Cancel= で終了
+You already have that =thing=.	その=thing=はもう持っている。
+You don't have enough skill points to buy that =thing=!	その=thing=を買うのにスキルポイントが足りない！
+No implementation for =classname=	=classname= は実装されていない
+Are you sure you want to buy =name= for {{C|=cost=}} sp?	=name=を{{C|=cost=}} sp で買いますか？
+[ {{W|Buy Skills}} - {{C|=sp=}}sp remaining ]	[ {{W|スキルを買う}} - 残り {{C|=sp=}}sp ]

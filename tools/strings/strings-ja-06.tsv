@@ -1,0 +1,100 @@
+# 文字列テーブルの手訳 06: 液体を注ぐ・包帯・装置・変異の発動など
+=subject.Does:clean= the =messTerms.andList= from =items.andList= with =object.a.name:asPossessed:secondPerson=.	=subject.T=は=object.a.name:asPossessed:secondPerson=で=items.andList=の=messTerms.andList=を落とした。
+=subject.Does:clean= the =messTerms.andList= from =items.andList=.	=subject.T=は=items.andList=の=messTerms.andList=を落とした。
+=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to pour from =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも注ぎますか？
+Where do you want to pour =object.the.name=?	=object.the.name=をどこに注ぐ？
+Pour it on =subject.itself=.	自分にかける。
+=amount.things:dram= of =volume.liquid.name= pours out all over you!	=volume.liquid.name=が=amount=ドラム、あなたの全身にかかった！
+=amount.things:dram= of =volume.liquid.name= pours out all over =subject.the.name=!	=volume.liquid.name=が=amount=ドラム、=subject.the.name=の全身にかかった！
+=subject.Does:pour= =amount.things:dram= of =volume.liquid.name= out.	=subject.T=は=volume.liquid.name=を=amount=ドラム注ぎ出した。
+There's nothing in =object.the.name= to pour.	=object.the.name=には注ぐ物が入っていない。
+=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to take from =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも取りますか？
+You cannot reach =object.the.name= to bandage =object.its= wounds.	=object.the.name=に手が届かず、包帯を巻けない。
+=object.Does:won't= let you bandage =object.them=.	=object.T=は包帯を巻かせてくれない。
+All of =object.the.name's= wounds that can be staunched have been already.	=object.the.name=の止血できる傷はすべて手当て済みだ。
+=object.The.name's= wounds have been bandaged.	=object.The.name=の傷に包帯が巻かれた。
+=object.The.name's= wounds are too deep to bandage.	=object.The.name=の傷は深すぎて、包帯では手当てできない。
+=object.Does:are= not bleeding.	=object.T=は出血していない。
+=subject.Does:try= to bandage =object.the.name's= wounds, but =item.it.does:pass= through =object.them=.	=subject.T=は=object.the.name=の傷に包帯を巻こうとしたが、すり抜けてしまった。
+=subject.Does:try= to bandage =object.the.name's= wounds, but cannot affect =object.them=.	=subject.T=は=object.the.name=の傷に包帯を巻こうとしたが、何の効果もなかった。
+=subject.Does:bandage= =object.the.name's= wounds.	=subject.T=は=object.the.name=の傷に包帯を巻いた。
+=subject.Does:try= to staunch =object.the.name's= wounds with =item.a.name=, but =item.it.does:pass= through =object.them=.	=subject.T=は=item.a.name=で=object.the.name=の傷を止血しようとしたが、すり抜けてしまった。
+=subject.Does:try= to staunch =object.the.name's= wounds with =item.a.name=, but cannot affect =object.them=.	=subject.T=は=item.a.name=で=object.the.name=の傷を止血しようとしたが、何の効果もなかった。
+=subject.Does:staunch= =object.the.name's= wounds with =item.a.name=.	=subject.T=は=item.a.name=で=object.the.name=の傷を止血した。
+=subject.Does:crumble= to dust!	=subject.T=は崩れて塵になった！
+You forget something.	何かを忘れた。
+=subject.Does:try= to eat your memories, but =subject.it.does:starve=.	=subject.T=はあなたの記憶を食べようとしたが、飢えたままだ。
+Since =subject.does:are= still latched onto =object.the.name=, =actor.the.name= releasing =subject.them= leaves =subject.them= in =object.the.name's:withTitles= possession!	=subject.T=はまだ=object.the.name=に食らいついているので、=actor.the.name=が手を離すと=object.the.name:withTitles=の手に渡ってしまった！
+=subject.Doesly:permanently:drain= =object.the.name's= =stat.narration= by =amount.things:point=!	=subject.T=は=object.the.name=の=stat.narration=を=amount=ポイント永久に吸い取った！
+{{rules|=ego.signed= Ego}}\n{{rules|=hitBonus.signed= To-Hit}}\n{{rules|=detailedStats=}}	{{rules|自我 =ego.signed=}}\n{{rules|命中 =hitBonus.signed=}}\n{{rules|=detailedStats=}}
+{{rules|=ego.signed= Ego}}\n{{rules|=detailedStats=}}	{{rules|自我 =ego.signed=}}\n{{rules|=detailedStats=}}
+{{rules|=hitBonus.signed= To-Hit}}\n{{rules|=detailedStats=}}	{{rules|命中 =hitBonus.signed=}}\n{{rules|=detailedStats=}}
+=stat.Name= Bonus Cap: no limit	=stat.Name=ボーナス上限: なし
+=stat.Name= Bonus Cap: =max=	=stat.Name=ボーナス上限: =max=
+=subject.Does:are= exhausted!	=subject.T=は力尽きた！
+=subject.Does:need= =left.things:more round:more rounds= before =subject.they= can be fired again.	=subject.T=は、次に撃てるまであと=left=ラウンドかかる。
+=subject.Does:are= unresponsive as =subject.it.does:cool= down.	=subject.T=は冷却中で反応しない。
+Select =already.sign:one:another= of your cells to supply =object.the.name= with, if desired.	必要なら、=object.the.name=に供給するセルを選んでください。
+=subject.Does:are= empty.	=subject.T=は空っぽだ。
+=subject.Does:are= not loaded with the correct liquid.	=subject.T=には正しい液体が入っていない。
+=subject.Does:get= entangled in =object.the.name=!	=subject.T=は=object.the.name=に絡まった！
+, but =subject.verb:manage= to latch on anyway	が、それでも食らいついた
+When powered, =subject.indicativeProximal= =subject.getDescriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.	電力があるとき、この=subject.getDescriptiveCategory:matchPlurality=はクリーチャーを貫通する。
+=subject.IndicativeProximal= =subject.getDescriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.	この=subject.getDescriptiveCategory:matchPlurality=はクリーチャーを貫通する。
+Arrow guidance is on.	矢の誘導をオンにした。
+Arrow guidance is off.	矢の誘導をオフにした。
+Fitted with cleats: =saveVs.saveBonus#amount=	スパイク付き: =saveVs.saveBonus#amount=
+counterweighted(=level=)	つり合い調整(=level=)
+***ERROR***	***エラー***
+Feathered: This item grants the wearer =amount.signed= reputation with birds.	羽根付き: 着用者は鳥類との評判 =amount.signed= を得る。
+=target.Does:take= =amount= damage from the glass armor.	=target.T=はガラスの鎧で=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from =origin.its= glass armor.	=target.T=は=origin.T=のガラスの鎧で=amount=ダメージを受けた。
+Homing: This weapon ignores DV.	誘導: この武器は DV を無視する。
+You dump the =volume.liquid.name= out of =object.the.name=.	=object.the.name=から=volume.liquid.name=を捨てた。
+You=partial.if: partially:= fill =snapshotName= with =volume.liquid.name=.	=snapshotName=を=volume.liquid.name=で=partial.if:一部:=満たした。
+=owner.Does:transfer= =amount.things:dram= of =liquid.name|strip= to =host.aForNPCSubject.name#owner=.	=owner.T=は=liquid.name|strip=を=amount=ドラム、=host.aForNPCSubject.name#owner=に移した。
+=subject.Does:emit= a grinding noise.	=subject.T=はきしむ音を立てた。
+A weird=analgesic.if::, painful= shock reverberates through you.	=analgesic.if::痛みを伴う=奇妙な衝撃が体中に響いた。
+=subject.The.name's= padding softened the blow.	=subject.The.name=の詰め物が衝撃をやわらげた。
+=subject.Does:were= transmuted into =object.a.name=.	=subject.T=は=object.a.name=に変えられた。
+You surge with energy!	力がみなぎった！
+=subject.Does:fall= asleep!	=subject.T=は眠り込んだ！
+=subject.Does:erupt= into flames!	=subject.T=は炎に包まれた！
+=subject.Does:impel= plants to burgeon from the ground!	=subject.T=は地面から植物を芽吹かせた！
+=subject.Does:peer= into another space.	=subject.T=は別の空間をのぞき込んだ。
+Your attack does not affect =object.the.name=.	あなたの攻撃は=object.the.name=に効かない。
+=subject.Does:resist= being confused.	=subject.T=は混乱に抵抗した。
+The air vibrates destructively around =subject.a.name=!	=subject.a.name=の周りの空気が破壊的に震えた！
+The {{B|force bubble}} around =subject.the.name= snaps off.	=subject.the.name=を包む{{B|力場の泡}}がぷつりと消えた。
+A {{B|force bubble}} pops into being around =subject.the.name=.	=subject.the.name=の周りに{{B|力場の泡}}が現れた。
+=subject.Does:conjure= a {{B|wall of force}}!	=subject.T=は{{B|力場の壁}}を呼び出した！
+=subject.A.name= appears =subject.to.the.direction=.	=subject.A.name=が現れた。
+=subject.The.name's:withTitles= mental mirror reflects the attack!	=subject.The.name:withTitles=の精神の鏡が攻撃を跳ね返した！
+=subject.The.name's:withTitles= mental mirror shatters!	=subject.The.name:withTitles=の精神の鏡が砕け散った！
+=subject.Does:swim= before your eyes!	=subject.T=が目の前でゆらいだ！
+You sunder spacetime.	時空を引き裂いた。
+=subject.Does:invoke= a concussive blast around =subject.them=!	=subject.T=は自分の周りに衝撃波を起こした！
+=subject.Does:invoke= a concussive blast =dir.to.the.direction=!	=subject.T=は衝撃波を起こした！
+=subject.Does:feel= a concussive blast around =subject.them=!	=subject.T=は周りで衝撃波を感じた！
+=subject.Does:feel= a concussive blast =dir.from.the.direction=!	=subject.T=は衝撃波を感じた！
+Your head was exploded by =object.a.name:withTitles=.	=object.a.name:withTitles=に頭を破裂させられた。
+=subject.Its= head was exploded by =object.a.name:withTitles=.	=object.a.name:withTitles=に頭を破裂させられた。
+nosebleed	鼻血
+You died from =source|article=.	=source|article=で死んだ。
+from =source|article=.	=source|article=で。
+=subject.Does:teleport= =object.the.name= away.	=subject.T=は=object.the.name=をテレポートさせた。
+=subject.Does:blur= through spacetime.	=subject.T=は時空をすり抜けた。
+Time begins to distort around =subject.the.name=.	=subject.the.name=の周りで時間がゆがみ始めた。
+Breathe	吐く
+Are you sure you want to target =subject.itself=?	自分を狙いますか？
+You breathe a cone of =breathName=!	=breathName=を扇状に吐いた！
+=subject.The.name= =subject.directionIfAny= =subject.verb:breathe= a cone of =breathName=!	=subject.The.name=が=breathName=を扇状に吐いた！
+confusion gas	混乱ガス
+corrosive gas	腐食ガス
+normality gas	正常化ガス
+poison gas	毒ガス
+sleep gas	睡眠ガス
+stun gas	スタンガス
+=subject.Does:lock= onto =object.the.name=.	=subject.T=は=object.the.name=に狙いを定めた。
+Your adrenaline starts to flow.	アドレナリンが出始めた。
+=subject.Does:dig= a passage down.	=subject.T=は下へ通路を掘った。

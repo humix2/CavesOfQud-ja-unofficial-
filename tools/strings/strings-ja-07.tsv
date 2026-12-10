@@ -1,0 +1,132 @@
+# 文字列テーブルの手訳 07: 電撃・衝突・料理・治療・切断など
+=subject.Does:dig= a passage up.	=subject.T=は上へ通路を掘った。
+No natural weapon on =part.name=	=part.name=に生まれ持った武器がない
+=subject.Does:discharge= =amount.things:unit= of electrical charge!	=subject.T=は=amount=単位の電荷を放った！
+=subject.Does:discharge= an electrical arc!	=subject.T=は電弧を放った！
+=subject.Does:try= to touch =object.the.name=, but =object.it.does:evade= =subject.them=.	=subject.T=は=object.the.name=に触れようとしたが、かわされた。
+=subject.Does:drink= the juice from =object.the.name= and recharge =amount.things:unit= of electrical charge.	=subject.T=は=object.the.name=から電気を吸い取り、=amount=単位を充電した。
+=subject.Does:drink= the juice from =object.the.name= but don't seem to retain any of it.	=subject.T=は=object.the.name=から電気を吸い取ったが、まったく蓄えられなかったようだ。
+You can't seem to drink any of the juice from =object.the.name=.	=object.the.name=からは電気を吸い取れないようだ。
+You need at least =amount= charge to generate a discharge.	放電するには少なくとも=amount=の電荷が必要だ。
+=subject.Does:emit= an electromagnetic pulse.	=subject.T=は電磁パルスを放った。
+Missing =part.name=	=part.name=がない
+=subject.Does:emit= a vast freezing ray from =subject.its= mouth!	=subject.T=は口から巨大な凍結光線を放った！
+=subject.Does:shoot= a swatch of frost webs!	=subject.T=は霜の網を撃ち出した！
+You are healed for =amount= by the heat.	熱で=amount=回復した。
+=subject.Does:revert= to =subject.its= original form.	=subject.T=は元の姿に戻った。
+You don't have enough =quillsName=! You need at least =minimumQuills= =quillsName= to =abilityName=.	=quillsName=が足りない！ =abilityName=には少なくとも=minimumQuills=本の=quillsName=が必要だ。
+=subject.Does:strike= =object.aForNPCSubject.name= with =subject.their= =stinger.name=!	=subject.T=は=stinger.name=で=object.aForNPCSubject.name=を刺した！
+=subject.Does:flip= polarity.	=subject.T=は極性を切り替えた。
+=subject.Does:are= knocked =dir.to.the.direction=.	=subject.T=は吹き飛ばされた。
+=subject.Does:collide= with =object.a.name=.	=subject.T=は=object.a.name=にぶつかった。
+from colliding with =object.a.name:withTitles=.	=object.a.name:withTitles=との衝突で。
+=pens.pens= from colliding with =object.a.name:withTitles=.	=pens.pens= =object.a.name:withTitles=との衝突で。
+from =subject.a.name:withTitles= colliding with =object.them=.	=subject.a.name:withTitles=がぶつかってきて。
+=pens.pens= from =subject.a.name:withTitles= colliding with =object.them=.	=pens.pens= =subject.a.name:withTitles=がぶつかってきて。
+An {{electrical|electrical arc}} leaps from =source.the.name= toward =target.the.name=!	{{electrical|電弧}}が=source.the.name=から=target.the.name=へ飛んだ！
+An {{electrical|electrical arc}} leaps from =source.the.name= toward =target.the.name= =source.to.its.direction#target=!	{{electrical|電弧}}が=source.the.name=から=target.the.name=へ飛んだ！
+An {{electrical|electrical arc}} leaps toward =target.the.name=!	{{electrical|電弧}}が=target.the.name=へ飛んだ！
+An {{electrical|electrical arc}} leaps toward =target.the.name= =target.from.its.direction#source=!	{{electrical|電弧}}が=target.the.name=へ飛んだ！
+An {{electrical|electrical arc}} leaps from =source.the.name= toward something =source.to.its.direction#target=!	{{electrical|電弧}}が=source.the.name=から何かへ飛んだ！
+The {{electrical|electrical arc}} leaps toward =target.the.name= =target.from.its.direction#source=!	{{electrical|電弧}}が=target.the.name=へ飛んだ！
+The {{electrical|electrical arc}} leaps from =source.the.name= toward something =source.to.its.direction#target=!	{{electrical|電弧}}が=source.the.name=から何かへ飛んだ！
+An {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!	{{electrical|電弧}}が=sourceSnapshotDesc=から=target.the.name=へ飛んだ！
+An {{electrical|electrical arc}} leaps toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!	{{electrical|電弧}}が=target.the.name=へ飛んだ！
+An {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward something =sourceSnapshotDirectionTowardTarget=!	{{electrical|電弧}}が=sourceSnapshotDesc=から何かへ飛んだ！
+The {{electrical|electrical arc}} leaps toward =target.the.name= =sourceSnapshotDirectionTowardTarget=!	{{electrical|電弧}}が=target.the.name=へ飛んだ！
+The {{electrical|electrical arc}} leaps from =sourceSnapshotDesc= toward something =sourceSnapshotDirectionTowardTarget=!	{{electrical|電弧}}が=sourceSnapshotDesc=から何かへ飛んだ！
+The {{electrical|electrical arc}} leaps toward =target.the.name=!	{{electrical|電弧}}が=target.the.name=へ飛んだ！
+The arc passes through =target.the.name=!	電弧は=target.the.name=をすり抜けた！
+The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =alternate.its.item#becauseObject=.	電弧は=alternate.its.item#becauseObject=のおかげで=alternate.the.name=を避けた。
+The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =becauseObject.a.name=.	電弧は=becauseObject.a.name=のおかげで=alternate.the.name=を避けた。
+The arc avoided =alternate.the.name= because of =alternate.its.item#becauseObject=.	電弧は=alternate.its.item#becauseObject=のおかげで=alternate.the.name=を避けた。
+The arc avoided =alternate.the.name= because of =becauseObject.a.name=.	電弧は=becauseObject.a.name=のおかげで=alternate.the.name=を避けた。
+The arc avoided =alternate.the.name= =source.to.its.direction#alternate= because of =alternateReason=.	電弧は=alternateReason=のおかげで=alternate.the.name=を避けた。
+The arc avoided =alternate.the.name= =source.to.its.direction#alternate=.	電弧は=alternate.the.name=を避けた。
+The arc avoided =alternate.the.name= because of =alternateReason=.	電弧は=alternateReason=のおかげで=alternate.the.name=を避けた。
+The arc avoided =alternate.the.name=.	電弧は=alternate.the.name=を避けた。
+=subject.Does:are= too difficult to traverse via the world map. You'll have to find your way on the surface.	=subject.T=はワールドマップからは通り抜けられない。地上を歩いて道を探す必要がある。
+[ {{W|Choose where to use a dram of =cleaningLiquid= from}} ]	[ {{W|=cleaningLiquid=を1ドラム取り出す先を選ぶ}} ]
+=subject.Does:are|strip= not owned by you. Are you sure you want to pour from =subject.them=?	=subject.T=はあなたの物ではありません。それでも注ぎますか？
+You don't have any =cleaningLiquid= to clean =object.them|strip= with.	きれいにするための=cleaningLiquid=を持っていない。
+Enter notes for =object.the.name|strip=.	=object.the.name|strip=のメモを入力してください。
+you see =object.the.name:baseOnly= being injured	=object.the.name:baseOnly=が傷つくのが見えた
+you hear =object.the.name:baseOnly= being injured =object.to.the.direction=	=object.to.the.direction=で=object.the.name:baseOnly=が傷つく音が聞こえた
+You =accidental.if:accidentally :=killed =subject.itself=.	=accidental.if:うっかり:=自分を殺してしまった。
+You were =accidental.if:accidentally :=killed by =object.an=.	=object.an=に=accidental.if:誤って:=殺された。
+remove cell: =cell.long.name=	セルを外す: =cell.long.name=
+=subject.ThisCreature= =subject.verb:are= native to the dimension known as =dimensionName=.	=subject.ThisCreature=は=dimensionName=と呼ばれる次元の生まれだ。
+=subject.Does:reflect= =amount= damage back at =object.the.name=.	=subject.T=は=object.the.name=に=amount=ダメージを跳ね返した。
+=subject.Does:continue= being.	=subject.T=は存在し続けている。
+=subject.They= must pounce at least =minrange.cardinal= =minrange.pluralize:square=.	少なくとも=minrange=マス離れて飛びかからなければならない。
+=subject.Does:hook= =object.the.name= with =subject.its.item#weapon=!	=subject.T=は=subject.its.item#weapon=で=object.the.name=を引っかけた！
+=subject.Does:teach|strip= you {{W|=skill.name=}}!	=subject.T=が{{W|=skill.name=}}を教えてくれた！
+You learn {{W|=skill.name=}}!	{{W|=skill.name=}}を覚えた！
+serving	皿
+=item.A.name= into =servingNum= =servingType.pluralize#servingNum= of =servingName=	=item.A.name=を=servingName==servingNum==servingType=に
+=item.a.name= into =servingNum= =servingType.pluralize#servingNum= of =servingName=	=item.a.name=を=servingName==servingNum==servingType=に
+=num= =item.pluralize= into =servingNum= =servingType.pluralize#servingNum= of =servingName=	=item.pluralize= =num=個を=servingName==servingNum==servingType=に
+=item.DisplayNameOnlyDirect=: how many do you want to preserve? (max =equals= =item.count=)	=item.DisplayNameOnlyDirect=: いくつ保存食にしますか？（最大 =item.count=）
+You preserved:\n\n=preserveItem=.	保存食にした:\n\n=preserveItem=
+\n{{y|[up to =n= remaining]}}	\n{{y|[あと=n=個まで]}}
+{{W|Cook with the {{=color=|=n=}} selected ingredients.}}=remaining=	{{W|選んだ{{=color=|=n=}}個の材料で料理する。}}=remaining=
+You create a new recipe for {{|=recipe.name=}}!	新しいレシピ{{|=recipe.name=}}を作った！
+You invented a mouthwatering dish called {{|=recipe.name=}}!	{{|=recipe.name=}}というよだれの出そうな料理を考案した！
+In a moment of divine inspiration, the Carbide Chef =player.name= invented the mouthwatering dish called {{|=recipe.name=}}.	神の啓示を受けた瞬間、カーバイドの料理人=player.name=は{{|=recipe.name=}}というよだれの出そうな料理を考案した。
+You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=effect=}}	食事の消化が始まり、今日いっぱい次の効果を得た:\n\n{{W|=effect=}}
+{{K|< =countMissing= hidden for missing ingredients >}}	{{K|< 材料不足で非表示 =countMissing=件 >}}
+Show =countMissing= hidden recipes missing ingredients	材料不足で非表示のレシピ=countMissing=件を表示
+=subject.Does:are= turned off.	=subject.T=は電源が切れている。
+=subject.Does:do= not have enough charge to operate.	=subject.T=は動かすのに充電が足りない。
+=subject.Does:need= to be hung up first.	=subject.T=は先に吊るす必要がある。
+=subject.Does:do= not seem to be working.	=subject.T=は動いていないようだ。
+You try to staunch the wounds of =object.the.name=, but your limbs pass through =object.them=.	=object.the.name=の傷を止血しようとしたが、手足がすり抜けてしまった。
+You try to staunch the wounds of =object.the.name=, but cannot affect =object.them=.	=object.the.name=の傷を止血しようとしたが、何の効果もなかった。
+You staunch the wounds of =object.the.name=, though some are too deep to treat.	=object.the.name=の傷を止血したが、手当てできないほど深い傷もある。
+You staunch the wounds of =object.the.name=.	=object.the.name=の傷を止血した。
+=object.name's= wounds are too deep to treat.	=object.name=の傷は深すぎて手当てできない。
+You have no medicinal ingredients with which to treat the poison coursing through =object.the.name=.	=object.the.name=の体を巡る毒を治す薬の材料がない。
+You try to cure the poison coursing through =object.the.name=, but your limbs pass through =object.them=.	=object.the.name=の体を巡る毒を治そうとしたが、手足がすり抜けてしまった。
+You try to cure the poison coursing through =object.the.name=, but cannot affect =object.them=.	=object.the.name=の体を巡る毒を治そうとしたが、何の効果もなかった。
+You cure the =result.pluralize:poison= coursing through =object.the.name= with a balm made from =cure.a.name:single=.	=cure.a.name:single=から作った軟膏で、=object.the.name=の体を巡る毒を治した。
+You try to cure the poison coursing through =object.the.name=, but your cures are ineffective.	=object.the.name=の体を巡る毒を治そうとしたが、薬が効かなかった。
+The poison affecting you and =object.the.name= is too strong to be cured by your nostrums.	あなたと=object.the.name=を蝕む毒は強すぎて、手持ちの薬では治せない。
+The poison affecting =list.andList= is too strong to be cured by your nostrums.	=list.andList=を蝕む毒は強すぎて、手持ちの薬では治せない。
+Neither you nor =object.the.name= are poisoned.	あなたも=object.the.name=も毒に冒されていない。
+You have no medicinal ingredients with which to treat =object.name's= illness.	=object.name=の病気を治す薬の材料がない。
+You try to cure =object.name's= illness, but your limbs pass through =object.them=.	=object.name=の病気を治そうとしたが、手足がすり抜けてしまった。
+You try to cure =object.name's= illness, but cannot affect =object.them=.	=object.name=の病気を治そうとしたが、何の効果もなかった。
+You cure =object.name's= illness with a balm made from =cure.a.name:single=.	=cure.a.name:single=から作った軟膏で、=object.name=の病気を治した。
+Neither you nor =object.the.name= are ill.	あなたも=object.the.name=も病気ではない。
+=object.Doesly:already:have= boosted immunity from a nostrum.	=object.T=はすでに薬で免疫が高まっている。
+You have no medicinal ingredients with which to treat =object.name's= =effect.description=.	=object.name=の=effect.description=を治す薬の材料がない。
+You try to cure =object.name's= disease onset, but your limbs pass through =object.them=.	=object.name=の病気の兆候を治そうとしたが、手足がすり抜けてしまった。
+You try to cure =object.name's= disease onset, but cannot affect =object.them=.	=object.name=の病気の兆候を治そうとしたが、何の効果もなかった。
+You cure =object.name's= =effect.description= with a balm made from =cure.a.name:single=.	=cure.a.name:single=から作った軟膏で、=object.name=の=effect.description=を治した。
+You boost =object.name's= immunity with a balm made from =cure.a.name:single=.	=cure.a.name:single=から作った軟膏で、=object.name=の免疫を高めた。
+You try to boost =object.name's= immunity with a balm made from =cure.a.name:single=, but it is ineffective.	=cure.a.name:single=から作った軟膏で=object.name=の免疫を高めようとしたが、効かなかった。
+Neither you nor =object.the.name= are suffering from the onset of a disease.	あなたも=object.the.name=も病気の兆候はない。
+=subject.Does:are= extinguished by =object.the.name=.	=subject.T=は=object.the.name=で火が消えた。
+In the month of =month= of =year=, =subject.name= penned the influential cookbook, =object.refname=.	=year=年=month=の月、=subject.name=は影響力のある料理本『=object.refname=』を著した。
+At a remote library near =landmark.nearest=, =subject.name= met with a group of tongueless kippers and together they penned the beloved cookbook =object.refname=.	=landmark.nearest=の近くの人里離れた図書館で、=subject.name=は舌のない料理人たちと出会い、ともに愛される料理本『=object.refname=』を著した。
+Chef =chefName=	料理人=chefName=
+=frenzied.AggregatedAndList:serial|color#frenzyColor= =frenzied.verb:are= frenzied by the howl!	=frenzied.AggregatedAndList:serial|color#frenzyColor=は遠吠えで狂乱状態になった！
+=subject.Does:backswing= with =subject.its.item#weapon=.	=subject.T=は=subject.its.item#weapon=を振り戻した。
+=subject.Does:reel= from the force of =object.the.name's:withTitles= bludgeoning.	=subject.T=は=object.the.name:withTitles=の殴打の勢いでよろめいた。
+=subject.Does:attempt= to slam into =object.the.name=!	=subject.T=は=object.the.name=に体当たりしようとした！
+=duration.things:turn remains:turns remain= until you stop demolishing.	破壊が止まるまであと=duration=ターン。
+=subject.Does:launch= into a flurry of attacks!	=subject.T=は猛烈な連続攻撃を繰り出した！
+=subject.Does:stare= at =targets.andList:definiteArticles:reflexive= menacingly.	=subject.T=は=targets.andList:definiteArticles:reflexive=をにらみつけた。
+=subject.Does:stare= at =object.the.name= menacingly.	=subject.T=は=object.the.name=をにらみつけた。
+=object.Does:are= unconvinced by your pleas.	=object.T=はあなたの懇願に耳を貸さない。
+You must have an axe or a weapon capable of dismemberment equipped in order to perform a field amputation.	野外での切断手術を行うには、斧か四肢を切断できる武器を装備している必要がある。
+You cannot reach =object.the.name= to amputate =object.its= limb.	=object.the.name=に手が届かず、四肢を切断できない。
+=subject.Does:won't= let you do that.	=subject.T=はそうさせてくれない。
+You cannot amputate =object.the.name's:withTitles= limbs.	=object.the.name:withTitles=の四肢は切断できない。
+=subject.Does:have= no limbs.	=subject.T=には四肢がない。
+=subject.Does:have= no limbs that can be amputated.	=subject.T=には切断できる四肢がない。
+You cannot bring yourself to amputate your =limb.ordinalName=.	自分の=limb.ordinalName=を切断する気にはなれない。
+=subject.Does:cannot= amputate the =limb.type.name= holding =subject.its.item#weapon=.	=subject.T=は=subject.its.item#weapon=を持っている=limb.type.name=を切断できない。
+=subject.Does:see= no reason for you to amputate =subject.its= =limb.ordinalName=.	=subject.T=には、あなたに=limb.ordinalName=を切断してもらう理由が見当たらない。
+=subject.Does:try= to amputate =object.the.name's= =limb.ordinalName= with =weapon.the.name=, but =weapon.it.does:pass= through =object.them=.	=subject.T=は=weapon.the.name=で=object.the.name=の=limb.ordinalName=を切断しようとしたが、すり抜けてしまった。
+=subject.Does:try= to amputate =object.the.name's= =limb.ordinalName= with =weapon.the.name=, but =weapon.it.does:have= no effect.	=subject.T=は=weapon.the.name=で=object.the.name=の=limb.ordinalName=を切断しようとしたが、何の効果もなかった。

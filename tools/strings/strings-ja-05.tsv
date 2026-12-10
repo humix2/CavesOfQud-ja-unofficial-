@@ -1,0 +1,118 @@
+# 文字列テーブルの手訳 05: カスタムアビリティ・レベルアップ・調査・鑑定・所持品・液体など
+Edit custom ability: =abilityname= (=originalname=)	カスタムアビリティを編集: =abilityname=（=originalname=）
+Edit custom ability: =abilityname=	カスタムアビリティを編集: =abilityname=
+Removed custom inventory ability: =abilityname=	所持品のカスタムアビリティを削除した: =abilityname=
+=subject.Does:have= gained a level! =subject.They= =subject.is= now level {{C|=level=}}!	=subject.T=はレベルが上がった！ レベル{{C|=level=}}になった！
+=subject.Does:gain= a level!	=subject.T=はレベルが上がった！
+North/South	北/南
+East/West	東/西
+Physical Features: =features.commaList=	身体的特徴: =features.commaList=
+=subject.Does:are= out of phase with =object.the.name=.	=subject.T=は=object.the.name=と位相がずれている。
+=subject.Does:refuse= =object.the.name= entry.	=subject.T=は=object.the.name=を通さない。
+=subject.Does:are= too large to enter =object.the.name=.	=subject.T=は大きすぎて=object.the.name=に入れない。
+=subject.Does:are= unable to enter =object.the.name=.	=subject.T=は=object.the.name=に入れない。
+Whatever =object.they= =object.is=, =object.it.is= broken...	それが何であれ、壊れている…
+=object.Does:are= not owned by you, and examining =object.them= risks damaging =object.them=. Are you sure you want to do so?	=object.T=はあなたの物ではなく、調べると壊してしまうおそれがあります。それでも調べますか？
+=container.Does:are= not owned by you, and examining =object.a.name:single= inside =container.them= risks causing damage. Are you sure you want to do so?	=container.T=はあなたの物ではなく、中の=object.a.name:single=を調べると壊してしまうおそれがあります。それでも調べますか？
+You commit the distinguishing characteristics of =snapshot= to memory.	=snapshot=の特徴を記憶にとどめた。
+You identify =snapshot= as =object.a.name:single=.	=snapshot=は=object.a.name:single=だと分かった。
+You now understand =object.the.name:long=.	=object.the.name:long=のことが分かった。
+You discover something about =snapshot= that was hidden!	=snapshot=の隠された秘密を見つけた！
+You make some progress understanding =snapshot=. =snapshotDoesSeem= to be =object.a.name:single=, and you think =object.it.is= probably a variety of =sample.basename:asIfKnown=; you believe you would be able to recognize an ordinary =sample.one.of.those= now.	=snapshot=の理解が少し進んだ。どうやら=object.a.name:single=のようで、おそらく=sample.basename:asIfKnown=の一種だろう。これで普通の=sample.basename:asIfKnown=なら見分けられそうだ。
+You make some progress understanding =snapshot=. You think =object.it.is= probably a variety of =sample.basename:asIfKnown=, and you believe you would be able to recognize an ordinary =sample.one.of.those= now.	=snapshot=の理解が少し進んだ。おそらく=sample.basename:asIfKnown=の一種だろう。これで普通の=sample.basename:asIfKnown=なら見分けられそうだ。
+You make some progress understanding =snapshot=. =snapshotDoesSeem= to be =object.a.name:single=.	=snapshot=の理解が少し進んだ。どうやら=object.a.name:single=のようだ。
+You make some progress understanding =snapshot=.	=snapshot=の理解が少し進んだ。
+You are puzzled by =object.the.name:long=.	=object.the.name:long=が何なのか、さっぱり分からない。
+You think you broke =object.them=...	壊してしまったようだ…
+You interface with =object.t= and unlock =object.them=.	=object.t=に接続して、ロックを解除した。
+You lay your hand upon =object.t= and draw forth =object.its= passcode. You enter the code and =object.does:unlock=.	=object.t=に手を当ててパスコードを読み取った。コードを入力すると、=object.t=のロックが外れた。
+=subject.T= cannot be closed with =object.t= in the way =subject.to.its.direction#object=.	=object.t=が邪魔で、=subject.T=を閉められない。
+=subject.Does:voice= a short prayer beneath =object.the.name=.	=subject.T=は=object.the.name=の下で短い祈りを捧げた。
+galloping	疾駆
+Mutated Frog	変異したカエル
+=subject.Does:begin= to put out a new growth!	=subject.T=から新しい芽が伸び始めた！
+=parent.ordinalName=\n{{G|=count.things:growth= available}}	=parent.ordinalName=\n{{G|伸ばせる芽 =count=}}
+A new tendril sprouts from =subject.its= =parentLimb.ordinalName=	=parentLimb.ordinalName=から新しい巻きひげが生えてきた
+=subject.Does:explode= with a flash!	=subject.T=は閃光とともに爆発した！
+Operational	稼働中
+Broken	故障
+Booting	起動中
+Unpowered	電力なし
+{{W|EMP}}	{{W|EMP}}
+=object.T= can't be picked up.	=object.T=は拾えない。
+You don't have enough =bodyPartType.name= slots to equip =object.the.name=.	=object.the.name=を装備するための=bodyPartType.name=の枠が足りない。
+=subject.Does:take= =object.the.name= from =container.the.name= =subject.to.its.direction#container=.	=subject.T=は=container.the.name=から=object.the.name=を取り出した。
+You cannot equip =object.the.name=.	=object.the.name=は装備できない。
+You cannot equip =object.the.name= on your =part.ordinalName=.	=object.the.name=は=part.ordinalName=には装備できない。
+You cannot budge =object.the.name=.	=object.the.name=はびくともしない。
+You don't own =container.the.name:withIndicativeProximal=. Are you sure you want to take =object.the.name=?	=container.the.name:withIndicativeProximal=はあなたの物ではありません。それでも=object.the.name=を取りますか？
+Grants you =mutationName= at rank =tier=.	ランク=tier=の=mutationName=を得る。
+Grants you =mutationName=.	=mutationName=を得る。
+=subject.Does:blow= into the conch of the Aji =subject.to.the.direction:noHere=.	=subject.T=はアジのほら貝を吹いた。
+Grants =count= =arm.name|pluralize= with =hand.pluralize=	=hand.pluralize=付きの=arm.name=が=count=本生える
+Grants =count= =arm.name|pluralize=	=arm.name=が=count=本生える
+=subject.Does:make= no sound.	=subject.T=は音を立てない。
+=subject.Does:fail= to =verb= anything useful from =object.the.name= =subject.formatDirection:ifAny#direction=.	=subject.T=は=object.the.name=から何も役立つものを得られなかった。
+When equipped or implanted, and powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	装備または埋め込まれていて電力があるとき、周囲の格子に=power=単位の演算力を提供する。=part.statusSummary|addParens=
+When equipped or implanted, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	装備または埋め込まれているとき、周囲の格子に=power=単位の演算力を提供する。=part.statusSummary|addParens=
+When equipped and powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	装備していて電力があるとき、周囲の格子に=power=単位の演算力を提供する。=part.statusSummary|addParens=
+When equipped, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	装備しているとき、周囲の格子に=power=単位の演算力を提供する。=part.statusSummary|addParens=
+You can't remove =object.the.name=.	=object.the.name=は外せない。
+You learn the item modification {{W|=modname=}}.	品物の改造{{W|=modname=}}を覚えた。
+You learn to build =subject.pluralName=.	=subject.pluralName=の作り方を覚えた。
+You don't have the required ingredient: =ingredientList.orlist=	必要な材料がない: =ingredientList.orlist=
+=subject.The.name= will be destroyed if =subject.itis= unequipped. Do you want to continue?	=subject.The.name=は外すと壊れてしまいます。続けますか？
+=subject.Does:flip= the thermal polarity on =object.the.name=.	=subject.T=は=object.the.name=の熱の極性を切り替えた。
+=chance=% chance for liquid-drinking effects to apply twice	=chance=%の確率で、液体を飲んだときの効果が2回かかる
+You engrave the mark of death on =object.the.name's:withTitles= =part.ordinalName=.	=object.the.name:withTitles=の=part.ordinalName=に死の印を刻んだ。
+=object.Does:seem= to be behaving as nothing more than an ordinary piece of paper.	=object.T=はただの紙切れのようにしか振る舞わない。
+You add the following entry into the {{K|Annals of Qud}}.\n\n"On the =date.day= of =date.month=, {{Y|=subject.basename|strip=}} became =positive.if:admired:despised= by =faction.formattedName= for =reason=."	{{K|Qud 年代記}}に次の記述を加えた。\n\n「=date.month= =date.day=、{{Y|=subject.basename|strip=}}は=reason=ことにより、=faction.formattedName=に=positive.if:敬われる:蔑まれる=ようになった。」
+=subject.Does:decide= =subject.it.does:are= no longer angry at =object.the.name=.	=subject.T=は=object.the.name=にもう怒らないことにした。
+You activate =object.the.name= and toss it into the air.	=object.the.name=を起動して、宙に放り投げた。
+=subject.Does:need= water in =subject.them=.	=subject.T=には水を入れる必要がある。
+=subject.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?	=subject.T=はあなたの物ではなく、=object.the.name=を使うと消費してしまいます。それでも使いますか？
+=subject.itis= a map of your surroundings!	周辺の地図だ！
+You open the box and expose the compressed foamcrete to air. It starts to expand.	箱を開けて、圧縮されたフォームクリートを空気にさらした。膨らみ始めた。
+=subject.Does:do= not seem to be able to float at this time.	=subject.T=は今は浮かべないようだ。
+Just before your demise, you are transported to safety! =object.Does:disintegrate=.	死ぬ寸前、安全な場所へ転送された！ =object.T=は崩れ去った。
+=subject.Does:dematerialize= out of the local region of spacetime.	=subject.T=はこの時空の領域から消え去った。
+=subject.Does:shimmer= before your eyes!	=subject.T=が目の前でゆらめいた！
+Respawns =amount.multiplicative:zeroEmpty= at =health=% health	HP =health=% で復活する（=amount=回）
+=subject.Does:start= dashing in a plume of flame and smoke!	=subject.T=は炎と煙を噴き上げて突進し始めた！
+=subject.Does:vibrate= slightly.	=subject.T=はかすかに震えた。
+The {{R|forcefield}} in front of =subject.the.name= snaps off.	=subject.the.name=の前の{{R|力場}}がぷつりと消えた。
+=subject.Does:swap= positions with =object.the.name=.	=subject.T=は=object.the.name=と位置を入れ替えた。
+You tattoo the mark of death on =object.the.name's:withTitles= =part.ordinalName=.	=object.the.name:withTitles=の=part.ordinalName=に死の印を彫った。
+=object.Does:have= reached the target temperature.	=object.T=は目標の温度に達した。
+=subject.Does:are= unresponsive.	=subject.T=は反応しない。
+phylactery of =wraith.refname=	=wraith.refname=の聖遺物箱
+{{=color=|=value.signed=% heat damage dealt}} =part.statusSummary|addParens=	{{=color=|与える熱ダメージ =value.signed=%}} =part.statusSummary|addParens=
+{{=color=|=value.signed=% to the intensity of your heating effects}} =part.statusSummary|addParens=	{{=color=|加熱効果の強さ =value.signed=%}} =part.statusSummary|addParens=
+=percent.signed=% reputation cost for =types.andList= via the water ritual	水の儀式で=types.andList=に使う評判 =percent.signed=%
+=subject.Does:swim= through =object.a.name=.	=subject.T=は=object.a.name=の中を泳いでいる。
+=subject.Does:wade= through =object.a.name=.	=subject.T=は=object.a.name=の中を歩いて渡っている。
+=preposition= =volume.liquid.name=, {{c|sealed}}	=volume.liquid.name=入り、{{c|密閉}}
+=preposition= =volume.drams.of.liquid#forSort=, {{c|sealed}}	=volume.drams.of.liquid#forSort=入り、{{c|密閉}}
+{{y|[=volume.liquid.name=, {{c|sealed}}]}}	{{y|[=volume.liquid.name=、{{c|密閉}}]}}
+{{y|[=volume.drams.of.liquid#forSort=, {{c|sealed}}]}}	{{y|[=volume.drams.of.liquid#forSort=、{{c|密閉}}]}}
+[auto-collecting =volume.liquid.name|strip=]	[=volume.liquid.name|strip=を自動で集めている]
+{{y|[{{c|auto-collecting =volume.liquid.name=}}]}}	{{y|[{{c|=volume.liquid.name=を自動で集めている}}]}}
+Adds =types.orList= effects to cooked meals.	料理に=types.orList=の効果を加える。
+Sealed: The liquid contained inside can't be accessed.	密閉: 中の液体には手を付けられない。
+You cannot seem to interact with =object.the.name= in any way.	=object.the.name=にはどうにも手出しできないようだ。
+=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drink from =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも飲みますか？
+You are now =updates.andList=.	=updates.andList=になった。
+=object.Does:have= no drain.	=object.T=には排出口がない。
+=object.Does:are= sealed.	=object.T=は密閉されている。
+=object.Does:are= empty.	=object.T=は空っぽだ。
+=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drain =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも中身を捨てますか？
+Are you sure you want to drain =subject.the.name=?	=subject.the.name=の中身を捨てますか？
+=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to fill =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも満たしますか？
+You can't pour from a container into =object.itself=.	容器から同じ容器には注げない。
+Do you want to empty =object.the.name= first?	先に=object.the.name=を空にしますか？
+How many drams? (max=equals==pourableVolume=)	何ドラム？（最大 =pourableVolume=）
+=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to collect from =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも汲み取りますか？
+You are able to collect =transfer.things:dram= of =volume.liquid.name=. Are you sure you want to?	=volume.liquid.name=を=transfer=ドラム汲み取れます。汲み取りますか？
+=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to use =subject.liquid.name= from =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも中の=subject.liquid.name=を使いますか？
+=subject.Does:seal= =object.the.name= as best =subject.they= can, but in =object.its= condition this does little.	=subject.T=はできる限り=object.the.name=を密閉したが、この状態ではほとんど意味がない。
+=subject.Does:clean= the =messTerms.andList= from =items.andList= with a dram of =volume.liquid.name= =subject.from.container.direction#volume=.	=subject.T=は=volume.liquid.name=を1ドラム使って、=items.andList=の=messTerms.andList=を落とした。

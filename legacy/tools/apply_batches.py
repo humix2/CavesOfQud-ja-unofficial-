@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TR = os.path.join(HERE, "translate")
-OV = os.path.join(HERE, "overrides")
+OV = os.path.join(os.path.dirname(os.path.dirname(HERE)), "tools", "overrides")  # 共用の tools/overrides
 VAR = re.compile(r"=[A-Za-z_][\w.\[\]#'|]*(?::[^=\n]*)?=")
 DROPPABLE = re.compile(r"(^pronouns|^verb|^useArticle|^withArticle|^ifplayerplural|^plural\.if|\.ifPlural|\.(?:[Tt]heirs?|[Ii]ts|[Ii]tself|[Tt]hem|[Tt]hemselves|[Ii]t|[Tt]hey|[Hh]im|[Hh]er|"
                        r"[Ss]ubjective|[Oo]bjective|[Pp]ossessive\w*|[Rr]eflexive|"

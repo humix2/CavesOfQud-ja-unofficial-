@@ -13,7 +13,7 @@ import glob
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(HERE)
+REPO = os.path.dirname(os.path.dirname(HERE))  # リポジトリのルート（dist/ がある）
 TR = os.path.join(HERE, "translate")
 
 

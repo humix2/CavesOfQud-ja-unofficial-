@@ -1,0 +1,134 @@
+# 文字列テーブルの手訳 01: チュートリアル・各画面の UI
+The Diaspora DLC needs to be installed to use this early access version of Caves of Qud.	この早期アクセス版の Caves of Qud を遊ぶには、DLC「Diaspora」のインストールが必要です。
+Let's take another look at weapon stats. Next to the {{c|→}} is 5. That means you'll usually penetrate the armor of a creature with AV equal to 5.\n\nYou can penetrate armor multiple times, though, and each time you penetrate, you deal the weapon's damage.\n\nLet's equip it.	もう一度、武器の性能を見てみましょう。{{c|→}} の横の数字は 5 です。これは、AV が 5 のクリーチャーならたいてい装甲を貫通できるという意味です。\n\n装甲は1回の攻撃で何度も貫通することがあり、貫通するたびに武器のダメージを与えます。\n\n装備してみましょう。
+A battle axe. Get it.\n\nHit =commandKey:CmdUse=	バトルアックスです。拾いましょう。\n\n=commandKey:CmdUse= を押してください
+A battle axe. Get it.\n\nHit =commandKey:CmdGet=	バトルアックスです。拾いましょう。\n\n=commandKey:CmdGet= を押してください
+Looks like there was some sort of battle to the north. Let's grab the gear that was left behind.	北で何か戦いがあったようです。残された装備を拾っていきましょう。
+Let's take a look at the Equipment screen.\n\nPress =commandKey:CmdCharacter=	装備画面を見てみましょう。\n\n=commandKey:CmdCharacter= を押してください
+Let's take a look at the Equipment screen.\n\nPress =commandKey:CmdEquipment=	装備画面を見てみましょう。\n\n=commandKey:CmdEquipment= を押してください
+Press =commandKey:GamepadAlt= + =commandKey:Take A Step= to view the tooltip.	=commandKey:GamepadAlt= + =commandKey:Take A Step= でツールチップを表示します。
+Select the Inventory && Equipment tab.\n\nYou can use =commandKey:Page Left= and =commandKey:Page Right= to navigate between tabs.	「インベントリと装備」タブを選んでください。\n\n=commandKey:Page Left= と =commandKey:Page Right= でタブを切り替えられます。
+You regain hitpoints naturally as turns pass. You can pass a few turns by waiting, or if there are no hostile creatures around, you can {{W|rest until healed}}.\n\nPress =commandKey:CmdWaitUntilHealed=	HP はターンが経つと自然に回復します。待機して何ターンか過ごすこともできますし、周りに敵がいなければ{{W|回復するまで休む}}こともできます。\n\n=commandKey:CmdWaitUntilHealed= を押してください
+You picked up the odd trinket automatically because it is an artifact.\n\nPress =commandKey:CmdCharacter= to investigate it.	その奇妙な小物はアーティファクトなので、自動で拾いました。\n\n=commandKey:CmdCharacter= を押して調べてみましょう。
+You picked up the odd trinket automatically because it is an artifact.\n\nPress =commandKey:CmdInventory= to investigate it.	その奇妙な小物はアーティファクトなので、自動で拾いました。\n\n=commandKey:CmdInventory= を押して調べてみましょう。
+Oh! it looks like Warden Yrame killed Mehmet. Why, you ask?\n\nWell, named creatures who you can perform the water ritual with, like Mehmet, generate with dynamic faction relationships. In your game, Mehmet must have been hated by the Fellowship of Wardens for some reason.	おや！ 番人イラメがメフメトを殺してしまったようです。なぜかって？\n\nメフメトのように水の儀式を交わせる名前付きのクリーチャーは、生成されるときに派閥との関係がランダムに決まります。このゲームでは、メフメトは何かの理由で番人の結社に憎まれていたのでしょう。
+And so Warden Yrame took her revenge. In Qud, sometimes even our best efforts at providing a safe starter village are foiled by the simulation!\n\nWhat a charmed run! It's quite rare for this to happen, but now you get to see this hidden section of the tutorial. Good job.	そうして番人イラメは復讐を果たしました。Qud では、安全な最初の村を用意しようという開発者の努力さえ、シミュレーションに覆されることがあるのです！\n\nなんて運のいい冒険でしょう！ めったに起きないことですが、おかげでチュートリアルの隠された場面を見られました。お見事です。
+You can see a list of points of interest by pressing =commandKey:CmdMoveToPointOfInterest=.\n\nThe list will grow as you explore more of the map.	=commandKey:CmdMoveToPointOfInterest= を押すと、注目地点の一覧が見られます。\n\nマップを探索するほど一覧は増えていきます。
+You can see a list of points of interest by clicking this button or pressing =commandKey:CmdMoveToPointOfInterest=.\n\nThe list will grow as you explore more of the map.	このボタンをクリックするか =commandKey:CmdMoveToPointOfInterest= を押すと、注目地点の一覧が見られます。\n\nマップを探索するほど一覧は増えていきます。
+Ascend.\n\nPress =commandKey:CmdMoveU=.	上りましょう。\n\n=commandKey:CmdMoveU= を押してください。
+Ascend.\n\nYou can click this button or press =commandKey:CmdMoveU=.	上りましょう。\n\nこのボタンをクリックするか、=commandKey:CmdMoveU= を押してください。
+You can look around here just like on a local map.\n\nUse =commandKey:LookDirection=	ここでも、ふつうのマップと同じように周りを見渡せます。\n\n=commandKey:LookDirection= を使ってください
+You can look around here just like on a local map.\n\nPress =commandKey:CmdLook=	ここでも、ふつうのマップと同じように周りを見渡せます。\n\n=commandKey:CmdLook= を押してください
+Descend.\n\nPress =commandKey:CmdMoveD=.	下りましょう。\n\n=commandKey:CmdMoveD= を押してください。
+Descend.\n\nYou can click this button or press =commandKey:CmdMoveD=.	下りましょう。\n\nこのボタンをクリックするか、=commandKey:CmdMoveD= を押してください。
+There's a village to the north called Joppa. Let's go there.\n\nHold =commandKey:IndicateDirection= towards the north and press =commandKey:Take A Step=.	北にジョッパという村があります。行ってみましょう。\n\n=commandKey:IndicateDirection= を北に倒したまま =commandKey:Take A Step= を押してください。
+There's a village to the north called Joppa. Let's go there.\n\nPress =commandKey:CmdMoveN= or =commandKey:AdventureMouseContextAction=.	北にジョッパという村があります。行ってみましょう。\n\n=commandKey:CmdMoveN= か =commandKey:AdventureMouseContextAction= を押してください。
+Use =commandKey:LookDirection= to look at the bear.	=commandKey:LookDirection= でクマを調べましょう。
+Press =commandKey:CmdLook= or =commandKey:AdventureMouseInteract= the bear.	=commandKey:CmdLook= を押すか、クマを =commandKey:AdventureMouseInteract= してください。
+You can wait a turn for the bear to approach. That way, it won't be in range to attack you when it takes its turn.\n\nTap =commandKey:Take A Step= without choosing a direction with the stick to pass a turn.	1ターン待って、クマが近づいてくるのを待つこともできます。そうすれば、クマの番が来たときにまだ攻撃が届きません。\n\nスティックで方向を選ばずに =commandKey:Take A Step= を押すと、1ターン過ごせます。
+You can wait a turn for the bear to approach. That way, it won't be in range to attack you when it takes its turn.\n\nPress =commandKey:CmdWait:allbinds= or =commandKey:AdventureMouseContextAction= on your character to pass a turn.	1ターン待って、クマが近づいてくるのを待つこともできます。そうすれば、クマの番が来たときにまだ攻撃が届きません。\n\n=commandKey:CmdWait:allbinds= を押すか、自分のキャラクターを =commandKey:AdventureMouseContextAction= すると、1ターン過ごせます。
+Let's try using an ability. Look at your ability bar. Let's start sprinting. \n\nSelect it with =commandKey:Next Ability= and =commandKey:Previous Ability= then press =commandKey:Use Ability=.	アビリティを使ってみましょう。アビリティバーを見てください。まずは疾走を始めましょう。\n\n=commandKey:Next Ability= と =commandKey:Previous Ability= で選び、=commandKey:Use Ability= を押してください。
+Let's try using an ability. Look at your ability bar. Let's start sprinting. You can click the button or hit the hotkey =commandKey:CmdAbility1=.	アビリティを使ってみましょう。アビリティバーを見てください。まずは疾走を始めましょう。ボタンをクリックするか、ホットキー =commandKey:CmdAbility1= を押してください。
+Every character has Sprint, but most of your abilities are determined by traits like your mutations. You have Freezing Ray, so you can shoot frost out of your hands.\n\nSelect it with =commandKey:Next Ability= and =commandKey:Previous Ability= then press =commandKey:Use Ability=.	疾走はどのキャラクターも持っていますが、アビリティの多くは突然変異などの特性で決まります。あなたは凍結光線を持っているので、両手から冷気を放てます。\n\n=commandKey:Next Ability= と =commandKey:Previous Ability= で選び、=commandKey:Use Ability= を押してください。
+Every character has Sprint, but most of your abilities are determined by traits like your mutations. You have Freezing Ray, so you can shoot frost out of your hands. Select it.\n\nPress =commandKey:CmdAbility2=	疾走はどのキャラクターも持っていますが、アビリティの多くは突然変異などの特性で決まります。あなたは凍結光線を持っているので、両手から冷気を放てます。選んでみましょう。\n\n=commandKey:CmdAbility2= を押してください
+Use =commandKey:LookDirection= to look at the snapjaw.	=commandKey:LookDirection= でスナップジョーを調べましょう。
+Press =commandKey:CmdLook= or =commandKey:AdventureMouseInteract= the snapjaw.	=commandKey:CmdLook= を押すか、スナップジョーを =commandKey:AdventureMouseInteract= してください。
+You can pick up things that are in the same space as you.\n\nPress =commandKey:CmdUse=	自分と同じマスにある物は拾えます。\n\n=commandKey:CmdUse= を押してください
+You can pick up things that are in the same space as you.\n\nPress =commandKey:CmdGet=	自分と同じマスにある物は拾えます。\n\n=commandKey:CmdGet= を押してください
+Whew! You killed the snapjaw and earned some experience. It looks like they dropped a piece of equipment, too.\n\nPress =commandKey:CmdGetFrom= and then choose a direction.	ふう！ スナップジョーを倒して経験値を得ました。装備も落としていったようです。\n\n=commandKey:CmdGetFrom= を押してから方向を選んでください。
+Whew! You killed the snapjaw and earned some experience. It looks like they dropped a piece of equipment, too.\n\nPress =commandKey:CmdGetFrom= and then choose a direction or press =commandKey:AdventureMouseInteract=.	ふう！ スナップジョーを倒して経験値を得ました。装備も落としていったようです。\n\n=commandKey:CmdGetFrom= を押してから方向を選ぶか、=commandKey:AdventureMouseInteract= してください。
+Let's look at the leather armor you picked up.\n\nArmor has an armor value (=av:2=) and a dodge value (=dv:0=)\n\nBoth help you avoid damage.	拾った革鎧を見てみましょう。\n\n防具には装甲値（=av:2=）と回避値（=dv:0=）があります。\n\nどちらもダメージを避けるのに役立ちます。
+Sometimes squares have multiple items in them.\n\nTo see everything in a space, press =commandKey:CmdGetFrom= and then choose a direction.	1つのマスに複数の物が置かれていることもあります。\n\nマスにある物をすべて見るには、=commandKey:CmdGetFrom= を押してから方向を選んでください。
+Sometimes squares have multiple items in them.\n\nTo see everything in a space, press =commandKey:CmdGetFrom= and then choose a direction or press =commandKey:AdventureMouseInteractAll=.	1つのマスに複数の物が置かれていることもあります。\n\nマスにある物をすべて見るには、=commandKey:CmdGetFrom= を押してから方向を選ぶか、=commandKey:AdventureMouseInteractAll= してください。
+We're on the surface now. We can walk the whole world this way, or we can access the worldmap to fast travel.	地上に出ました。このまま歩いて世界中を回ることもできますし、ワールドマップを開いて素早く移動することもできます。
+Let's not be rude. Talk to the beetle.\n\nPress =commandKey:CmdUse=.	失礼のないように、甲虫に話しかけてみましょう。\n\n=commandKey:CmdUse= を押してください。
+Let's not be rude. Talk to the beetle.\n\nPress =commandKey:CmdUse= or =commandKey:AdventureMouseContextAction=.	失礼のないように、甲虫に話しかけてみましょう。\n\n=commandKey:CmdUse= か =commandKey:AdventureMouseContextAction= を押してください。
+Not much of a talker. But that's not true for everyone. As long as a creature isn't hostile, you can try to chat with them.\n\nLet's see what the beetle has for trade.	口数は少ないようです。でも、みんながそうとは限りません。敵対していないクリーチャーなら、話しかけてみることができます。\n\n甲虫が何を売っているか見てみましょう。
+The beetle's inventory is on the left, and your inventory is on the right.\n\nThe beetle has some witchwood bark. That's useful -- it heals you when you eat it. Let's trade for it.	左が甲虫の持ち物、右があなたの持ち物です。\n\n甲虫はウィッチウッドの樹皮を持っています。食べると傷が治る便利な品です。取引して手に入れましょう。
+The beetle has some witchwood bark. That's useful -- it heals you when you eat it. Let's trade for it.\n\nPress =commandKey:CmdTradeAdd=	甲虫はウィッチウッドの樹皮を持っています。食べると傷が治る便利な品です。取引して手に入れましょう。\n\n=commandKey:CmdTradeAdd= を押してください
+The beetle has some witchwood bark. That's useful -- it heals you when you eat it. Let's trade for it.\n\nPress =commandKey:CmdTradeAdd= or =commandKey:AdventureMouseContextAction=	甲虫はウィッチウッドの樹皮を持っています。食べると傷が治る便利な品です。取引して手に入れましょう。\n\n=commandKey:CmdTradeAdd= か =commandKey:AdventureMouseContextAction= を押してください
+We don't need this dagger any more, so we can trade it away.\n\nPress =commandKey:CmdTradeAdd=	この短剣はもう要らないので、取引で手放しましょう。\n\n=commandKey:CmdTradeAdd= を押してください
+We don't need this dagger any more, so we can trade it away.\n\nPress =commandKey:CmdTradeAdd= or =commandKey:AdventureMouseContextAction=	この短剣はもう要らないので、取引で手放しましょう。\n\n=commandKey:CmdTradeAdd= か =commandKey:AdventureMouseContextAction= を押してください
+Now to go to the world map. Try ascending again.\n\nPress =commandKey:CmdMoveU=.	次はワールドマップへ行きましょう。もう一度上ってみてください。\n\n=commandKey:CmdMoveU= を押してください。
+Now to go to the world map. Try ascending again.\n\nYou can click this button or press =commandKey:CmdMoveU=.	次はワールドマップへ行きましょう。もう一度上ってみてください。\n\nこのボタンをクリックするか、=commandKey:CmdMoveU= を押してください。
+You can interact with objects you're next to. Open the chest.\n\nPress =commandKey:Accept=	隣にある物は操作できます。箱を開けましょう。\n\n=commandKey:Accept= を押してください
+You can interact with objects you're next to. Open the chest.\n\nPress =commandKey:Accept= or =commandKey:AdventureMouseContextAction=	隣にある物は操作できます。箱を開けましょう。\n\n=commandKey:Accept= か =commandKey:AdventureMouseContextAction= を押してください
+Looks like there's a chest over at the end of the room. Let's walk over to it.\n\nHold =commandKey:IndicateDirection= in the direction you want to move and press =commandKey:Take A Step=.	部屋の奥に箱があるようです。そこまで歩いていきましょう。\n\n=commandKey:IndicateDirection= を進みたい方向に倒したまま =commandKey:Take A Step= を押してください。
+Looks like there's a chest over at the end of the room. Let's walk over to it.\n\nYou can click =commandKey:AdventureNavMouseLeftClick= the square you want to move to, or use the {{hotkey|arrow keys}} or {{hotkey|numpad.}}\n\nWith arrow keys, you can press {{hotkey|shift+arrow keys}} to move diagonally.	部屋の奥に箱があるようです。そこまで歩いていきましょう。\n\n行きたいマスを =commandKey:AdventureNavMouseLeftClick= でクリックするか、{{hotkey|矢印キー}}か{{hotkey|テンキー}}を使ってください。\n\n矢印キーのときは、{{hotkey|Shift+矢印キー}}で斜めに移動できます。
+Custom	カスタム
+Sort: =modes.textSelector:w#selected=並べ替え: =modes.textSelector:w#selected=
+No activated abilities found for '=searchtext='.	「=searchtext=」に一致するアビリティはありません。
+Search: =searchtext|color:w=	検索: =searchtext|color:w=
+{{y|Type:}} =ability.class=	{{y|種類:}} =ability.class=
+{{C|Cooldown Remaining Rounds:}} =ability.cooldown=	{{C|クールダウン残りラウンド:}} =ability.cooldown=
+Press the keyboard key to bind to =ability.name|color:w=	=ability.name|color:w= に割り当てるキーを押してください
+=bindingKey= is already bound to the system menu.	=bindingKey= はすでにシステムメニューに割り当てられている。
+=bindingKey= is already bound to the ability picker.	=bindingKey= はすでにアビリティ選択に割り当てられている。
+Are you sure you wish to remove the binding for =ability.name=?	=ability.name= のキー割り当てを解除しますか？
+{{R|Error: \n=stacktrace=}}	{{R|エラー: \n=stacktrace=}}
+Are you sure you want to delete this?\n\n=highscore=	これを削除しますか？\n\n=highscore=
+Cannot remove the last binding for =commandText|color:C=.	=commandText|color:C= の最後のキー割り当ては解除できない。
+Are you sure you want to clear the binding for =description|color:C=?	=description|color:C= のキー割り当てを解除しますか？
+=description|color:W= is already bound to =conflicting.andList=.\n\nDo you want to bind it to =newcommand|color:C= instead?	=description|color:W= はすでに =conflicting.andList= に割り当てられています。\n\n代わりに =newcommand|color:C= に割り当てますか？
+=description|color:W= is already bound to =conflicting.andList=.\n\nDo you want to bind it to =newcommand|color:C= anyway?	=description|color:W= はすでに =conflicting.andList= に割り当てられています。\n\nそれでも =newcommand|color:C= に割り当てますか？
+=description|color:W= is already bound to =commandname|color:C=.  This is a required bind and can't be removed.\n\nChoose a new bind for =commandname|color:C= first, and then rebind =description|color:W=.	=description|color:W= はすでに =commandname|color:C= に割り当てられています。これは必須の割り当てなので解除できません。\n\n先に =commandname|color:C= に別のキーを割り当ててから、=description|color:W= を割り当て直してください。
+Language (=currentLanguage=)	言語 / Language（=currentLanguage=）
+Note: Playing a saved game in a language other than that game's original language will result in partial and incomplete translations.\n\nChanging language requires restart.	注意: セーブデータを作ったときと違う言語で遊ぶと、一部が訳されないままになります。\n\n言語を変えるには再起動が必要です。
+That save file looks like it's from an older save format revision (=gameVersion=). Sorry!\n\nYou can probably change to a previous branch in your game client and get it to load if you want to finish it off.	このセーブデータは古い形式（=gameVersion=）のようです。申し訳ありません！\n\n最後まで遊びたい場合は、ゲームクライアントで以前のブランチに切り替えれば読み込めるはずです。
+Option: =selectedoptiontitlefield=	オプション: =selectedoptiontitlefield=
+Sort Mode: =modes.textSelector:w#selected=	並べ替え: =modes.textSelector:w#selected=
+This saved game appears to be from a pre-Diaspora version of the base game (=gameVersion=). Before you upgrade it, {{W|we recommend manually backing your original copy first.}} To get all the Diaspora features, you will need to start a new game.\n\nWould you like to continue with the upgrade anyway?	このセーブデータは Diaspora 以前の本体のバージョン（=gameVersion=）のもののようです。変換する前に、{{W|元のデータを手動でバックアップしておくことをおすすめします。}}Diaspora の機能をすべて使うには、新しくゲームを始める必要があります。\n\nそれでも変換を続けますか？
+{{R|Delete =gameName=}}	{{R|=gameName= を削除}}
+Psychic Glimmer	サイキックの輝き
+MP: {{=color=|=mp=}}	MP: {{=color=|=mp=}}
+=subject.mutationTerm|initUpper= Points: {{=color=|=mp=}}	=subject.mutationTerm|initUpper=ポイント: {{=color=|=mp=}}
+Your base =statName= is =statValue=.	基本の=statName=は =statValue=。
+Buy =subject.MutationTerm=	=subject.MutationTerm=を買う
+{{C|=carried={{K|/=max=}} lbs. }}	{{C|=carried={{K|/=max=}} ポンド }}
+=commandKey:Toggle= show equipment	=commandKey:Toggle= 装備を表示
+=commandKey:Toggle= show cybernetics	=commandKey:Toggle= サイバネティクスを表示
+current set [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] manage sets	現在のセット [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] セットの管理
+Equipment View: =modes.textSelector:W#selected=	装備の表示: =modes.textSelector:W#selected=
+Search Mode: =modes.textSelector:W#selected=	検索方式: =modes.textSelector:W#selected=
+Sort Mode: =modes.textSelector:W#selected=	並べ替え: =modes.textSelector:W#selected=
+|=amount= items|=weight= lbs.|	|=amount=個|=weight= ポンド|
+|=weight= lbs.|	|=weight= ポンド|
+[=item.weight= lbs.]	[=item.weight= ポンド]
+{{=tradeablecolor=|$}} {{w|[tomb engraving] =journaltext=}}	{{=tradeablecolor=|$}} {{w|[墓の碑文] =journaltext=}}
+{{W|HISTORY OF =sultan|upper=}}	{{W|=sultan|upper=の歴史}}
+{{B|quest:}} =quest.name|strip=	{{B|クエスト:}} =quest.name|strip=
+Starting Cost {{g|[=skill.cost= sp]}}	初期コスト {{g|[=skill.cost= sp]}}
+Starting Cost {{r|[=skill.cost= sp]}}	初期コスト {{r|[=skill.cost= sp]}}
+Starting Cost {{g|[=skill.cost= sp]}} [=learned=/=total=]	初期コスト {{g|[=skill.cost= sp]}} [=learned=/=total=]
+Starting Cost {{r|[=skill.cost= sp]}} [=learned=/=total=]	初期コスト {{r|[=skill.cost= sp]}} [=learned=/=total=]
+{{g|Learned}} [=learned=/=total=]	{{g|習得済み}} [=learned=/=total=]
+Ex: {{g|[=exclusion.name=]}}	排他: {{g|[=exclusion.name=]}}
+Ex: {{R|[=exclusion.name=]}}	排他: {{R|[=exclusion.name=]}}
+{{hotkey||[=commandKey:Toggle|strip=]}} switch to modifications	{{hotkey||[=commandKey:Toggle|strip=]}} 改造に切り替え
+{{hotkey||[=commandKey:Toggle|strip=]}} switch to build	{{hotkey||[=commandKey:Toggle|strip=]}} 製作に切り替え
+[{{K|=weight= lbs.}}]	[{{K|=weight= ポンド}}]
+{{=price|color:B= drams →}}	{{=price|color:B= ドラム →}}
+← {{=price|color:B= drams}}	← {{=price|color:B= ドラム}}
+{{=color=| =currentweight=/=maxweight= lbs.}}	{{=color=| =currentweight=/=maxweight= ポンド}}
+{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lbs.}}	{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= ポンド}}
+{{W|[=commandKey:Accept=]}} {{y|Enable mod}}	{{W|[=commandKey:Accept=]}} {{y|MOD を有効にする}}
+{{W|[=commandKey:Accept=]}} {{y|View dependencies}}	{{W|[=commandKey:Accept=]}} {{y|依存関係を見る}}
+{{W|[=commandKey:Accept=]}} {{y|Disable mod}}	{{W|[=commandKey:Accept=]}} {{y|MOD を無効にする}}
+{{W|[=commandKey:Accept=]}} {{y|Recompile mod}}	{{W|[=commandKey:Accept=]}} {{y|MOD を再コンパイル}}
+Scripting mods are currently disabled. Do you want to enable them?\n\nScripts may contain malicious code with unfettered access to your computer.\nYou can change this option again later in =options[OptionAllowCSMods].path=.	スクリプトを含む MOD は現在無効です。有効にしますか？\n\nスクリプトには、コンピューターに自由にアクセスできる悪意のあるコードが含まれている可能性があります。\nこの設定はあとで =options[OptionAllowCSMods].path= から変更できます。
+by =author=	作者: =author=
+{{W|[=commandKey:Accept=]}} {{y|Press Button}}	{{W|[=commandKey:Accept=]}} {{y|ボタンを押す}}
+=time= =day= of =month=	=month= =day= =time=
+{{Y|HP: {{=healthColor=|=hitpoints=}} / =baseHitpoints=}}	{{Y|HP: {{=healthColor=|=hitpoints=}} / =baseHitpoints=}}
+LVL: =level= Exp: =xp= / =xpForNextLevel=	レベル: =level= 経験値: =xp= / =xpForNextLevel=
+{{W|[=commandKey:Cancel=]}} {{y|Cancel}}	{{W|[=commandKey:Cancel=]}} {{y|キャンセル}}
+{{W|press =commandKey:Accept=}}	{{W|=commandKey:Accept= を押す}}
+{{W|[=commandKey:Accept=]}} {{y|Continue}}	{{W|[=commandKey:Accept=]}} {{y|続ける}}
+{{W|[=commandKey:Accept=]}} {{y|Yes}}	{{W|[=commandKey:Accept=]}} {{y|はい}}
+{{W|[=commandKey:V Negative=]}} {{y|No}}	{{W|[=commandKey:V Negative=]}} {{y|いいえ}}
+[{{W|=commandKey:Accept=}}] Accept	[{{W|=commandKey:Accept=}}] 決定
+{{W|[=commandKey:CmdHelp=]}} {{y|Color}}	{{W|[=commandKey:CmdHelp=]}} {{y|色}}
+{{W|[=commandKey:Submit=]}} {{y|Submit}}	{{W|[=commandKey:Submit=]}} {{y|送信}}
+{{W|[=commandKey:CmdOptions=]}} {{y|Hold to Accept}}	{{W|[=commandKey:CmdOptions=]}} {{y|長押しで決定}}
+Recover =relic|strip= at =location=.	=location=で=relic|strip=を取り戻す。
+=cognomen= of =spice.entity:region=	=spice.entity:region=の=cognomen=

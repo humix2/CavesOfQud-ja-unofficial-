@@ -1,0 +1,1155 @@
+# Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
+IntroTutorial embarkIntroText	On the =day= of =month=, you scuttle down a dark shaft at the edge of a sunken trade path and arrive at a caravanserai. It's powdered in salt and dust from across the ribbon of time.
+AbilityManagerLine CoolingDown AstrallyTethered	{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown, astrally tethered]
+Skill UI Skill Cost OK	:: {{C|=skill.cost=}} SP ::
+Skill UI Skill Cost Too High	:: {{R|=skill.cost=}} SP ::
+Skill UI Power Cost OK	:: {{C|=power.cost=}} SP ::
+Skill UI Power Cost Too High	:: {{R|=power.cost=}} SP ::
+AbilityBar ToggleState tag on	{{K|[{{g|on}}]}}
+AbilityBar ToggleState tag off	{{K|[{{y|off}}]}}
+ModManagerUI SetBackButtonText Standard	{{W|[Esc]}} {{y|=text=}}
+ModScrollerOne OnActivate ModScriptsDisabled	=modname= contains scripts and has been permanently disabled in the options.\n{{K|(=options[OptionAllowCSMods].path=)}}
+PlayerStatusBar HP	HP: =hp=
+Region Discovery mural text	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the location of =region=, once thought lost to the sands of time.
+Region Discovery gospel text	In =year=, =name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated the practice of =spice:elements.$domain.practices.!random= in =player.possessiveAdjective= name.
+QudHistoryHelpers NameItemNounRoot	=coinflip.if:the ==spice:items.blessing.!random= of =object|randomMeaningfulWord=
+QudHistoryHelpers GenerateLocationName	=seed|wordRoot|capitalize=abad
+QudHistoryHelpers GenerateLocationName	=seed|wordRoot|capitalize=grad
+QudHistoryHelpers GenerateLocationName	=seed|wordRoot|capitalize=platz
+QudHistoryHelpers GenerateLocationName	=seed|randomMeaningfulWord|capitalize= City
+QudHistoryHelpers GenerateSultanYearName	Year of the =spice:adjectives.!random|title= =spice:nouns.!random|randomMeaningfulWord|title=
+HistoricEvent InitializeRegion newName 40%	the =functionType|title= of =generatedName|title=
+HistoricEvent InitializeRegion name	the =spice:professions.$organizingPrincipleType.plural|title|'s= =governmentType|title= of =generatedName|title=
+HistoricEvent InitializeRegion name	=generatedName|titleCaseWithArticle=, =spice:commonPhrases.bygone.!random|title= =spice:commonPhrases.hearth.!random|title= of =spice:professions.$organizingPrincipleType.plural|title=
+HistoricEvent InitializeRegion	the godless =governmentType|titleCaseWithArticle= of =generatedName|title=
+HistoricEvent InitializeRegion Name	the =idol|randomMeaningfulWord=-worshipping =governmentType|titleCaseWithArticle= of =generatedName|title=
+HistoricEvent InitializeRegion Name	the =generatedName|title= =idol|randomMeaningfulWord|title==spice:commonPhrases.yard.!random|title=
+HistoricEvent Abdicate gospel	=spice:instancesOf.inYear.!random|capitalize= %=year=%, =spice:instancesOf.afterTumultuousYears.!random=, the sultan of Qud =spice:instancesOf.abdicated.!random=. Because =spice:instancesOf.ascensionReasons_VAR.!random=, =spice.entity:subjectPronoun= was chosen as the successor.
+HistoricEvent Abdicate tombInscription	=spice:commonPhrases.celebrate.!random|capitalize= the =spice:commonPhrases.sacred.!random= =yearName=, when =spice.entity:name= was dowered with the =maskName= and named sultan of Qud! =spice.entity:possessivePronoun|capitalize= ancestors the Fossilized Saads looked on in approval, since -- just like them -- =spice.entity:subjectPronoun= was known by =spice.entity:possessivePronoun= =sultanKnownFor=.
+HistoricEvent Abdicate gospel	=spice:instancesOf.inYear.!random|capitalize= %=year=%, =afterTumultousYears=, =spice.entity:name|'s= counselors suggested =spice.entity:subjectPronoun= =spice:instancesOf.abdicate.!random=. Instead, =spice.entity:subjectPronoun= =countered=.
+HistoricEvent Abdicate tombInscription	=spice:commonPhrases.remember.!random|capitalize= the lesson that =spice.entity:name= taught =spice.entity:possessivePronoun= advisors when they suggested =spice.entity:subjectPronoun= abdicate the throne =afterTumultuousYears=. Did =spice.entity:subjectPronoun= do any such thing? No! Instead, =spice.entity:subjectPronoun= =countered=.
+HistoricEvent BattleItem itemName	=spice.nameItemAdjectiveRoot#itemAdjective|title=, the =liberate.if:Boon:Bane= of =faction.formattedName|randomMeaningfulWord|title=
+HistoricEvent BattleItem gospel	At the Battle of =location=, =spice.entity:name= fought to =liberate.if:liberate:subjugate= =faction.formattedName=. =spice.entity:subjectPronoun|capitalize= wielded =itemAdjective|article= =spice:items.weapons.!random= with such =spice:commonPhrases.finesse.!random= that it became forever known as =itemName=.
+HistoricEvent BattleItem gospel	At the Battle of =location=, =spice.entity:name= fought as a mercenary =isSultan.if:sultan =to =liberate.if:liberate:subjugate= =faction.formattedName=. =spice.entity:subjectPronoun|capitalize= wielded =itemAdjective|article= =spice:items.weapons.!random= with such =spice:commonPhrases.finesse.!random= that it became forever known as =itemName=.
+HistoricEvent BattleItem tombInscription	=spice:commonPhrases.remember.!random|capitalize= the Battle of =location=, where -- =spice:elements.$element.mythicalBattleVista.!random= -- =spice.entity:name= wielded =spice.entity:possessivePronoun= =weapon= and struck down the =spice:history.gospels.EnemyHostName.entity@era.!random= in the name of =spice:instancesOf.justice.!random=. =spice:commonPhrases.remember.!random|capitalize= how =faction.formattedName= and =spice:instancesOf.dearOnes.!random= =spice:instancesOf.criedOut.!random= in =spice:commonPhrases.celebration.!random= for days and days.
+HistoricEvent BattleItem tombInscription	=spice:commonPhrases.remember.!random|capitalize= the Battle of =location=, where -- =spice:elements.$element.mythicalBattleVista.!random= -- =spice.entity:name= wielded =spice.entity:possessivePronoun= =weapon= and struck down the =spice:history.gospels.EnemyHostName.entity@era.!random= in the name of =spice:instancesOf.justice.!random=. =spice:commonPhrases.remember.!random|capitalize= how =faction.formattedName= and =spice:instancesOf.dearOnes.!random= =spice:instancesOf.criedOut.!random= in =spice:commonPhrases.woe.!random= for days and days.
+HistoricEvent BornAsHeir cognomen	the =spice:commonPhrases.eminent.!random|title= =var|title=
+HistoricEvent BornAsHeir cognomen	=var|randomMeaningfulWord|title=born
+HistoricEvent BornAsHeir gospel	=spice:commonPhrases.oneStarryNight.!random|capitalize= in =spice.entity:region=, a healthy child was born to the sultan at =spice.entity:location=. At the moment of =spice.entity:possessivePronoun= birth, =miracle=, and in celebration the people =spice:commonPhrases.celebrated.!random=. The babe was named =spice.entity:name=, but the people called =spice.entity:objectPronoun= =cognomen=.
+HistoricEvent BornAsHeir tombInscription	=spice:commonPhrases.onlooker.!random|capitalize=! =spice:instancesOf.observeInWonder.!random|capitalize= the life of =spice.entity:name= -- called =cognomen=! -- scion of the Fossilized Saads and who was dowered the =maskName=. Observe the twin miracles of the =yearName=: the =male.if:heir:heiress= was born, and =miracle|giveFamousPersonAName=.
+HistoricEvent FoundAsBabe Gospel (simple)	=spice:commonPhrases.oneStarryNight.!random|capitalize=, a babe was found swaddled =spice:myth.mythicPrepPlaces.!random= =spice:elements.entity@elements[random].babeTrait.!random=. That babe came to be known as =spice.entity:name=.
+HistoricEvent FoundAsBabe Gospel (profession)	=spice:commonPhrases.oneStarryNight.!random|capitalize=, a =spice:professions.$profession.singular= found a babe =spice:elements.$element.babeTrait.!random= outside =person.possessive= =spice:professions.$profession.guildhall=. =person.Subjective= and =person.possessive= fellow =spice:professions.$profession.plural= adopted the babe and named =spice.entity:objectPronoun= =spice.entity:name=.
+HistoricEvent FoundAsBabe faction cognomen	=coinflip.if:the ==spice:elements.$element.adjectives.!random|capitalize= =spice:commonPhrases.scion.!random|capitalize= of =faction.formattedName|titleCaseWithArticle=
+HistoricEvent FoundAsBabe Gospel (faction)	=spice:commonPhrases.oneStarryNight.!random|capitalize=, a babe was found swaddled =spice:elements.$element.babeTrait.!random= by a group of =faction.formattedName= in =spice.entity:region=. They took =spice.entity:objectPronoun= into their fold and fostered =spice.entity:objectPronoun=, and =spice.entity:subjectPronoun= became known as =spice.entity:name=, =cognomen=.
+HistoricEvent BloodyBattle newLocationName	The =spice:elements.$element.adjectives.!random|title= =spice:commonPhrases.ruins.!random|title=
+HistoricEvent BloodyBattle gospel	In %=year=%, =spice.entity:name= won a decisive victory against the combined forces of =region= at the bloody Battle of =location=, though =spice.entity:subjectPronoun= lost =spice.entity:possessivePronoun= prized =item= during the course of the conflict. As a result of the battle, =location= was so =spice:elements.$element.ruinReason= that it was renamed =newLocation=.
+HistoricEvent BloodyBattle gospel	In %=year=%, =spice.entity:name= won a decisive victory against the combined forces of =region= at the bloody Battle of =location=. As a result of the battle, =location= was so =spice:elements.$element.ruinReason= that it was renamed =newLocation=.
+HistoricEvent BloodyBattle tombInscription	In the =yearName=, =spice.entity:name= =spice:commonPhrases.vanquished.!random= the =spice:history.gospels.EnemyHostName.entity@era.!random=, who =spice:history.gospels.CommittedWrongAgainstSultan.entity@era.!random=. Let the =spice:elements.$element.ruinDescription= of =newLocation= serve as a testament to the =spice:commonPhrases.might.!random= of =spice.entity:name= and a =spice:commonPhrases.warning.!random= to those who would =spice:commonPhrases.challenge.!random= =spice.entity:objectPronoun=.
+HistoricEvent CapturedByBandits prefix	While traveling near =location= in =region=
+HistoricEvent CapturedByBandits prefix	On an expedition around =region=
+HistoricEvent CapturedByBandits prefix	Near the location of =location=
+HistoricEvent CapturedByBandits gospel	=prefix=, =spice.entity:name= was captured by bandits. =spice.entity:subjectPronoun|capitalize= murdered their leader =spice:elements.$element.murdermethods.!random=, and was thenceforth known as =cognomen=.
+HistoricEvent CapturedByBandits tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =spice:commonPhrases.fate.!random= of =spice.entity:name|'s= =spice:commonPhrases.foes.!random=! =gospel=
+HistoricEvent CapturedByBandits gospel	=prefix=, =spice.entity:name= was captured by bandits. =spice.entity:subjectPronoun|capitalize= languished in captivity for =duration= years, eventually escaping to =newLocation=.
+HistoricEvent CapturedByBandits tombInscription	For the sake of =spice:commonPhrases.wisdom.!random=, =spice.entity:name= =spice:commonPhrases.settled.!random= at =location= in =region= to =spice:instancesOf.dwellOrWork.!random= among the =spice:instancesOf.commonFolk.!random= and =spice:history.gospels.HumblePractice.entity@era.!random=. After =duration.cardinal= =spice:commonPhrases.humble.!random= years, =spice.entity:subjectPronoun= =spice:instancesOf.reemerged.!random= at =newLocation=.
+HistoricEvent ChallengeSultan gospel prefix	In %=year=%,
+HistoricEvent ChallengeSultan gospel prefix	While leading a small army in =region=,
+HistoricEvent ChallengeSultan gospel prefix	In early %=year=%,
+HistoricEvent ChallengeSultan gospel prefix	In late %=year=%,
+HistoricEvent ChallengeSultan gospel duelType	challenged the sultan of Qud to a duel
+HistoricEvent ChallengeSultan gospel duelType	challenged the legitimacy of the sultan of Qud
+HistoricEvent ChallengeSultan gospel duelType	assassinated the sultan of Qud
+HistoricEvent ChallengeSultan gospel duelReason	over the rights of =faction.formattedName=
+HistoricEvent ChallengeSultan gospel oldTradition	venerating =faction.formattedName=
+HistoricEvent ChallengeSultan gospel duelReason	over an ordinance prohibiting the practice of =oldTradition=
+HistoricEvent ChallengeSultan gospel duelReason	over the sanctioned persecution of =spice:professions.entity@profession.plural=
+HistoricEvent ChallengeSultan gospel oldTradition	venerating =spice:professions.entity@profession.plural=
+HistoricEvent ChallengeSultan gospel	=prefix= =spice.entity:name= =duelType= =duelReason=. =spice.entity:subjectPronoun|capitalize= won and =spice:commonPhrases.ascended.!random=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
+HistoricEvent ChallengeSultan tombInscription	In =spice.entity:region=, =spice.entity:name= averred =spice.entity:possessivePronoun= descendancy from the Fossilized Saads, who were known for =oldTradition=. By =spice:commonPhrases.sacred.!random= right, =spice.entity:subjectPronoun= ousted the pretender sultan, who had prohibited =oldTradition= in favor of =spice:history.gospels.$era.worshipObject.!random= worship, and crowned =spice.entity:reflexivePronoun= sultan of Qud. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
+HistoricEvent ChallengeSultan duelType	was challenged by =spice:commonPhrases.pretender.!random|article= to a duel
+HistoricEvent ChallengeSultan duelType	had =spice.entity:possessivePronoun= legitimacy challenged by =spice:commonPhrases.pretender.!random|article=
+HistoricEvent ChallengeSultan duelType	was assailed by =spice:commonPhrases.pretender.!random|article=
+HistoricEntity ChallengeSultan duelReason	over the rights of =faction.formattedName=
+HistoricEntity ChallengeSultan oldTradition	venerating =faction.formattedName=
+HistoricEntity ChallengeSultan duelReason	over the rights of =oldTradition=
+HistoricEntity ChallengeSultan duelReason	over the sanctioned persecution of =professionPlural=
+HistoricEntity ChallengeSultan oldTradition	venerating =professionPlural=
+HistoricEvent ChallengeSultan gospel	=prefix= =spice.entity:name= =duelType= =duelReason=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
+HistoricEvent ChallengeSultan tombInscription	In the =yearName=, an aspirant claimed descendancy from the Fossilized Saads and challenged =spice.entity:name= over the tradition of =oldTradition=. =spice:instancesOf.ofCourse.!random|capitalize=, =spice.entity:name= won and had the =spice:commonPhrases.pretender.!random= =spice:commonPhrases.killed.!random=.
+HistoricEvent ChallengeSultan gospel	=prefix= =spice.entity:name= =duelType= =duelReason=. =spice.entity:subjectPronoun|capitalize= lost and was =spice:commonPhrases.killed.!random=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
+HistoricEvent ChallengeSultan tombInscription	In the =yearName=, an aspirant claimed descendancy from the Fossilized Saads and challenged =spice.entity:name= over the tradition of =oldTradition=. The aspirant won and =spice.entity:name= was =spice:commonPhrases.killed.!random=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
+HistoricEvent ChariotDriveOffCliff drivenReason	=spice.entity:name|'s= chariot was driven off a cliff by =spice:commonPhrases.rogue.!random|article= =spice:commonPhrases.band.!random= of =faction.name=
+HistoricEvent ChariotDriveOffCliff drivenReasonInscription	=spice:commonPhrases.band.!random|article= of treacherous =faction.name= =spice:history.gospels.VehicularSabotage.entity@era.!random= in =spice.entity:name|'s= =spice:history.gospels.entity@era.vehicle.!random=, causing it to =spice:history.gospels.VehicularSabotageResult.entity@era.!random=
+HistoricEvent ChariotDriveOffCliff drivenReasonInscriptionWithPronoun	=spice:commonPhrases.band.!random|article= of treacherous =faction.name= =spice:history.gospels.VehicularSabotage.entity@era.!random= in =spice.entity:possessivePronoun= =spice:history.gospels.entity@era.vehicle.!random=, causing it to =spice:history.gospels.VehicularSabotageResult.entity@era.!random=
+HistoricEvent ChariotDriveOffCliff drivenReason	=spice.entity:name= lost control of =spice.entity:possessivePronoun= chariot and drove it off a cliff
+HistoricEvent ChariotDriveOffCliff drivenReasonInscription	=spice.entity:name= lost control of =spice.entity:possessivePronoun= =spice:history.gospels.entity@era.vehicle.!random= and =spice:history.gospels.CrashedVehicle.entity@era.!random=
+HistoricEvent ChariotDriveOffCliff drivenReasonInscriptionWithPronoun	=spice.entity:subjectPronoun= lost control of =spice.entity:possessivePronoun= =spice:history.gospels.entity@era.vehicle.!random= and =spice:history.gospels.CrashedVehicle.entity@era.!random=
+HistoricEvent ChariotDrivesOffCliff Gospel	=spice:commonPhrases.whileTraveling.!random|capitalize= =spice:commonPhrases.in.!random= =region=, =drivenReason=. =spice:commonPhrases.luckily.!random|capitalize=, a group of nearby =faction.name= came to =spice.entity:possessivePronoun= rescue. For the rest of =spice.entity:possessivePronoun= life, =spice.entity:name= was indebted to =faction.name=.
+HistoricEvent ChariotDrivesOffCliff tombInscription	=spice:instancesOf.bless.!random|capitalize= the =spice:commonPhrases.noble.!random= =faction.name= of =region=, who came to =spice.entity:name|'s= rescue when =drivenReasonInscriptionWithPronoun=.
+HistoricEvent ChariotDrivesOffCliff Gospel	=spice:commonPhrases.whileTraveling.!random|capitalize= =spice:commonPhrases.in.!random= =region=, =drivenReason=. =spice:commonPhrases.luckily.!random|capitalize=, a group of nearby =spice:professions.$profession.plural= came to =spice.entity:possessivePronoun= rescue. Moved by their kindness, =spice.entity:name= enrolled at a local =spice:professions.$profession.guildhall= as a =professionRank=.
+HistoricEvent ChariotDrivesOffCliff tombInscription	=spice:instancesOf.bless.!random|capitalize= the =spice:commonPhrases.noble.!random= =spice:professions.$profession.plural= of =region=, who came to =spice.entity:name|'s= rescue when =drivenReasonInscriptionWithPronoun=.
+HistoricEvent ChariotDrivesOffCliff Gospel	=spice:commonPhrases.whileTraveling.!random|capitalize= =spice:commonPhrases.in.!random= =region=, =drivenReason=. =spice.entity:subjectPronoun|capitalize= was killed at =age= years old.
+HistoricEvent ChariotDrivesOffCliff tombInscription	In =region=, =drivenReasonInscription=. =spice.entity:subjectPronoun|capitalize= was presumed dead at =age= years old.
+HistoricEvent CorruptAdministrator gospel	In %=year=%, a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed the practice of =practice=, and =spice.entity:name= was forced to flee.
+HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed the practice of =practice=, and =spice.entity:name= was forced to flee.
+HistoricEvent CorruptAdministrator gospel	In %=year=%, =spice.entity:name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated the practice of =practice= in =spice.entity:name|'s= name.
+HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when the moral =spice:commonPhrases.depravity.!random= of =spice:history.gospels.ImmoralPractice.entity@era.!random= was =spice:commonPhrases.rife.!random= in =region=. =spice:commonPhrases.remember.!random|capitalize= that =spice.entity:name=, to =spice:commonPhrases.restore.!random= =spice:commonPhrases.morality.!random=, appointed a minister who mandated the practice of =practice=.
+HistoricEvent CorruptAdministrator gospel	In %=year=%, a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed association with =faction.formattedName=, and =spice.entity:name= was forced to flee.
+HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed association with =faction.formattedName=, and =spice.entity:name= was forced to flee.
+HistoricEvent CorruptAdministrator gospel	In %=year=%, =spice.entity:name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated association with =faction.formattedName= in =spice.entity:name|'s= name.
+HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when the moral =spice:commonPhrases.depravity.!random= of =spice:history.gospels.ImmoralPractice.entity@era.!random= was =spice:commonPhrases.rife.!random= in =region=. =spice:commonPhrases.remember.!random|capitalize= that =spice.entity:name=, to =spice:commonPhrases.restore.!random= =spice:commonPhrases.morality.!random=, appointed a minister who mandated the association with =faction.formattedName=.
+HistoricEvent FakedDeath cognomen	the =spice:elements.$element.adjectives.!random|title= =spice:commonPhrases.ghost.!random|title=
+HistoricEvent FakedDeath cognomen	the =spice.entity:colors[random]|title= =spice:commonPhrases.ghost.!random|title=
+HistoricEvent FakedDeath gospel	In %=year=%, =spice:commonPhrases.itWasDiscovered.!random= that =spice:instancesOf.backToLife.!random=. Despite reports to the contrary, =spice.entity:name= was alive and well. =spice.entity:subjectPronoun|capitalize= was known thenceforth as =cognomen=.
+HistoricEvent FakedDeath gospel search for e'ntropic'	ntropic
+HistoricEvent FakedDeath tombInscription	=spice:commonPhrases.onlooker.!random|capitalize=! =spice:instancesOf.observeInWonder.!random|capitalize= =cognomen=, who in the =yearName= =spice:commonPhrases.defied.!random= death and =spice:commonPhrases.emerged.!random= from the =spice:history.gospels.entity@era.adjective.!random= =spice:history.gospels.entity@era.location.!random=.
+HistoricEvent ForgeItem prefix	While visiting an obscure =spice:professions.$profession.guildhall=
+HistoricEvent ForgeItem prefix	At a remote =spice:professions.$profession.guildhall=
+HistoricEvent ForgeItem prefix add region	=prefix= in =region=
+HistoricEvent ForgeItem gospel	=prefix=, =spice.entity:name= =spice:professions.$profession.forged= =item|article= that evoked the presence of =itemDescriptionAdjective|article= =itemDescriptionNoun=.
+HistoricEvent ForgeItem tombInscription	=spice:commonPhrases.inspired.!random|capitalize= by a =spice:commonPhrases.prized.!random= =itemDescriptionNoun= =spice:history.gospels.ObjectFoundBy.entity@era.!random=, =spice.entity:name= visited =spice.entity:possessivePronoun= =spice:professions.$profession.guildhall= and =spice:professions.$profession.forged= =item|article=.
+HistoricEvent ForgeItem gospel	=prefix=, =spice.entity:name= met with a group of =spice:professions.$profession.plural= and commissioned =item|article= that evoked the presence of =itemDescriptionAdjective|article= =itemDescriptionNoun=.
+HistoricEvent ForgeItem tombInscription	=spice:commonPhrases.inspired.!random|capitalize= by a =spice:commonPhrases.prized.!random= =itemDescriptionNoun= =spice:history.gospels.ObjectFoundBy.entity@era.!random=, =spice.entity:name= visited =spice.entity:possessivePronoun= =spice:professions.$profession.guildhall= and commissioned a group of =spice:professions.$profession.plural= to =spice:professions.$profession.forge= =item|article=.
+HistoricEvent ForgeItem gospel appendix	=gospel= =spice.entity:subjectPronoun|capitalize= named it =itemName=.
+HistoricEvent ForgeItem tombInscription appendix	=tombInscription= =spice.entity:subjectPronoun|capitalize= named it =itemName=.
+HistoricEvent FoundGuild newLocationName	the =spice:elements.$element.adjectives.!random|title= =spice:professions.$profession.guildhall|title=
+HistoricEvent FoundGuild newLocationName	the =spice:professions.$profession.guildhall|title= of the =spice:elements.$element.adjectives.!random|title=
+HistoricEvent FoundGuild gospel	After =spice:commonPhrases.treating.!random= with =faction.formattedName=, =spice.entity:name= convinced them to help =spice.entity:objectPronoun= found =spice:professions.$profession.guildhall|article= in =newRegion= for the purpose of =spice:professions.$profession.studying= =spice:elements.$element.nounsPlural.!random=. They named it =newLocationName=.
+HistoricEvent FoundGuild tombInscription	In =yearName= we =spice:instancesOf.rejoicedAt.!random= the =spice:commonPhrases.inauguration.!random= of =newLocationName=, where =faction.formattedName= =spice:professions.$profession.foundingVerbTombInscription.!random=.
+HistoricEvent GenericDeath gospel	In %=year=%, =spice.entity:name==listOfCognomen= died of natural causes. =spice.entity:subjectPronoun|capitalize= was =age= years old.
+HistoricEvent GenericDeath tombInscription	In the =yearName=, =spice.entity:name==listOfCognomen= laid =spice.entity:possessivePronoun= body to rest and crossed into Brightsheol. =spice.entity:subjectPronoun|capitalize= was =age= years old.
+HistoricEvent InspiringExperience prefix	Somewhere in =region=
+HistoricEvent InspiringExperience gospel	=prefix=, =spice.entity:name= =spice:elements.$element.inspirationsVerbPhrase.!random=. =spice:commonPhrases.fromThenOn.!random|capitalize=, =spice.entity:subjectPronoun= was obsessed with =spice:elements.$element.nounsPlural.!random=.
+HistoricEvent InspiringExperience gospel	=prefix=, =spice.entity:name= =spice:elements.$element.inspirationsVerbPhrase.!random=. =spice:commonPhrases.fromThenOn.!random|capitalize=, =spice.entity:subjectPronoun= always kept some =spice:elements.$element.nounsPlural.!random= hidden on =spice.entity:possessivePronoun= person.
+HistoricEvent LiberateCity =actingOn= (color)	Acting against the prohibition on the color =color=,
+HistoricEvent LiberateCity =friendTo= (color)	friend in =color=
+HistoricEvent LiberateCity =actingOn= (liked faction)	Acting against the persecution of =faction.formattedName=,
+HistoricEvent LiberateCity =friendTo= (liked faction)	friend to =faction.formattedName=
+HistoricEvent LiberateCity =actingOn= (hated faction)	Acting against the enfranchisement of =faction.formattedName=,
+HistoricEvent LiberateCity =friendTo= (hated faction)	foe to =faction.formattedName=
+HistoricEvent LiberateCity =actingOn= (liked profession)	Acting against labor laws restricting the rights of =spice:professions.entity@profession.plural=,
+HistoricEvent LiberateCity =friendTo= (liked profession)	friend to =spice:professions.entity@profession.plural=
+HistoricEvent LiberateCity actingOn	Acting against the prohibition on the practice of =spice:elements.entity@elements[random].practices.!random=,
+HistoricEvent LiberateCity friendTo	child of =spice:elements.entity@elements[random].materials.!random=
+HistoricEvent LiberateCity	=actingOn= =spice.entity:name= led an army to the gates of =location=. =spice.entity:subjectPronoun|capitalize= =spice:commonPhrases.liberated.!random= its citizens, and in =spice.entity:possessivePronoun= honor they thenceforth called it =newLocation=.
+HistoricEvent LiberateCity tombInscription	=spice:commonPhrases.love.!random|capitalize= =spice.entity:name=, =friendTo= and =spice:commonPhrases.savior.!random= of =location=, who led an army to its gates and =spice:instancesOf.unseated.!random= its =spice:commonPhrases.corrupt.!random= =spice:commonPhrases.despots.!random=. The people of the city =spice:history.gospels.Celebration.$era.!random= in =spice:commonPhrases.celebration.!random=, =spice:instancesOf.chantedOrSang.!random= =spice.entity:name|'s= name, and renamed =location= to =newLocation= in =spice.entity:possessivePronoun= honor.
+HistoricEvent LiberateCity	=actingOn= =spice.entity:name= led an army to the gates of =location=. =spice.entity:subjectPronoun|capitalize= =spice:commonPhrases.liberated.!random= its citizens, and they =spice:commonPhrases.crowned.!random= =spice.entity:objectPronoun= sultan of Qud, dowering =spice.entity:objectPronoun= with the =maskName=. In =spice.entity:possessivePronoun= honor they changed the name of =location= to =newLocation=.
+HistoricEvent LiberateCity tombInscription	=spice:commonPhrases.love.!random|capitalize= =spice.entity:name=, =friendTo= and =spice:commonPhrases.savior.!random= of =location=, who led an army to its gates and =spice:instancesOf.unseated.!random= its =spice:commonPhrases.corrupt.!random= =spice:commonPhrases.despots.!random=. The people of the city =spice:history.gospels.Celebration.$era.!random= in =spice:commonPhrases.celebration.!random=, dowered =spice.entity:name= with the =maskName=, and =spice:commonPhrases.crowned.!random= =spice.entity:objectPronoun= sultan of Qud. In =spice.entity:possessivePronoun= honor they renamed =location= to =newLocation=.
+HistoricEvent LiberateCity gospel	=actingOn= =spice.entity:name= led an army to the gates of =location=. =spice.entity:subjectPronoun|capitalize= sacked =location= and =spice:commonPhrases.slaughtered.!random= its citizens, forcing them to change its name to =newLocation=.
+HistoricEvent LoseItemAtTavern gospel	While traveling through =region=, =spice.entity:name= stopped at a market in =location=. At an obscure shop, =spice.entity:subjectPronoun= purchased =itemDescription|article= =itemType= and named it =itemName=. Then =spice.entity:subjectPronoun= went to a nearby tavern and lost =itemName= =spice:commonPhrases.lostInTavern.!random=. =spice.entity:subjectPronoun|capitalize= cursed the tavern and left =location=.
+HistoricEvent LoseItemAtTavern gospel	While traveling through =region=, =spice.entity:name= stopped at a tavern in =location=. There =spice.entity:subjectPronoun= lost =spice.entity:possessivePronoun= prized =itemName= =spice:commonPhrases.lostInTavern.!random=. =spice.entity:subjectPronoun|capitalize= cursed the tavern and left =location=.
+HistoricEvent LoseItemAtTavern tombInscription	=spice:instancesOf.aCurseUpon.!random|capitalize= =location= of =region=! It was there that =spice.entity:name= =spice:history.gospels.LostItem.entity@era.!random=.
+HistoricEntity Marry cognomen	=spouse= to =spouseName=
+HistoricEntity Marry cognomen	=spouse= of =spouseName=
+HistoricEntity Marry gospel faction friend	=weddingConditions|capitalize=, =spice.entity:name= cemented =spice.entity:possessivePronoun= friendship with =faction.formattedName= by marrying =spouseName=.
+HistoricEntity Marry gospel appendix faction friend	=gospel= =spice:commonPhrases.inHonorOf.!random|capitalize=, the =faction.name= bestowed upon =spice.entity:name= a wedding gift they called =itemName=.
+HistoricEvent Marry tombInscription faction friend	=spice:instancesOf.marriageBlessing.!random|capitalize=, =spice.entity:name= and =spouseName=, whose =spice:commonPhrases.historic.!random= alliance by marriage =spice:history.gospels.MarriageAllianceResult.entity@era.!random=.
+HistoricEntity Marry gospel profession friend	=weddingConditions|capitalize=, =spice.entity:name= cemented =spice.entity:possessivePronoun= friendship with =spice:professions.$profession.plural= by marrying =spouseName=.
+HistoricEntity Marry gospel appendix profession friend	=gospel= =spice:commonPhrases.inHonorOf.!random|capitalize=, the =spice:professions.$profession.plural= bestowed upon =spice.entity:name= a wedding gift they called =itemName=.
+HistoricEvent Marry tombInscription	=spice:instancesOf.marriageBlessing.!random|capitalize=, =spice.entity:name= and =spouseName=, whose =spice:commonPhrases.historic.!random= alliance by marriage =spice:history.gospels.MarriageAllianceResult.entity@era.!random=.
+HistoricEvent MeetFaction prefix	deep in =region=
+HistoricEvent MeetFaction prefix	while wandering around =region=
+HistoricEvent MeetFaction prefix	deep in the wilds of =region=
+HistoricEvent MeetFaction gospel	=prefix|capitalize=, =spice.entity:name= discovered =newLocation=. There =spice.entity:subjectPronoun= befriended =faction.formattedName= and =professionAction=.
+HistoricEvent MeetFaction tombInscription	Let us =spice:commonPhrases.remember.!random= the =yearName=, when, =prefix=, =spice.entity:name= =spice:commonPhrases.conquered.!random= =newLocation= and =spice:commonPhrases.tamed.!random= the =spice:commonPhrases.wild.!random= =faction.name= who lived there. To =spice:commonPhrases.demonstrate.!random= =spice.entity:possessivePronoun= =spice:commonPhrases.wisdom.!random= to them, =spice.entity:subjectPronoun= =professionAction=.
+QudHistoryFactory article chance	the
+QudHistoryFactory cultName chance	=spice:commonPhrases.cult.!random|capitalize= of the =spice.entity:cognomen[random]|trimLeadingThe=
+QudHistoryFactory cultName chance	=suffix.ordinal|title= =spice.entity:nameRoot|wordRoot=ian =spice:commonPhrases.cult.!random|capitalize=
+QudHistoryFactory cultName chance	=spice.entity:nameRoot|wordRoot=ian =spice:commonPhrases.cult.!random|capitalize=
+HistoricEvent RampageRegion cognomen	the =spice.entity:colors[random]|title= =spice:commonPhrases.scourge.!random|title= of =regionRoot|title=
+HistoricEvent RampageRegion cognomen	the =spice:commonPhrases.scourge.!random|trimLeadingThe|title= of =regionRoot|title=
+HistoricEvent RampageRegion cognomen	the =regionRoot|title= =spice:commonPhrases.scourge.!random|title=
+HistoricEvent RampageRegion gospel	=spice:commonPhrases.allThroughout.!random|capitalize= %=year=%, =spice.entity:name= =spice:commonPhrases.ravaged.!random= all of =region=, =spice:elements.entity@elements[random].ravaging.!random= of =faction1.formattedName= and =faction2.formattedName=. =spice.entity:subjectPronoun|capitalize= became known as =cognomen=.
+HistoricEvent RampageRegion tombInscription	=remember|capitalize=, =spice:instancesOf.yeGodless.!random=! In the =yearName=, a =spice:commonPhrases.coalition.!random= of =faction1.formattedName= and =faction2.formattedName= =spice:instancesOf.brokeFaithWith.!random= =spice.entity:name= and =spice:history.gospels.CommittedWrongAgainstSultan.entity@era.!random=. =remember|capitalize= the =spice:commonPhrases.chastisement.!random= put upon them by =spice.entity:name=, =cognomen=!
+Resheph Gospel (becomes sultan)	Acting against a prohibition on the practice of worshipping the stars, Resheph led an army to the gates of Omonporch. There he defeated his brothers in battle and liberated its citizens, and they crowned him the sultan of Qud.
+Resheph Gospel (founds harborage)	After conferring with mysterious strangers, Resheph convinced them to help him found a harborage for the purpose of receiving visitors from across the clustered cosmos. They named it Starfarer's Quay.
+Resheph Gospel (star experience)	While traveling alone through the Rust Wells, Resheph came across a trove of gleaming stars in a bottle. From that day forth, he always kept some stardust on his person.
+Resheph Gospel (birth)	One starry evening, a babe was found swaddled with its mouth full of circuits by a group of baetyls in Red Rock. They took him into their fold and fostered him, and he became known as Resheph, the Coiled Lamb of Baetyls.
+Resheph Gospel (learns curse)	At Starfarer's Quay, Resheph consulted with mysterious strangers and learned the secret of the Gyre. By cause of the misdeeds of the elder saads and sultans, star beings had levied a curse on Qud. Resheph vowed to make right from this wrong and redeem our doomed world.
+Resheph Gospel (meets Rebekah)	While traveling near Bethesda Susa, Resheph lost control of his chariot and drove it off a cliff. Luckily, a local physician named Rebekah came to his rescue. Moved by her kindness, Resheph enrolled at a nearby hospice as her apprentice.
+Resheph Gospel (weird sky)	At twilight in the shadow of the Spindle, the people of Omonporch saw an image on the horizon that looked like a ghost bathed in cerulean. It was Resheph, and after he came and left Omonporch, the people built a monument to him, and thenceforth called him Ghost-in-Cerulean.
+HistoricEvent SecretRitual Gospel	=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= stumbled upon a clan of =faction.name= performing a secret ritual. Because of =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=, they accepted =spice.entity:objectPronoun= into their fold and taught =spice.entity:objectPronoun= their secrets.
+HistoricEvent SecretRitual tombInscription	=spice:commonPhrases.remember.!random|capitalize= when, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= taught a clan of =faction.name= the ritual of the =spice:history.gospels.RitualName.entity@era.!random=, which can only be performed by one with =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=. The =faction.name= were =spice:commonPhrases.thankful.!random=, and in return they accepted =spice.entity:objectPronoun= into their fold and taught =spice.entity:objectPronoun= their secrets.
+HistoricEvent SecretRitual Gospel	=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= stumbled upon a clan of =faction.formattedName= performing a secret ritual. Because of =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=, they furiously rebuked =spice.entity:objectPronoun= and declared =spice.entity:objectPronoun= a villain to their kind.
+HistoricEvent SecretRitual tombInscription	=spice:commonPhrases.remember.!random|capitalize= when, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= taught a clan of =faction.name= the ritual of the =spice:history.gospels.RitualName.entity@era.!random=, which can only be performed by one with =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=. The treacherous =faction.name= =spice:instancesOf.brokeFaithWith.!random= =spice.entity:objectPronoun= and stole the secrets of the ritual.
+HistoricEvent UnderWeirdSky cognomen	the =color|title= =elementNoun|title=
+HistoricEvent UnderWeirdSky cognomen	=elementNoun|randomMeaningfulWord|title=-in-=color|title=
+HistoricEvent UnderWeirdSky Gospel	At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =location= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =spice.entity:name=, and after =spice.entity:subjectPronoun= came and left =location=, the people built a monument to =spice.entity:objectPronoun=, and thenceforth called =spice.entity:objectPronoun= =cognomen=.
+HistoricEvent Abandoned Gospel	In %=year=%, the village of =spice.entity:name= was =spice:commonPhrases.sacked.!random= by =faction.formattedName=.|=id=
+HistoricEvent Abandoned Gospel	=spice:instancesOf.aCurseUpon.!random|capitalize= =spice.entity:sacredThing= and the =spice:commonPhrases.despicable.!random= village of =spice.entity:name=! Let no =spice:personNouns.!random= =spice:commonPhrases.settle.!random= here =spice:instancesOf.forAllTime.!random=.|=id=
+HistoricEvent Abandoned Gospel	=spice:instancesOf.overTime.!random|capitalize=, the villagers of =spice.entity:name= =spice:instancesOf.lostInterestIn.!random= =spice.entity:sacredThing=, and the village was =spice:commonPhrases.abandoned.!random=.|=id=
+HistoricEvent Abandoned Gospel	=spice:instancesOf.overTime.!random|capitalize=, the =spice:commonPhrases.profanity.!random= of =spice.entity:profaneThing= was =spice:commonPhrases.embraced.!random= by the villagers of =spice.entity:name=. Having lost the cohesion of its communal principles, the village was =spice:commonPhrases.abandoned.!random= in %=year=%.|=id=
+HistoricEvent Abandoned Gospel	=spice:instancesOf.overTime.!random|capitalize=, the villagers of =spice.entity:name= =spice:instancesOf.lostFaithIn.!random= =spice.entity:governor=, and the village was =spice:commonPhrases.abandoned.!random=.|=id=
+HistoricEvent BecomesKnownFor profaneThing	those who =spice:commonPhrases.profane.!random= =item.pluralName|strip=
+HistoricEvent BecomesKnownFor Gospel	=spice:commonPhrases.yearsAgo.!random|capitalize=, on the =spice:myth.mythicDays.!random=, =founderName= founded =spice.entity:name= with =item.refname:BecomesKnownForAppear:withIndefiniteArticle|strip= in each hand. =fromThenOn|capitalize=, the villagers of =spice.entity:name= were known as the people of =item.refname:BecomesKnownForPeople:withDefiniteArticle=.|=id=
+HistoricEvent BecomesKnownFor sacredThing	the =spice:commonPhrases.practice.!random= of =skillOrPower.snippet=
+HistoricEvent BecomesKnownFor profaneThing	the =spice:commonPhrases.misuse.!random= of =skillOrPower.snippet=
+HistoricEvent BecomesKnownFor Gospel	=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= from =spice.entity:name= =spice:commonPhrases.trekked.!random= through land =spice:history.regions.terrain.entity$region.over.!random=. There =person.subjective= visited =spice:professions.@random.guildhall|article= and met =person2.a.name= who taught =person.objective= the way of =skillOrPower.snippet=. =person.Subjective= returned home and taught what =person.subjective= had learned to the =spice:commonPhrases.cult.!random= of =spice.entity:name=.|=id=
+HistoricEvent BecomesKnownFor Gospel	=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= from a nearby =spice:placeNouns.!random= visited =spice.entity:name= and insulted =spice.entity:sacredThing=. The villagers of =spice.entity:name= responded with great =spice:temperaments.Angry.synonym.!random= and had =person.objective= =spice:temperaments.Angry.action.!random=.|=id=
+HistoricEntity BecomesKnownFor profaneThing	those who =spice:commonPhrases.profane.!random= the =historicItemName=
+HistoricEntity BecomesKnownFor Gospel	=spice:commonPhrases.yearsAgo.!random|capitalize=, =spice:commonPhrases.people.!random= gathered around =historicItemName= in =spice:commonPhrases.grave.!random= =spice:commonPhrases.reverence.!random=. Thus the village of =spice.entity:name= was founded.|=id=
+HistoricEvent Despises Gospel	The =spice:instancesOf.profaneFeeling.!random= of =spice.entity:name= was revealed to the people of =village= through =spice.entity:profaneThing=.|=id=
+HistoricEvent Despises Gospel	The =spice:instancesOf.profaneFeeling.!random= of =factionName= was revealed to the people of =spice.entity:name= through =factionName=.|=id=
+HistoricEvent Despises Gospel	=spice:instancesOf.aCurseUpon.!random= =subject.refname:Despise:long:withTitles=, who =spice:commonPhrases.supports.!random= =spice.entity:despises_profaneThing=!|=id=
+HistoricEvent ImportedFoodOrDrink Gospel	No =spice:items.blessing.!random= shall be =spice:commonPhrases.honored.!random= in =spice.entity:name= without lifting a =spice:commonPhrases.mug.!random= of =liquid=!|=id=
+HistoricEvent ImportedFoodOrDrink Gospel	No =spice:items.blessing.!random= shall be =spice:commonPhrases.honored.!random= in =spice.entity:name= without lifting a =spice:commonPhrases.mug.!random= of =liquid= and proposing a toast to =spice.entity:sacredThing=!|=id=
+HistoricEvent ImportedFoodOrDrink sacredThing	the dish known as =specialDishName=
+HistoricEvent ImportedFoodOrDrink Gospel	Since the first =spice:villages.festivalName.!random|titleCaseWithArticle=, the villagers of =spice.entity:name= have =spice:commonPhrases.merrily.!random= feasted on =specialDishName=.|=id=
+HistoricEvent ImportedFoodOrDrink Gospel	The villagers of =spice.entity:name= are known throughout the =terrain.displayNameOnlyDirect|strip= for their =spice:adjectivesJudgement.!random= use of =ingredientName= in meal preparation.|=id=
+HistoricEvent ImportedFoodOrDrink generateFactionName	=spice:commonPhrases.cult.!random|capitalize= of the =root|title=
+HistoricEvent NewGovernment Gospel	=spice:commonPhrases.love.!random|capitalize= the memory of =founderName=, who founded the monarchy of =spice.entity:name= for =spice.entity:sacredThing=.|=id=
+HistoricEvent NewGovernment profaneThing	those who =spice:commonPhrases.profane.!random= the king
+HistoricEvent NewGovernment profaneThing	those who =spice:commonPhrases.profane.!random= the queen
+HistoricEvent NewGovernment Gospel	In %=year=%, the villagers of =spice.entity:name= demanded that =spice.entity:governor= =spice:instancesOf.stepDown.!random= so the people could govern themselves. The two pillars of =spice:commonPhrases.society.!random= in =spice.entity:name= thus became democracy and =spice.entity:sacredThing=.|=id=
+HistoricEvent NewGovernment	those who =spice:commonPhrases.profane.!random= the democracy
+HistoricEvent NewGovernment Gospel	In %=year=%, the villagers of =spice.entity:name= deposed =spice.entity:governor= and =spice:commonPhrases.bequeathed.!random= power to an elected =spice:villages.government.representativeDemocracy.$councilType.name=. The =spice:villages.mayorTemplate.$newMayorTemplate.name|pluralize|initLower= promised to forever uphold the =spice:commonPhrases.sanctity.!random= of =spice.entity:sacredThing=.|=id=
+HistoricEvent NewGovernment profaneThing	those who =spice:commonPhrases.profane.!random= =spice.entity:governor=
+HistoricEvent NewGovernment governor	the =colonist.displayNameOnlyDirect|strip= colonists
+HistoricEvent NewGovernment Gospel	In %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= settled in =spice.entity:name=, unseating =spice.entity:governor= and imposing =spice:commonPhrases.laws.!random= that =spice:commonPhrases.prohibited.!random= =onceSacredThing=.|=id=
+HistoricEvent NewGovernment Gospel	In %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= settled in =spice.entity:name=, unseating =spice.entity:governor= and imposing =spice:commonPhrases.laws.!random= that =spice:commonPhrases.protection.!random= =onceProfaneThing=.|=id=
+HistoricEvent NewGovernment Gospel	In %=year=%, the villagers of =spice.entity:name= demanded that =spice.entity:governor= =spice:instancesOf.stepDown.!random= and all forms of hierarchy be abolished from their village. The two pillars of =spice:commonPhrases.society.!random= in =spice.entity:name= thus became anarchy and =spice.entity:sacredThing=.|=id=
+VillageHistory PopulationInflux Immigrant profaneThing	those who would =spice:commonPhrases.harm.!random= =immigrant.basename|strip=
+VillageHistory PopulationInflux Immigrant villageActivity (leader)	The villagers of =spice.entity:name= asked =immigrant.basename|strip= to =immigrant.makeThirdPerson#villageTask=
+VillageHistory PopulationInflux Immigrant Gospel	=spice:instancesOf.openingTime.!random=, =immigrant.basename|strip= grew tired of =immigrant.fragment.activity= and =spice:commonPhrases.trekked.!random= to a place =spice:history.regions.terrain.entity$region.over.!random=. There =immigrant.they= came upon =spice.entity:name= and its inhabitants. =villageActivity=.|=id=
+VillageHistory PopulationInflux Crowd Gospel	As the gospel of =spice.entity:sacredThing= spread, =spice:commonPhrases.folks.!random= =spice:instancesOf.flockedTo.!random= the village of =spice.entity:name=.|=id=
+HistoricEntity SharedMutation gospel	Since the time of the =spice:adjectives.!random= =spice:personNouns.!random=, =snippet= have =spice:commonPhrases.congregated.!random= inside the =spice:commonPhrases.sacred.!random= walls of =spice.entity:name=.|=id=
+HistoricEntity SharedMutation gospel	=snippet|capitalize= are welcome in =spice.entity:name=. By the grace of =sacredThing=, =spice:instancesOf.letItAlwaysBeSo.!random=.|=id=
+HistoricEntity SharedMutation gospel	=spice:commonPhrases.hark.!random|capitalize=! =snippet|capitalize= =spice:commonPhrases.gather.!random= here. Be =spice:commonPhrases.kind.!random= to them, or may the =spice:adjectives.!random= =spice:personNouns.!random= take you.|=id=
+History Worships profaneThings	=spice:commonPhrases.profanity.!random= toward =sultanName=
+History Worships Gospel	The =spice:instancesOf.divineFeeling.!random= of =sultanName= was revealed to the people of =spice.entity:name= through =sacredThing=.|=id=
+History Worship profaneThings	=spice:commonPhrases.profanity.!random= toward =faction.the.name=
+History Worship Gospel	The =spice:instancesOf.divineFeeling.!random= of =faction.the.name= was revealed to the people of =spice.entity:name= through =sacredThing=.|=id=
+History Worships profaneThing	=spice:commonPhrases.profanity.!random= toward =subject.refname:Worship:long:withTitles|strip=
+History Worships Gospel	The villagers of =spice.entity:name= laid offerings at the feet of =subject.refname:Worship:long:withTitles|strip= in exchange for =spice:commonPhrases.wisdom.!random= about =sacredThing=.|=id=
+MakeAndList Final And	and
+MakeOrList Final Or	or
+FactionInterest (should never be used except mods, and river is untranslated)	locations along the River =@river|capitalize=
+FactionInterest (should never be used except mods, and river is untranslated)	locations in the River =@river|capitalize='s duskwaters
+FactionInterest (should never be used except mods, and tagList is untranslated)	the locations of other =@tagList.join: |pluralize=
+FactionInterest (should never be used except mods, and tagList is untranslated)	the locations of =@tagList.join: |pluralize=
+Quit Without Saving No Checkpoint	If you quit without saving, you will lose all your progress and your character will be lost. Are you sure you want to QUIT and LOSE YOUR PROGRESS?\n\nType '=abandonConfirm=' to confirm.
+Quit Without Saving With Checkpoint	If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?\n\nType '=abandonConfirm=' to confirm.
+Stat Debug Penetration Summary	Penning Bonus: =bonus= Max: =maxbonus= Used: =used= Target: =target= (Penned =pens.things:time=)
+Stat RollSave SavingThrowDebug	=who= rolled =naturalroll= =roll|wrap:modified to = on =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= with difficulty =basediff= =moddiff|wrap:modified to =
+Stat MakeSave SavingThrowDebug	=who= =success.if:made:failed= =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = on =reallynatural.if:natural= =naturalroll= =roll|wrap:modified to = with difficulty =basediff= =moddiff|wrap:modified to = =godmode.if:(godmode)=
+CheckpointingSystem ReallyWantToDie	DEBUG: Do you really want to die?
+CheckpointingSystem TypeRetire	Type 'RETIRE' to confirm.
+CheckpointingSystem RETIRE	RETIRE
+CheckpointingSystem RetireDisappointmentWarning	If you retire this character, your score will be recorded and your character will be lost. Are you sure you want to RETIRE THIS CHARACTER FOREVER?
+CodaSystem - Prompt to leave village - Required Response	END GAME
+PsychicHunterSystem Sense Presence Message	=subject.Does:sense= =number.pluralize:a psychic presence:psychic presences= foreign to this place and time.
+PsychicHunterSystem GlimmerDescription (fragment)	Your psychic glimmer represents how noticeable you are in the vast psychic aether. As your mental mutations increase in level, so does your psychic glimmer and the frequency, strength, and number of those who desire to absorb your mind.
+PsychicHunterSystem GlimmerDescription (fragment)	Currently, you are being watched and pursued by ospreys, Ptoh's servants and birds of psychic prey who pluck larval espers from their egg sacs.
+PsychicHunterSystem GlimmerDescription (fragment)	Currently, you are being watched and pursued by harriers, Ptoh's servants and birds of psychic prey who pluck fledgling espers from the shallows.
+PsychicHunterSystem GlimmerDescription (fragment)	Currently, you are being watched and pursued by owls, Ptoh's servants and birds of psychic prey who snatch espers from the nighted weald.
+PsychicHunterSystem GlimmerDescription (fragment)	Currently, you are being watched and pursued by condors, Ptoh's servants and birds of psychic prey who snatch thriving espers from the vast wood.
+PsychicHunterSystem GlimmerDescription (fragment)	Currently, you are being watched and pursued by strixes, Ptoh's servants and birds of psychic prey who drink the blood of mature espers.
+PsychicHunterSystem GlimmerDescription (fragment)	Currently, you are being watched and pursued by eagles, Ptoh's servants and birds of psychic prey who seize powerful espers from their roosts.
+PsychicHunterSystem GlimmerDescription (fragment)	Currently, you are being watched and pursued by rukhs, Ptoh's most powerful servants and birds of psychic prey who seize masterful espers from their belfries.
+ApplyIberTraits Custom Chargen - Swimming	Suffers no movement penalty for swimming
+ApplyIberTraits Custom Chargen - Maneuvers	Can sprint and charge in deep water
+Trait Forelegged	=glyph:ChargenBullet= Forelegged: Armor worn on the forefeet averages its AV and DV separately from armor worn on the hindfeet.
+PickItem PutsOverWeightLimit	Taking =number.all.these= =number.isplural:objects:object= will put you over your weight limit. Are you sure you want to do it?
+PickTarget Radius Bar EntireMap	entire map
+PickTarget Radius Bar Radius	radius =radius|color:C=
+PickTarget Radius Bar Resize	=commandKey:V Negative= smaller  =commandKey:V Positive= larger
+PickTarget Pick Line Top Bar Cant Start	{{K|[Space]/[5]}} Start =what= - =number= =number.pluralize:square= left - {{W|Escape}}-Cancel
+PickTarget Pick Line Top Bar Can Start	{{W|[Space]/[5]}} Start =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Cancel
+PickTarget Pick Line Top Bar Started	{{W|[Space]/[5]}} End =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Clear
+Skill UI Has Power Has SP	{{W|=skill.name=}} [{{C|=skill.cost=}}sp]
+Skill UI Has Power Lacks SP	{{W|=skill.name=}} [{{R|=skill.cost=}}sp]
+Skill UI Lacks Power Has SP	{{w|=skill.name=}} [{{C|=skill.cost=}}sp]
+Skill UI Lacks Power Lacks SP	{{w|=skill.name=}} [{{R|=skill.cost=}}sp]
+BuyRandomMutation IrritableGenome	=subject.The.name's= irritable genome acts up.
+BuyRandomMutation Gain Mutation	=subject.Does:gain= gain =mutation.name=!
+ModDependencies DependencyIsOK	OK
+BuyRandomMutation Confirm Popup Text	Are you sure you want to spend =cost= mutation points to buy a new =subject.mutationTerm=?
+DynamicQuestConversationHelper reward choice dialog	=spice:quests.thanks.!random|capitalize=. Our village owes you a debt. For now, please choose a reward from our stockpile as payment for your service.
+DynamicQuestConversationHelper village zero main quest dialog	=spice:quests.thanks.!random|capitalize=. You've proven =player.reflexive= a friend to our village. Take this recoiler and return whenever your throat is dry.
+FindASiteDynamicQuestTemplate Completion muralText	Through the use of =player.their= divinely =spice:elements.$element.adjectives.!random= eyes, =player.name= discovered the lost location of =sitename=.
+FindASiteDynamicQuestTemplate Completion gospelText	Acting against the persecution of =faction.formattedName=, =player.name= led an army to the lost gates of =sitename=. =player.They= liberated its citizens, who together in =player.their= honor =spice:history.gospels.Celebration.LateSultanate.!random=.
+FindASiteDynamicQuestTemplate quest intro dialog	=spice:quests.FindaSite.travelers.intro.!random|capitalize= =spice:quests.FindaSite.travelers.cameToOurVillage.!random|capitalize=. =spice:quests.FindaSite.travelers.spokeOfPlace.!random|capitalize|a.to.an=. But they wouldn't reveal the location. =spice:quests.FindaSite.travelers.wouldYouFindIt.!random|capitalize= =spice:quests.FindaSite.travelers.greatBoon.!random|capitalize=. =spice:quests.FindaSite.travelers.rewardYou.!random|capitalize=.\n\n=spice:quests.FindaSite.typeOfDirections.$typeOfDirections.intro.!random|capitalize=.
+FindASiteDynamicQuestTemplate quest intro dialog	=spice:quests.FindaSite.records.intro.!random|capitalize=. =spice:quests.FindaSite.records.whatTreasures.!random|capitalize=? =sample.fragment:ValuedOre:precious metals|capitalize=? =sample.fragment:ArableLand:arable land|capitalize=? A =spice:commonPhrases.shrine.!random= to =quest.sacredThing=? We must know. =spice:quests.FindaSite.records.ifYouFindIt.!random|capitalize=. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.FindaSite.typeOfDirections.$typeOfDirections.intro.!random|capitalize=.
+FindASpecificItemDynamicQuestTemplate mural text	While exploring =player.zone.name=, =player.name= recovered the fabled artifact called =item.refname:withDefiniteArticle=.
+FindASpecificItemDynamicQuestTemplate gospel text	While visiting an obscure =spice:professions.$profession.guildhall=, =player.name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.refname:withDefiniteArticle=.
+FindASpecificItemDynamicQuestTemplate quest name personal favor	=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle= to Find =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=
+InteractWithAnObjectDynamicQuestTemplate muralText	While exploring =object.zone.name=, =name= =verb.pastTense= the fabled contraption called =item.the.basename=.
+InteractWithAnObjectDynamicQuestTemplate gospelText	While visiting an obscure =spice:professions.$profession.guildhall=, =name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.the.basename=.
+InteractWithAnObjectDynamicQuestTemplate quest name (50/50)	=subject.basename's|strip= Strange =plan|title=
+InteractWithAnObjectDynamicQuestTemplate quest intro	=spice:quests.InteractWithAnObject.strangeplan.intro.!random=\n\n=spice:quests.InteractWithAnObject.strangeplan.comeClose.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.myPlan.!random|capitalize=. =spice:quests.InteractWithAnObject.strangeplan.goTo.!random|capitalize=. No, I cannot tell you why. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.IRewardYou.!random|capitalize=.\n\n=spice:quests.InteractWithAnObject.strangeplan.byThe_TellNoOne.!random|capitalize=.
+InteractWithAnObjectDynamicQuestTemplate incomplete option	I haven't =verb.pastParticiple= =item.the.basename|strip= yet.
+CanTravelEvent Burning Denial	You cannot go to the world map while you are on fire.
+hostile perception verb	perceive
+Faction Heirloom Name	=spice:elements.$element.adjectives.!random= =spice:itemTypes.$type.!random= of =namedRuin=
+Faction Heirloom Article	the
+BodyPart Cybernetics Install Gospel	While wandering around =player.terrain.t=, =name= stumbled upon a clan of machine folk. Because of =player.name's|strip= =spice:elements.$element.quality.!random=, they accepted =player.objective= into their fold and helped =player.objective= Become by installing =cybernetic.a.name|strip=.
+CreatureRegionSpice builder - description postifx	Time in =locale= has altered =pronouns.possessive= features -- =fragments.commaList= -- and given them =cast=.
+Cloning Accomplishment muralText	In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.
+Cloning Accomplishment gospelText	In =year=, while traveling near =landmark.nearest=, =name= created a simulacrum of =player.reflexive= for the purpose of faking chariot accidents.
+Firefighting Rolls On Ground	=subject.Does:roll= on the ground!
+Firefighting Dodge Fail	=subject.Does:try= to beat at the flames on =object.the.name=, but =object.it.does:dodge=!
+Firefighting Phase Difference	=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!
+Firefighting On Other	=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!
+Firefighting Rolling On the Ground	=subject.Does:roll= on the ground!
+MatterPhase	solid
+MatterPhase	gas
+Saving Throw Vs Bleeding	bleeding
+Conversation HaveItem Failure Message	You do not have =amount.threshold:2:enough ==object.name|strip|amount.pluralize=.
+Beguiled Effect Journal Accomplishment Gospel	=spice:elements.$domain.weddingConditions.!random|capitalize=, =player.name= cemented =player.possessiveAdjective= friendship with =beguiled.the.faction:base= by marrying =beguiled.a.name=.
+CookingDomainArmor_OnPenetration Description	whenever =subject.thisCreature= =subject.verb:suffer= =tier|article=X or greater physical penetration,
+CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal gospelText	While traveling through =terrain.t=, =name= stopped at a tavern near =landmark.nearest=. There =subject.they= wisely declined to play a game of dice and instead supped on a nourishing serving of Eaters' nectar.
+BasicCookingEffect_Hitpoints Popup	=message=\n\n{{W|=amount.signed= =amount.pluralize:hit point= for the rest of the day}}
+CookingDomainCold_OnDealingColdDamage Description	whenever =subject.thisCreature= =subject.verb:deal= cold damage, there's a 25% chance
+CookingDomainDensity_UnitPermanentAV Accomplishment	On the =day= of =month=, =name= uncorked the cosmic wine and imbibed the forbidden starjuice. O, the mass within!
+CookingDomainDensity_UnitPermanentAV Accomplishment	Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.
+CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Description	=subject.it.does:release= an electrical discharge per Electrical Generation at rank =tier=.
+CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Description - unknown rolls	=subject.it.does:release= an electrical discharge per Electrical Generation at rank 5-6.
+CookingDomainElectric_OnElectricDamaged Description	whenever =subject.thisCreature= =subject.verb:take= electric damage, there's a 50% chance
+CookingDomainElectric_OnDealingElectricDamage Description	whenever =subject.thisCreature= =subject.verb:deal= electric damage, there's a 25% chance
+CookingDomainFear_UnitIntimidate Description - Roll unknown	Can use =skillName=. If =subject.they= =subject.verb:already:have= =skillName=, gain a =bonus.signed= bonus on the Ego roll when using =skillName=.
+CookingDomainHP_OnDamaged Description	whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance
+CookingDomainHP_OnDamaged Description - Unknown rolls	whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance
+CookingDomainHP_OnDamagedMidTier Description - Unknown rolls	whenever =subject.thisCreature= =subject.verb:take= damage, there's a 12-15% chance
+CookingDomainLove_BeguilingCharge_ProceduralCookingTriggeredAction Description	=subject.it.does:beguile= a creature as per Beguiling at rank 7-8 for the duration of this effect.
+CookingDomainMedicinal_RemoveDiseaseOnset_ProceduralCookingTriggeredAction Notification	=subject.does:feel= like =subject.they= might be fighting off any ailments =subject.it.does:have=.
+CookingDomainMedicinal_IllResistUnit Description	=subject.thisCreature= only =subject.verb:get= Ill for 1/10th the usual length of time.
+CookingDomainPhase_UnitPhaseOnDamage Description	whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance =subject.they= start phasing for 8-10 turns.
+CookingDomainPhase_UnitPhaseOnDamage Description - unknown rolls	whenever =subject.thisCreature= =subject.verb:take= damage, there's a 15-20% chance =subject.they= start phasing for 8-10 turns.
+ProceduralCookingEffectUnitMutation Description - Unknown rolls, with bonus tier	Can use =mutationName= at rank =addedTier=. If =subject.they= already =subject.verb:have= =mutationName=, it's enhanced by =bonusTier= ranks.
+CookingDomainReflect_Reflect100_ProceduralCookingTriggeredAction Description	=subject.it.does:reflect= 100% damage the next time =subject.it.does:take= damage within 50 turns.
+CookingDomainReflect_Reflect100HighTier_ProceduralCookingTriggeredAction Description	=subject.it.does:reflect= 100% damage the next 3 times =subject.it.does:take= damage within 50 turns.
+CookingDomainReflect_OnReflectedDamage Description	whenever =subject.thisCreature= =subject.verb:reflect= damage, there's a 50% chance
+CookingDomainReflect_OnReflectedDamageHighTier Description	whenever =subject.thisCreature= =subject.verb:reflect= damage, there's a 100% chance
+CookingDomainReflect_OnDamagedHighTier Description - Unknown rolls	whenever =subject.thisCreature= =subject.verb:take= damage, there's a 16-20% chance
+CookingDomainReflect_OnDamaged Description	whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance
+CookingDomainReflect_OnDamaged Description - Unknown rolls	whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance
+CookingDomainHightierRegen_RemoveDebuff_ProceduralCookingTriggeredAction Description	one of =subject.their= major negative status effects is removed at random. If no major effects, then a minor effect is removed instead.
+CookingDomainRegenLowtier_OnDamaged Description	whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance
+CookingDomainRegenLowtier_OnDamaged Description - Unknown rolls	whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance
+CookingDomainRegenHightier_OnDamaged Description - Unknown rolls	whenever =subject.thisCreature= =subject.verb:take= damage, there's a 30-40% chance
+CookingDomainRegenLowtier_OnSalve Description	whenever =subject.thisCreature= =subject.verb:use= a salve or ubernostrum injector,
+CookingDomainRubber_ExtraJump Description	Whenever =subject.thisCreature= =subject.verb:jump=, =subject.they= may immediately jump again.
+CookingDomainRubber_Extra2Jumps Description	Whenever =subject.thisCreature= =subject.verb:jump=, =subject.they= may immediately jump two more times.
+CookingDomainSpecial_UnitSlogTransform muralText	Slugform! Slugform! On the =day= of =month= in the year =year=, =subject.name= underwent the divine transformation and assumed the Slugform.
+CookingDomainSpecial_UnitSlogTransform gospelText	Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.
+CookingDomainSpecial_UnitCrystalTransform muralText	Crystalform! Crystalform! On the =day= of =month=, in the year =year=, =subject.name= underwent the divine transformation and became a crystal being.
+CookingDomainSpecial_UnitCrystalTransform muralText	=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.
+CookingDomainStrength_DismemberOrSlam_ProceduralCookingTriggeredAction Description	=subject.it.does:have= a 50% chance to Dismember or Slam =subject.their= opponent.
+CookingDomainTeleport_UnitBlink Description	Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's =tier.a.number=% chance =subject.it.does:teleport= to a random space on the map instead.
+CookingDomainTeleport_UnitBlink Description - Unknown rolls	Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's a 20-25% chance =subject.it.does:teleport= to a random space on the map instead.
+CookingDomainTongue_ThreeTongues_ProceduralCookingTriggeredAction Description	=subject.it.does:shoot= out up to three sticky tongues per Sticky Tongue at rank 10.
+FungalSporeInfection Effect Accomplishment	You contracted =object.name= on your =part.ordinalName=, endearing =subject.reflexive= to fungi across Qud.
+FungalSporeInfection Effect Mural	Bless the =day= of =month=, when =name= cemented a historic alliance with fungi by contracting =object.name= on =player.their= =part.ordinalName=!
+FungalSporeInfection Effect Gospel	While traveling around =player.terrain.t=, =name= discovered =player.landmark.nearest=. There =player.subjective= befriended fungi and contracted =object.name= on =player.their= =part.ordinalName=.
+Glotrot Effect Apply Accomplishment Mural	Woe to the scoundrels and dastards who conspired to have =name= contract the rotting tongue!
+Glotrot Effect Apply Accomplishment Gospel	Near the location of Golgotha, =name= was captured by bandits. =player.Subjective= languished in captivity for =captivityTime= years, eventually contracting glotrot before escaping to =player.terrain.t=.
+Glotrot Effect Remove Accomplishment Mural	Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of the rotting tongue!
+Glotrot Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted glotrot. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
+Glotrot Effect Regrow Tongue Accomplishment Mural	Remember the =day= of =month=, in the year of =year=, when through sheer strength of will =name= regrew =player.their= tongue.
+Glotrot Effect Regrow Tongue Accomplishment Gospel	One auspicious eve while exploring the chutes of Golgotha, =name= dreamed that =player.subjective= contracted a rotting disease and that =player.their= tongue festered and fell out. From then on, =name= vowed to always keep =player.their= tongue on =player.their= person.
+Glotrot Effect Tongue Rotted Accomplishment Mural	On =day= of =month=, in the year of =year=, =name= took a vow of silence and removed =player.their= own tongue.
+Glotrot Effect Tongue Rotted Accomplishment Gospel	One auspicious eve while exploring the chutes of Golgotha, =name= dreamed that =player.subjective= contracted a rotting disease and that =player.their= tongue festered and fell out. From then on, =name= vowed to always keep =player.their= tongue on =player.their= person.
+Ironshank Effect Apply Accomplishment Mural	Woe to the scoundrels and dastards who conspired to have =name= contract Stiff Leg!
+Ironshank Effect Apply Accomplishment Gospel	Near the location of Golgotha, =name= was captured by bandits. =player.Subjective= languished in captivity for =captivityTime= years, eventually contracting ironshank before escaping to =player.terrain.t=.
+Ironshank Effect Remove Accomplishment Mural	Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of ironing leg!
+Ironshank Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted ironshank. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
+Monochrome Effect Apply Accomplishment Mural	Woe to the scoundrels and dastards who conspired to have =name= contract univision!
+Monochrome Effect Apply Accomplishment Gospel	Near the location of Omonporch, =name= was captured by bandits. =player.Subjective= languished in captivity for =captivityTime= years, eventually contracting monochrome before escaping to =player.terrain.t=.
+Monochrome Effect Remove Accomplishment Mural	Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of greying eye!
+Monochrome Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted monochrome. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
+ElectromagneticPulsed Effect Tag	[{{W|EMP}}]
+Lovesick Effect Mural Text	The troubadour-hero =name= rode the tides of =player.their= passions and shipwrecked on the shores of =object.a.name=.
+Lovesick Effect Gospel Text	=spice:elements.$element.weddingConditions.!random|capitalize=, =name= cemented =player.their= friendship with =player.the.faction:base= by marrying =object.a.name=.
+Lovesick Effect Cured Mural Text	The call of the sea rang through the troubadour-hero =name= once again, and =player.they= set sail from the familiar shore of =object.a.name=.
+Lovesick Effect Cured Gospel Text	=spice:elements.$element.weddingConditions.!random|capitalize=, =name= cemented =player.their= friendship with =player.the.faction:base= by annulling =player.their= marriage to =object.a.name=.
+RealityStabilized FailedToContest Popup, has face and feels pain	You try to push through the normality lattice, but it snaps back into place. You wince in pain.
+RealityStabilized FailedToContest - Player Witnessing	You feel a psychic thud as =object.does:push= against the structure of spacetime and =object.verb:fail= to break through.
+RealityStabilized FailedToContest - Player Witnessing, not identified	You feel a psychic thud as someone pushes against the structure of spacetime and fails to break through.
+RealityStabilized Contested - Player Witnessing	You feel a psychic whiff as =object.does:push= past resistance in the structure of spacetime.
+RealityStabilized Contested - Player Witnessing, not identified	You feel a psychic whiff as someone pushes past resistance in the structure of spacetime.
+RealityStabilized ShortCircuitDevice, no user	=subject.The.name:notAsPossessed:includeAdjunctNoun= =subject.verb:shower= sparks everywhere.
+RealityStabilized ShortCircuitDevice, player user	=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:emit= a shower of sparks!
+RealityStabilized ShortCircuitDevice, other user	=user.The.name's:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.
+RealityStabilized blocked by solid, metal	=subject.the.name= {{electrical|=subject.verb:spark= and =subject.verb:buzz=}} for a moment, but nothing else happens.
+RealityStabilized blocked by solid	=subject.the.name= {{C|=subject.verb:shift= and =subject.verb:waver=}} for a moment, but nothing else happens.
+Rooted Apply	=subject.Does:take= root.
+Shrunken Effect DisplayName	{{c|shrunken}}
+Shrunken Effect Wall	Shrunken: can be walked over and seen over.
+Shrunken Effect Item	Shrunken
+Shrunken Effect Gigantic	No longer gigantic. -75% Strength\n+25% Agility\n-25% move speed
+Shrunken Effect	Shrunken -75% Strength\n+25% Agility\n-25% move speed
+Shrunken Effect Remove	=subject.Does:return= to =subject.its= normal size.
+WakingDream peaceful muralText	=spice:commonPhrases.blessed.!random|capitalize= =name= dreamed of a thousand years of peace, and the people of Qud =spice:history.gospels.Celebration.LateSultanate.!random= in =spice:commonPhrases.celebration.!random=.
+WakingDream peaceful gospelText	One auspicious evening, =name= had a dream that =player.subjective= =player.verb:were:afterPronoun= not =name= but =player.verb:were:afterPronoun= instead the =objectblueprint.name|strip= =object.name=. After a full otherlife, =player.subjective= woke from the dream in a state of deep peace.
+WakingDream fitful muralText	=spice:commonPhrases.blessed.!random|capitalize= =name= dreamed of a thousand years of woe, and the people of Qud =spice:history.gospels.Celebration.LateSultanate.!random= in =spice:commonPhrases.woe.!random=.
+WakingDream fitful gospelText	One auspicious evening, =name= had a dream that =player.subjective= =player.verb:were:afterPronoun= not =name= but =player.verb:were:afterPronoun= instead the =objectblueprint.name|strip= =object.name=. After a full otherlife, =player.subjective= woke from the dream in a state of deep horror.
+CellTeleport default arriveVerb	appear
+CellTeleport default LeaveVerb	disappear
+TeleportTo default leaveVerb	disappear
+TeleportTo default arriveVerb	appear
+GameObject ConfirmUseImportant ConfirmationPopup	=subject.Does:are:single= important. Are you sure you want to =verb= them =extra=?
+GameObject ConfirmUseImportant DefaultVerb	use
+RandomlySpendPoints spentPointsReport fragment	=subject.Possessive= base rank in =mutation.name= increases to =mutation.baseLevel|rules=
+GameObject GetDescriptiveCategory - everything else	item
+ConfirmMoveInto LiquidPool Up or Down	There =pool.is= a dangerous-looking =pool.short= that way. Do you want to go =direction.toward= and start swimming?
+ConfirmMoveInto LiquidPool Up or Down	There =pool.is= =pool.a.name= that way. Do you want to go =direction.toward= and start swimming?
+ConfirmMoveInto LiquidPool	There =pool.is= a dangerous-looking =pool.short= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.
+ConfirmMoveInto LiquidPool	There =pool.is= =pool.a.name= that way. Move =direction.expandedDirection= again to enter =pool.them= and start swimming.
+AutogetBlacklist StopAutogettingItem Announcement	You will no longer autoget any type of =object.name:single=.
+AutogetBlacklist ResumeAutogettingItem Announcement	You will now autoget =object.pluralName:single= again.
+RandomAltarBaetyl Bestowal Item Name (namedRuin)	the =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random= of =ruins.text=
+RandomAltarBaetyl Journal Accomplishment Gospel/Mural	While leading a small army through =zone.prosaic=, =name= demanded that a local baetyl use its powers to transmute =demand= into =reward|lower=.
+RandomAltarBaetyl	I ACCEPT YOUR OFFERING!\n\n=subject.Does:give:withTitles= you =reward=!
+Body Severed Limb Description	Dried =subject.bleedLiquid= crusts on the severed =limb.name= of =subject.a.name:single:withTitles|strip=.
+Body Limb Dismember Mural	While fighting a battle to protect the practice of =spice:elements.$element.practices.!random=, =name= valorously had =player.possessive= =limb.ordinalName= dismembered.
+Body MissingParts Description	=subject.It.is= missing =mainSummary.andList=, and so =subject.it.does:do= not have the use of =abstractSummary.orList=.
+Tattoos Description Line - Engraving	=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:an engraving:engravings= of =descriptions.andList|ensureEndMark=
+Tattoos Description Line - Tattoo	=subject.Their= =part.name= =part.isPlural:bear:bears= =descriptions.pluralize:a tattoo:tattoos= of =descriptions.andList|ensureEndMark=
+EskhindSonnetBook Verse 1 Line 1	When =a1=
+EskhindSonnetBook Verse 1 Line 2	and =b1=
+EskhindSonnetBook Verse 1 Line 3	When =a2=
+EskhindSonnetBook Verse 1 Line 4	and =b2=
+EskhindSonnetBook Verse 2 Line 1	But then =c1=
+EskhindSonnetBook Verse 2 Line 2	and so =d1=
+EskhindSonnetBook Verse 2 Line 3	So as =c2=
+EskhindSonnetBook Verse 2 Line 4	That's when =d2=
+EskhindSonnetBook Verse 3 Line 1	What need have we for =e1=
+EskhindSonnetBook Verse 3 Line 2	Our parents will not =f1=
+EskhindSonnetBook Verse 3 Line 3	What do we gain from =e2=
+EskhindSonnetBook Verse 3 Line 4	Our village shall not =f2=
+activated ability classes	Items
+AlgalHairTangle GetShortDescriptionEvent	There is a =chance=% chance when hit by a melee attack that the attack is absorbed by the tangle with no damage.
+AlgalHairTangle Caught with a weapon	=subject.The.name's= =weapon.name= =weapon.verb:get= caught in =object.the.name's= =tangle.name=! =weapon.It.does:fail= to harm =object.objective=.
+AlgalHairTangle Caught without a weapon	=subject.The.name's= attack gets caught in =object.the.name's= =tangle.name=! It fails to harm =object.objective=.
+JollyWalkers New Friend	The jolly befriend =object.a.name=!
+Joppa Zealot Yells	Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.
+TreasureGrass Grab Target	Grab Target
+treasure grass grabbed	grabbed
+treasure grass by	by
+Treasure grass takes hold of	=subject.T= =verb:take= hold of =object.t= too.
+TreasureGrass before projectile hit	=subject.T= =verb:part= in half and =object.t= passes through harmlessly.
+FabricateFromSelf Default FabricateVerb	fabricate
+FabricateFromSelf MessageLog	=subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= from =source=.
+GivesRep DeathCurse Mural Text	Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= attacked =name=, =object.its= water-sib, and =name= was forced to slay =object.them=. Deep in grief, =name= wept for one year.
+GivesRep DeathCurse Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender before tragically realizing =spice:pronouns.subject.!random= was =player.possessiveAdjective= water-sib.
+GivesRep Death Mural Text	In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.
+GivesRep Death Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender =spice:elements.$domain.murdermethods.!random=.
+Grabber Default StuckAdjective	grabbed
+Grabber Default StuckPreposition	by
+LevelAttributesGain	=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute
+LevelMutationGain	=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:rank= of =mutation=
+LevelABGain	=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute
+NutritionStage Famished	Famished
+Swarmer Alpha Desc	Swarm Alpha: As long as =subject.thisCreature= =subject.verb:are= adjacent to =subject.its= target, =subject.it.does:grant= =bonus= to the swarm bonuses of each other swarmer who is adjacent to =subject.its= target.
+Swarmer Desc	Swarmer: =subject.ThisCreature= =subject.verb:receive= +1 to hit in melee and +1 to penetration rolls for each other hostile swarmer beyond the first who is in another square adjacent to =subject.its= target. (currently =bonus.signed=)
+CyberneticsDomecast ActiveAbility Name	Change Domecast Orientation
+CyberneticsDomecast Short Description Postfix	The antenna is oriented for =eastWestMode.if:east/west:north/south= scanning.
+CyberneticsDomecast Location Revealed	By astronomical calculation, you discover =mapNote.text= =dir.to.the.direction=!
+CyberneticsDomecast Select Orientation Popup Title	Select Orientation
+CyberneticsDomecast Select Orientation Popup Description	Choose an orientation for the Domecast antenna
+hostile perception verb	detect
+CyberneticsSocialCoprocessor Tech-Scanning Status Name	SocialCoprocessor
+CyberneticsSocialCoprocessor GetCyberneticsBehaviorDescriptionEvent Description	Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.\nReputation costs in the water ritual are reduced by =ritualCostReduction=%.\nYou may Proselytize =proselytizeLimitBonus.things:additional creature=.\nCompute power on the local lattice increases this implant's effectiveness.
+MakersMark - Description message	=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.
+OpeningStory Mural Text	On the auspicious =day= of =month=, =player.name= arrived in =villageName= and began =player.their= prodigious odyssey through Qud.
+OpeningStory Gospel	At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =villageName= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =player.name=, and after =player.subjective= came and left, the people of =villageName= built a monument to =name= and thenceforth called =player.objective= =elementNoun|title=-in-=color|title=.
+SkrefCorpseLoot Mural	On the =day= of =month=, a fallen cherub gifted his broken wings to the traveler =name=.
+SkrefCorpseLoot Gospel	On the =day= of =month=, =name= stumbled upon the flattened remains of a vainglorious humanoid. From that day forth, =name= always kept some mechanical wings on =player.their= person.
+VillageStoryReveal AddStory Painting	Painted: This object is painted with a scene from the history of the village {{M|=villageName=}}:\n\n=event=
+VillageStoryReveal AddStory Engraving	Engraved: This object is engraved with a scene from the history of the village {{M|=villageName=}}:\n\n=event=
+VillageStoryReveal AddStory Monument	This object is a monument to a scene from the history of the village {{M|=villageName=}}:\n\n=event=
+VillageStoryReveal AddStory Holographic	Holographic: This hologram depicts a scene from the history of the village {{M|=villageName=}}:\n\n=event=
+VillageStoryReveal AddStory CustomStyle	=style|capitalize=: This object bears =style|article= commemorating a scene from the history of the village {{M|=villageName=}}:\n\n=event=
+Food Consume Failure Gross	=subject.Does:are= not hungry enough to bring =subject.itself= to eat =object.indicativeDistal=.
+Rebekahs tombstone engraving	=spice:tombstones.intro.!random=\n\n=name=\n\nSuccumbed to glotrot.\n\n=stringgamestate:MarkOfDeath=
+SultanShrine Description	The shrine depicts a significant event from the life of the ancient sultan =sultanName=:\n\n=gospel=
+SultanShrine Relic Discovery Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= recovered =relic=, a historic relic once thought lost to the sands of time.
+SultanShrine Relic Discovery Gospel	In an excavation at a site of deep history near =location=, =name= recovered =relic=, the historic relic once thought lost to the sands of time.
+TeleportGate DisplayName Base	secant
+TeleportGate DisplayName Base	=n=-ring
+Mutated Ape Taunt Ability	Taunt
+MutatedApe Taunt Activate	=subject.Does:beat= =subject.their= chest and =subject.verb:taunt= =subject.their= opponents!
+MutatedApe Taunt Success	=object.Does:rush= =subject.the.name= in rage!
+MutatedApeTaunted DisplayName	{{R|taunted}}
+MutatedBear Maul Activate	=subject.Does:maul= =object.the.name= and =object.they= =object.verb:remain:afterpronoun= prone.
+MutatedBear Roar Ability	Roar
+MutatedBear Roar Activate	=subject.Does:roar= ferociously!
+Mutated Bush Trim Ability	Trim Self
+Trim Pick Faction Title	Choose a faction to look like.
+Trim Pick Faction Success	=subject.Does:trim= into a shape pleasing to =faction.formattedName=.
+MutatedBush Hide LostTarget	=object.The.name= loses track of =subject.the.name=.
+Chameleon Camouflage Olfactory	=object.Does:sniff= =subject.the.name= out!
+Chameleon Camouflage Auditory	=object.Does:hear= =subject.the.name= move!
+Mutated Crab Trash Scoop Success	=subject.Does:rifle= through =object.the.name=, and find =item.a.name=.
+Mutated Dog Growl Ability	Growl
+Mutated Dog Growl Limit	=subject.They= can now subdue up to {{rules|=value=}} creatures by growling
+Growl Target Picker Title	Growl
+Growl Select Target	Who would you like to growl at?
+Growl Fail Target Self	You can't growl at =subject.itself=!
+Growl Dismiss	You scare =object.the.name= away with your growl. =object.They= will no longer follow you.
+Growl Fail NoPenetration	=object.Does:are= unconvinced by your growls.
+Growl Fail MaxCanines	You are already at your maximum number of canine followers.
+Growl Success	=subject.Does:subdue= =object.the.name= into joining =subject.them=.
+Mutated Equine Kick Ability	Kick
+MutatedEquine GetRunningBehavior Ability Name	Gallop
+MutatedEquine GetRunningBehavior Verb	gallop
+MutatedEquine Kick NoHindWeapon	You do not have anything to kick with.
+Kick Target Picker Title	Kick
+MutatedEquine Galloping Trample Success	=subject.Does:trample= =object.the.name= out of =subject.their= way.
+MutatedEquine Galloping Trample Failure	=subject.Does:are= stopped short by =object.a.name=.
+Mutated Frog Jump Range	=subject.They= gain {{rules|=value=}} jump distance
+MutatedPlant NoCook	You cannot eat food.
+MutatedPlant NoDigest	You cannot digest food.
+MutatedPlant GrowLimb Parent Title	Choose new growth to put out
+MutatedPlant GrowLimb Child Title	Choose new growth to put out - =parent.name=
+ActivePartStatus	NeedsSubject
+ActivePartStatus	EMP
+ActivePartStatus	NotHanging
+ActivePartStatus	SwitchedOff
+ActivePartStatus	RealityStabilized
+ActivePartStatus	LimbIncompatible
+ActivePartStatus	PrimarySystemOffline
+ActivePartStatus	ProcessInputInvalid
+ActivePartStatus	LocallyDefinedFailure
+Inventory CommandEquipObject Error	=subject.T=] Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)
+AccelerativeTeleporter Techscan Failure	NoGroundContact
+ActiveLightSource Description Postfix (conditional, limited range)	When =conditions.andList=, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=
+ActiveLightSource Description Postfix (conditional, unlimited range)	When =conditions.andList=, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens=
+ActiveLightSource Description Postfix (operational, limited range)	While operational, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=
+ActiveLightSource Description Postfix (operational, unlimited range)	While operational, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens=
+AnimateObject Mural	While traveling in =zone.prosaic=, =name= performed a sacred ritual with =object.a.name=, imbuing =object.them= with life and arranging =object.them= =spice:elements.$domain.babeTrait.!random=. Many of the local denizens declared it a miracle. Some weren't so sure.
+AnimateObject Gospel	While traveling in =zone.prosaic=, =name= performed a sacred ritual with =object.a.name=, imbuing =object.them= with life and arranging =object.them= =spice:elements.$domain.babeTrait.!random=. Many of the local denizens declared it a miracle.
+ArkCore Are You Sure Text	Opening the ark will expose its nondeterministic core to the chamber's ambient normality and irrevocably damage Resheph. Continue?\n\nType =prompt= to confirm.
+Banner Description	Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.
+BootSequence Default VerbOnBootInitialized	beep
+BootSequence Default VerbOnBootDone	click
+BootSequence Default VerbOnBootAborted	bloop
+Bootsequence Description	=subject.Its= readout indicates that =subject.its= startup sequence will take an estimated =timeLeft.cardinal= more =timeLeft.pluralize:round=.
+Butcherable Butcher Message	=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =amount.cardinal= =result.name|pluralize=.
+Butcherable Butcher Message Amount 1	=subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.
+CancelRangedAttacks RulesPostfix PowerSensitive	When activated, =chance=% chance of stopping ranged attacks. =part.statusSummary|when#notTinkering|addParens=
+CancelRangedAttacks RulesPostfix NotPowerSensitive	=chance=% chance of stopping ranged attacks. =part.statusSummary|when#notTinkering|addParens=
+ComputeNode RulesPostfix Implanted ChargeUsed	When implanted and powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=
+ComputeNode RulesPostfix Implanted NoChargeUsed	When implanted, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=
+ComputeNode RulesPostfix ChargeUsed	When powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=
+ComputeNode RulesPostfix Passive/Always	Provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=
+DecoyHologramEmitter Hologram Description	Light stammers in parallax to form the image of an object. =subject.description.short=
+DeployableInfrastructure Default Noun	tech
+DeployableInfrastructure Default Verb	deploy
+DismemberAdjacentHostiles Techscanning NameForStatus	AntipersonnelSystems
+Displacer Techscanning NameForStatus	SpatialTransposer
+DoubleEdge Description Two Parts	Take =received.abs=% =received.threshold:0:more:less= damage =bothSignsAreSame.if:and:but= deal =dealt.abs=% =dealt.threshold:0:more:less= damage
+Drill Description Hit Count	=usesCharge.if:When powered, destroys:Destroys= walls after =hitCount.things:penetrating hit=.
+Engraver NameForStatus	PrecisionEngraver
+Engraver Too Many	There are too many engravings on =object.the.name's= =part.ordinalName= to add more.
+Engraver Can't Apply Inappropriate Part	=object.The.name's= =part.ordinalName= can't be engraved because =part.ifPlural:they aren't:it isn't= a hard enough body part.
+FactionDeed Owner Confirm	=object.Does:are= not owned by you, and using =object.them= will consume =object.them=. Are you sure you want to do so?
+FactionDeed Owner Confirm From Container	=container.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?
+FeelingOnTarget RulesPostfix	=chance=% chance for hostile creatures to wander away disinterestedly when they first notice you
+FlareCompensation RulesPostfix Flash	Offers protection against visual flash effects. =part.statusSummary|when#notTinkering|addParens=
+FungalInfection Cure body	The infected crust of skin on =subject.the.name's:withTitles= body loosens and breaks away.
+FungalInfection Cure Accomplishment MuralText	Bless the =day= of =month=, when =name= dissolved a sham alliance with the treacherous fungi by curing the =object.name|strip= infection on =player.their= =part.ordinalName=.
+FungalInfection Cure Accomplishment Gospel	While traveling around =player.terrain.t=, =name= stumbled upon a clan of fungi performing a secret ritual. Because of =name|'s= =spice:elements.$domain.quality.!random=, they furiously rebuked =player.objective= and dissolved the =object.name|strip= infection on =name|'s= =part.ordinalName=.
+MumblesInfection EnteredCell reveal a secret	The mouths on your skin begin to mumble coherently, revealing the wisdom of a trillion microbes:\n\n=secret.revealed.text=
+PaxInfection BeforeApplyDamage	=subject.The.name's:withTitles= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.
+PuffInfection FireEvent BeforeApplyDamage	=subject.The.name's:withTitles|colorSafe= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.
+GasTumbler NameForStatus TechScanning	GasDensifier
+GenocideCurio RulesPostfix	On activation, this item obliterates all nearby members of a faction chosen from among those that existed during the time of the sultanate.
+GeomagneticDisc SignalFailure	A loud buzz is emitted. The failure glyph flashes on the side of =object.the.name=.
+GeomagneticDisc SignalLowPower	A loud buzz is emitted. The low power glyph flashes on the side of =object.the.name=.
+Graffitied AddGraffiti Infix	Graffiti is scrawled across the surface. It reads: \n\n"=text|color#foreground="\n
+Harvestable FromRandomTable ShowSource	=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.
+Harvestable ShowSource	=subject.Does#verb= =object.a.name= =subject.formatDirection:ifAny#direction= into =amount.a.or.cardinal.names#result=.
+HighBitBonus RulesPostfix	=chance=% chance when disassembling an artifact that you receive =amount= extra =amount.pluralize:bit= of the highest tier
+HologramProjector NameForStatus TechScanning	Holography
+Insulating RulesPostfix	Severity of cooling effects reduced by =amount=%. Cold damage reduced by =amount=%.
+IProgrammableRecoiler ImprintFail InsufficientCharge	=subject.Does:do= not have enough charge to be imprinted with the current location.
+IProgrammableRecoiler Imprint Success	=subject.Does:vibrate= as the current location is imprinted in =subject.its= geospatial core.
+ITeleporter FailureDescription FAIL_WORLD	RelativityCompensationFailure
+ITeleporter FailureDescription FAIL_PLANE	QuantumPhaseMismatch
+ITeleporter FailureDescription FAIL_PROTOCOL	ProtocolMismatch
+ITeleporter Fail THIN NoMeaningThick	=subject.Does:are= encoded with an imprint of the Thin World that has no meaning in the Thick World.
+ITeleporter Fail THIN NoMeaningPresentContext	=subject.Does:are= encoded with an imprint of the Thin World that has no meaning in your present context.
+ITeleporter Fail NoMeaningPresentContext	=subject.Does:are= encoded with an imprint that has no meaning in your present context.
+ITeleporter Fail PLANE ImprintOfRemotePocketDimension	=subject.Does:are= encoded with the imprint of a remote pocket dimension, =plane=, that is inaccessible from your present vibrational plane.
+ITeleporter Fail Booting	=subject.Does:hum= for a moment, then powers down. =subject.It.does:don't= have enough charge to function.
+LowStatBooster RulesPostfix	=amount.signed= to the lowest of =statlist.orList=. =part.statusSummary|addParens=
+MapReveal NotOwned Warning	=subject.Does:are= not owned by you, and using =subject.them= will consume =subject.them=. Are you sure you want to do so?
+MapReveal Ordinary	=subject.Does:seem= to be behaving as nothing more than an ordinary piece of paper.
+MechanicalWings Warning AbovePit	It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?
+MovespeedInLiquid RulesPostfix	=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of =liquid=
+MovespeedInLiquid RulesPostfix	=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of liquid
+MultiIntPropertyChanger NameForStatus TechScanning	ActiveSystems
+MultiNavigationBonus LostReduced AllTerrain	Chance of becoming lost reduced by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostReduced OtherTerrain	Chance of becoming lost in other terrain reduced by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostReduced CertainTerrain	Chance of becoming lost in certain terrain reduced by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostReduced SpecificTerrain	Chance of becoming lost in =skill.terrain= reduced by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostIncreased AllTerrain	Chance of becoming lost increased by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostIncreased OtherTerrain	Chance of becoming lost in other terrain increased by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostIncreased CertainTerrain	Chance of becoming lost in certain terrain increased by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostIncreased SpecificTerrain	Chance of becoming lost in =skill.terrain= increased by =min.range#max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostRandom AllTerrain	Chance of becoming lost adjusted by =min.range: to #max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostRandom OtherTerrain	Chance of becoming lost in other terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostRandom CertainTerrain	Chance of becoming lost in certain terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=
+MultiNavigationBonus LostRandom SpecificTerrain	Chance of becoming lost in =skill.terrain= adjusted by =min.range: to #max=%. =part.statusSummary|addParens=
+PartsGas NameForStatus Techscanning	GasDispersal
+PartsGas RulesPostfix Always CircularRadius	Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=
+PartsGas RulesPostfix Always Squares	Repels gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=
+PartsGas RulesPostfix Maybe Nearby	=chance=% chance per turn to repel gases near =part.operationalScope=. =part.statusSummary|addParens=
+PartsGas RulesPostfix Maybe CircularRadius	=chance=% chance per turn to repel gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=
+PartsGas RulesPostfix Maybe Squares	=chance=% chance per turn to repel gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=
+PointDefense NameForStatus TechScanning	PointDefenseTracking
+PointDefense Intercept OutOfPhase	=subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:pass= through =object.them=!
+PointDefense Intercept FailsOtherReason	=subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:fail= to affect =object.them=!
+PointedAsteriskBuilder Accomplishment MuralText	In a chivalric rite of thanks to their creator, the first slynth transformed into a star and gifted itself to =name=.
+PointedAsteriskBuilder Accomplishment GospelText	Atop an overgrown recoming pad deep in the wilds of the Palladium Reef, =subject.name= met with an artisan plant and commissioned a token that looked like an asterisk of =points.cardinal= points. They called it =object.the.name:asIfKnown|strip=.
+PoweredFloating NameForStatus TechScanning	HoverSystems
+PsychicMeridian AfflictNosebleed	=subject.Does:impale= =subject.itself= on =object.the.name's:withTitles= psychic barbs.
+QuickenMind SomeCooldowns Success	You are quickened with creative energy! The =cooldowns.pluralize:cooldown= on =cooldowns.andList= =cooldowns.pluralize:is= refreshed.
+RandomLongRangeTeleportOnDamage RulesPostfix ShortDescription WhenActivated	When activated, =chance=% chance of being randomly long-range teleported when taking =avoidable.if:avoidable= damage.
+RandomLongRangeTeleportOnDamage RulesPostfix ShortDescription AlwaysOn	=chance=% chance of being randomly long-range teleported when taking =avoidable.if:avoidable= damage.
+RecoilOnDeath NameForStatus TechScanning	EmergencyMedEvac
+ReduceCooldowns RulesPostfix Powered PercentageReduction Inclusive	When powered, provides =min.range#max=% reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentageReduction Exclusive	When powered, provides =min.range#max=% reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentageReduction All	When powered, provides =min.range#max=% reduction in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix PercentageReduction Inclusive	Provides =min.range#max=% reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix PercentageReduction Exclusive	Provides =min.range#max=% reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentagePenalty Inclusive	When powered, causes =min.range: to #max=% increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentagePenalty Exclusive	When powered, causes =min.range: to #max=% increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentagePenalty All	When powered, causes =min.range#max=% increase in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix PercentagePenalty Inclusive	Causes =min.range#max=% increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix PercentagePenalty Exclusive	Causes =min.range#max=% increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentageRandom Inclusive	When powered, confers =min.range#max=% reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentageRandom Exclusive	When powered, confers =min.range#max=% reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered PercentageRandom All	When powered, confers =min.range#max=% reduction/increase in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix PercentageRandom Inclusive	Confers =min.range#max=% reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix PercentageRandom Exclusive	Confers =min.range#max=% reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix PercentageRandom All	Confers =min.range#max=% reduction/increase in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix Powered LinearReduction Inclusive	When powered, provides =min.range#max= =number.isplural:points:point= of reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered LinearReduction Exclusive	When powered, provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered LinearReduction All	When powered, provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix LinearReduction Inclusive	Provides =min.range#max= =number.isplural:points:point= of reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix LinearReduction Exclusive	Provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix LinearReduction All	Provides =min.range#max= =number.isplural:points:point= of reduction in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix Powered LinearPenalty Inclusive	When powered, causes =min.range#max= =number.isplural:points:point= of increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered LinearPenalty Exclusive	When powered, causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered LinearPenalty All	When powered, causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix LinearPenalty Inclusive	Causes =min.range#max= =number.isplural:points:point= of increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix LinearPenalty Exclusive	Causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix LinearPenalty All	Causes =min.range#max= =number.isplural:points:point= of increase in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix Powered LinearRandom Inclusive	When powered, confers =min.range#max= =number.isplural:points:point= of reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered LinearRandom Exclusive	When powered, confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix Powered LinearRandom All	When powered, confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities.
+ReduceCooldowns RulesPostfix LinearRandom Inclusive	Confers =min.range#max= =number.isplural:points:point= of reduction/increase in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix LinearRandom Exclusive	Confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities other than =abilities.andList|strip=.
+ReduceCooldowns RulesPostfix LinearRandom All	Confers =min.range#max= =number.isplural:points:point= of reduction/increase in the cooldowns of activated abilities.
+ReduceEnergyCosts RulesPostfix Powered PercentageReduction IncludedAndExcluded	When powered, provides =min.range#max=% reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix Powered PercentageReduction Included	When powered, provides =min.range#max=% reduction in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix Powered PercentageReduction Excluded	When powered, provides =min.range#max=% reduction in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix PercentageReduction IncludedAndExcluded	Provides =min.range#max=% reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix PercentageReduction Included	Provides =min.range#max=% reduction in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix PercentageReduction Excluded	Provides =min.range#max=% reduction in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix Powered PercentageIncrease IncludedAndExcluded	When powered, causes =min.range#max=% increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix Powered PercentageIncrease Included	When powered, causes =min.range#max=% increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix Powered PercentageIncrease Excluded	When powered, causes =min.range#max=% increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix PercentageIncrease IncludedAndExcluded	Causes =min.range#max=% increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix PercentageIncrease Included	Causes =min.range#max=% increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix PercentageIncrease Excluded	Causes =min.range#max=% increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix Powered PercentageRandom IncludedAndExcluded	When powered, confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix Powered PercentageRandom Included	When powered, confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix Powered PercentageRandom Excluded	When powered, confers =min.range#max=% reduction/increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix PercentageRandom IncludedAndExcluded	Confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix PercentageRandom Included	Confers =min.range#max=% reduction/increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix PercentageRandom Excluded	Confers =min.range#max=% reduction/increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix Powered LinearReduction ExplicitScope	When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction =scopedescription=.
+ReduceEnergyCosts RulesPostfix Powered LinearReduction IncludedAndExcluded	When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix Powered LinearReduction Included	When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix Powered LinearReduction Excluded	When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix Powered LinearReduction All	When powered, provides =min.range#max= =number.ifPlural:points:point= of reduction in action costs.
+ReduceEnergyCosts RulesPostfix LinearReduction ExplicitScope	Provides =min.range#max= =number.ifPlural:points:point= of reduction =scopedescription=.
+ReduceEnergyCosts RulesPostfix LinearReduction IncludedAndExcluded	Provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix LinearReduction Included	Provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix LinearReduction Excluded	Provides =min.range#max= =number.ifPlural:points:point= of reduction in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix LinearReduction All	Provides =min.range#max= =number.ifPlural:points:point= of reduction in action costs.
+ReduceEnergyCosts RulesPostfix Powered LinearIncrease ExplicitScope	When powered, causes =min.range#max= =number.ifPlural:points:point= of increase =scopedescription=.
+ReduceEnergyCosts RulesPostfix Powered LinearIncrease IncludedAndExcluded	When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix Powered LinearIncrease Included	When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix Powered LinearIncrease Excluded	When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix Powered LinearIncrease All	When powered, causes =min.range#max= =number.ifPlural:points:point= of increase in action costs.
+ReduceEnergyCosts RulesPostfix LinearIncrease ExplicitScope	Causes =min.range#max= =number.ifPlural:points:point= of increase =scopedescription=.
+ReduceEnergyCosts RulesPostfix LinearIncrease IncludedAndExcluded	Causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix LinearIncrease Included	Causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix LinearIncrease Excluded	Causes =min.range#max= =number.ifPlural:points:point= of increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix LinearIncrease All	Causes =min.range#max= =number.ifPlural:points:point= of increase in action costs.
+ReduceEnergyCosts RulesPostfix Powered LinearRandom ExplicitScope	When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase =scopedescription=.
+ReduceEnergyCosts RulesPostfix Powered LinearRandom IncludedAndExcluded	When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix Powered LinearRandom Included	When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix Powered LinearRandom Excluded	When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix Powered LinearRandom All	When powered, confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in action costs.
+ReduceEnergyCosts RulesPostfix LinearRandom ExplicitScope	Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase =scopedescription=.
+ReduceEnergyCosts RulesPostfix LinearRandom IncludedAndExcluded	Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions, except for =excluded.andList= ones.
+ReduceEnergyCosts RulesPostfix LinearRandom Included	Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of =included.andList= actions.
+ReduceEnergyCosts RulesPostfix LinearRandom Excluded	Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in the action costs of actions other than =excluded.andList=.
+ReduceEnergyCosts RulesPostfix LinearRandom All	Confers =min.range#max= =number.ifPlural:points:point= of reduction/increase in action costs.
+ReflectProjectiles DefaultVerb	reflect
+RocketSkates JumpedEvent	A {{fiery|jet of flame}} shoots out of =object.the.name:asPossessed:secondPerson=!
+Stopsvaalinn Techscanning NameForStatus	ForceEmitter
+SummoningCurio ActivateCurio Popup	You activate the curio and toss it on the ground. It erupts into a throng of tiny polygons, which amalgamate into a fully formed =creature.displayNameOnlyDirect|strip=.
+SummoningCurio RulesPostfix ShortDescription	Fabricates one =creature.displayNameOnlyDirect|strip=, cognitively altered to like you.
+TattooGun NameForStatus	IntradermalInjector
+TattooGun Too Many	There are too many tattoos on =object.the.name's= =part.ordinalName= to add more.
+TattooGun Can't Apply Inappropriate Part	=object.The.name's= =part.ordinalName= can't be tattooed because =part.ifPlural:they don't:it doesn't= have flesh.
+Teleprojector EndDomination	Your domination is broken!
+TemplarPhylactery NameForStatus	ContinuityEngine
+ThermalAmp NameForStatus	ThermalAmp
+ThermalAmp Rulespostfix ModifyCold	{{=color=|=value.signed=% to the intensity of your cooling effects}} =part.statusSummary|addParens=
+Toolbox NameForStatus	ToolSystems
+Toolbox WarnTinkeringBonus UnpoweredBonusAvailable	=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= full benefits?
+Toolbox WarnTinkeringBonus UnpoweredBonusNotAvailable	=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= benefits?
+Toolbox WarnTinkeringBonus BootingBonusAvailable	=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= full benefits?
+Toolbox WarnTinkeringBonus BootingBonusNotAvailable	=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= benefits?
+Toolbox WarnTinkeringBonus InoperativeBonusAvailable	=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= full benefits?
+Toolbox WarnTinkeringBonus InoperativeBonusNotAvailable	=subject.The.name= =subject.is= inoperative. Do you want to continue without =subject.its= benefits?
+Torch Light Fail (covered)	You cannot light =object.the.name= because of the liquid =object.it.is= covered in.
+Torch Light Fail (submerged)	You cannot light =object.the.name= because of the liquid =object.it.is= submerged in.
+Liquid Volume - Stain with two liquids	=volume.liquid.stain.name#primary=-and-=volume.liquid.stain.name#secondary=-stained
+LiquidVolume Collect	=subject.Does:collect= =transfer.things:dram= of =snapshotLiquidName= =subject.from.container.direction#volume#snapshotDir= =containers.ifAny:in ==containers.properAndList=.
+LiquidVolume - autocollect no liquid to choose	It isn't clear what kind of liquid would be appropriate for =object.the.name= to collect. Pour a pure liquid into it, and then enable auto-collect.
+BurgeonOnHit WeaponHit	=subject.Does:cause= several plants to germinate with the force of =subject.its.item#object=!
+LatchesOn YouReleasedLatchedThing	Since =subject.does:are= still latched onto =object.the.name=, releasing =subject.them= leaves =subject.them= in =object.their= possession!
+LatchesOn SomeoneReleasesItWhenLatchedOnToYou ItHasProperName	Since =subject.does:are= still latched onto you, =object.the.name= releasing =subject.them= leaves =subject.them= in your possession!
+LatchesOn SomeoneReleasesItWhenLatchedOnToYou NotProperName	Since =subject.does:are= still latched onto you, =object.their= releasing =subject.them= leaves =subject.them= in your possession!
+NoteImprovedBonusCap RulesPostfix	=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= =statistics[Strength].title= bonus.
+NoteImprovedDamageDieSize RulesPostfix	=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage die size.
+NoteImprovedDamageRoll RulesPostfix	=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= damage rolls.
+NoteImprovedPenetrationBonus RulesPostfix	=subject.This.category= =subject.verb:have= =amount.signed= to =subject.its= penetration rolls.
+Shrink on hit rules text	Shrinks the target.
+StunOnHit TechScanning NameForStatus	StunMechanism
+VampiricWeapon AppendEffect RequiresLiving w/Reduction w/Maximum	Heal for =percent=% of damage dealt vs. organic creatures, -=reduction=, max =maximum=
+BioAmmoLoader RulesPostfix ComputePower Decreases AmmoGenerationTime	Compute power on the local lattice decreases the time needed for this item to generate ammunition.
+BioAmmoLoader RulesPostfix ComputePower Increases AmmoGenerationTime	Compute power on the local lattice increases the time needed for this item to generate ammunition.
+BioAmmoLoader SupplyHostWithLiquid AskNumber	Supply =object.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)
+BioAmmoLoader SupplyHostWithLiquid Success	=subject.Does:transfer= =liquid.cardinal.drams.of.liquid#amount|strip= to =object.aForNPCSubject.name=.
+ElectricalDischargeLoader NameForStatus TechScanning	ElectricalDischargeSystem
+EnergyAmmoLoader NameForStatus TechScanning	EnergyWeaponSystem
+LiquidAmmoLoader NameForStatus TechScanning	LiquidProjector
+LiquidAmmoLoader SupplyHostWithLiquid AskNumber	Supply =object.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)
+LiquidAmmoLoader SupplyHostWithLiquid Success	=subject.Does:transfer= =liquid.cardinal.drams.of.liquid#amount|strip= to =object.aForNPCSubject.name=.
+MagazineAmmoLoader NameForStatus TechScanning	FiringMechanism
+MagazineAmmoLoader SupplyWithAmmo AskNumber (ProperName Ammo)	Supply =host.the.name= with how many of =ammo.name:single=? (max=equals==amount=)
+MagazineAmmoLoader SupplyWithAmmo Success	=subject.Does:transfer= =amount.a.or.cardinal.names#ammo= to =host.aForNPCSubject.name=.
+MissilePerformance RulesPostfix PenetrationModifier Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.
+MissilePerformance RulesPostfix PenetrationModifier	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= penetration rolls.
+MissilePerformance RulesPostfix PenetrationCapModifier Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.
+MissilePerformance RulesPostfix PenetrationCapModifier	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the maximum of =subject.their= penetration rolls.
+MissilePerformance RulesPostfix DamageDieModifier Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.
+MissilePerformance RulesPostfix DamageDieModifier	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to the size of =subject.their= damage dice.
+MissilePerformance RulesPostfix DamageModifier Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.
+MissilePerformance RulesPostfix DamageModifier	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:have= =modifier.signed= to =subject.their= damage rolls.
+MissilePerformance RulesPostfix RemoveVorpal Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.
+MissilePerformance RulesPostfix RemoveVorpal	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:do= not match =subject.their= penetration to the armor of =subject.their= targets.
+MissilePerformance RulesPostfix RemoveOther Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.
+MissilePerformance RulesPostfix RemoveOther	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:remove= the attribute =attribute= from =subject.their= projectiles.
+MissilePerformance RulesPostfix AddVorpal Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.
+MissilePerformance RulesPostfix AddVorpal	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:match= =subject.their= penetration to the armor of =subject.their= targets.
+MissilePerformance RulesPostfix AddOther Powered	When powered, =subject.this= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.
+MissilePerformance RulesPostfix AddOther	=subject.This= =subject.descriptiveCategory:matchPlurality= =subject.verb:add= the attribute =attribute= to =subject.their= projectiles.
+PoweredMissilePerformance Techscanning NameForStatus	PerformanceEnhancementSystems
+Projectile Default PassByVerb	whiz
+Smartgun Local Failure Status	DataProviderNotFound
+ModAirfoil Description	Airfoil: This item can be thrown at +4 throwing range.
+ModBeamsplitter Description	Fitted with beamsplitter: This weapon has =split.a.number=-way spread with each shot at -1 penetration roll.
+ModBeetlehost Techscanning NameForStatus	AutomataFab
+ModBiomech Techscanning NameForStatus	Biomachinery
+ModBiomech Description	Biomech: Has biomechanical power transmission systems.
+ModBlinkEscape Techscanning NameForStatus	EmergencyTeleporter
+ModSmartNock Ability Name	Smart Nock
+ModHomingNock Ability Name	Homing Nock
+ModSmartNock Display Adjective	{{W|smart-nock}}
+ModSmartNock Description	Smart-nock: Arrows fired from this bow home in on hostiles. Can be switched off.
+ModHomingNock Display Adjective	{{R|homing-nock}}
+ModHomingNock Description	Homing-nock: When toggled on you keep sight of your current target while it is on the map and arrows home in on your target.
+ModSeekingNock Display Adjective	{{M|seeking-nock}}
+ModSeekingNock Description	Seeking-nock: When toggled on you keep sight of your current target while it is on the map and arrows seek your target around obstacles.
+ModSeekingNock Ability Name	Seeking Nock
+ModCleated Techscanning NameForStatus	StabilityAssist
+ModCoProcessor Techscanning NameForStatus	CoProcessor
+ModCoProcessor Description Tier Zero	Co-Processor: When powered, this item grants bonus =stat.Name= and provides compute power to the local lattice.
+ModCoProcessor Description Tier Not Zero	Co-Processor: When powered, this item grants =bonus.signed= =stat.Name= and provides =compute.things:unit= of compute power to the local lattice.
+ModCoProcessor Instance Description	Co-processor: When powered, this item grants =attributeBonus.signed= =stat.Name= and provides =computePower= units of compute power to the local lattice.
+ModCounterweighted Techscanning NameForStatus	BalanceSystems
+ModCybrid Techscanning NameForStatus	BiomechanicalAdapter
+ModCybrid Description	Cybrid: Can draw power from biomechanical power transmission systems in addition to an electrical power grid.
+ModDesecrated Short Description	Desecrated: This object has been desecrated by vandals.
+ModDisguise Description	Disguise: This item changes its wearer's appearance and improves their reputation with the faction of the mimicked creature.
+ModDisplacer Techscanning NameForStatus	SpatialTransposer
+ModDisplacer Description	Displacer: When powered, this weapon randomly teleports its target =min=-=max= tiles away on a successful hit.
+ModDrumLoaded Short Description	Drum-loaded: This weapon may hold 20% additional ammo.
+ModElectrified Techscanning NameForStatus	ArcDischarger
+ModElectrified Description Tier>0	Electrified: When powered, this weapon deals an additional =damageRange= electrical damage on hit.
+ModElectrified Description Tier Zero	Electrified: When powered, this weapon deals additional electrical damage on hit.
+ModElectrified Instance Description	Electrified: When powered, this weapon deals an additional =damageRange= electrical damage on hit.
+Engraved Postfix	Engraved: This item is engraved with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:\n\n=engraving=
+ModExtraDimensional Description	Extradimensional: This item recently materialized in this dimension having inherited some properties from its home dimension, {{O|=dimensionName=}}.\n
+ModFactionSlayer Techscanning NameForStatus	ProfilingEngine
+ModFateCaller Techscanning NameForStatus	ProbabilityEngine
+ModFlaming Techscanning NameForStatus	HeatingElement
+ModFlaming Description Tier>0	Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.
+ModFlaming Description Tier Zero	Flaming: When powered, this weapon deals additional heat damage on hit.
+ModFlaming Instance Description	Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.
+ModFreezing Techscanning NameForStatus	HeatPump
+ModFreezing Description Tier>0	Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.
+ModFreezing Description Tier Zero	Freezing: When powered, this weapon deals additional cold damage on hit.
+ModFreezing Instance Description	Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.
+ModGearbox Description	Gearbox: Has mechanical power transmission components installed.
+ModGesticulating Description	Gesticulating: This item grants +=bonus= =strength.Name= but disallows the use of the Floating Nearby equipment slot.
+ModGigantic Techscanning NameForStatus	MassEnhancement
+ModGigantic Description	Gigantic: This item is much heavier than usual and can only be equipped by gigantic creatures.
+ModHardened Techscanning NameForStatus	ElectromagneticShielding
+ModHighCapacity Techscanning NameForStatus	HighCapacityStorage
+ModIlluminated Description	Illuminated: This book is adorned with decorative marginalia and illustrations. It's worth 30% more.
+ModInduction Description	Induction: This item may be charged at induction charging stations.
+ModJacked Description	Jacked: When equipped by a robot, cyborg, or mutant with the ability to generate electricity or access to grid power, this item can draw power.
+ModLacquered Description	Lacquered: This item repels liquids and cannot rust.
+ModLanterned Description	Lanterned: This item provides light.
+ModLiquidCooled Techscanning NameForStatus	CoolantSystem
+ModLiquidCooled Ask Amount Popup	Supply =host.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)
+ModLiquidCooled Description	Liquid-cooled: This weapon's rate of fire is increased, but it requires pure water to function. When fired, there's a one in =chance= chance that 1 dram is consumed.
+ModLiquidCooled Instance Description	Liquid-cooled: This weapon's rate of fire is increased by =fireBonus=, but =subject.it.does:require= =mustBePure.if:pure :==liquid.name|strip= to function. When fired, there's a one in =chance= chance that 1 dram is consumed.
+ModMagnetized Techscanning NameForStatus	MagLev
+ModMagnetized Description	Magnetized: This item floats around you.
+ModMercurial Techscanning NameForStatus	ReactiveTeleporter
+ModMetered Techscanning NameForStatus	ChargeMeter
+ModMetered Description	Metered: This item has a readout displaying its charge percentage.
+ModMorphogenetic Techscanning NameForStatus	MorphogeneticResonator
+ModNanon Description	Nanon: This weapon has a chance to dismember on penetration.
+ModNav Description	Nav: When powered and booted up, this item enhances navigation.
+ModNulling Generic Description	Nulling: When powered on a weapon, this item astrally burdens its target on hit. When powered on a piece of armor or shield, this item astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.
+ModNulling Armor Description	Nulling: When powered, this armor astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.
+ModNulling Shield Description	Nulling: When powered, this shield astrally burdens its wielder. Compute power on the local lattice increases the effectiveness of this effect.
+ModNulling Weapon Description	Nulling: When powered, this weapon astrally burdens its target on hit. Compute power on the local lattice increases the effectiveness of this effect.
+ModOverloaded Techscanning NameForStatus	PowerRegulator
+ModOverloaded Description	Overloaded: This item has increased performance but consumes extra charge, generates heat when used, and has a chance to break relative to its charge draw.
+ModPadded Techscanning NameForStatus	Padding
+ModPadded Description	Padded: This item grants =protectionChance.a.number=% chance to prevent daze or stun effects, and it doubles the chance for the wearer to shake off daze and stun effects with the Shake It Off skill power.
+Painted Postfix	Painted: This item is painted with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:\n\n=painting=
+ModPhaseHarmonic Techscanning NameForStatus	PhaseRegulator
+ModPiping Description	Piping: Has hydraulic pipes installed.
+ModPolarized Description	Polarized: The item offers protection against visual flash effects.
+ModPsionic Description Infinite	Psionic: This weapon uses the wielder's Ego modifier for penetration bonus instead of Strength mod and attacks MA instead of AV.
+ModPsionic Description	Psionic: This weapon uses the wielder's Ego modifier for penetration bonus instead of Strength mod and attacks MA instead of AV. It will dissipate from the corporeal realm after some use.
+ModQuantumReverb Techscanning NameForStatus	QuantumReverb
+ModQuantumReverb Hologram Description	Light stammers in parallax to form the image of an object. =subject.description.short=
+ModRecycling Description With Liquid Volume	Recycling: This item collects, purifies, and stores up to =max.cardinal.things:dram= of the wearer's wastewater.
+ModRefractive Instance Description	Refractive: This item has =refractChance.a.number=% chance to refract light-based attacks.
+ModReinforced Description	Reinforced: +1 AV
+ModRelicFreezing Techscanning NameForStatus	HeatPump
+ModRelicFreezing Description Tier Positive	Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.
+ModRelicFreezing Description Tier Zero	Freezing: When powered, this weapon deals additional cold damage on hit.
+ModRelicFreezing Instance Description	Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.
+ModScaled Description	Scaled: This item grants the wearer reputation with unshelled reptiles.
+ModScaled Instance Description	Scaled: This item grants the wearer =bonus.signed= reputation with unshelled reptiles.
+ModScoped Description	Scoped: This weapon has increased accuracy.
+ModSereneVisage Techscanning NameForStatus	SereneVisage
+ModSereneVisage Description	Serene visage: This item grants bonus Willpower, and reduces the cooldown of Meditate by 40 rounds. It requires both the head and face to wear.
+ModSerrated Description	Serrated: This weapon has a chance to dismember opponents.
+ModSharp Techscanning NameForStatus	EdgeEnhancement
+ModSharp Description	Sharp: +1 to penetration rolls
+ModSlender Description	Slender: This item weighs less than normal.
+ModSpiked Techscanning NameForStatus	PenetrationModule
+ModSpiked Description	Spiked: This item causes additional bleeding damage.
+ModSpiked Description Shield	Spiked: This item adds bonus damage to Shield Slam equal to your Strength modifier and causes your target to bleed.
+ModSpiked Description Unarmed	Spiked: Unarmed attacks performed while this item is equipped cause bleeding.
+ModSpringLoaded Techscanning NameForStatus	MobilityAssist
+ModSturdy Techscanning NameForStatus	StructuralSupport
+ModSturdy Description	Sturdy: This item cannot break or crack, though it can still be destroyed.
+ModSturdy Instance Description Can't Be Damaged	Sturdy: This item cannot break or crack.
+ModSturdy Instance Description	Sturdy: This item cannot break or crack, though it can still be destroyed.
+ModTerrifyingVisage Techscanning NameForStatus	TerrifyingVisage
+ModTerrifying Visage Description	Terrifying visage: This item reduces the cooldowns of =berateName=, =intimidateName=, and =menacingStareName= by 10 rounds. It requires both the head and face to wear.
+ModTwoFaced Description	Two-faced: This item grants an additional face slot.
+ModVisor Techscanning NameForStatus	Visor
+ModVisored Description	Visored: +1 DV
+ModWillowy ShortDescription	Willowy: This item weighs much less than normal.
+ModWired Techscanning NameForStatus	Wiring
+ModWired Description	Wired: Has electrical wiring.
+ModWooly Description	Wooly: This item grants resistance to heat and cold.
+ModImprovedMutationBase Description	Grants you =mutationName= at level =tier=. If you already have =mutationName=, its level is increased by =tier=.
+ModImprovedBlock Techscanning NameForStatus	ImprovedBlock
+BaseMutation trait rank advancement bonus	+ This trait's rank is increased by =bonus= through advancement.
+BaseMutation rank advancement bonus	+ This =possessiveTerm= rank is increased by =bonus= through advancement.
+MutationCompatibility_EntryExcluded	=mutation.name= is incompatible with =exclusion.name=.
+Beguiling confirm already beguiled	=object.Does:are|strip= already your follower. Do you want to beguile =object.them= anyway?
+LeyShifting Success	=subject.Does:shift= spacetime in the local region.
+LightManip Lase Fail refracted	=subject.Does#verb= the laser beam!
+PsionicHand toggle ability name	Psionic Hand Autoattack
+Psychometry Fail Identify	=object.This= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= function.
+Psychometry Success Identify	You flush with understanding of the =object.isplural:artifacts':artifact's= past and determine =object.them= to be =object.a.name:single=.
+Psychometry can't identify	=object.This:single= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= method of construction.
+Psychometry reverse engineer	You abide the memory of =object.a.or.the==object.shortsingle's= creation. You learn to build =sample.pluralize=.
+Psychometry Ability Placeholder Text	To use Psychometry, interact with an artifact and then choose 'read history with Psychometry.
+Psychometry Activate Fail Confused	You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but you are too confused.
+Psychometry Activate Fail Cooldown	You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but your psyche is too exhausted.
+SensePsychic hostile perception verb	sense
+SunderMind Canceled	Your concentration slips and the channel between you and =object.the.name= dissipates into aether.
+SunderMind Start Channeling	You burrow a channel through the psychic aether to =object.the.name= and begin to sunder =object.its= mind!
+SunderMind Start Channeling against player	=subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!
+SunderMind Blast Damage Message	=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!
+SunderMind Blast attempt but 0	=subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.
+TeleportOthers TargetPicker Label	Teleport Others
+TeleportOthers ActivatedAbility Name	Teleport Others
+TemporalFugue Fail IsCopy	=subject.Does:are= too tenuously anchored in this time to be temporally duplicated in it.
+AcidSlimeGlands Fail Out Of Range	That is out of range! (8 squares)
+AcidSlimeGlands Spit	=subject.Does:spit= a stream of corrosive acid.
+FearAura Activate	=subject.Does:assume= a menacing pose.
+MagneticPulse Emit	=subject.Does:emit= a powerful magnetic pulse!
+MagneticPulse AutoAct Interrupt 'because' (from player)	=subject.does:have= been ripped from =object.their= body
+MagneticPulse Rips Item From Player	=subject.Does:are= ripped from =object.its= body!
+MagneticPulse AutoAct Interrupt 'because' (from companion)	your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body
+MagneticPulse Rips Item From Companion	Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body!
+MagneticPulse Pulls Item (source visible)	=subject.Does:are= pulled toward =object.the.name=.
+MagneticPulse Pulls Item	=subject.Does:are= pulled toward something.
+StickyTongue Pull Fail	=subject.Does:try= to pull =object.the.name= toward =subject.them=, but cannot!
+StickyTongue Pull Success	=subject.Does:pull= =object.the.name= to =subject.them=!
+StickyTongue Pull Partial	=subject.Does:pull= =object.the.name= toward =subject.them=!
+Waveform Dash	=subject.Does:dash= through a tunnel in spacetime =subject.to.the.direction=.
+BurrowingClaws integral compatibility failure	Must have a natural weapon on a hand or foot.
+Carapace noun default	carapace
+Carapace Loosen Player	Your =carapace.name= =carapace.verb:loosen=. =subject.The.name's= AV decreases by {{R|=tightFactor=}}.
+Elec Gen IPS Object Short Description Postfix	Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.
+Elec Gen Damage Recharge	=subject.Does:recharge= =amount.things:unit= of electrical charge from the damage.
+FrostWebs Fail Out Of Range	That is out of range! (12 squares)
+mutation gas generation display name	=gas.name|title= Generation
+HeightenedHearing hostile perception verb	hear
+HeightenedSmell hostile perception verb	smell
+LiquidSpitter Fail No Liquids	You lack a liquid to spit!
+LiquidSpitter PickTarget Label	Spit
+LiquidSpitter Fail Out Of Range	That is out of range! (8 squares)
+LiquidSpitter Spit	=subject.Does:spit= a puddle of =liquidName=!
+AbilityTakeRootDeactivate	Unroot
+Photosynthetic Skin Bask Success	=subject.Does:bask= in the sunlight and =subject.verb:absorb= the nourishing rays.
+Photosynthetic Skin Bask Metabolize popup	You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=effect.details=}}
+NutritionStage Wilted	Wilted
+Quill Reflected Damage - impaled	=subject.Does:impale= =subject.itself= on =object.the.name's= =quillsName= and =subject.verb:take= =damage= damage!
+Stinger VenomType	paralyzing
+TwoHeaded shake off effect message log	=subject.Poss#head= =head.isPlural:help:helps= =subject.them= shake off =effect.being.effected#definite=!
+Wings Confirm long fall	It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?
+Wings body part description default	Worn around Wings
+FruitMutation Pick	=subject.Does:pick= =fruit.a.name= from =object.the.name=.
+IntoxicatingFragrance Begin	=subject.Does:begin= radiating a pungent perfume!
+IntoxicatingFragrance ability name	Emit Fragrance
+Intoxicated Effect DisplayName	{{M|intoxicated}}
+Intoxicated Effect GetDescription	{{M|intoxicated}}
+Intoxicated Effect GetDetails	Intoxicated by fragrance.\nCannot be traded with.
+Intoxicated Effect Apply	=subject.Does:become= intoxicated by =object.the.name's= scent.
+Intoxicated Effect Remove	=subject.Does:shake= off =object.the.name's= scent.
+SeedSpitter Mode Slug	slug
+SeedSpitter Mode Off	off
+SeedSpitter Mode Spray	spray
+SeedSpitter Mode Set	=subject.Does:set= =subject.its= seed spitter to =mode=.
+SeedSpitter Ability Name	Seed Spitter: =mode=
+SeedSpitter Ability Name Initial	Seed Spitter: spray
+SeedSpitterLoader not enough	You don't have enough seeds.
+SeedSpitterLoader none	You have no seeds.
+ThickBark Compatibility Plant	Must be a plant.
+shock damage message (TODO)	from %t electrical discharge!
+EnergyCellSocket Remove Cell From Device	=subject.Does:pop= =object.the.name:notAsPossessed= out of =device.the.name:itsSubjectPossessor=.
+EnergyCellSocket Attempt Replacing Cell, Not Owned	=object.IndicativeDistal= =object.is= not owned by you. Are you sure you want to access =object.its= energy cell?
+Temporary - Stabilized	=subject.Does:flicker= and =subject.possessive= worldline through spacetime snaps back to its canonical path. =subject.The.name= =subject.verb:vanish=.
+RefractLight default verb	refract
+RefractLight Always	=verb.ThirdPerson= light-based attacks.
+RefractLight Sometimes	Has =chance.a.number=% chance to =verb= light-based attacks.
+SpindleNegotiation All Allies	Share the burden across all allies. [-{{C|50}} reputation with each attending faction]
+SpindleNegotiation 2 Allies	Share the burden between two allies. [-{{C|100}} reputation with two attending factions of your choice]
+SpindleNegotiation Betray An Ally	Spare one faction of all obligation by betraying a second faction and selling their secrets to Asphodel. [-{{C|800}} with the betrayed faction, +{{C|200}} reputation with the spared faction + a faction heirloom]
+SpindleNegotiation Chaos Spiel	Invoke the Chaos Spiel. [????????, +{{C|300}} reputation with {{C|highly entropic beings}}]
+SpindleNegotiation Think About It	Take time to weigh the options.
+SpindleNegotiation Council Began	The First Council of Omonporch has begun. Choose how to appease Asphodel.
+SpindleNegotiation Choose A Faction 1 out of 2	Choose a faction to share the burden. [-{{C|100}} reputation]
+SpindleNegotiation Choose To Betray	Choose a faction to betray. [-{{C|800}} reputation]
+SpindleNegotiation Choose To Spare	Choose a faction to spare from obligation to Asphodel. [+{{C|200}} reputation and a faction heirloom]
+SpindleNegotiation Gratitude	The delegate for =faction.formattedName= says, 'Live and drink, =player.formalAddressTerm=. We won't forget this.'
+SpindleNegotiation Gratitude Gift	The delegate for =faction.formattedName= gives you =object.a.name=!
+SpindleNegotiation Betrayal Anger	The delegate for =faction.formattedName= says, 'Betrayer! May you choke on your own spittle! We won't forget this.'
+SpindleNegotiation Chaos Spiel	You yell, 'I cannot believe =faction1.formattedName|color:C= don't despise =faction2.getFormattedName|color:C= for =hateReason=.
+SpindleNegotiation Chaos Spiel Result	Due to your revelation, =faction1.formattedName= change their opinion of =faction2.formattedName=.
+SpindleNegotiation Council Countdown	The council will be convened! Come back in =days.things:day=.
+Jump only into empty spaces	You can only =verb= into empty spaces.
+Jump cant jump over thing	You can't =verb= over =object.the.name:single=.
+Jump can't jump while flying	You cannot =verb= while flying.
+Jump can't jump without feet	You cannot =verb= without feet.
+Jump Fail above maximum range	You may not =verb= more than =range.cardinal.things:square=!
+Jump Fail below minimum range	You must =verb= at least =range.cardinal.things:square=!
+Jump over something	=subject.Does#verb= over =object.the.name=.
+Acrobatics Pounce Verb	pounce
+Acrobatics Pounce Play Activate Object	=subject.The.name= =play.if:playfully= =subject.verb:pounce= on =object.the.name=!
+Acrobatics Pounce Play Activate Object	=subject.The.name= =play.if:playfully= =subject.verb:pounce= over =object.the.name=.
+Acrobatics Pounce Ability	Pounce
+Acrobatics Pounce Play Ability	Play Pounce
+Cleave with Charging Strike	The momentum from your charge causes your =weapon.name:single:withTitles= to cleave deeper through =object.the.name's:withTitles= =cleaveTarget=.
+Decapitate By Weapon	=subject.The.name's.item#weapon= =weapon.verb:lop= off =object.the.name's= =limb.ordinalName=!
+Dismember By Weapon	=subject.The.name's.item#weapon= =weapon.verb:chop= off =object.the.name's= =limb.ordinalName=!
+Campfire CookFromIngredients Inspired Recipe GospelText	At a remote tavern near =landmark.nearest=, =player.name= met with a group of kippers and, divinely inspired by =spice:elements.$domain.practices.!random=, invented the dish called =recipe.name=.
+CookingRecipe ApplyEffects Popup	You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=messages.join:\n=}}
+Cudgel Conk Fail No Heads	=subject.Does:don't= have anything like a head to conk.
+Cudgel Conk Heads Self Warning	Are you sure you want to conk =subject.reflexive= on =subject.conkLocation=?
+Cudgel Conk Heads Attempt	=subject.Does:attempt= to conk =object.the.name= on =object.conkLocation=.
+Cudgel Slam Success	=subject.Does:slam= through =object.the.name=.
+Cudgel Slam Destroyed!	=subject.Does:are= destroyed!
+Cudgel Slam Destroyed	=subject.Does:are= destroyed.
+Cudgel Slam Can't Slam	You cannot slam =object.the.name:single=.
+Cudgel Slam Can't Reach	You cannot reach =object.the.name:single= to slam =object.objective=.
+Cudgel Slam No Target	There's nothing there to slam.
+Cudgel Slam No Weapon	You have no weapon!
+Cudgel Slam Phase Mismatch	=subject.Does:try= to slam =object.the.name= but =subject.the.name's:withTitles= attack passes through =object.objective= harmlessly.
+Cudgel Slam Self Warning	Are you sure you want to slam =subject.reflexive=?
+Cudgel Slam Insufficient Power	You aren't strong enough to slam through =object.the.name:single=.
+Cudgel Slam Open Door	=subject.Does:are= open.
+Cudgel Slam Insufficient Strength	You aren't strong enough to slam through =object.the.name:single=.
+Cudgel Slam Weapon Fail	You must have a cudgel equipped in order to use slam.
+Cudgel Smashup Slam Is On Cooldown Fail	You can't Demolish until =slam.name= is off cooldown.
+Cudgel Smashup Preparing Yourself	You prepare =subject.reflexive= for demolition.
+Berate Stat Change Reason Property Name	your =propertydescriptions[Horrifying].name=
+Berate Fail Without Tongue	You cannot berate without a tongue.
+Berate Fail Without Tongue Specific Object	You cannot berate =object.the.name= without a tongue.
+Berate Fail Frozen	You cannot berate =object.the.name= while frozen.
+Berate Fail Telepathy	You cannot make telepathic contact with =object.the.name=.
+Berate Already Shamed	=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but =object.subjective= =object.verb:are:afterpronoun= already shamed.
+Berate Successful	=subject.Does:shame= =object.the.name= with =subject.possessive= words.
+Berate Fail	=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but they have no effect.
+Intimidate Stat Change Reason Property Name	your =propertydescriptions[Horrifying].name=
+Intimidate Ape	=subject.The.name= =verb:beat= =subject.their= chest!
+Intimidate	=subject.The.name= =verb:assume= an intimidating posture.
+Intimidate Resist	=subject.Does:resist= becoming afraid.
+MenacingStare Stat Change Reason Property Name	your =propertydescriptions[Horrifying].name=
+Proselytize Fail no tongue, telepathy failed	Without a tongue, you cannot proselytize =object.t=, as you cannot make telepathic contact with =object.them=.
+Proselytize Fail Already Done	You have already proselytized =object.the.name=.
+Proselytize confirm proselytize follower	=object.Does:are= already your follower. Do you want to proselytize =object.them= anyway?
+LongReach Ability Name	Long Reach
+Spear Primary Missing	You must have a spear equipped in your primary hand to swipe.
+Spear Hedgehog Ability Name	The Hedgehog
+Spear Hedgehog Effect DisplayName	{{C|hedgehogging}}
+Spear Impale Ability Name	Impale
+Spear Impale No Target	There's nothing there to impale.
+Spear Impale Invalid Target	You can't impale =object.the.name=.
+Spear Impale Particle Text	{{R|*impaled*}}
+Spear Impale Success	=subject.Does:impale= =object.the.name= on =subject.their= spear.
+Spear Impale Terminate	=subject.Does:stop= impaling =object.the.name=.
+Spear Repel Success	=subject.Does:push= =object.the.name= backwards.
+Spear Swipe Execute	=subject.Does:swipe= =subject.their= spear in the air, pushing =subject.their= foes backward.
+Camp Already Exists Prompt	There =campfire.is= already =campfire.a.name= =subject.to.its.direction#campfire=. Do you want to go to =campfire.them=?
+Scrounge Not Hungry	You aren't hungry.
+Scrounge Ingredients	=subject.Does:scrounge= around and find =ingredients.andList=.
+Juke Can't Juke Into	You cannot juke into =object.the.name=.
+Juke Can't Juke It Out	You cannot juke =object.the.name= out of your way.
+Juke Can't Juke It Out Both	You cannot juke both =object.the.name= and =otherObject.the.name= out of your way.
+Juke Success	=subject.Does:juke= =dir.to.the.direction=, moving =object.the.name= out of =subject.their= way.
+Kickback Pass Through	=subject.Does:kick= at =object.the.name=, but the kick passes through =object.them=.
+Kickback Hold Ground	=subject.Does:kick= at =object.the.name=, but =object.it.does:hold= =object.their= ground.
+Kickback Success	=subject.Does:kick= =object.the.name= backwards.
+Tinker Recharge	It would take {{C|=needed=}} =bits.bitString= =needed.ifplural:bits:bit= to fully recharge =object.the.name:single=. You have {{C|=available=}}. How many do you want to use?
+StairsDown JumpPrompt Default	It looks like an awfully long fall. Are you sure you want to jump into the shaft?
+Companion fell down a hole message log	Your =subject.pluralize.word:companion=, =subject.a.name:withTitles=, =subject.verb:have= fallen =object.tag:FallPreposition:down= =object.the.or.a.name#useDefinite= =object.to.the.direction=!
+SwimmingBonus Flat	=bonus.signed= move speed while swimming
+SwimmingBonus NoPenalty	Removes the movement speed penalty when swimming.
+SwimmingBonus TrainedFlat	=bonus.signed= move speed while swimming with the swimming skill.
+BeyLahSurface Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered Bey Lah, once thought lost to the sands of time.
+BeyLah Surface Gospel	=spice:commonPhrases.allThroughout.!random|capitalize= =year=, =name= =spice:commonPhrases.ravaged.!random= the flower fields and brought turmoil to the troubled village of Bey Lah. =player.They= became known as the Hindren =spice:commonPhrases.scourge.!random|capitalize=.
+BeyLahTerrain Description	At the center of a particularly thick copse, the vegetation clears. Flower-bedecked huts huddle in the clearing within, surrounded by phalanxes of tidy watervine rows and carefully-tended lah.
+ChevronWall Message	As the prism shatters, =numClones.ifPlural:reflections:a reflection= of =subject.the.name:baseOnly= =numClones.ifPlural:are:is= caught on the limen of realities and =numClones.ifPlural:appear:appears= out of nowhere.
+HexCrystal Message	As the prism shatters, =numClones.ifPlural:reflections:a reflection= of =subject.the.name:baseOnly= =numClones.ifPlural:are:is= caught on the limen of realities and =numClones.ifPlural:appear:appears= out of nowhere.
+HydroponSurface Discovery Mural Text	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the Hydropon.
+HydroponSurface Discovery Gospel Text	Acting against labor laws restricting the rights of newly sentient plant-people, =name= led an army to the gates of the Hydropon. =player.They= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.
+LocationFinder Discovery Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.
+LocationFinder Discovery Gospel	In =year=, =name= won a decisive victory against the combined force of =hatedFaction.the.name= from =subject.terrain.t= at the bloody Battle of =locName=.
+LocationFinder Travel Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.
+PluckablePolyp Pluck Message	=subject.Does:pluck= =object.name|when.confused:coral polyp|article= off the strut =subject.to.its.direction#object= and =subject.verb:toss= it aside.
+StiltWell Verb ConfirmUseImportant	throw
+SultanMural Non Legible Mural	The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=, but it's no longer legible.
+SultanMural Description	The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=:\n\n=tombInscription=
+SultanMural Herododicus Completion With Resheph Disguise	Herododicus says '{{W|I'm finished, Moloch! Praise =name= Resheph, all who canter in this House!}}'
+SultanMural Description	The tomb mural depicts a significant event from the life of the sultan =name|withCognomen#cognomen=:\n\n=tombInscription=
+SultanRegion Description 2 Terrains	=terrainFragment|capitalize= and =terrainFragment2=, here =spice:commonPhrases.stretches.!random= the ancient =spice.entity:governmentType= where =spice:history.regions.organizingPrinciple.$organizingPrinciple.entity@organizingPrincipleType.thingsTheyDid.!random=.
+SultanRegion Description Single Terrain	=spice:history.regions.organizingPrinciple.$organizingPrinciple.entity@organizingPrincipleType.thingsTheyDid.!random|capitalize= in the =spice:commonPhrases.lost.!random= =spice.entity:governmentType= whose ruins lie =terrainFragment=.
+SultanRegionSurface Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =regionName=, once thought lost to the sands of time.
+SultanRegionSurface Gospel	Acting against the enfranchisement of =faction.formattedName=, =name= led an army to the historic site of =regionName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.
+TempleDedication Plaque Inscription Text	This temple was built in 638,01qy by the Exhaustiers' Guild, who detached from their egregore =spice:egregorePrefix.!random|title= =spice:nouns.!random|title= in the =spice:nouns.!random|title= Era
+VillageRegionSurface Mural	In the month of =month= of =year=, =name= founded the village of =villageName= to =spice:history.gospels.HumblePractice.LateSultanate.!random=.
+VillageRegionSurface Gospel	Acting against the prohibition on the practice of =spice:elements.$domain.practices.!random=, =name= led an army to the gates of =villageName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.
+TrashOracle AppendEffect	Chance to reveal secrets via Trash Divining =bonus.sign:decreased by::increased by= =bonus.absOrEmpty|wrap::%= =conflict.sign:but::and= =magnitude.sign:decreased by::increased by= =magnitude.absOrEmpty|wrap::x=
+Vehicle NameForStatus	PrimeMover
+VehicleIntercom NameForStatus	Intercom
+VehiclePairBonus Paired Unpaired To Object	=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip= and =unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=
+VehiclePairBonus Paired To Object	=paired.signed= =stat.title= when you are paired with =object.the.name:baseOnly|strip=
+VehiclePairBonus Unpaired To Object	=unpaired.signed= =stat.title= when you are unpaired with =object.the.name:baseOnly|strip=
+VehiclePairBonus Paired Unpaired Default	=paired.signed= =stat.title= when you are paired with the golem and =unpaired.signed= =stat.title= when you are unpaired with the golem
+RelicGenerator Name By Region	=spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =spice.entity:newName|title=
+RelicGenerator Liked Factions	 There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=.
+RelicGenerator Loved Factions	 There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=.
+RelicGenerator Liked Factions	 There's an engraving of =faction.factionName= being =spice:instancesOf.disparaged.!random=.
+Skill UI PowerEntry Has SP	{{g|=power.name=}} [{{C|=power.cost=}}sp]
+Skill UI PowerEntry Doesnt Have SP	{{g|=power.name=}} [{{R|=power.cost=}}sp]
+Skill UI PowerEntry Doesnt Meet Requirements	{{K|=power.name=}} [{{K|=power.cost=}}sp]
+Golem Quest Mount Build Key	Backspace
+Settlements Generate Farm Name fallback nameRoot	Urist
+Settlements pig farm name 15%	=spice:commonPhrases.secluded.!random|Article= pig farm
+Settlements starapple farm name 15%	=spice:commonPhrases.secluded.!random|Article= starapple farm
+Settlements farm name random article prefix	the 
+Settlements Generate Farm Name TitleFinal chance	the =suffix|title= of =article|spaceAfter==prefix=
+keybind	{{W|Alt}}
+ModGigantic Description Replacer - =what=	item
+ModGigantic Description Replacer - Liquid Volume	=optionalIt==subject.verb:hold= twice as much liquid
+ModGigantic Description Replacer - Cell Capacity	=optionalIt==subject.verb:have= twice the energy capacity
+ModGigantic Description Replacer - Effect Radius	=optionalIt==subject.verb:have= twice as large a radius of effect
+ModGigantic Description Replacer - Tonic	=optionalIt==subject.verb:contain= double the tonic dosage
+ModGigantic Description Replacer - Value	=optionalIt==subject.verb:are= much more valuable
+ModGigantic Description Replacer - Weight (immediately following Value only)	much heavier than usual
+ModGigantic Description Replacer - Weight	=optionalIt==subject.verb:are= much heavier than usual
+ModGigantic Description Replacer - Damage	=optionalIt==subject.verb:have= +3 damage
+ModGigantic Description Replacer - Cudgel	=optionalIt==subject.verb:are= twice as effective when you Slam with =subject.them=
+ModGigantic Description Replacer - Axe	=optionalIt==subject.verb:cleave= for -3 AV
+ModGigantic Description Replacer - Wielding By Others	=subject.they= must be wielded =twoSlots.if:four:two=-handed by non-gigantic creatures
+ModGigantic Description Replacer - Cant Be Wielded By Others	=optionalIt=can only be equipped by gigantic creatures
+ModGigantic Description Replacer - Dig	=optionalIt==subject.verb:dig= twice as fast
+Delegate =object.conkLocation= 1 Head	the =head.name=
+Delegate =object.conkLocation= Multiple Heads	one of =subject.its= =heads.orList=
+Delegates Game State TinkerAddendum	A tinker must have detected it and then recorded it onto the data disk you brought us. However, we've known about since it went live over a year ago.
+Replacer =number.bytes= megabytes	=mb:0.00= MB
+Replacer =number.bytes= kilobytes	=kb:0= KB
+=intoWalls#totalWalls= replacer	into =totalWalls.a.or.cardinal.things:wall:walls|color#color=
+DelegatesTinkering Cost Liquid	{{K|| Liquid |}}
+KithAndKinGameState MotiveEvidence Esk ItemClueReveal 0	Whoever stole Kindrish didn't steal from the village stores. These chests are simply packed with dried lah, vinewafers, and waterskins.
+Children of the Tomb Accomplishment - mural text	Remember the kindness of =name=, who absolved =player.possessive= treacherous brother of sin and steered him to salvation!
+Children of the Tomb Accomplishment - gospel text	In a moss-caked tomb under the light of the Spindle, =name= cemented their relationship with enigmatic beings by marrying the entity =entityName=.
+VillageBase getAVillageCanvas canvas description	A leather wrought from the peeled and tanned =primaryAnimal.fragment:Skin:skin= of =primaryAnimal.refname:VillageCanvas:withIndefiniteArticle|strip= was hung in a fashion inspired by =spice:nouns.!random=.
+VillageBase getAVillageWall planks description	=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and rope.
+VillageBase getAVillageWall planks description	=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and =secondaryPlant.semantic:Fiber:strip|pluralize= of =secondaryPlant.refname|strip= =secondaryPlant.semantic:FiberMaterial:bark=.
+VillageBase getAVillageWall planks sinew description	=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and =secondaryAnimal.skin.of.name|strip=.
+VillageBase getAVillageWall bone description animal proper name	Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of =primaryAnimal.refname|strip=.
+VillageBase getAVillageWall bone description animal not proper name	Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of several slaughtered =primaryAnimal.refname|strip|pluralize=.
+ScriptCallToArms Spawn Parties PopUp	The ceiling collapses and rocks come pouring in!
+ScriptCallToArms Result Conversation Killed List	First and foremost, let us lament the =killedList.pluralize:death= of our =killedList.pluralize:friend=: =killedList.andList:noSerial=. The loss to us is incalculable.\n\nBeyond that,
+ScriptCallToArms Result Conversation Damage Report	=chromelings.cardinal.no|initCap.if#noKilled= =chromelings.pluralize:robot= perished, =books.cardinal.no= =books.pluralize:book was:books were= burned, =bookshelves.cardinal.no= =bookshelves.pluralize:bookshelf was:bookshelves were= destroyed, =crops.cardinal.no= =crops.pluralize:crop was:crops were= ruined, =gadgets.cardinal.no= =gadgets.pluralize:gadget was:gadgets were= shattered, and =furniture.cardinal.no= =furniture.pluralize:piece= of furniture =furniture.pluralize:was:were= destroyed.
+JoppaWorldBuilder ZoneName IndefiniteArticle - Village Outskirts	some
+JoppaWorldBuilder ZoneName Article - Village Outskirts Sky	the
+JoppaWorldBuilder ZoneName Article - Village Sky	the
+JoppaWorldBuilder ZoneName Article - Village underground	the
+JoppaWorldBuilder ZoneName Indefinite Article - Bey Lah outskirts	some
+perch noun	perch
+perch terrace noun	terraces
+RingGateBuilder GateName PrefixRoot 0	Aleph-
+RingGateBuilder GateName PrefixRoot 1	Bet-
+RingGateBuilder GateName PrefixRoot 2	Gimel-
+RingGateBuilder GateName PrefixRoot 3	Daled-
+RingGateBuilder GateName PrefixRoot 4+	He-
+RingGateBuilder GateName OrderWord 2	fool
+RingGateBuilder GateName OrderWord 3+	milk
+RingGateBuilder TeleportGateName	=prefixRoot==root= =orderWord= gate
+ZoneManager default zone definite article	the
+genotype.Mutated Human.extrainfo	Moderate starting attributes
+genotype.Mutated Human.extrainfo	-600 reputation with {{C|the Putus Templar}}
+genotype.True Kin.extrainfo	High starting attributes
+genotype.True Kin.extrainfo	Access to cybernetics
+genotype.True Kin.extrainfo	{{C|20}} bonus skill points each level
+genotype.True Kin.extrainfo	Bonus resistances based on arcology of origin
+genotype.True Kin.extrainfo	May rebuke robots

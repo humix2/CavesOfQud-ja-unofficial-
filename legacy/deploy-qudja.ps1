@@ -10,7 +10,7 @@ $env:PYTHONIOENCODING = 'utf-8'
 python -I (Join-Path $PSScriptRoot 'tools\build_ja.py')
 if ($LASTEXITCODE -ne 0) { throw "生成に失敗しました" }
 
-$src  = Join-Path $PSScriptRoot 'dist\QudJA'
+$src  = Join-Path (Split-Path $PSScriptRoot) 'dist\QudJA'
 $dest = Join-Path $ModsPath 'QudJA'
 if (Test-Path $dest) { Remove-Item $dest -Recurse -Force }
 Copy-Item $src $dest -Recurse

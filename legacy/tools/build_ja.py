@@ -23,7 +23,8 @@ import sys
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(HERE)
+REPO = os.path.dirname(HERE)          # legacy/
+ROOT = os.path.dirname(REPO)          # リポジトリのルート（共用の tools/overrides・reference・dist）
 
 DEFAULT_GAME = r"D:\Program Files (x86)\Steam\steamapps\common\Caves of Qud\CoQ_Data\StreamingAssets\Base"
 DEFAULT_QUDJP = r"D:\Program Files (x86)\Steam\steamapps\workshop\content\333640\3718988020"
@@ -121,7 +122,7 @@ def load_qudjp_dict(qudjp):
 def load_overrides():
     """tools/overrides/*.xml の <string Context ID>訳</string> を読み込む"""
     by_ctx, by_id = {}, {}
-    for f in sorted(glob.glob(os.path.join(HERE, "overrides", "*.xml"))):
+    for f in sorted(glob.glob(os.path.join(ROOT, "tools", "overrides", "*.xml"))):
         root = load_xml(f)
         if root is None:
             continue
@@ -367,13 +368,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--game", default=DEFAULT_GAME)
     ap.add_argument("--qudjp", default=DEFAULT_QUDJP)
-    ap.add_argument("--out", default=os.path.join(REPO, "dist"))
+    ap.add_argument("--out", default=os.path.join(ROOT, "dist"))
     a = ap.parse_args()
 
     example = os.path.join(a.game, "ExampleLanguage")
     if not os.path.isdir(example):
         # ゲームが通常版に戻っている場合は、保存しておいた見本（reference/）を使う
-        refs = sorted(glob.glob(os.path.join(REPO, "reference", "lang-experimental-*")))
+        refs = sorted(glob.glob(os.path.join(ROOT, "reference", "lang-experimental-*")))
         if not refs:
             sys.exit(f"ExampleLanguage が見つかりません: {example}\nlang-experimental ブランチに切り替えてください。")
         a.game = refs[-1]

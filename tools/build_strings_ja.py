@@ -31,7 +31,15 @@ def unescape_tsv(s):
 
 
 def load_dict(path):
+    """「英文<TAB>訳」の TSV か、<strings><string ID="英文">訳</string></strings> の XML（QudJA の overrides）"""
     d = {}
+    if path.lower().endswith(".xml"):
+        for el in ET.parse(path).getroot().iter("string"):
+            sid = el.get("ID")
+            val = el.get("Value") if el.get("Value") is not None else (el.text or "")
+            if sid and val and val != sid:
+                d.setdefault(sid, val)
+        return d
     with open(path, encoding="utf-8") as f:
         for line in f:
             line = line.rstrip("\r\n")
@@ -163,14 +171,43 @@ def with_vars(s, d, msg_pats, tpl_pats):
     return None
 
 
-def translate(s, d, msg_pats, tpl_pats):
+def dict_patterns(d):
+    """辞書のうち {0} や {val} の穴がある項目を、穴を (.+?) にした正規表現の型にする"""
+    pats = []
+    hole = re.compile(r"\{(\w+)\}")
+    for en, ja in d.items():
+        names = hole.findall(en)
+        if not names or len(set(names)) != len(names) or "{{" in en:
+            continue
+        if not all("{%s}" % n in ja for n in names):
+            continue
+        rx = "^" + "".join("(.+?)" if hole.fullmatch(p) else re.escape(p) for p in re.split(r"(\{\w+\})", en)) + "$"
+        ja_fmt = ja
+        for i, n in enumerate(names):
+            ja_fmt = ja_fmt.replace("{%s}" % n, "{%d}" % i)
+        try:
+            pats.append((re.compile(rx), ja_fmt))
+        except re.error:
+            pass
+    return pats
+
+
+def translate(s, d, msg_pats, tpl_pats, lower):
     if s in d:
         return d[s], "dict"
+    # 字下げにノーブレークスペースを使っている ID がある。普通の空白とみなして引き、訳の行頭の空白を戻す
+    if "\xa0" in s:
+        alt = s.replace("\xa0", " ")
+        if alt in d:
+            return re.sub(r"(?m)^ +", lambda m: "\xa0" * len(m.group(0)), d[alt]), "dict"
     core = s.strip()
+    lead = s[: len(s) - len(s.lstrip())]
+    trail = s[len(s.rstrip()):]
     if core != s and core in d:
-        lead = s[: len(s) - len(s.lstrip())]
-        trail = s[len(s.rstrip()):]
         return lead + d[core] + trail, "dict"
+    # 大文字・小文字だけ違う（"By Class" と辞書の "by class"）。変数の無い短い語句に限る
+    if not VAR_RE.search(core) and core.lower() in lower and len(core) <= 60:
+        return lead + lower[core.lower()] + trail, "dict"
     r = with_vars(s, d, msg_pats, tpl_pats)
     if r is not None:
         return r, "pattern"
@@ -188,7 +225,10 @@ def main():
         for k, v in load_dict(p).items():
             d.setdefault(k, v)
     msg_pats = load_patterns(msg_path)
-    tpl_pats = load_templates(tpl_path)
+    tpl_pats = load_templates(tpl_path) + dict_patterns(d)
+    lower = {}
+    for k, v in d.items():
+        lower.setdefault(k.lower(), v)
 
     entries = []
     for name in SOURCES:
@@ -207,9 +247,10 @@ def main():
         if key in seen or sid is None:
             continue
         seen.add(key)
-        if not LATIN_RE.search(VAR_RE.sub("", sid)):
-            continue  # 訳す語が無い（記号と変数だけ）
-        ja, how = translate(sid, d, msg_pats, tpl_pats)
+        bare = MARKUP_RE.sub("", VAR_RE.sub("", sid))
+        if not re.search(r"[A-Za-z]{2,}", bare):
+            continue  # 訳す語が無い（記号・色指定・変数・"A-Z" のような 1 文字だけ）
+        ja, how = translate(sid, d, msg_pats, tpl_pats, lower)
         if ja is None:
             misses.append((ctx or "", sid))
             continue
@@ -221,7 +262,7 @@ def main():
     with open(out_path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
     with open(miss_path, "w", encoding="utf-8", newline="\n") as f:
-        f.write("# Context\tID（英文）。訳を足すには tools/strings-ja.tsv に「ID<TAB>訳」で書く\n")
+        f.write("# Context\tID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く\n")
         for ctx, sid in misses:
             f.write("%s\t%s\n" % (ctx, sid.replace("\n", "\\n")))
     total = sum(stats.values()) + len(misses)
