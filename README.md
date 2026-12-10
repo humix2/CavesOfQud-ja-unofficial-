@@ -41,10 +41,10 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 |---|---|
 | 言語の登録 | [QudJPLang/Languages.xml](QudJPLang/Languages.xml)。Language の一覧に「日本語」を出します |
 | 日本語フォント | [QudJPLang/JapaneseFont.cs](QudJPLang/JapaneseFont.cs)。Windows 標準の日本語フォントを起動時に登録します。[SubMeshAlphaFix.cs](QudJPLang/SubMeshAlphaFix.cs) は、ツールチップで日本語が透明になる問題を直します |
-| データの訳（アイテム・クリーチャー・変異・書物など） | QudJP の翻訳 XML をそのまま使います |
+| データの訳（アイテム・クリーチャー・変異・書物など） | [tools/build_ja.py](tools/build_ja.py) が、ゲームの雛形 `ExampleLanguage/*.example.xml` に沿って QudJP の訳から `*.ja.xml` を作ります。QudJP の XML は通常版向けの「データ定義の丸ごと上書き」なので、そのまま置くと DLC 版ではワールド生成が止まります。訳せる部分（名前・説明など）だけを取り出し、古い書き方の変数（`{year}` など）は今の形（`=now.year=`）に直します |
 | 文法 | [QudJPLang/TranslatorJapanese.cs](QudJPLang/TranslatorJapanese.cs)。ゲームが言語「日本語」のときに使う文法クラスです。冠詞を付けない、持ち主を「〇〇の」で前に付ける、列挙を「A、B、C」「AとB」にする、数を算用数字にする、日本語の文字の前後でも改行する、を受け持ちます。この文法クラスを通らない英語の規則（所有格の 's・不定冠詞 a/an・複数形の -s）は [GrammarPatches.cs](QudJPLang/GrammarPatches.cs) で、日本語のときだけ差し替えます |
 | プレイヤーの代名詞 | [QudJPLang/Localization/PronounSets.ja.xml](QudJPLang/Localization/PronounSets.ja.xml)。プレイヤーが主語の文で you → あなた になります |
-| 会話 | QudJP の訳を [tools/conv/](tools/conv/) の自作訳で差し替えます |
+| 会話 | QudJP の訳を [tools/conv/](tools/conv/) の自作訳で差し替え、`Strings.Conversations.ja.xml` にまとめます |
 | コードの中の文（メニュー・メッセージ・ポップアップなど） | 文字列テーブル `Strings.ja.xml` を生成します（下記） |
 
 #### 文字列テーブル（Strings.ja.xml）

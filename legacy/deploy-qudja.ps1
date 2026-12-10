@@ -7,7 +7,7 @@ $ErrorActionPreference = 'Stop'
 $env:PYTHONIOENCODING = 'utf-8'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 
-python -I (Join-Path $PSScriptRoot 'tools\build_ja.py')
+python -I (Join-Path (Split-Path $PSScriptRoot) 'tools\build_ja.py')
 if ($LASTEXITCODE -ne 0) { throw "生成に失敗しました" }
 
 $src  = Join-Path (Split-Path $PSScriptRoot) 'dist\QudJA'

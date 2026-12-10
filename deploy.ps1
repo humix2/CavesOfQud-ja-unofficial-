@@ -1,6 +1,6 @@
 # QudJP Lang（DLC Diaspora 版向けの日本語言語パック）をゲームのローカル Mods フォルダへ配置する。
 # ゲーム本体の多言語対応を使う: 翻訳 XML のルートに Lang="ja" を付け、言語「日本語」を選んだときだけ読ませる。
-#   - データの訳: ワークショップの QudJP (MIT License) の翻訳 XML ＋ 会話の自作訳（tools/conv）
+#   - データ・会話の訳: ゲームの雛形 ExampleLanguage に沿って、QudJP (MIT License) の訳と会話の自作訳（tools/conv）から生成
 #   - コードの中の文: 文字列テーブル Strings.ja.xml（tools/strings の手訳 ＋ 旧 QudJA の訳 ＋ UI 辞書から生成）
 # 実行には Python 3 が要る。出力は切らずに実行すること（| Select などで途中で切るとスクリプトごと止まる）。
 param(
@@ -52,25 +52,27 @@ New-Item -ItemType Directory -Force $dest | Out-Null
 # MOD 本体（manifest・言語の登録・日本語フォントの登録・文法クラス・プレイヤーの代名詞の訳）
 Copy-Item (Join-Path $src '*') $dest -Recurse
 
-# 翻訳 XML（QudJP）
-$locSrc  = Join-Path $QudJPPath 'Localization'
+$env:PYTHONIOENCODING = 'utf-8'
+$work = Join-Path ([IO.Path]::GetTempPath()) 'qudjplang-build'
+if (Test-Path $work) { Remove-Item $work -Recurse -Force }
+New-Item -ItemType Directory -Force $work | Out-Null
 $locDest = Join-Path $dest 'Localization'
-$xmls = Get-ChildItem $locSrc -Recurse -Filter *.xml
-foreach ($f in $xmls) {
-    $to = Join-Path $locDest $f.FullName.Substring($locSrc.Length + 1)
+New-Item -ItemType Directory -Force $locDest | Out-Null
+
+# QudJP の翻訳 XML は通常版向けの「データ定義を丸ごと上書きする」形式なので、そのまま置かない
+# （Lang="ja" で読ませると、DLC 版では開始地点や遺伝型が壊れてワールド生成が止まる）。
+# 作業用にコピーして会話の自作訳（tools/conv）を適用し、ゲームの雛形（ExampleLanguage）に沿って訳の部分だけを取り出す。
+$locSrc = Join-Path $QudJPPath 'Localization'
+$qudjpWork = Join-Path $work 'qudjp'
+foreach ($f in Get-ChildItem $locSrc -Recurse -Filter *.xml) {
+    $to = Join-Path $qudjpWork $f.FullName.Substring($locSrc.Length + 1)
     New-Item -ItemType Directory -Force (Split-Path $to) | Out-Null
     Copy-Item $f.FullName $to
 }
-
-$env:PYTHONIOENCODING = 'utf-8'
-
-# 会話の自作訳（tools/conv/*.txt）で QudJP の会話の文を差し替える
-Invoke-Py '会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'Conversations.xml') (Join-Path $locDest 'Conversations.jp.xml') (Join-Path $tools 'conv')
-
+Invoke-Py '会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'Conversations.xml') (Join-Path $qudjpWork 'Conversations.jp.xml') (Join-Path $tools 'conv')
+Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --qudjp $QudJPPath --pack-in $qudjpWork --pack-out $locDest --pack-report (Join-Path $tools 'strings\coverage-data.tsv')
 # 文字列テーブル。ゲームの雛形 ExampleLanguage/Strings*.example.xml の ID（英文）を、次の順で引く:
 #   tools/strings/strings-ja-*.tsv（手訳） > tools/overrides/*.xml（旧 QudJA の訳） > UI 辞書（QudJP の辞書＋ui-overrides）
-$work = Join-Path ([IO.Path]::GetTempPath()) 'qudjplang-build'
-New-Item -ItemType Directory -Force $work | Out-Null
 Invoke-Py 'UI辞書の生成' (Join-Path $tools 'build_lite_dict.py') $QudJPPath (Join-Path $work 'ui-dictionary.tsv')
 Invoke-Py 'メッセージのパターンの生成' (Join-Path $tools 'build_message_patterns.py') $QudJPPath (Join-Path $work 'ui-messages.tsv')
 $tpl = Get-ChildItem $tools -Filter 'ui-templates*.tsv' | Sort-Object Name | ForEach-Object { [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8) }
@@ -98,5 +100,5 @@ if ($LASTEXITCODE -ne 0) {
 Copy-Item (Join-Path $QudJPPath 'LICENSE') (Join-Path $dest 'LICENSE-QudJP.txt')
 
 $ver = (Get-Content (Join-Path $QudJPPath 'manifest.json') -Raw | ConvertFrom-Json).Version
-Write-Host "配置完了: $dest（翻訳 XML $($xmls.Count) ファイル、QudJP $ver より）"
+Write-Host "配置完了: $dest（翻訳 XML $((Get-ChildItem $locDest -Filter *.xml).Count) ファイル、QudJP $ver の訳より）"
 Write-Host "Mods 画面で 'QudJP Lang' を有効にし（'QudJP Lite' は無効）、メインメニューの Language で「日本語」を選んでください。"
