@@ -1,0 +1,82 @@
+# 隠し変異（クリーチャー専用の変異）の手訳。英文<TAB>訳
+{{G|Traits}}	{{G|特性}}
+{{G|Species Traits}}	{{G|種族特性}}
+Cooldown	クールダウン
+Duration	持続時間
+Damage	ダメージ
+Range	射程
+Area	範囲
+square	マス
+tile	マス
+degree	度
+Cone length	円錐の長さ
+Cone angle	円錐の角度
+the darksighted	闇を見通す者たち
+those with heightened smell	鋭い嗅覚を持つ者たち
+those with gills	えらを持つ者たち
+those who infiltrate	潜入する者たち
+those who absorb heat	熱を吸収する者たち
+wall climbers	壁を登る者たち
+web weavers	巣を織る者たち
+frost web weavers	霜の巣を織る者たち
+acid spitters	酸を吐く者たち
+those with sticky tongues	粘つく舌を持つ者たち
+those who puff spores	胞子を噴く者たち
+those who emit magnetic pulses	磁気パルスを放つ者たち
+those who belch urchins	ウニを吐き出す者たち
+those who dash along a waveform	波形に沿って駆ける者たち
+those with multiple horns	いくつもの角を持つ者たち
+the astral	星幽の者たち
+those who extract carbon	炭素を抜き取る者たち
+those who lithify with their gaze	まなざしで石に変える者たち
+those who provoke dreams with their gaze	まなざしで夢を呼ぶ者たち
+those who ooze fluids	体液をにじませる者たち
+those who molt beams	光線を脱ぎ落とす者たち
+the bilge sphinctered	汚水の括約筋を持つ者たち
+the crystalline	結晶の者たち
+those with frightful airs	恐ろしげな気配をまとう者たち
+those who burrow underground	地中を掘り進む者たち
+liquid spitters	液体を吐く者たち
+the frozen-handed	凍てつく手を持つ者たち
+those who scintillate	きらめく者たち
+those who breathe fire	火を吐く者たち
+those who breathe ice	氷を吐く者たち
+those who breathe normality	正常性を吐く者たち
+those with corrosive breath	腐食の息を持つ者たち
+those with confusing breath	混乱の息を持つ者たち
+those with stunning breath	気絶の息を持つ者たち
+those with poisonous breath	毒の息を持つ者たち
+those with lulling breath	眠りの息を持つ者たち
+those who emit plasma	プラズマを放つ者たち
+those who expel poison gas	毒ガスを吐き出す者たち
+those who expel defoliant	枯れ葉剤を吐き出す者たち
+those who expel fungicide	殺菌剤を吐き出す者たち
+those who expel confusion gas	混乱ガスを吐き出す者たち
+those who expel normality gas	正常性ガスを吐き出す者たち
+those who expel glitter dust	きらめく粉を吐き出す者たち
+the invisible	見えざる者たち
+those who interdict	阻む者たち
+those who shift spacetime	時空をずらす者たち
+quantum fugitives	量子の逃亡者たち
+those who reflect shame	恥を映し返す者たち
+the repelling	はね返す者たち
+<p>You detect the presence of creatures within a distance typically up to <stat Name="Radius" Unit="square" /> depending on terrain.</p><switch Name="LevelMatch"><case Value="true"><p>Chance to identify nearby detected creatures</p></case><default><p>{{rules|Increased chance to identify nearby detected creatures}}</p></default></switch>	<p>地形にもよるが、ふつうは <stat Name="Radius" Unit="マス" />以内のクリーチャーの気配を察知する。</p><switch Name="LevelMatch"><case Value="true"><p>察知した近くのクリーチャーを見分けられることがある</p></case><default><p>{{rules|察知した近くのクリーチャーを見分ける確率が上がる}}</p></default></switch>
+<p>You teleport to a nearby location and bring everyone within radius <stat Name="TeleportRadius" /> along with you.</p><statline Name="Cooldown" DisplayName="Cooldown" />	<p>近くへ転移し、半径 <stat Name="TeleportRadius" /> 以内の全員を連れていく。</p><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Immune to heat damage</p><switch Name="HealFactor"><case Value="0" /><default><p>Whenever you would have taken heat damage, you heal for <stat Name="HealFactor" />% of that damage instead.</p></default></switch>	<p>熱ダメージを受けない</p><switch Name="HealFactor"><case Value="0" /><default><p>熱ダメージを受けるはずだったとき、代わりにそのダメージの <stat Name="HealFactor" />% だけ回復する。</p></default></switch>
+<p>You bear two spinnerets with which you spin a sticky silk.</p>	<p>粘つく糸を紡ぐ二つの糸腺を持つ。</p>
+<p>You pull the nearest creature toward you.</p><statline Name="Range" DisplayName="Range" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>いちばん近いクリーチャーを引き寄せる。</p><statline Name="Range" DisplayName="射程" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>After a one-round warmup, you emit a pulse with radius <stat Name="Range" /> that attempts to pull metal objects toward you, including metal gear equipped on creatures.</p><statline Name="Cooldown" DisplayName="Cooldown" />	<p>1 ラウンドの溜めのあと、半径 <stat Name="Range" /> のパルスを放ち、クリーチャーが身につけた金属の装備も含めて、金属の物を引き寄せようとする。</p><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>You dash in a direction, dealing damage to creatures you pass through.</p><statline Name="Range" DisplayName="Range" /><statline Name="Damage" DisplayName="Damage" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>ある方向へ駆け抜け、通り抜けたクリーチャーにダメージを与える。</p><statline Name="Range" DisplayName="射程" /><statline Name="Damage" DisplayName="ダメージ" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<statline Name="Cooldown" DisplayName="Cooldown" />	<statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Emits a <stat Name="Range" />-square ray of frost in the direction of your choice.</p><statline Name="Cooldown" DisplayName="Cooldown" /><statline Name="Damage" DisplayName="Damage" /><p>Cannot wear face accessories</p>	<p>選んだ方向に長さ <stat Name="Range" /> マスの冷気の光線を放つ。</p><statline Name="Cooldown" DisplayName="クールダウン" /><statline Name="Damage" DisplayName="ダメージ" /><p>顔の装身具をつけられない</p>
+<p>You can't act while scintillating.</p><p>Confuses nearby hostile creatures per Confusion rank <stat Name="ConfusionRank" />.</p><statline Name="Duration" DisplayName="Duration" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>きらめいている間は行動できない。</p><p>近くの敵対クリーチャーを、混乱ランク <stat Name="ConfusionRank" /> 相当で混乱させる。</p><statline Name="Duration" DisplayName="持続時間" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Breathes fire in a cone.</p><statline Name="Damage" DisplayName="Damage" /><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" /><switch Name="LevelMatch"><case Value="true" /><default><p>{{rules|Increased temperature}}</p></default></switch>	<p>円錐状に火を吐く。</p><statline Name="Damage" DisplayName="ダメージ" /><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" /><switch Name="LevelMatch"><case Value="true" /><default><p>{{rules|温度が上がる}}</p></default></switch>
+<p>Breathes ice in a cone.</p><statline Name="Damage" DisplayName="Damage" /><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" /><switch Name="LevelMatch"><case Value="true" /><default><p>{{rules|Decreased temperature}}</p></default></switch>	<p>円錐状に氷を吐く。</p><statline Name="Damage" DisplayName="ダメージ" /><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" /><switch Name="LevelMatch"><case Value="true" /><default><p>{{rules|温度が下がる}}</p></default></switch>
+<p>Breathes normality gas in a cone.</p><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>円錐状に正常性ガスを吐く。</p><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Breathes corrosive gas in a cone.</p><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>円錐状に腐食性ガスを吐く。</p><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Breathes confusion gas in a cone.</p><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>円錐状に混乱ガスを吐く。</p><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Breathes stun gas in a cone.</p><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>円錐状に気絶ガスを吐く。</p><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Breathes poison gas in a cone.</p><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>円錐状に毒ガスを吐く。</p><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Breathes sleep gas in a cone.</p><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>円錐状に睡眠ガスを吐く。</p><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Releases gas for <stat Name="Duration" /></p><switch Name="LevelMatch"><case Value="raise"><p>{{rules|Increased <stat Name="LevelEffectDescription" />}}</p></case><case Value="lower"><p>{{rules|Decreased <stat Name="LevelEffectDescription" />}}</p></case></switch><statline Name="Cooldown" DisplayName="Cooldown" />	<p><stat Name="Duration" />の間ガスを放つ</p><switch Name="LevelMatch"><case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" />が上がる}}</p></case><case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" />が下がる}}</p></case></switch><statline Name="Cooldown" DisplayName="クールダウン" />
+<statline Name="Area" DisplayName="Area" /><switch Name="LevelMatch"><case Value="true"><p>Creatures are pushed away from center of blast.</p></case><default><p>{{rules|Increased push force}}</p></default></switch><statline Name="Cooldown" DisplayName="Cooldown" />	<statline Name="Area" DisplayName="範囲" /><switch Name="LevelMatch"><case Value="true"><p>クリーチャーは爆心から押しのけられる。</p></case><default><p>{{rules|押しのける力が強まる}}</p></default></switch><statline Name="Cooldown" DisplayName="クールダウン" />
