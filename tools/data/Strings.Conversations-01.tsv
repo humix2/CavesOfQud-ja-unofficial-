@@ -1,0 +1,107 @@
+# 会話の手訳 01: DLC 版で原文が変わった・増えた会話（スリンスの受け入れ依頼、モパンゴの古風な話し方など）
+# 書式: 文脈（雛形の Context から "Conversation " を除いたもの）<TAB>訳。改行は \n。口調・訳語は docs/translation-style.md
+BaseConversation.WaterRitual.RandomMentalMutationChoice.WaterRitualRandomMutation	=subject.T=があなたの手を取り、あなたは目を閉じた。気がつくと、あなたは薄暗い茂みの中にいた。=subject.T=に手を引かれ、冥界の編み込まれた根を越えていくと、やがて開けた場所へよろめき出た。そこにはほかの者たちもいた。=subject.t=があなたにしたように、あなたも彼らの手を取った。\n\n一瞬の後か、永劫の後か、目覚めたあなたは=mutation.name=を知っていた。
+BaseConversation.WaterRitual.EndChoice.Tag	{{g|[水の儀式を終える]}}
+BaseConversation.DirectToWork.Text	=subject.listDirectionsTo#questGivers=と話してみるといい。
+BaseConversation.DirectToWork.Text2	=subject.listDirectionsTo#questGivers=に声をかけてみるといい。
+BaseConversation.DirectToWork.Text3	=subject.listDirectionsTo#questGivers=を探してみるといい。
+Irudad.SlynthRequest.Text	……んむ、ほう？ あの者たちをジョッパに迎えられんか、ということかね？
+Irudad.SlynthRequestReject.Text	……んむ、そなたの優しい心に祝福を、=name=。スリンスを軽んじるつもりはないのだがね、ジョッパの者たちに頼むには、あまりに大きな願いだよ。
+Irudad.SlynthAbout.Text	スリンスとは話したかね、=name=？ あの者たちがどこを選ぶのか、わしも気になっておってな。
+WardenEsthers.Praise.Text	ここにいるのは仲間ばかりだよ、巡礼さん。おとなしくしていてくれ。
+WardenEsthers.Huh.Text	じゃあ、あんた自身は信者じゃないのかい？ あたしもさ。でも、中には入ってみなよ。きれいなもんだよ。高い梁には色ガラスがはまってるし、両翼には見事な彫刻がふたつ。それに神さまの光の彫像まである。気が向いたら説教も聞いていくといい。大司祭の話はうまいけど、大聖堂そのものの説得力には半分も及ばないね。美しさには力があるんだよ。\n\nどっちにしても、大聖堂の中でもスティルトの境内でも、おとなしくしていておくれ。
+WardenEsthers.Folks.Text	ああ、まったくね。この騒がしさには参っちまう。\n\nグロウクロウたちが言うには、こうして大きな群れみたいに人を集まらせるのを教えたのは、鳥の神さまなんだと。だから文句は鳥に言っとくれ。
+WardenEsthers.True.Text	さあね。あたしも気になってたんだ。月が銀色に明るい晩なんか、ふと目に入ることがある。平原にのしかかるみたいにそびえていてね。\n\nあれが何にせよ、とんでもなく大きくて、古い。ほんとに古い。メカニマス教団が中に建てた大聖堂なんかより、ずっとずっと古いのさ。
+WardenEsthers.Bazaar.Text	正気かい？ スティルトの境内に来る店主をいちいち数えてるとでも？ みんな好きなときに来て、好きなときに帰るんだ。ここにはあらゆる商人がいるよ。ワイン売り、ハチミツ売り、製本屋、靴屋。\n\n自分の目で見て回りな。スティルトのまわりの道をたどっていけば、ぐるっと一周テントが並んでるから。
+MechanimistLibrarian.SlynthRequestReject.Text	スリンスの方々を軽んじるつもりはありません、=name=。ですが、スティルトの境内はこれまでにも難民を受け入れてきて、管理人たちには大きな負担になっているのです。物資も場所も乏しく、どうか別の住まいを見つけてあげてください。この試みにおいて、カサフェセンスがスリンスとあなたを照らしますように。
+MechanimistLibrarian.SlynthAbout.Text	=name=、あなたに祝福を。スリンスのことで何か知らせはありますか？
+apothecary.Start.Text.Text3	強壮剤をお探しかい、旅の方？ 今のうちに水を払うか、あとで血を払うか、お好きなほうを。
+apothecary.Start.Text.Text4	トゲトゲの恵みにまずい麦、取引するよ。
+apothecary.Start.Text.Text6	へりくだりに来たんなら、心狩りどもを連れてきてないだろうね。
+apothecary.Start.Text.Text8	ホアシュルームはゆっくり食べなよ。
+apothecary.Start.Text.Text9	強壮剤は足りてるかい？
+apothecary.Start.Text	菌に感染したのかい？ 治療薬を吹きつけるなら、うちのスプレーボトルがいるよ。
+apothecary.Start.Text.2	病気や菌の治療なら、『コーラス・コリス』を手に入れることだね。
+Otho.SlynthRequest.Text	遠回しに言うのはやめたまえ、弟子よ。我々に彼らを住まわせてほしい、ということだろう。
+Otho.SlynthRequestReject.Text	身の程を越えて大胆になったものだな。君が我々に求めたものは、君がまだ得てもいないものだ。もう一度頼むのなら、まずはそれにふさわしい者になりたまえ。
+Otho.SlynthAbout.Text	例のスリンスの件は、もう片がついたのかね？
+Otho.SlynthSettled.StartChoice.Text	重ねてありがとう、オソ。
+Crowsong.Who.Text	クロウソング、死の驚異、わたしを食む蟻の群れ、木の葉、光、そのほかもろもろ。
+Crowsong.Swords.Text	時のばかげた絨毯の一本の糸になり果てた者の、その爪からもぎ取った。柄を根こそぎにして刃を鞘に収め、今はわたしが彼だ。爪の垢もまだ残っている。
+Nuntu.Service.Text	何なりとお申しつけを。
+Nuntu.Ape.Text	そのとおり！
+Nuntu.Village2.Text	何年か後の、そして二十年前のことだ。私はこのキノコの小屋と、気のいい住人たちに出会った。大地の詩にあふれた人々でね、迎え入れてくれたそのぬくもりに、私はすっかり魅せられてしまったのだよ。もちろん、最初に受け入れてもらえたのは、彼らの偉大な神と同じ顔をしていたおかげだろう。だがやがて彼らは私を愛するようになり、私も彼らを愛するようになった。それ以来ずっとここにいて、あの頃に初めて胸に湧いた問いについて考えつづけているのさ。
+Nuntu.Yurl.Text	ユルは害のないキュウリのつるだよ。数年前にキャクキャへやって来たんだ。その前にいたコンソーシアムの雑貨商――プリサゴという意地の悪い小さなヒヤシンスでね――が、ちょっとした……事故に遭ったあとのことさ。タロテップの名誉のために言っておくと、プリサゴも、剪定ばさみにそっくりな爪を持つ相手を罵るべきではなかったね。ともあれ、ユルの品ぞろえは豊富だ。きっと満足できるよ。
+Nuntu.Crowsong.Text	ああ、うちの住人のひとりだよ。クロウソングが何者なのかは、私の口からは言わないでおこう。本人を見つけて、自分で聞いてみるといい。
+Nuntu.Indrix.Text	監視官インドリクスは、私が出会った中でも指折りの猛者だよ。かつては兄弟たちと星明かりの下で獣の肉を貪っていたものだが、今では彼を村の監視官と呼べることを幸運に思っている。気難しいやつだと思う者もいるがね、あれはヤギの性分のせいにすぎないのさ。
+Nuntu.Work.Text	水稼ぎの人かね？ なら、私の友で監視官のインドリクスと話すといい。村を見回っているはずだよ。
+Nuntu.Joppa.Text	西はジョッパまで、だって？ ああ、なんと恐ろしい！ そうだ、スヴィの河口で青白いものたちの死骸を見つけたんだ。渦動がまた広がっているのか？ うーむむむ。
+Nuntu.SlynthRequest.Text	ただ様子を見てほしくて、この話を持ってきたわけではないだろう？ そのスリンスたちを、私の村に住まわせてはどうかと言いたいのかね？
+Nuntu.SlynthRequestReject.Text	村の者を代表する責任がなければ、私の心の善意だけで引き受けたかもしれないよ。だが残念ながら、私は自分の心も、頭さえも、務めより大事だとは思っていないのさ。君がこの村でもっと名の知られた人物になれば、考え直すかもしれないがね。
+Nuntu.SlynthAbout.Text	スリンスたちは、まだ行き先を決めていないのかね、旅の人？
+PaxKlanq2.BuildGolem.GolemThreeDaysChoice.BuildGolem	塚に必要な材料をすべて納めていない。
+PaxKlanq2.BuildGolem.GolemThreeDaysChoice.TakeLiquid	原始スープが足りない。
+Keh.SlynthAbout.Text	スリンス？ それがどうした？
+Eskhind.SlynthRequestReject.Text	村のみんなにこの話を切り出すのさえ怖いわよ。私の墓碑銘が目に浮かぶでしょ？\n\n「ここにベイ・ラー史上最年少のヒンドリアーク眠る。『足の生えたラー』としか言いようのない連中を招こうと言い出して、踏みつぶされて死す」\n\nみんながもっとあなたを信用していたら、投票にかけられたかもしれない。でも今のままじゃ？ 無理。ごめんなさい、=name=。
+Eskhind.SlynthAbout.Text	みんなひづめの先で立って待ってるわよ、=name=！ スリンスのことで何か知らせは？
+Eskhind.Start15.Text	=name=。
+Lulihart.SlynthRequest.Text	どうしてわざわざ私にこの話をするのか、不思議でならないよ。私は村長でもなければ、住民ですらない。流れ者で、のけ者さ。私の「仲間」といえば、ほかのどこにも居場所のない者たちだ。\n\n……と言ったところで、少し分かってきた。スリンスのために、風にささやいてほしいと言うんだね？
+Lulihart.SlynthRequestReject.Text	そう簡単な話じゃないんだ、=name=。私たち流れ者には上下がない。私がいくらささやいたって、君の名がそよ風ほどしか吹かせられないなら、スリンスの背を押す風は吹かないよ。のけ者たちのあいだで名を上げてから、もう一度頼みにおいで。
+IQuestKithAndKin.AskRumor.KithAndKinRumor.Text	これはヒンドレンの毛の塊か？ 血が付いている……。
+Haddas.SlynthRequestReject.Text	岩だらけの土に入る根の数は限られておる、小さな歩く者よ。おまえの根がもっとここに張っておればな。ハッ。
+Haddas.SlynthAbout.Text	おまえの苗木たちのことを聞かせておくれ。
+MopangoStranger.Start.Text.Text2	用意ができたならば。
+MopangoStranger.Start.Text.Text3	そなたが望むならば。
+MopangoStranger.Start.Text.Text7	我に用向きがあるか？
+MopangoStranger.Start.Text.Text9	そなた、いかがする？
+Vivira.Start.Text	{{emote|*ピッ* *パチパチ*}}\n\nかの御光にかけて、旅の者よ。\n\n穏やかに休むつもりならば、そなたを歓迎しよう。
+Vivira.ViviQuest.Text	{{emote|*パチパチ、パチパチ*}}……ゾム？ お悔やみ申し上げる。\n\nもちろん、そなたはここで歓迎される、旅の者よ。何か要るならばアギラと話すがよい。かの者はもてなしを喜びとするゆえ。
+Vivira.ViviTaboo.Text	{{emote|*ピッ*}}\n\n信条には、たやすく言い表せるような生来の意味などない。ゆえに心得ておくがよい。モパンゴのあいだでは、信条の意味を問うのは無作法とされているのだ。
+Vivira.ViviRude.Text	{{emote|*ピッ*}}\n無作法よりは滑稽のほうがまし。そなたは明らかに無作法であるが。\n\n{{emote|*パチパチ*}} アギラと話すがよい。かの者は我より無作法に寛容ゆえ。
+Agyra.Start.Text	そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。\n\nナチャムがドヨバの信じるほど賢いのなら、我らはまもなく多くを学ぶことになろう。この仲間たちが得た知恵を広め、我らはカサフェセンスへ一歩近づくやもしれぬ。\n\nいつでも好きなときに訪れ、ここに留まるがよい。
+Agyra.Start2.Text	そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。\n\nダガシャには、いくらか恐れを抱かずにはいられぬ。だが、我らに害をなさぬのなら、手を結ぶこともいとわぬ。この仲間たちの行く末は確かに変わった。おそらくは、良いほうへ。\n\nいつでも好きなときに訪れ、ここに留まるがよい。
+Agyra.Start3.Text	そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。\n\nとはいえ、何が変わるのかは我にも分からぬ。いにしえのヴァアムに、まだ守り、庇う力はあるのか？ もっと良い移動の手立てを授けられるか？ このことはダドゴムと話してみよう。いずれ時がすべてを明かすであろう。\n\nいつでも好きなときに訪れ、ここに留まるがよい。
+Agyra.Start4.Text	そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。\n\nカーの「休息」には笑ってしまう。相変わらず活発に見えるのだから――我などよりずっと。だが、自由に駆けるのと、望まずに駆けさせられるのとは、まるで違う。いずれ我らから、より深い休息を学べるやもしれぬ。\n\nいつでも好きなときに訪れ、ここに留まるがよい。
+Agyra.Start5.Text	ようこそ、旅の者よ。そなたを歓迎する。\n\n問いがあるならば、喜んで答えよう。
+Agyra.SlynthRequest.Text	そのスリンスたちを、我らの住まう歴史ある石の裂け目へ迎え入れ、我らの営みを見せてやれと言うのか？
+Agyra.SlynthRequestAccept.Text	そのスリンスたちがモパンゴとなることを望み、そなたが彼らの代わりに語るのなら、我らは受け入れよう。望むならば、我らとともに歴史を書いてきた設計図を、彼らにも見つめさせるがよい。
+Agyra.SlynthRequestReject.Text	そなたを軽んじて言うのではないと分かってほしい。だが、そなたの求めは、そなたの名が負うにはあまりに重い。\n\n行いと時を重ねれば、変わることもあろう。
+Agyra.SlynthAbout.Text	息災であるか？ スリンスのことで何か知らせは？\n\n聞きたくて、我らは好奇心に輝いておるぞ。
+Agyra.AgyraDialect.Text	なぜ我らの話し方が奇妙なのか、と？ ならば、なぜそなたの話し方は奇妙なのだ？\n\nあらゆる言葉は奇妙なものではないか？
+Lebah.LebahMeaning.Text	意味は明白だ。渦動に呑まれようとも、最後まで歌えということ。
+Lebah.Repulsive.Text	装置……ではない。牢の鍵が退けるように、退けるのだ。鍵を知ることは、牢を知ること。\n\n見守られし子らは縛られており、錠は鍵を呑む。ひとりを解き放てば、三人は永遠に残る。\n\n今はクゴニノンが持っておる。探すのならば。
+Doyoba.Start2.Text	モパンゴの友よ、子らのひとりを解き放ったと聞いたぞ！ 早く話してみたいが、今はナチャムを見守り、この出来事がかの者に何か影響を与えたかを確かめねばならぬ。そなたも見ていくがよい。
+Doyoba.Start3.Text	ようこそ、モパンゴの友よ。生きて飲め。休んで食事をとる場所が要るか？ 取引をするか？
+Dadogom.Start2.Text	モパンゴの友よ。そなたは子をひとり目覚めさせた。見事である。
+Dadogom.WhyAreYouHere.Text	我はヴァアムを見守る。ヴァアムは我を見守る。ともに、我らは見守る。\n\nそなたもそうするがよい、モパンゴの友よ。座れ。見よ。堅牢な甲殻の丸天井の下で、自分ならどう過ごすかを思うがよい。\n\n安全で、死なず、孤独に。
+Dadogom.Meaning.Text	そなたの代わりに考えることはできぬ。
+Dadogom.Apologize.Text	口にする前に言葉をよく考えよ。さすれば詫びることも減ろう。
+Gyamyo.Start2.Text	まことに子らのひとりを解き放ったのか？ そのようだな。祝着である。\n\nいつの日か、カーも自由になる姿を見たいものだ。しばらく生きて、手立てを探さねばなるまい。
+Gyamyo.WhyAreYouHere.Text	我は、カーという古の機械生物を見守る役を買って出たのだ。奇妙な脚であちこち跳ね回っているのを、そなたも見たかもしれぬ。\n\nカーは恐れ以外の何かを知っているのだろうかと、よく考える。
+Gyamyo.Device.Text	そなたは実に興味深いものを持っておるな。\n\n許してもらえるなら、それと語らってみたいのだが。
+Yona.Start.Text	モパンゴの友よ、そなたは大いなることを成し遂げた。\n\nかの御光の蓄えられた力を感じる。ダガシャが我らを高みへと導くであろう。誇るがよい。
+Yona.WhoAreYou.Text	=name=か。ようこそ。我はヨナと呼ばれている。そなたはほかの登る者たちとはどこか違って見える。なぜであろうな。
+Yona.WhyAreYouHere.Text	外にいるのを見たか？ あのとげだらけの、ウナギのような生き物を。あれがダガシャ、怒れる者、迷い子だ。あれからは敵意が波のように押し寄せてくるのが分かるであろう。\n\nだが、襲ってはこぬのだ。
+Yona.Deny.Text	ああ……。\n\nよそ者よ、この経験を独り占めするとはむごいことだ。だが、従おう。
+Dagasha.DagashaResponds.Text	かつての我の淡い影にすぎぬが、そうだ。具合も見通しも、ずいぶんと良くなった。\n\n以前の暮らしはほとんど覚えておらぬ。我は影響力のある者で、その言葉は人々の心を行動へと駆り立てた。長いあいだ、我には語る手立てがなく、己の気分の中に囚われていた。そなたは我を恐ろしい運命から救い出してくれたのだ。
+Vaam.VaamFuture.Text	我はまだ己の目的を見つけておらぬ。考えることも話すこともできるゆえ、この殻もほぼ居心地がよい。\n\nだが、ひとつだけ、まだ我を苛む部品がある。受け取ってくれぬか？ そなたならば何かに役立てられるやもしれぬ。
+Goek.SlynthRequestReject.Text	ああ！ ルルク、その願い、かなえたい、かなえたいとも。未来の同胞の声なき叫びさえなければ。薪の煙のように自由で、もう長くは安全でない。ルルク、かなえたい、でもできない。
+Goek.SlynthAbout.Text	ルルク、光る帽子たちのこと、気になる。どの風が吹くか。
+Mak.Croak.Text	{{emote|*グルルッ*}}
+Krka.Apothecary.Apothecary2Choice.Text	ああ、薬屋だ。それが何か知っているか？
+Krka.Freehold.Freehold2Choice.Text	ただ……いいところ？
+Thah.LandingPadsCommentary.ThahDynamicCommentary	以前読んだ歴史書に、=village.name=のことが書いてありました。=village.sacred=をあがめ、同じくらい=village.profane=を忌み嫌っていると。\n\nその、私の同胞は=village.activity=の暮らしを受け入れるでしょうか？ みんなと相談してみます。
+Thah.LandingPadsCommentary.ThahDynamicCommentary.Dynamic.Text	=village.name=の村が、スリンスを仲間として受け入れることに同意しました。
+SlynthSettler.Start2.Text.Text8	ああ、お客さん、いいね。
+DynamicVillageMayor.Welcome.Text	=village.name=の村へようこそ、旅の方。
+DynamicVillageMayor.SlynthRequest.Text	そうなのかい？ =village.name=がそのスリンスたちを受け入れて、私たちと一緒に=village.activity=に加わらせてくれるか、ということだね。
+DynamicVillageMayor.SlynthRequestReject.Text	=village.name=を興してここまで来たのは、よそ者を招き入れるためじゃない。もし彼らが=village.profane=をあがめていたらどうする？ いや、そこまでの頼みはとても聞けないよ。
+DynamicVillageMayor.SlynthAbout.Text	スリンスのことで何か知らせはあるかい？
+ChavvahPrime.SlynthRequest.Text	またしても静めねばならぬが、驚きは好奇へと変わる。そなたが語るは光る民、肢を得て自由になった者たち。我らのサントのように、彼らを我らに加えよと？
+ChavvahPrime.SlynthRequestReject.Text	驚き、静まる前にざわめきが伝わる。この者たちを住まわせることに、合意は見いだせぬ、=name=。すまない。
+ChavvahPrime.SlynthAbout.Text	光る民の決断を待っている。我らの想像は、あらゆる可能性へと駆けめぐる。
+GyreWightAgolgot.Start.Text.Text7	フランジをなめてパイプの乳をきれいにできるぞ、舌が泡の中でシュワシュワ鳴るのが聞こえる！
+GyreWightAgolgot.Start.Text.Text8	ギルシュ・アゴルゴット！ 爪には赤い塵、腺には煮えたぎる泡がふくれる！ さあ、未来を指し示すぞ。
+GyreWightAgolgot.Start.Text.Text9	世界は煮え、滴定される
+GyreWightAgolgot.Start.Text.Text10	おお、体の中を駆けめぐる変化のなんという快感。心臓が脈打つたび、もっと深く入り込む。ひと息ごとに、新しい命の息。
+GyreWightAgolgot.Start.Text.Text11	私とともに逆巻き、あふれ出せ。己を超えようではないか！
