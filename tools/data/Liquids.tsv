@@ -46,3 +46,44 @@ For reasons kept secret by the sphinx of subjective experience, =name= drank the
 While traveling through =player.zone.name=, =name= stopped at a tavern in =landmark.nearest=. There =player.subjective= lost a bet and bashfully drank a dram of lava. Miraculously, =player.subjective= left the tavern unharmed.	=player.zone.name=を旅していたとき、=name=は=landmark.nearest=の酒場に立ち寄った。そこで賭けに負け、恥じ入りながら溶岩を一杯飲み干した。奇跡的に、無傷で酒場をあとにした。
 See =player.name= crack apart the bones of poleis and drink their marrow! Be quickened, our Saad, by the civic lifeblood!	見よ、=player.name=がポリスの骨を砕き、その髄を飲むさまを！ 我らがサアドよ、市民の命の血によって奮い立て！
 While traveling through =terrain.t=, =player.name= stopped at a tavern in =landmark.nearest=. There =player.subjective= won a bet and triumphantly drank a dram of sunslag. =player.Subjective= =player.verb:were= quickened and left the tavern at an untrackable pace.	=terrain.t=を旅していたとき、=player.name=は=landmark.nearest=の酒場に立ち寄った。そこで賭けに勝ち、意気揚々とサンスラグを一杯飲み干した。たちまち奮い立ち、誰にも追えない速さで酒場をあとにした。
+# 液体の名前（QudJP は末尾に「の」が付いていて「塩気のある 水の」のようになる）
+{{G|acid}}	{{G|酸}}
+acid	酸
+{{K|tar}}	{{K|タール}}
+tar	タール
+{{brainbrine|brain-brine}}	{{brainbrine|脳髄汁}}
+{{cider|cider}}	{{cider|サイダー}}
+cider	サイダー
+{{cloning|cloning-draught}}	{{cloning|クローン薬液}}
+{{Y|gel}}	{{Y|ゲル}}
+gel	ゲル
+{{G|goo}}	{{G|どろどろ}}
+goo	どろどろ
+{{w|honey}}	{{w|はちみつ}}
+{{K|ink}}	{{K|インク}}
+ink	インク
+{{neutronic|flux}}	{{neutronic|中性子フラックス}}
+flux	中性子フラックス
+{{K|oil}}	{{K|油}}
+oil	油
+{{K|ooze}}	{{K|軟泥}}
+ooze	軟泥
+{{c|soup}}	{{c|スープ}}
+soup	スープ
+{{putrid|putrescence}}	{{putrid|腐敗液}}
+putrescence	腐敗液
+{{Y|salt}}	{{Y|塩}}
+{{W|sap}}	{{W|樹液}}
+sap	樹液
+{{g|slime}}	{{g|スライム}}
+{{w|sludge}}	{{w|汚泥}}
+sludge	汚泥
+{{sunslag|sunslag}}	{{sunslag|サンスラグ}}
+sunslag	サンスラグ
+{{B|water}}	{{B|水}}
+water	水
+{{Y|wax}}	{{Y|蝋}}
+wax	蝋
+{{m|wine}}	{{m|ワイン}}
+wine	ワイン
+warm static	ウォームスタティック
