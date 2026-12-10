@@ -1,0 +1,36 @@
+# 設定画面の手訳。英文<TAB>訳（説明文は空白を詰めて 1 行で書ける）
+# 検索語（SearchKeywords）は英語のまま
+Main menu background art	メインメニューの背景画
+Main menu logo art	メインメニューのロゴ画
+Imposter text tiles	代用テキストタイル
+Button repeat delay	ボタンのリピート開始までの時間
+Button repeat rate	ボタンのリピート速度
+Disable all idle tile-based animations	待機中のタイルアニメーションをすべて無効にする
+Show weights in brighter shade of grey	重さを明るめの灰色で表示する
+Holding shift shows second group of abilities	Shift を押している間、アビリティの 2 段目を表示する
+Enable equipment sets (experimental)	装備セットを有効にする（試験的）
+UI feature set that allows you to create named sets of equipment and quickly swap between them. {{C|This feature is experimental.}}	名前をつけた装備のセットを作り、すばやく切り替えられる UI 機能です。\n{{C|この機能は試験的なものです。}}
+Autoexplore Mode	自動探索モード
+Show advanced autoget options in menus	メニューに自動取得の詳細設定を表示する
+Prompt to favorite new cooking recipes	新しい料理のレシピをお気に入りにするか確認する
+Render a frame immediately after moving (for low CPU environments)	移動の直後にすぐ描画する（CPU の弱い環境向け）
+Enable Text Builder scope tracing	Text Builder のスコープ追跡を有効にする
+Most forms of Text Builder need to be disposed in order to properly release their pooled resources, typically with a using statement/declaration. If you miss disposing a Text Builder an error will be printed, if this option is enabled that error will include a stack trace to where the disposal was missed.	Text Builder の多くは、プールした資源を正しく解放するために破棄（ふつうは using 文・宣言）が必要です。\n破棄し忘れるとエラーが出力されます。この設定を有効にすると、そのエラーに破棄し忘れた箇所のスタックトレースが含まれます。
+Enable Game Object scope tracing	Game Object のスコープ追跡を有効にする
+Scope tracing level	スコープ追跡のレベル
+Higher levels of tracing will capture more events in an object's lifetime, but also have larger impacts on memory and performance.	レベルが高いほどオブジェクトの生涯の出来事を多く記録しますが、メモリと性能への影響も大きくなります。
+Enable world seeds (experimental)	ワールドシードを有効にする（試験的）
+Disable zone thaw restrictions	ゾーン解凍の制限を無効にする
+Attempts a zone thaw from database regardless of its status in the current game. E.g. you can thaw zones from your precognitive vision after reverting.	今のゲームでの状態にかかわらず、データベースからゾーンの解凍を試みます。\nたとえば、予知で時間を巻き戻したあとに、予知中のゾーンを解凍できます。
+Draw autoexplore flood fill	自動探索の塗りつぶしを描画する
+Show Debug (Translation) options	デバッグ（翻訳）の設定を表示する
+A group of debug options for strings & translations.	文字列と翻訳のためのデバッグ設定です。
+Removes color formatting from all UI strings.	UI のすべての文字列から色指定を取り除きます。
+Render string table ID instead of translated text	訳文の代わりに文字列テーブルの ID を表示する
+Debug (Translation)	デバッグ（翻訳）
+Renders additional S: T: hints on translated strings instead of translation	訳文の代わりに、S: T: の手がかりを付けて表示します
+Log string table lookup misses as errors to Player.log	文字列テーブルで見つからなかったものを Player.log にエラーとして記録する
+Enable extra strings xml loading checks	文字列 XML の読み込み時に追加の確認を行う
+Log warnings when loading strings XML if string is not present in current Strings-example.xml	文字列 XML の読み込み時、今の Strings-example.xml に無い文字列があれば警告を記録します
+Enable example language selection	見本の言語を選べるようにする
+Enables selecting the Examples language files from the language picker.	言語の選択で、見本（Examples）の言語ファイルを選べるようにします。

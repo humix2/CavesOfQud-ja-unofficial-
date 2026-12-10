@@ -554,8 +554,7 @@ def build_data(example_path, out_path, qroots, report):
     HAND.update(load_hand(os.path.basename(example_path).replace(".example.xml", "")))
     HAND_NORM.clear()
     for k, v in HAND.items():
-        if "<" in k:
-            HAND_NORM.setdefault(norm_mixed(k), v)
+        HAND_NORM.setdefault(norm_mixed(k), v)
     merged = ET.Element(ex.tag)
     for r in qroots.get(ex.tag, []):
         merged.extend(list(r))
