@@ -161,14 +161,21 @@ def load_overrides():
 # ---------------------------------------------------------------- 会話
 
 def conv_texts(el):
-    """要素直下の <text> を変種ごとのリストに展開（入れ子 <text> と '~' 区切りの両方に対応）"""
+    """要素直下の <text> を変種ごとのリストに展開（入れ子 <text> と '~' 区切りの両方に対応）。
+    <text> が無い選択肢（<choice GotoID="..">本文</choice>）は、要素の本文そのものを使う"""
     out = []
-    for t in el.findall("text"):
-        inner = t.findall("text")
+    texts = [c for c in el if c.tag.lower() == "text"]
+    if not texts and el.tag.lower() == "choice" and (el.text or "").strip():
+        texts = [el]
+        inline = True
+    else:
+        inline = False
+    for t in texts:
+        inner = [c for c in t if c.tag.lower() == "text"] if not inline else []
         if inner:
             out.extend(conv_texts(t))
         else:
-            raw = "".join(t.itertext())
+            raw = t.text if inline else "".join(t.itertext())
             for part in raw.split("~"):
                 n = norm_lines(part)
                 if n:
@@ -176,32 +183,50 @@ def conv_texts(el):
     return out
 
 
+CONV_TAGS = ("conversation", "node", "choice", "start")
+
+
+def conv_sig(c):
+    """会話の要素を対応づける鍵: ID があれば ID、無ければ行き先（GotoID / Target）"""
+    if c.get("ID") is not None:
+        return ("id", c.get("ID"))
+    return ("goto", c.get("GotoID") or c.get("Target") or "")
+
+
 def build_conversation_map(game, qudjp, loc=None):
-    pairs = {}
+    # 英文 → {訳: 回数}。同じ英文（"Yes." など）が場面ごとに別の訳になっていることがあるので、
+    # いちばん多く使われている訳を選ぶ（同数なら先に出てきたもの）
+    counts = {}
 
     def walk(b, q):
         bt, qt = conv_texts(b), conv_texts(q)
         if len(bt) == len(qt):
             for e, j in zip(bt, qt):
                 if has_ja(j):
-                    pairs.setdefault(e, fix_qudjp(j))
+                    c = counts.setdefault(e, {})
+                    j = fix_qudjp(j)
+                    c[j] = c.get(j, 0) + 1
         qidx = {}
         for c in q:
-            if c.get("ID") is not None:
-                qidx.setdefault((c.tag, c.get("ID")), c)
+            if c.tag.lower() in CONV_TAGS:
+                qidx.setdefault((c.tag.lower(), conv_sig(c)), []).append(c)
+        seen = {}
         for c in b:
-            if c.tag in ("conversation", "node", "choice", "start") and c.get("ID") is not None:
-                qc = qidx.get((c.tag, c.get("ID")))
-                if qc is not None:
-                    walk(c, qc)
+            if c.tag.lower() not in CONV_TAGS:
+                continue
+            key = (c.tag.lower(), conv_sig(c))
+            n = seen.get(key, 0)
+            seen[key] = n + 1
+            cand = qidx.get(key, [])
+            if n < len(cand):
+                walk(c, cand[n])
 
     for name in ("Conversations", "HiddenConversations"):
         b = load_xml(os.path.join(game, name + ".xml"))
         q = load_xml(os.path.join(loc or os.path.join(qudjp, "Localization"), name + ".jp.xml"))
         if b is not None and q is not None:
             walk(b, q)
-    return pairs
-
+    return {e: max(c.items(), key=lambda kv: kv[1])[0] for e, c in counts.items()}
 
 # ---------------------------------------------------------------- strings 表
 
