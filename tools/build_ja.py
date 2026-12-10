@@ -351,9 +351,25 @@ class Index:
         sig = (ex.tag, tuple(sorted(ka)))
         idx = self.cache.get(sig)
         if idx is None:
-            idx = {}
+            groups = {}
             for c in same:
-                idx.setdefault(tuple(c.get(k) for k in sorted(ka)), c)
+                groups.setdefault(tuple(c.get(k) for k in sorted(ka)), []).append(c)
+            idx = {}
+            for key, cs in groups.items():
+                if len(cs) == 1:
+                    idx[key] = cs[0]
+                    continue
+                # 同じキーの要素が複数ある（HiddenMutations と Mutations の category Name="Physical"
+                # など、同じ根タグのファイルを合わせたとき）。属性は訳のあるものを優先し、子は全部まとめる
+                m = ET.Element(cs[0].tag)
+                for c in cs:
+                    for k, v in c.attrib.items():
+                        if k not in m.attrib or (has_ja(v) and not has_ja(m.get(k))):
+                            m.set(k, v)
+                    if m.text is None or (has_ja(c.text) and not has_ja(m.text)):
+                        m.text = c.text
+                    m.extend(list(c))
+                idx[key] = m
             self.cache[sig] = idx
         found = idx.get(tuple(ka[k] for k in sorted(ka)))
         if found is None and "ID" in ka:
@@ -373,6 +389,17 @@ UIDICT = {}
 # 言語パック用: データ XML の手訳（tools/data/<雛形名>.tsv、英文 → 訳）。QudJP の訳より優先する。
 # 生成中のファイルの分だけが入る（build_data が読み替える）
 HAND = {}
+# 同じ手訳を、混在コンテンツの空白・▶ 印の違いを無視したキーでも引けるようにしたもの。
+# 手訳の TSV では <p> などを 1 行に詰めて書ける
+HAND_NORM = {}
+
+
+def norm_mixed(s):
+    s = s.replace("▶", "")
+    s = re.sub(r">\s+<", "><", s)
+    return collapse_ws(s)
+
+
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
 
@@ -451,7 +478,7 @@ def convert_element(ex, q, stats, owner=None):
         stats[1] += 1
         english = strip_mark(ex.text) + "".join(ET.tostring(c, encoding="unicode") for c in ex)
         done = False
-        hv = HAND.get(english)
+        hv = HAND.get(english) or HAND_NORM.get(norm_mixed(english))
         if has_ja(hv) and vars_ok(english, hv, ex.tag):
             frag = ET.fromstring("<x>" + hv + "</x>")
             out.text = frag.text
@@ -520,6 +547,10 @@ def build_data(example_path, out_path, qroots, report):
         return
     HAND.clear()
     HAND.update(load_hand(os.path.basename(example_path).replace(".example.xml", "")))
+    HAND_NORM.clear()
+    for k, v in HAND.items():
+        if "<" in k:
+            HAND_NORM.setdefault(norm_mixed(k), v)
     merged = ET.Element(ex.tag)
     for r in qroots.get(ex.tag, []):
         merged.extend(list(r))

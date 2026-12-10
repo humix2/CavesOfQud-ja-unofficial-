@@ -1,5 +1,5 @@
 file	translated	total
-Strings.Conversations.example.xml	4494	4569
+Strings.Conversations.example.xml	4541	4569
 ActivatedAbilities.example.xml	186	187
 Biomes.example.xml	17	21
 Books.example.xml	248	263
@@ -9,7 +9,7 @@ DamageTypes.example.xml	0	97
 Data.example.xml	147	194
 EffectsDetails.example.xml	0	67
 EmbarkModules.example.xml	65	68
-Factions.example.xml	67	73
+Factions.example.xml	69	73
 Foods.example.xml	304	327
 Furniture.example.xml	778	972
 Genotypes.example.xml	2	2
@@ -20,7 +20,7 @@ Items.example.xml	1830	2122
 Liquids.example.xml	178	282
 Manual.example.xml	7	24
 Mods.example.xml	86	145
-Mutations.example.xml	171	340
+Mutations.example.xml	340	340
 Options.example.xml	346	434
 Origins.example.xml	1	17
 PhysicalPhenomena.example.xml	54	87
@@ -37,5 +37,5 @@ TutorialStaging.example.xml	1	1
 Walls.example.xml	257	333
 Widgets.example.xml	16	18
 WorldTerrain.example.xml	92	163
-Worlds.example.xml	331	503
+Worlds.example.xml	335	503
 ZoneTerrain.example.xml	206	250

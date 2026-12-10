@@ -102,3 +102,4 @@ off	オフ
 =subject.Does#verb= the laser beam!	=subject.T=はレーザー光線を屈折させた！
 @BootSequence Boot Message	=subject.Does#verb=.	=subject.T=が音を立てた。
 @Jump subject does jump	=subject.Does#verb=.	=subject.T=は跳んだ。
+@XML stat / statline node - Unit pluralization template	=unit|value.pluralize=	=unit=
