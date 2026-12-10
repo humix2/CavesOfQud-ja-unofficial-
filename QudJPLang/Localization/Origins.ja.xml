@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  出自（開始地点）の手訳。本体（Base/Origins）と DLC Diaspora（DLC/Diaspora/Origins/Wilds.xml）の両方。
+  言語ファイルは普通のデータとして後から重ねて読まれるだけなので、説明の行（description）や
+  冒頭の文章（opening）をそのまま書くと英語の行に「追加」されて二重になる。
+  Load="Replace" で行ごと差し替える（Section などの属性も原文どおりに残す）。
+-->
+<origins Lang="ja" Encoding="utf-8">
+  <origin Name="TutorialJoppa">
+    <displayName>沈んだ隊商宿</displayName>
+    <description Load="Replace">
+      <line>クッドの外れにたどり着く。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは沈んだ交易路の端にある暗い縦穴をそそくさと下り、隊商宿にたどり着いた。そこは時の帯の彼方から運ばれた塩と塵にまみれている。</p>
+    </opening>
+  </origin>
+  <origin Name="Joppa">
+    <displayName>ジョッパ</displayName>
+    <title>{{Y|ジョッパ}}</title>
+    <description Load="Replace">
+      <line>初心者におすすめ。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{Y|大塩砂漠モグラヤイ}}の遠い縁にあるオアシスの集落、{{green|ジョッパ}}にたどり着いた。</p>
+      <p>あたりでは水分農家たちが青緑のウォーターヴァインの林を手入れしている。岩塩とブラインストークで建てた小屋が並ぶ。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="VillageSaltmarsh">
+    <displayName>塩沼の村</displayName>
+    <title>{{G|塩沼}}&#xA;の村</title>
+    <description Load="Replace">
+      <line>塩沼にあるランダムな村。</line>
+      <line Section="Skill">村で収穫術を教わる。</line>
+      <line Section="Reputation">昆虫・魚の評判 +50。</line>
+      <line Section="Gear">{{g|ク{{G|ロ}}ッカシン}}を一足持って始める。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{g|=village=}}の村にたどり着いた。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。</p>
+      <p>さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="VillageSaltdunes">
+    <displayName>塩の砂丘の村</displayName>
+    <title>{{Y|塩の砂丘}}&#xA;の村</title>
+    <description Load="Replace">
+      <line>塩の砂丘にあるランダムな村。</line>
+      <line Section="Skill">村で断食の道を教わる。</line>
+      <line Section="Reputation">爬虫類の評判 +100。</line>
+      <line Section="Gear">{{Y|イッサ{{r|カ}}リ}}の旗を持って始める。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{g|=village=}}の村にたどり着いた。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。</p>
+      <p>さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="VillageDesertCanyon">
+    <displayName>砂漠の峡谷の村</displayName>
+    <title>{{W|砂漠の峡谷}}&#xA;の村</title>
+    <description Load="Replace">
+      <line>砂漠の峡谷にあるランダムな村。</line>
+      <line Section="Skill">村で野外行動を教わる。</line>
+      <line Section="Reputation">馬類・亀・蔦の評判 +50。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{g|=village=}}の村にたどり着いた。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。</p>
+      <p>さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="VillageHills">
+    <displayName>丘陵の村</displayName>
+    <title>{{Y|丘陵}}&#xA;の村</title>
+    <description Load="Replace">
+      <line>丘陵にあるランダムな村。</line>
+      <line Section="Skill">村で解体術を教わる。</line>
+      <line Section="Reputation">隠者の評判 +100。</line>
+      <line Section="Gear">{{r|血に染まった}}首輪を持って始める</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{g|=village=}}の村にたどり着いた。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。</p>
+      <p>さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <!-- ここから DLC Diaspora の「荒野」 -->
+  <origin Name="WildsDesertCanyon">
+    <displayName>砂漠の峡谷の荒野</displayName>
+    <title>{{G|砂漠の峡谷}}&#xA;の荒野</title>
+    <description Load="Replace">
+      <line>砂漠の峡谷の村に近い、ランダムな荒野。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{Y|大塩砂漠モグラヤイ}}の遠い縁で、層をなす頁岩を切り抜けていった。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="WildsHills">
+    <displayName>丘陵の荒野</displayName>
+    <title>{{G|丘陵}}&#xA;の荒野</title>
+    <description Load="Replace">
+      <line>丘陵の村に近い、ランダムな荒野。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{Y|大塩砂漠モグラヤイ}}の遠い縁で、なだらかな丘を登った。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="WildsSaltmarsh">
+    <displayName>塩沼の荒野</displayName>
+    <title>{{G|塩沼}}&#xA;の荒野</title>
+    <description Load="Replace">
+      <line>塩沼の村に近い、ランダムな荒野。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{Y|大塩砂漠モグラヤイ}}の遠い縁で、塩水の沼に身を浸していた。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="WildsSaltdunes">
+    <displayName>塩の砂丘の荒野</displayName>
+    <title>{{G|塩の砂丘}}&#xA;の荒野</title>
+    <description Load="Replace">
+      <line>塩の砂丘の村に近い、ランダムな荒野。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{Y|大塩砂漠モグラヤイ}}の遠い縁で、白い砂丘のあいだに身を横たえていた。</p>
+      <p>地平線では、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。さらにその彼方には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+  <origin Name="WildsJungle">
+    <displayName>ジャングルの荒野</displayName>
+    <title>{{G|ジャングル}}&#xA;の荒野</title>
+    <description Load="Replace">
+      <line>ジャングルの村に近い、ランダムな荒野。</line>
+    </description>
+    <opening Load="Replace">
+      <p>=month=の=day=、あなたは{{Y|大塩砂漠モグラヤイ}}の遠い縁で、緑豊かな沃土を横切っていった。</p>
+      <p>あたり一面で、{{r|クッドの}}ジャングルがクロームの尖塔や錆びたアーチを大地へと締め上げている。地平線のさらに先には、伝説の{{C|スピンドル}}が喧騒の上にそびえ、雲のたなびく空を貫いている。</p>
+    </opening>
+  </origin>
+</origins>
