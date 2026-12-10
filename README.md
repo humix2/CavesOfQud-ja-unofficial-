@@ -45,7 +45,9 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 | 文法 | [QudJPLang/TranslatorJapanese.cs](QudJPLang/TranslatorJapanese.cs)。ゲームが言語「日本語」のときに使う文法クラスです。冠詞を付けない、持ち主を「〇〇の」で前に付ける、列挙を「A、B、C」「AとB」にする、数を算用数字にする、日本語の文字の前後でも改行する、を受け持ちます。この文法クラスを通らない英語の規則（所有格の 's・不定冠詞 a/an・複数形の -s）は [GrammarPatches.cs](QudJPLang/GrammarPatches.cs) で、日本語のときだけ差し替えます |
 | プレイヤーの代名詞 | [QudJPLang/Localization/PronounSets.ja.xml](QudJPLang/Localization/PronounSets.ja.xml)。プレイヤーが主語の文で you → あなた になります |
 | 会話 | QudJP の訳を [tools/conv/](tools/conv/) の自作訳で差し替え、`Strings.Conversations.ja.xml` にまとめます |
-| DLC で増えたデータ | DLC 側のデータ（`StreamingAssets/DLC/Diaspora`）は雛形に入っていないので、[QudJPLang/Localization/](QudJPLang/Localization/) に手訳の XML を置きます（例: [Skills.Diaspora.ja.xml](QudJPLang/Localization/Skills.Diaspora.ja.xml)） |
+| DLC で増えたデータ | DLC 側のデータ（`StreamingAssets/DLC/Diaspora`）には雛形がありません。build_ja.py の `make_dlc_examples` が、Base の雛形から「どのタグのどの属性を訳すか」を読み取り、DLC の XML から雛形もどき（`tools/report/dlc-examples/DLC.<フォルダ>.<ファイル>.example.xml`）を作ります。訳は [tools/data/DLC.tsv](tools/data/DLC.tsv) の手訳で埋めます。雛形に乗らないもの（遺伝型の説明文・移動手段・スキル）は [QudJPLang/Localization/](QudJPLang/Localization/) に手訳の XML を置きます（例: [Skills.Diaspora.ja.xml](QudJPLang/Localization/Skills.Diaspora.ja.xml)、[Strings.Diaspora.ja.xml](QudJPLang/Localization/Strings.Diaspora.ja.xml)）。同じ名前の手訳 XML があれば、生成したものより優先します |
+| クエストの経験値 | 訳の XML を読むとクエストの定義が読み直され、経験値などが消えます。[tools/fix_quests_xml.py](tools/fix_quests_xml.py) が、元の Quests.xml から訳さない属性を `Quests.ja.xml` に写します |
+| アビリティ欄の能力名 | [QudJPLang/AbilityNamePatch.cs](QudJPLang/AbilityNamePatch.cs)。セーブに英語で保存された能力名を、表示のときだけ UI 辞書で訳します |
 | 取りこぼし対策 | [QudJPLang/Fallback.cs](QudJPLang/Fallback.cs)。多言語対応を通らずコードで英語のまま組み立てられる文（行動のメッセージ・メニュー・ポップアップなど）を、表示の直前に UI 辞書・メッセージのパターン（`Data/ui-*.tsv`）で訳します。QudJP Lite から移植したものです |
 | コードの中の文（メニュー・メッセージ・ポップアップなど） | 文字列テーブル `Strings.ja.xml` を生成します（下記） |
 
@@ -69,6 +71,7 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 | `tools/conv/*.txt` | 会話の自作訳 | `### 会話ID \| 場所` / `> 英語原文` / 訳 |
 | [tools/terms.tsv](tools/terms.tsv) | 全訳文の一括置換（訳語の統一） | `置換前<TAB>置換後` |
 | [tools/ui-overrides.tsv](tools/ui-overrides.tsv) | UI 辞書の上書き（Lite と共用） | `英語<TAB>訳` |
+| `tools/data/<名前>.tsv` | データの手訳（QudJP の訳より優先）。`<名前>` は雛形のファイル名（`Books`・`Liquids`・`Manual` など）、DLC 分は `DLC` | `英語<TAB>訳`（改行は `\n`）。▶ と前後の空白を無視して引く |
 
 訳の文体・用語集は [docs/translation-style.md](docs/translation-style.md) にあります。チュートリアルは「です・ます」、メッセージログは「だ・である」です。
 
@@ -81,7 +84,7 @@ python tools/check_strings_ja.py "<Mods>\QudJPLang\Localization\Strings.ja.xml" 
 
 ### 現在の状況と制約（2026-12 時点、ビルド 2.0.213.19）
 
-- 文字列テーブルは約5,440件中、約5,010件が訳済みです。残りの多くは、スルタンの歴史文（`=spice:...=` が英語の語句を差し込む）と、英語の文法に渡す動詞・冠詞・識別名で、わざと訳していません
+- 文字列テーブルは約5,540件中、約5,130件が訳済みです。データ（アイテム・クリーチャー・書物・DLC など）は約16,500件中、約14,800件が訳済みです。残りの多くは、スルタンの歴史文（`=spice:...=` が英語の語句を差し込む）と、英語の文法に渡す動詞・冠詞・識別名で、わざと訳していません
 - **プレイヤー以外の代名詞は英語のまま**：he / she / it などはゲームの雛形に訳す場所がありません。訳文では代名詞の変数を使わずに書きます
 - 比較や解析に使われる文字列（キー名・パーツ名など）は訳しません。訳すとゲームの動きが壊れます
 
