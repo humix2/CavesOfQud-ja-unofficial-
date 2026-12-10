@@ -42,7 +42,8 @@ def has_ja(s):
     return bool(s) and bool(JA.search(s))
 
 
-VAR = re.compile(r"=[A-Za-z_][^=\s]*=")
+# 引数（: や | の後ろ）は空白を含むことがある（=reflected.if:via reflected damage=）
+VAR = re.compile(r"=[A-Za-z_][^=\s:|]*(?:[:|][^=\n]*)?=")
 REJECTED = []  # 変数が壊れていて採用しなかった訳
 
 

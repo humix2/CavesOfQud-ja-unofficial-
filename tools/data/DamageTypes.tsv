@@ -1,0 +1,81 @@
+# ダメージ・死亡メッセージの手訳。英文<TAB>訳
+# 英語のまま残すもの: =intoWalls#totalWalls=（英語の句になる）・=origin.startedBy= を含むもの。Fallback.cs のパターンで訳す
+=target.Does:take= =amount= damage from {{G|acid}}!	=target.T=は{{G|酸}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the {{G|acid}}!	=target.T=は{{G|酸}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from a plume of acid!	=target.T=は噴き出す酸で=amount=ダメージを受けた！
+=target.Does:take= =amount= acid damage.	=target.T=は=amount=の酸ダメージを受けた。
+=target.Does:take= =amount= acid damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=の酸ダメージを受けた。
+=target.Does:take= =amount= acid damage from =origin.its= attack.	=target.T=は=origin.its=攻撃で=amount=の酸ダメージを受けた。
+=target.Does:take= =amount= damage from the {{W|choking ash}}!	=target.T=は{{W|息の詰まる灰}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from =origin.the.name's= {{W|choking ash}}!	=target.T=は=origin.the.name's={{W|息の詰まる灰}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the fire!	=target.T=は火で=amount=ダメージを受けた！
+=target.Does:take= =amount= cold damage.	=target.T=は=amount=の冷気ダメージを受けた。
+=target.Does:take= =amount= cold damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=の冷気ダメージを受けた。
+=target.Does:take= =amount= cold damage from =origin.its= attack.	=target.T=は=origin.its=攻撃で=amount=の冷気ダメージを受けた。
+=target.Does:take= =amount= cosmic damage.	=target.T=は=amount=の宇宙ダメージを受けた。
+=target.Does:take= =amount= cosmic damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=の宇宙ダメージを受けた。
+=target.Does:take= =amount= cosmic damage from =origin.its= attack.	=target.T=は=origin.its=攻撃で=amount=の宇宙ダメージを受けた。
+=target.Does:take= =amount= damage from the {{y|defoliant}}!	=target.T=は{{y|枯れ葉剤}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the disintegration!	=target.T=は分解で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from =origin.the.name's= disintegration!	=target.T=は=origin.the.name's=分解で=amount=ダメージを受けた！
+=target.Does:take= =amount= electric damage.	=target.T=は=amount=の電撃ダメージを受けた。
+=target.Does:take= =amount= electric damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=の電撃ダメージを受けた。
+=target.Does:take= =amount= electric damage from =origin.its= attack.	=target.T=は=origin.its=攻撃で=amount=の電撃ダメージを受けた。
+=target.Does:take= =amount= damage from =target.its= fall.	=target.T=は落下で=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from a {{fiery|jet of flames}}!	=target.T=は{{fiery|噴き出す炎}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the freezing effect!	=target.T=は凍結効果で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from =origin.the.name's= freezing effect!	=target.T=は=origin.the.name's=凍結効果で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the {{y|fungicide}}!	=target.T=は{{y|殺菌剤}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the {{icy|cryogenic mist}}.	=target.T=は{{icy|極低温の霧}}で=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from the {{g|poison}}!	=target.T=は{{g|毒}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from =origin.the.name's= {{g|poison}}!	=target.T=は=origin.the.name's={{g|毒}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage.	=target.T=は=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=ダメージを受けた。
+=target.Does:take= =amount= heat damage.	=target.T=は=amount=の熱ダメージを受けた。
+=target.Does:take= =amount= heat damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=の熱ダメージを受けた。
+=target.Does:take= =amount= heat damage from =origin.its= attack.	=target.T=は=origin.its=攻撃で=amount=の熱ダメージを受けた。
+=target.Does:take= =amount= damage from =origin.the.name's= life drain.	=target.T=は=origin.the.name's=生命吸収で=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from the laser beam! =penetrations.penetrations=	=target.T=はレーザー光線で=amount=ダメージを受けた！ =penetrations.penetrations=
+=target.Does:take= =amount= damage from =origin.the.name's= laser beam! =penetrations.penetrations=	=target.T=は=origin.the.name's=レーザー光線で=amount=ダメージを受けた！ =penetrations.penetrations=
+=target.Does:take= =amount= damage from the {{y|normality gas}}!	=target.T=は{{y|正常性ガス}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from being crushed by a machine press.	=target.T=は機械のプレスに押し潰されて=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from the {{W|plasma}}!	=target.T=は{{W|プラズマ}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the {{W|=quillsName=}}!	=target.T=は{{W|=quillsName=}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from =origin.the.name's= {{W|=quillsName=}}!	=target.T=は=origin.the.name's={{W|=quillsName=}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the {{B|sea breath}}!	=target.T=は{{B|海の息吹}}で=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from the shield slam!	=target.T=は盾の打撃で=amount=ダメージを受けた！
+=target.Does:take= =amount= umbral dream vorpal laser damage.	=target.T=は=amount=の陰夢の首狩りレーザーダメージを受けた。
+=target.Does:take= =amount= umbral dream vorpal laser damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=の陰夢の首狩りレーザーダメージを受けた。
+=target.Does:take= =amount= umbral dream vorpal laser damage from =origin.its= attack.	=target.T=は=origin.its=攻撃で=amount=の陰夢の首狩りレーザーダメージを受けた。
+=target.Does:take= =amount= damage from a slam!	=target.T=は叩きつけで=amount=ダメージを受けた！
+=target.Does:take= =amount= damage from =origin.its= slam!	=target.T=は=origin.its=叩きつけで=amount=ダメージを受けた！
+=target.Does:take= =amount= umbral damage.	=target.T=は=amount=の陰ダメージを受けた。
+=target.Does:take= =amount= umbral damage from =origin.the.name's.item#source=.	=target.T=は=origin.the.name's.item#source=で=amount=の陰ダメージを受けた。
+=target.Does:take= =amount= umbral damage from =origin.its= attack.	=target.T=は=origin.its=攻撃で=amount=の陰ダメージを受けた。
+# 死亡メッセージ
+=target.It.does:were= =accidental.if:accidentally= killed =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=殺された。
+=target.It.does:were= =accidental.if:accidentally= killed =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=殺された。
+=target.It.does:were= =accidental.if:accidentally= dissolved =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=溶かされた。
+=target.It.does:were= =accidental.if:accidentally= dissolved =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=溶かされた。
+=target.They= =accidental.if:accidentally= died of asphyxiation =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=窒息死した。
+=target.They= =accidental.if:accidentally= died of asphyxiation =reflected.if:via reflected damage= from =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=のせいで=accidental.if:誤って=窒息死した。
+=target.It.does:were= =accidental.if:accidentally= frozen to death =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=凍死した。
+=target.It.does:were= =accidental.if:accidentally= frozen to death =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=凍死させられた。
+=target.It.does:were= =accidental.if:accidentally= disintegrated =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=分解された。
+=target.It.does:were= =accidental.if:accidentally= disintegrated =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=分解された。
+=target.Its= vital essence was drained to extinction =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで=生命の精髄を吸い尽くされた。
+=target.Its= vital essence was drained to extinction =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に生命の精髄を吸い尽くされた。
+=target.It.does:were= =accidental.if:accidentally= electrocuted =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=感電死した。
+=target.It.does:were= =accidental.if:accidentally= electrocuted =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=感電死させられた。
+=target.They= fell from a great height.	=target.T=は高所から転落した。
+=target.They= fell down =origin.a.name=.	=target.T=は=origin.a.name=を転げ落ちた。
+=target.It.does:were= =accidental.if:accidentally= immolated =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=焼き殺された。
+=target.It.does:were= =accidental.if:accidentally= immolated =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=焼き殺された。
+=target.It.does:were= =accidental.if:accidentally= cooked =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=加熱されて死んだ。
+=target.It.does:were= =accidental.if:accidentally= cooked =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=加熱されて死んだ。
+=target.It.does:were= =accidental.if:accidentally= lased to death =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=レーザーで焼き殺された。
+=target.It.does:were= =accidental.if:accidentally= lased to death =reflected.if:via reflected damage= by =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=に=accidental.if:誤って=レーザーで焼き殺された。
+=target.They= =accidental.if:accidentally= died of poison =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=毒死した。
+=target.They= =accidental.if:accidentally= died of poison =reflected.if:via reflected damage= from =responsible.a.damage.source:long:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:long:withTitles=のせいで=accidental.if:誤って=毒死した。
+=target.It.does:were= =accidental.if:accidentally= plasma-burned to death =reflected.if:via reflected damage=.	=target.T=は=reflected.if:反射ダメージで==accidental.if:誤って=プラズマで焼き殺された。
+=target.It.does:were= =accidental.if:accidentally= plasma-burned to death =reflected.if:via reflected damage= by =responsible.a.damage.source:withTitles=.	=target.T=は=reflected.if:反射ダメージにより=、=responsible.a.damage.source:withTitles=に=accidental.if:誤って=プラズマで焼き殺された。
