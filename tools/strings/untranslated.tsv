@@ -262,7 +262,6 @@ EskhindSonnetBook Verse 3 Line 1	What need have we for =e1=
 EskhindSonnetBook Verse 3 Line 2	Our parents will not =f1=
 EskhindSonnetBook Verse 3 Line 3	What do we gain from =e2=
 EskhindSonnetBook Verse 3 Line 4	Our village shall not =f2=
-activated ability classes	Items
 treasure grass grabbed	grabbed
 treasure grass by	by
 FabricateFromSelf Default FabricateVerb	fabricate
@@ -359,8 +358,6 @@ HeightenedSmell hostile perception verb	smell
 Stinger VenomType	paralyzing
 shock damage message (TODO)	from %t electrical discharge!
 RefractLight default verb	refract
-RefractLight Always	=verb.ThirdPerson= light-based attacks.
-RefractLight Sometimes	Has =chance.a.number=% chance to =verb= light-based attacks.
 Campfire CookFromIngredients Inspired Recipe GospelText	At a remote tavern near =landmark.nearest=, =player.name= met with a group of kippers and, divinely inspired by =spice:elements.$domain.practices.!random=, invented the dish called =recipe.name=.
 BeyLahSurface Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered Bey Lah, once thought lost to the sands of time.
 BeyLah Surface Gospel	=spice:commonPhrases.allThroughout.!random|capitalize= =year=, =name= =spice:commonPhrases.ravaged.!random= the flower fields and brought turmoil to the troubled village of Bey Lah. =player.They= became known as the Hindren =spice:commonPhrases.scourge.!random|capitalize=.

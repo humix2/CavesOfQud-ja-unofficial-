@@ -773,6 +773,12 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
         f.write("file\ttranslated\ttotal\n")
         for n, d, t in report:
             f.write(f"{n}\t{d}\t{t}\n")
+    # 変数が壊れていて採用しなかった訳の一覧（直すときの手がかり）
+    with open(os.path.join(os.path.dirname(report_path), "rejected-vars-data.tsv"), "w",
+              encoding="utf-8", newline="\n") as f:
+        f.write("# 場所\t英語\tQudJP の訳\n")
+        for w, e, j in REJECTED:
+            f.write("\t".join(x.replace("\n", "\\n").replace("\t", " ") for x in (w, e, j)) + "\n")
     td = sum(d for _, d, _ in report)
     tt = sum(t for _, _, t in report)
     print(f"データ XML・会話: 訳あり {td} / {tt}（{len([r for r in report if r[1]])} ファイル）、"
