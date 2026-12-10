@@ -13,7 +13,7 @@
   <string Context="genotypeCategory.Mutated Animal.description" ID="Moderate starting attributes" Value="初期能力値は中程度" />
   <string Context="genotypeCategory.Mutated Animal.description" ID="Slanted attribute progression based on animal stock" Value="動物の系統に応じて偏った能力値の成長" />
   <string Context="genotypeCategory.Mutated Animal.description" ID="500 starting reputation with species faction" Value="同じ種の勢力との初期評判 500" />
-  <string Context="genotypeCategory.Mutated Animal.description" ID="-600 reputation with {{C|the Putus Templar}}" Value="{{C|プトゥス騎士団}}との評判 -600" />
+  <string Context="genotypeCategory.Mutated Animal.description" ID="-600 reputation with {{C|the Putus Templar}}" Value="{{C|プトゥス聖堂騎士団}}との評判 -600" />
   <string Context="genotypeCategory.Mutated Plant.description" ID="Mutations. Starting mutation points vary." Value="変異あり。初期の変異ポイントは種によって異なる。" />
   <string Context="genotypeCategory.Mutated Plant.description" ID="Unique locomotion method of choice" Value="選べる独自の移動手段" />
   <string Context="genotypeCategory.Mutated Plant.description" ID="Species traits: Photosynthesis and Regeneration" Value="種族特性: 光合成と再生" />
@@ -22,7 +22,7 @@
   <string Context="genotypeCategory.Mutated Plant.description" ID="Moderate starting attributes" Value="初期能力値は中程度" />
   <string Context="genotypeCategory.Mutated Plant.description" ID="Slanted attribute progression based on plant stock" Value="植物の系統に応じて偏った能力値の成長" />
   <string Context="genotypeCategory.Mutated Plant.description" ID="Puts out new limb growth every 6 levels" Value="6レベルごとに新しい肢が伸びる" />
-  <string Context="genotypeCategory.Mutated Plant.description" ID="Bonus reputation with species faction and Consortium of Phyta" Value="同じ種の勢力とフィタ連合との評判にボーナス" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Bonus reputation with species faction and Consortium of Phyta" Value="同じ種の勢力とフィタ・コンソーシアムとの評判にボーナス" />
 
   <!-- 動物の遺伝型 -->
   <string Context="genotype.Mutated Ape.extrainfo" ID="Species trait: Broad Fists rank 2 with fast progression." Value="種族特性: 幅広の拳（ランク2、成長速い）" />
