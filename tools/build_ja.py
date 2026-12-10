@@ -88,7 +88,11 @@ def vars_ok(english, japanese, where=""):
     elif set(OLD_BRACE.findall(japanese)) - set(OLD_BRACE.findall(english)):
         bad = True  # 今のゲームでは値が入らない {name} 形式の変数
     else:
-        if var_names(japanese) - var_names(english):
+        extra = var_names(japanese) - var_names(english)
+        # =subject.Does:slip= を日本語の語順にするため =subject.T= と書くように、
+        # 英文に同じ対象（subject. など）の変数があれば別の形で使ってよい
+        roots = {n.split(".")[0] for n in var_names(english) if "." in n}
+        if any(not ("." in n and n.split(".")[0] in roots) for n in extra):
             bad = True
     if bad:
         REJECTED.append((where, english, japanese))

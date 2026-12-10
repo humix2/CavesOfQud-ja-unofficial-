@@ -13,11 +13,11 @@ Factions.example.xml	69	73
 Foods.example.xml	304	327
 Furniture.example.xml	778	972
 Genotypes.example.xml	2	2
-HiddenMutations.example.xml	85	162
+HiddenMutations.example.xml	162	162
 HiddenObjects.example.xml	562	657
 InventoryActions.example.xml	204	413
 Items.example.xml	1830	2122
-Liquids.example.xml	178	282
+Liquids.example.xml	224	282
 Manual.example.xml	7	24
 Mods.example.xml	86	145
 Mutations.example.xml	340	340

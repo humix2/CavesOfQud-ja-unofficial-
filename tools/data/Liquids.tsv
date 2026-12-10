@@ -1,0 +1,48 @@
+# 液体の手訳。英文<TAB>訳
+# 英語のまま残すもの: 「from {{G|drinking acid}}!」などのダメージの断片（Fallback.cs が「You take N damage from X!」として文ごと訳す）、
+# 出血の語（leaking / bleed など。コードで "nose" + 語 のように英語とつなげられる）、凍ったときの動詞（solidify など）
+{{g|algae}}	{{g|藻}}
+{{brainbrine|brain brine}}	{{brainbrine|脳髄汁}}
+{{cloning|cloning draught}}	{{cloning|クローン薬液}}
+{{W|sugary}}	{{W|甘い}}
+draught	薬液
+{{G|IT BURNS!}}	{{G|焼けるようだ！}}
+{{K|It burns!}}	{{K|焼けるようだ！}}
+{{lava|IT BURNS!}}	{{lava|焼けるようだ！}}
+The brine stings your mouth and fills your breath with lake air.	塩水が口にしみ、息が湖の空気で満たされる。
+It has a metallic taste.	金属の味がする。
+It is spicy and delicious.	スパイシーでおいしい。
+You feel unsettlingly ambivalent.	落ち着かないほど、どっちつかずの気分になる。
+It's effervescent!	しゅわしゅわする！
+It's very greasy.	ひどく脂っこい。
+You feel poison course through your veins!	毒が血管を駆けめぐるのを感じる！
+It's awful!	ひどい味だ！
+Delicious!	おいしい！
+It's very inky.	ひどくインクくさい。
+{{K|Disgusting!}}	{{K|気持ち悪い！}}
+It's repulsive!	吐き気がする！
+You feel the soup slosh around your stomach.	スープが胃の中でちゃぷちゃぷ揺れるのを感じる。
+It's disgusting!	気持ち悪い！
+Blech, it's salty!	うえっ、しょっぱい！
+It's sweet to the taste.	甘い味がする。
+It's disgustingly slimy!	気持ち悪いほどぬるぬるする！
+It's horrifying!	おぞましい！
+Brightness burns your mouth, but you cannot be roused any higher.	輝きが口を焼くが、これ以上は高ぶれない。
+Brightness burns your mouth.	輝きが口を焼く。
+Ahh, refreshing!	ああ、生き返る！
+It's hot and disgusting.	熱くて気持ち悪い。
+You flush with the warming draught!	温かい一杯で体がほてる！
+The space around you starts to glitch.	周りの空間がグリッチし始めた。
+{{Y|=subject.Does:slip= on the gel!}}	{{Y|=subject.T=はゲルで足を滑らせた！}}
+{{K|=subject.Does:slip= on the ink!}}	{{K|=subject.T=はインクで足を滑らせた！}}
+{{C|=subject.Does:slip= on the oil!}}	{{C|=subject.T=は油で足を滑らせた！}}
+{{slimy|=subject.Does:slip= on the slime!}}	{{slimy|=subject.T=は粘液で足を滑らせた！}}
+{{C|=subject.Does:slip= on the ice!}}	{{C|=subject.T=は氷で足を滑らせた！}}
+=subject.Does:pour= the water on =subject.itself=!	=subject.T=は自分に水をかけた！
+=subject.T= =verb:glitch= into =object.an=.	=subject.T=はグリッチして=object.an=に変わった。
+The reacting liquids congeal into =object.a.name:withTitles=.	反応した液体が固まって=object.a.name:withTitles=になった。
+The primordial soup =subject.to.the.direction= starts reacting with the =liquid.name=.	=subject.to.the.direction=の原始スープが=liquid.name=と反応し始めた。
+For reasons kept secret by the sphinx of subjective experience, =name= drank the forbidden tea.	主観的経験のスフィンクスだけが知る理由により、=name=は禁じられた茶を飲んだ。
+While traveling through =player.zone.name=, =name= stopped at a tavern in =landmark.nearest=. There =player.subjective= lost a bet and bashfully drank a dram of lava. Miraculously, =player.subjective= left the tavern unharmed.	=player.zone.name=を旅していたとき、=name=は=landmark.nearest=の酒場に立ち寄った。そこで賭けに負け、恥じ入りながら溶岩を一杯飲み干した。奇跡的に、無傷で酒場をあとにした。
+See =player.name= crack apart the bones of poleis and drink their marrow! Be quickened, our Saad, by the civic lifeblood!	見よ、=player.name=がポリスの骨を砕き、その髄を飲むさまを！ 我らがサアドよ、市民の命の血によって奮い立て！
+While traveling through =terrain.t=, =player.name= stopped at a tavern in =landmark.nearest=. There =player.subjective= won a bet and triumphantly drank a dram of sunslag. =player.Subjective= =player.verb:were= quickened and left the tavern at an untrackable pace.	=terrain.t=を旅していたとき、=player.name=は=landmark.nearest=の酒場に立ち寄った。そこで賭けに勝ち、意気揚々とサンスラグを一杯飲み干した。たちまち奮い立ち、誰にも追えない速さで酒場をあとにした。
