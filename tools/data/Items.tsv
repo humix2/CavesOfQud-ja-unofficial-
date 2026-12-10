@@ -1,0 +1,76 @@
+# アイテムの手訳。英文<TAB>訳
+# 英語のまま残すもの: 起動音などの動詞（BootSequence・ActivationVerb など）、adjunctNoun（英語の数え方）、
+# スパイス（=spice:...=）で歴史を組み立てる Gospel、日本語が要らない「+2 DV」など
+pedicels	果柄
+A tender green wick joins the plump berry to its parent plant.	やわらかな緑の芯が、ふっくらした実を親株につないでいる。
+{{r|plump}} berry	{{r|ふっくらした}}実
+Taut berryskin forms a near-perfect sphere, blown outward by ignitive juices that moisten the sepal.	張りつめた果皮はほぼ完全な球をなし、がくを湿らせる発火性の果汁で外へ膨らんでいる。
+{{gaslight|gaslight}} kris	{{gaslight|ガスライト}}クリス
+gaslight kris	ガスライトクリス
+{{gaslight|gaslight}} flyssa	{{gaslight|ガスライト}}フリッサ
+gaslight flyssa	ガスライトフリッサ
+{{gaslight|gaslight}} chisel	{{gaslight|ガスライト}}チゼル
+gaslight chisel	ガスライトチゼル
+=target.Does:take= =amount= damage from the quartz armor.	=target.T=は石英の鎧で=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from =origin.its= quartz armor.	=target.T=は=origin.its=石英の鎧で=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from the toothed armor.	=target.T=は歯のついた鎧で=amount=ダメージを受けた。
+=target.Does:take= =amount= damage from =origin.its= toothed armor.	=target.T=は=origin.its=歯のついた鎧で=amount=ダメージを受けた。
+{{visage|VISAGE}}	{{visage|ヴィサージュ}}
+wheeled pot	車輪つきの壺
+An earthen pot of Svy mud fired in a marsh oven captures a few handfuls from the soil sea and contains them in a bubble world. Improbably, wheels have been fitted to the bottom.	スヴィの泥を沼の窯で焼いた土の壺が、土の海からひとつかみをすくい取り、泡の世界に閉じこめている。どういうわけか、底には車輪が取りつけてある。
+Perch fish leather was worn by fishworkers in the earlier sultanate, but by the time of =spice.entity:name= it was prized by gentlefolk. This pair is exquisitely crafted.	パーチの魚革は初期の王朝では漁師が身につけるものだったが、=spice.entity:name=の時代には上流の人々に珍重された。この一組は見事な仕立てだ。
+Early period Eaters modded their genes to grow ur-filament hair. Later, once that technology was lost, graverobbers sheared it from their cadaverous scalps. In the time of =spice.entity:name=, it was called finery. This vest was knit from the stuff.	初期の喰らう者たちは遺伝子を改変し、原繊維の髪を生やした。のちにその技術が失われると、墓荒らしが屍の頭皮からそれを刈り取った。=spice.entity:name=の時代には晴れ着と呼ばれた。このベストはそれで編まれている。
+Early period Eaters modded their genes to grow ur-filament hair. Later, once that technology was lost, graverobbers sheared it from their cadaverous scalps. In the time of =spice.entity:name=, it was called finery. This hat was knit from the stuff.	初期の喰らう者たちは遺伝子を改変し、原繊維の髪を生やした。のちにその技術が失われると、墓荒らしが屍の頭皮からそれを刈り取った。=spice.entity:name=の時代には晴れ着と呼ばれた。この帽子はそれで編まれている。
+Early Eaters had enlarged their skulls for cosmetic reasons. By the time of =spice.entity:name=, the high minaret dwellers took to wearing them as helms. This one is exquisitely decorated.	初期の喰らう者たちは見た目のために頭蓋を大きくしていた。=spice.entity:name=の時代には、高いミナレットに住む人々がそれを兜としてかぶるようになった。これは見事に飾り立てられている。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a glass replica of a crysteel hauberk, then reinforced with stonegut.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されてクリスチールの鎖帷子を模したガラスの複製に鋳られ、ストーンガットで補強された。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a glass replica of a crysteel hauberk.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されてクリスチールの鎖帷子を模したガラスの複製に鋳られた。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a glass replica of a crysteel miter, then reinforced with stonegut.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されてクリスチールの司教冠を模したガラスの複製に鋳られ、ストーンガットで補強された。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a glass replica of a crysteel miter.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されてクリスチールの司教冠を模したガラスの複製に鋳られた。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a glass replica of a pair of crysteel gauntlets.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されてクリスチールの籠手一組を模したガラスの複製に鋳られた。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a glass replica pair of crysteel sollerets, then reinforced with stonegut.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されてクリスチールの鉄靴一組を模したガラスの複製に鋳られ、ストーンガットで補強された。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a glass replica pair of crysteel sollerets.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されてクリスチールの鉄靴一組を模したガラスの複製に鋳られた。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a steel replica of the soaring aegides, then reinforced with stonegut.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されて高くそびえるアイギスを模した鋼の複製に鋳られ、ストーンガットで補強された。
+When they were active, the crysteel blast furnaces belched slag into a belt of hills that cinctured the old arcology. In the age of =spice.entity:name=, the slag was mined and moulded into a steel replica of the soaring aegides.	クリスチールの溶鉱炉が動いていたころ、吐き出された鉱滓は古いアーコロジーを取り巻く丘の帯となった。=spice.entity:name=の時代、その鉱滓が掘り出されて高くそびえるアイギスを模した鋼の複製に鋳られた。
+Mellified skin is sutured to colorful uuflax in a psychotomimetic likeness to the Eater idols in the age of =spice.entity:name=.	蜜漬けにした皮膚が色鮮やかなウーフラックスに縫いつけられ、=spice.entity:name=の時代の喰らう者の偶像を、幻覚じみた姿で写している。
+A snow white trapezoid of fine ape fur, prized for its beauty and warmth.	上質な猿の毛皮を雪のように白い台形に裁ったもの。美しさと暖かさで珍重される。
+A mat of coarse and golden hair is splattered with blood in two shades.	ごわごわした金色の毛の敷物に、二色の血が飛び散っている。
+The pearly carapace rounds about a handspur and can be employed to deflect melee blows.	真珠色の甲羅は手のひらほどの丸みを帯び、近接攻撃を受け流すのに使える。
+A corpse.	死体。
+You ate =this.an=.	=this.an=を食べた。
+Woe to the vanquished! =name= feasted on =this.an= by the light of the Beetle Moon.	敗者に災いあれ！ =name=は甲虫の月の光の下で=this.an=を貪り食った。
+A chunk of metallic debris.	金属の残骸のかたまり。
+=subject.Name's= =object.name= =object.verb:burst= outward, destroying =objpronouns.reflexive= to prevent potentially lethal damage.	=subject.Name's==object.name=が外へ弾け、自らを壊して致命的なダメージを防いだ。
+=subject.Name's= =object.name= =object.verb:burst= outward, destroying =objpronouns.reflexive= to prevent catastrophic damage.	=subject.Name's==object.name=が外へ弾け、自らを壊して壊滅的なダメージを防いだ。
+Several sheets of tattered, age-stained parchment are bound together at the margins by some sort of glue.	ぼろぼろで年月に染みた羊皮紙が数枚、何かの糊で端をとじ合わされている。
+{{W|Frivolous Lives, Vol. I}}	{{W|浮ついた生涯 第1巻}}
+A voluminous tome whose pages are bound between two slabs of waxed wood.	蝋を引いた二枚の木の板の間にページをとじた、分厚い大冊。
+{{W|Across Moghra'yi, Vol. I: The Sunderlies}}	{{W|モグラヤイ横断記 第1巻: サンダーリーズ}}
+{{W|Across Moghra'yi, Vol. II: Athenreach}}	{{W|モグラヤイ横断記 第2巻: アセンリーチ}}
+{{W|Across Moghra'yi, Vol. III: Oth, the Free City}}	{{W|モグラヤイ横断記 第3巻: 自由都市オス}}
+Fine pages of lined parchment are bound into a algebraic codex.	罫線の入った上質の羊皮紙が、代数の写本にとじられている。
+A machine of spiraling gear trains and canals of copper has been meticulously tooled onto the coverboard of the Mechanimist torah.	螺旋を描く歯車列と銅の水路からなる機械が、機械教の律法書の表紙に丹念に刻みこまれている。
+{{W|From Entropy to Hierarchy, 2nd Edition}}	{{W|エントロピーから階層へ 第2版}}
+The coverboard of this ancient and hefty tome is faded to the average hue of ten thousand families of dust and skin oils.	この古く重い大冊の表紙は、一万の家系ぶんの埃と皮脂を平均した色にまで色あせている。
+This large-print volume is made of hand-pulped and pressed brinestalk paper. Its cover is preserved with resin.	この大活字の本は、手ですいて圧したブラインストークの紙でできている。表紙は樹脂で保護されている。
+This large-print volume is made of hand-pulped and pressed brinestalk paper. Its cover preserved with resin.	この大活字の本は、手ですいて圧したブラインストークの紙でできている。表紙は樹脂で保護されている。
+{{W|Eta and the Earthling, Canto I}}	{{W|エータと地球人 第1歌}}
+A loose ledger of vellum has been rolled, bound to umbilici, and sealed with the wax mark of the Mechanimists.	ばらの子牛皮紙の帳面が巻かれ、巻軸にとめられ、機械教の蝋印で封じられている。
+{{W|*advertisement*}}	{{W|*広告*}}
+A loose ledger of vellum has been rolled, bound to umbilici, and sealed with the wax mark of the master maker.	ばらの子牛皮紙の帳面が巻かれ、巻軸にとめられ、匠の蝋印で封じられている。
+{{W|History of Joppa, Vol. 1}}	{{W|ジョッパの歴史 第1巻}}
+{{W|History of Joppa, Vol. 2}}	{{W|ジョッパの歴史 第2巻}}
+A loose ledger of brinestalk pulp has been bound to sticks of waxed wood and furled.	ブラインストークの紙のばらの帳面が、蝋を引いた木の棒にとめられ、巻かれている。
+=subject.T= =verb:fizzle= for several seconds.	=subject.T=は数秒間しゅわしゅわと泡立った。
+=subject.T= =verb:fizzle= for several seconds, then =verb:evaporate=.	=subject.T=は数秒間しゅわしゅわと泡立ち、蒸発した。
+=object.T= =object.verb:react= strangely with =subject.t= and =object.verb:convert= =pronouns.objective= to =volume.drams.of.liquid|strip=.	=object.T=は=subject.t=と奇妙な反応を起こし、=volume.drams.of.liquid|strip=に変わった。
+This figurine worked from =material= intricately depicts =creature.a.name:withTitles|strip=:\n\n=creature.description.very.short=	=material=で作られたこの小像は、=creature.a.name:withTitles|strip=を精緻にかたどっている:\n\n=creature.description.very.short=
+{{w|copper}} {{|=creature.name|strip=}} figurine	{{w|銅}}の{{|=creature.name|strip=}}像
+{{silvery|silver}} {{|=creature.name|strip=}} figurine	{{silvery|銀}}の{{|=creature.name|strip=}}像
+{{W|gold}} {{|=creature.name|strip=}} figurine	{{W|金}}の{{|=creature.name|strip=}}像
+{{K|agate}} {{|=creature.name|strip=}} figurine	{{K|瑪瑙}}の{{|=creature.name|strip=}}像
+{{W|topaz}} {{|=creature.name|strip=}} figurine	{{W|トパーズ}}の{{|=creature.name|strip=}}像
+{{R|jasper}} {{|=creature.name|strip=}} figurine	{{R|碧玉}}の{{|=creature.name|strip=}}像
+{{M|amethyst}} {{|=creature.name|strip=}} figurine	{{M|紫水晶}}の{{|=creature.name|strip=}}像
+{{B|sapphire}} {{|=creature.name|strip=}} figurine	{{B|サファイア}}の{{|=creature.name|strip=}}像
+{{G|emerald}} {{|=creature.name|strip=}} figurine	{{G|エメラルド}}の{{|=creature.name|strip=}}像
+{{peridot|peridot}} =creature.name|strip= figurine	{{peridot|ペリドット}}の=creature.name|strip=像
