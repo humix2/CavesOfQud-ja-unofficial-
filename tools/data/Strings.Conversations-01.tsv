@@ -15,13 +15,6 @@ WardenEsthers.True.Text	さあね。あたしも気になってたんだ。月�
 WardenEsthers.Bazaar.Text	正気かい？ スティルトの境内に来る店主をいちいち数えてるとでも？ みんな好きなときに来て、好きなときに帰るんだ。ここにはあらゆる商人がいるよ。ワイン売り、ハチミツ売り、製本屋、靴屋。\n\n自分の目で見て回りな。スティルトのまわりの道をたどっていけば、ぐるっと一周テントが並んでるから。
 MechanimistLibrarian.SlynthRequestReject.Text	スリンスの方々を軽んじるつもりはありません、=name=。ですが、スティルトの境内はこれまでにも難民を受け入れてきて、管理人たちには大きな負担になっているのです。物資も場所も乏しく、どうか別の住まいを見つけてあげてください。この試みにおいて、カサフェセンスがスリンスとあなたを照らしますように。
 MechanimistLibrarian.SlynthAbout.Text	=name=、あなたに祝福を。スリンスのことで何か知らせはありますか？
-apothecary.Start.Text.Text3	強壮剤をお探しかい、旅の方？ 今のうちに水を払うか、あとで血を払うか、お好きなほうを。
-apothecary.Start.Text.Text4	トゲトゲの恵みにまずい麦、取引するよ。
-apothecary.Start.Text.Text6	へりくだりに来たんなら、心狩りどもを連れてきてないだろうね。
-apothecary.Start.Text.Text8	ホアシュルームはゆっくり食べなよ。
-apothecary.Start.Text.Text9	強壮剤は足りてるかい？
-apothecary.Start.Text	菌に感染したのかい？ 治療薬を吹きつけるなら、うちのスプレーボトルがいるよ。
-apothecary.Start.Text.2	病気や菌の治療なら、『コーラス・コリス』を手に入れることだね。
 Otho.SlynthRequest.Text	遠回しに言うのはやめたまえ、弟子よ。我々に彼らを住まわせてほしい、ということだろう。
 Otho.SlynthRequestReject.Text	身の程を越えて大胆になったものだな。君が我々に求めたものは、君がまだ得てもいないものだ。もう一度頼むのなら、まずはそれにふさわしい者になりたまえ。
 Otho.SlynthAbout.Text	例のスリンスの件は、もう片がついたのかね？

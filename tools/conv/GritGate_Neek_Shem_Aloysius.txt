@@ -113,7 +113,7 @@
 ### Neek | node:GoingOn#0 | text#0
 > Klanq. Klanq. Klanq. Klanq. Pax Klanq.
 >
-> I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like,  “Neek doesn't need to hear about it.”
+> I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like, "Neek doesn't need to hear about it."
 クランク。クランク。クランク。クランク。パクス・クランク。
 
 下に行かせてって頼みたいけど、あそこにはもう「キノコ」る場所がないんだって。ううん、キノコがいるからこそ、残る場所がないっていうか。なんていうか、「ニークは知らなくていいの」って感じ。
@@ -161,7 +161,11 @@
 ### Neek | node:GritGate#0 | text#0
 > It's a big bear city with a lot of books and scratched brass and strange noises. But if you start chanting in sync with the noises Otho will hush you. It's sort of like this, let me explain.
 >
-> Iseppa is napping so you peek into her room and rearrange her papers. Then you walk down the hall and say "ding ding" so Mafeo shakes his head and dings back. Then you foaminate by Hortensa. You foaminate right on by. You hug her too. Then you scoot over and hug Spara. Then you scoot over to Jacobo and look over his shoulder and nod like this.
+> Iseppa is napping so you peek into her room and rearrange her papers.
+> Then you walk down the hall and say "ding ding" so Mafeo shakes his head and dings back.
+> Then you foaminate by Hortensa. You foaminate right on by. You hug her too.
+> Then you scoot over and hug Spara.
+> Then you scoot over to Jacobo and look over his shoulder and nod like this.
 >
 > {{emote|*Neek nods thoughtfully.*}}
 本と、傷だらけの真ちゅうと、へんな音がいっぱいの、大きな熊の街だよ。でも、その音に合わせて歌い出すと、オソに「しーっ」て言われちゃう。こんな感じ。説明するね。
@@ -171,7 +175,15 @@
 {{emote|*ニークは考え深げにうなずく。*}}
 
 ### Neek | node:GritGate2#0 | text#0
-> You go and run at Q Girl and tap all the gadgets and tap her on the head. Then you sneak by Otho's office. Then you hug Shem -1 and you drag them to the library and read to them. Sometimes Barathrum and Hortensa are in there, and they smile at you. Then you get hungry and you roll toward the kitchen. You slurp honey from the vase and Dardi glares at you. You say, "I'm just 'jidding'." Then you climb the pipes and whisper to Aloysius, "Live and drink, live and drink, live and drink." Then you pat the chromelings on their heads. You say to Ereshkigal, "boom boom boom boom boom I love you." Then you sneak into storage and pat all the chromelings on their heads. You take a nap in the peptic chair. Then you get a bright idea and go back to your room to write it in your notebook.
+> You go and run at Q Girl and tap all the gadgets and tap her on the head.
+> Then you sneak by Otho's office.
+> Then you hug Shem -1 and you drag them to the library and read to them. Sometimes Barathrum and Hortensa are in there, and they smile at you.
+> Then you get hungry and you roll toward the kitchen. You slurp honey from the vase and Dardi glares at you. You say, "I'm just 'jidding'."
+> Then you climb the pipes and whisper to Aloysius, "Live and drink, live and drink, live and drink."
+> Then you pat the chromelings on their heads. You say to Ereshkigal, "boom boom boom boom boom I love you."
+> Then you sneak into storage and pat all the chromelings on their heads.
+> You take a nap in the peptic chair.
+> Then you get a bright idea and go back to your room to write it in your notebook.
 Qガールのところへ走っていって、道具を全部つんつんして、Qガールの頭もつんつんする。それから、オソの部屋の前をそーっと通る。それから、シェム -1をぎゅってして、図書室へ引っぱっていって本を読んであげる。ときどきバラサラムとホルテンザもいて、にっこりしてくれる。それからおなかがすいて、台所のほうへころころ転がっていく。つぼからはちみつをすすったら、ダルディににらまれる。で、「ただの『ぎょうだん』だよ」って言う。それからパイプをよじのぼって、アロイシウスに「生きて飲め、生きて飲め、生きて飲め」ってささやく。それからクロームリングたちの頭をなでなでする。エレシュキガルには「どーんどーんどーんどーんどーん、だいすき」って言う。それから倉庫にこっそり入って、クロームリングたちの頭をみんななでなでする。消化椅子でお昼寝する。それから、いいことを思いついて、部屋に戻ってノートに書くの。
 
 ### Neek | node:GritGate2#0 / choice:>End#0 | direct

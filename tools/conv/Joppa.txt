@@ -381,8 +381,8 @@
 分かった。
 
 ### WardenYrame | node:Start#0 | text#0
-> Welcome a-Joppa, friend. Stay peacelike, and we stay friends, hyeh? You make trouble, it’s my work a-split you open like a croc.~
-> Elder’s over my right shoulder, chemist a-left. I ask you pick one or turn around. I en’t here for chat.~
+> Welcome a-Joppa, friend. Stay peacelike, and we stay friends, hyeh? You make trouble, it's my work a-split you open like a croc.~
+> Elder's over my right shoulder, chemist a-left. I ask you pick one or turn around. I en't here for chat.~
 > Live and drink, yonderling.~
 > {{emote|*Yrame grunts.*}}~
 > {{emote|*Yrame nods.*}}~
@@ -451,11 +451,11 @@
 火の蛇にこんがり焼かれなきゃ、そりゃあ楽しい旅になるだろうよ。屋台は全部回って味見しとけよ、な？
 
 ### Nima Ruda | node:Start#0 | text#0
-> Ahh, there is a new face. I am Nima Ruda, town apothecary. If your feet point to Qud, you’ll need some of my wares before you go.~
+> Ahh, there is a new face. I am Nima Ruda, town apothecary. If your feet point to Qud, you'll need some of my wares before you go.~
 > Live and drink, wayfarer.~
-> Time and rest are the surest way to dress a wound, but my wares can help if you’re in a hurry.~
+> Time and rest are the surest way to dress a wound, but my wares can help if you're in a hurry.~
 > The Fates watch you, =player.formalAddressTerm=.~
-> Don’t let your nostrums run dry on the road. I have what you need.
+> Don't let your nostrums run dry on the road. I have what you need.
 あら、見ない顔ね。私はニマ・ルーダ、この村の薬屋よ。クッドへ向かうつもりなら、出かける前に私の薬をいくつか持っていったほうがいいわ。~
 生きて飲め、旅の人。~
 傷を治すいちばん確かな方法は、時間と休息。でも急ぐなら、私の薬が助けになるわ。~
@@ -479,7 +479,7 @@
 痛みにはウィッチウッド、出血には包帯、おなかの調子が悪いときはヤックウィートと蜂蜜。手に入ればコールドキャップもあるわ。見ていかない？
 
 ### Nima Ruda | node:Story#0 | text#0
-> I grew up right here in Joppa, daughter of the Elder and all. Spent some years delving, but gave it up after a few near escapes and nearly deadly wounds. I’m better suited to herbalism anyway, and my father worries less.
+> I grew up right here in Joppa, daughter of the Elder and all. Spent some years delving, but gave it up after a few near escapes and nearly deadly wounds. I'm better suited to herbalism anyway, and my father worries less.
 生まれも育ちもこのジョッパよ。長老の娘なの。何年か遺跡潜りもしてたけど、危ない目に遭ったり、死にかけるような傷を負ったりして、やめたわ。どのみち薬草いじりのほうが性に合ってるし、父の心配も減ったしね。
 
 ### Nima Ruda | node:Story#0 / choice:>Leadership#0 | direct
@@ -871,7 +871,7 @@
 ### JoppaFarmerConvert | node:Stilted#0 | text#0
 > Ah!
 >
-> Tell me, =pronouns.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?
+> Tell me, =player.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?
 ああ！
 
 聞かせてくれ、友よ。心の目に描いていたとおりの、驚きに満ちた光景だったか？ その真理の美しさに打たれたか？
@@ -911,7 +911,7 @@
 ### JoppaFarmerConvert | node:Well#0 | text#0
 > Moon and Sun! The Argent Fathers bless us, our paths are chromed and glistering.
 >
-> You have my thanks, =pronouns.formalAddressTerm=. Bel shield you.
+> You have my thanks, =player.formalAddressTerm=. Bel shield you.
 月と太陽よ！ 銀の父祖が我らを祝福してくださった。我らの行く道はクロームのように輝いている。
 
 感謝するよ、友よ。ベルがあなたを守りますように。
@@ -1025,7 +1025,7 @@
 生きて飲め。
 
 ### JoppaFarmerConvert | start:HasPilgrimageQuest#0 | text#0
-> Wanderer and =pronouns.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?
+> Wanderer and =player.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?
 さすらい人にして我が友よ！ もうスティルトまで旅をして、聖なる井戸を見てきたか？
 
 ### JoppaFarmerConvert | start:HasPilgrimageQuest#0 / choice:@End#0 | direct
@@ -1157,7 +1157,7 @@
 約束はできない。生きて飲め。
 
 ### JoppaFarmerConvert | node:Agree#0 | text#0
-> Moon and sun, =pronouns.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.
+> Moon and sun, =player.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.
 >
 > Live and drink!
 月と太陽よ、友よ！ 心の底から、あらゆる面で感謝する。さあ、この小物を受け取ってくれ。いつか戻ってきたら、また話をしよう。

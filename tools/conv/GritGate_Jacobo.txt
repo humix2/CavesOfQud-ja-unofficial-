@@ -328,7 +328,7 @@
 
 ### Jacobo | node:Orb#0 / choice:>Music#0 | direct
 > Is that... music... coming from your loudspeaker?
-> It sounds like an bell echoing in the void backward through time.
+> It sounds like a bell echoing in the void backward through time.
 その拡声器から流れているのは……音楽か？
 虚空で、時を逆さにさかのぼって響く鐘のような音だ。
 

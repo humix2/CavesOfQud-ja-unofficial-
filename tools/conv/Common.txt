@@ -813,8 +813,6 @@
 > Don't eat the hoarshrooms too fast, now.~
 > Have you got enough tonics?~
 > Got a fungal infection? You'll want one of my spray bottles to apply the cure.~
-> Got a fungal infection? You'll want one of my spray bottles to apply the cure.~
-> Get your hands on the Corpus Choliys for disease and fungus cures.~
 > Get your hands on the Corpus Choliys for disease and fungus cures.
 あんたの不調に効く薬、ありますよ。~
 顔色が悪いね。ヤックウィートとはちみつをもっと食べなきゃ。~
@@ -826,8 +824,6 @@
 ホアシュルームは、あわてて食べちゃだめよ。~
 強壮薬は足りてる？~
 菌にやられた？ 薬をつけるなら、うちの霧吹きが要るでしょう。~
-菌にやられた？ 薬をつけるなら、うちの霧吹きが要るでしょう。~
-病気や菌の治し方なら、『コルプス・コリース』を手に入れるといいわ。~
 病気や菌の治し方なら、『コルプス・コリース』を手に入れるといいわ。
 
 ### apothecary | node:Start#0 / choice:>End#0 | direct
@@ -1469,16 +1465,16 @@
 もう行かないと。
 
 ### Birds | node:Start#0 | text#0
-> {{emote|*CAAW*}} =MARKOVCORVIDSENTENCE= {{emote|*CAAW*}}
-{{emote|*カアッ*}} =MARKOVCORVIDSENTENCE= {{emote|*カアッ*}}
+> {{emote|*CAAW*}} =MARKOVSENTENCE|corvid= {{emote|*CAAW*}}
+{{emote|*カアッ*}} =MARKOVSENTENCE|corvid= {{emote|*カアッ*}}
 
 ### Birds | node:Start#0 / choice:>End#0 | direct
 > Live and drink, nonsense bird.
 生きて飲め、でたらめな鳥よ。
 
 ### WaterBirds | node:Start#0 | text#0
-> {{emote|*HONK*}} =MARKOVWATERBIRDSENTENCE= {{emote|*HONK*}}
-{{emote|*ガアッ*}} =MARKOVWATERBIRDSENTENCE= {{emote|*ガアッ*}}
+> {{emote|*HONK*}} =MARKOVSENTENCE|waterbird= {{emote|*HONK*}}
+{{emote|*ガアッ*}} =MARKOVSENTENCE|waterbird= {{emote|*ガアッ*}}
 
 ### WaterBirds | node:Start#0 / choice:>End#0 | direct
 > Live and drink, nonsense bird.
@@ -1561,7 +1557,7 @@
 > {{emote|*baaaaaaa*}}~
 > {{emote|*baaaaaaaa*}}~
 > {{emote|*bleat*}}~
-> {{emote|*flthpppppp*}}~
+> {{emote|*flthpppppp*}}
 {{emote|*メェ*}}~
 {{emote|*メェェ*}}~
 {{emote|*メェェェ*}}~
@@ -1570,7 +1566,7 @@
 {{emote|*メェェェェェェ*}}~
 {{emote|*メェェェェェェェ*}}~
 {{emote|*メエエ*}}~
-{{emote|*ブフッププププ*}}~
+{{emote|*ブフッププププ*}}
 
 ### Goats | node:Start#0 / choice:>End#0 | direct
 > Live and drink.
@@ -1611,8 +1607,8 @@
 生きて飲め。
 
 ### Crystals | node:Start#0 | text#0
-> {{emote||The crystal chimes in bright tones.}}
-{{emote||水晶が澄んだ音で鳴る。}}
+> {{emote|*The crystal chimes in bright tones.*}}
+{{emote|*水晶が澄んだ音で鳴る。*}}
 
 ### Crystals | node:Start#0 / choice:>End#0 | direct
 > Live and drink.
@@ -1659,8 +1655,8 @@
 生きて飲め。
 
 ### GenericTradeOption | node:Start#0 / choice:>*trade#0 | direct
-> Let's trade. &g[begin trade]
-取引しよう。 &g[取引を始める]
+> Let's trade. {{g|[begin trade]}}
+取引しよう。 {{g|[取引を始める]}}
 
 ### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | direct
 > What is your name?~What is your name, =pronouns.formalAddressTerm=?~What may I call you, =pronouns.formalAddressTerm=?~What are you called, =pronouns.formalAddressTerm=?~I am =name=, =pronouns.formalAddressTerm=. What is your name?~I am =name=, =pronouns.formalAddressTerm=. What may I call you?
@@ -1871,8 +1867,8 @@
 いつか訪ねてみよう。生きて飲め。
 
 ### DynamicVillageMayor | start:Welcome#0 | text#0
-> Welcome to the village of *villageName*, =spice.commonPhrases.adventurer.!random=
-*villageName*の村へようこそ、旅の方。
+> Welcome to the village of =village.name=, =spice.commonPhrases.adventurer.!random=
+=village.name=の村へようこそ、旅の方。
 
 ### DynamicVillageMayor | node:SlynthRequestAccept#0 | text#0
 > You have done much for =village.name=, =name=, and your request befits your stature. If these slynth will join us in =village.activity= and if they can come to cherish =village.sacred= as we do, then they are welcome here.
@@ -1915,16 +1911,16 @@
 このあたりに仕事はないか？
 
 ### BaseConversation#1 | node:DirectToWork#0 | text#0
-> Speak to =questgivers=.
-=questgivers=に話してごらん。
+> Speak to =subject.listDirectionsTo#questGivers=.
+=subject.listDirectionsTo#questGivers=に話してごらん。
 
 ### BaseConversation#1 | node:DirectToWork#0 | text#1
-> Talk to =questgivers=.
-=questgivers=と話してみるといい。
+> Talk to =subject.listDirectionsTo#questGivers=.
+=subject.listDirectionsTo#questGivers=と話してみるといい。
 
 ### BaseConversation#1 | node:DirectToWork#0 | text#2
-> Find =questgivers=.
-=questgivers=を訪ねてみな。
+> Find =subject.listDirectionsTo#questGivers=.
+=subject.listDirectionsTo#questGivers=を訪ねてみな。
 
 ### BaseConversation#1 | node:DirectToWork#0 / choice:MoreToAsk#0 | direct
 > Thank you. I have more to ask.

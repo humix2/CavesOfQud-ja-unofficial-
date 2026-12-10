@@ -769,7 +769,7 @@
 ### Eskhind | node:SlynthArrived#0 | text#0
 > Never greater has been my desire to be voted out of office.
 >
-> Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them – scouting, guarding, even tending to lah would be better than all this dry supervisory work.
+> Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them -- scouting, guarding, even tending to lah would be better than all this dry supervisory work.
 >
 > Room, board, assignments... it never occurred to me that immigration would require such intensive logistics.
 今ほど投票で長を降ろされたいと思ったことはないわ。

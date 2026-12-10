@@ -295,7 +295,7 @@
 喰らう者の墓所のことを、もう一度話してくれないか？
 
 ### Barathrum | start:Welcome#0 / choice:>Golem#0 | direct
-> The magnetic field has been disable and the Spindle is free to ascend. What now?
+> The magnetic field has been disabled and the Spindle is free to ascend. What now?
 磁場は止まった。これでスピンドルを昇れる。次はどうする？
 
 ### Barathrum | start:Welcome#0 / choice:>Golem4#0 | direct
@@ -473,10 +473,10 @@
 ### Barathrum | node:WhatNow#0 | text#0
 > I intend to ascend the Spindle and answer the call, =factionaddress:Barathrumites=.
 >
-> My protege &mQ Girl&y has designed a climber for the ascent. We intended to construct it piecewise at the enclave and the site itself, but the engineering feat exceeds even our capacity. With time, I am confident we could accomplish it, but the Putus Templar rob us of our patience. We need to act now, and so as loath as I am to admit it, we need Pax Klanq.
+> My protege {{m|Q Girl}} has designed a climber for the ascent. We intended to construct it piecewise at the enclave and the site itself, but the engineering feat exceeds even our capacity. With time, I am confident we could accomplish it, but the Putus Templar rob us of our patience. We need to act now, and so as loath as I am to admit it, we need Pax Klanq.
 私はスピンドルを昇り、その呼びかけに応えるつもりだ。
 
-私の愛弟子&mQガール&yが、昇るための登攀機を設計してくれた。この拠点と現地とで少しずつ組み上げるつもりだったが、さすがの我らにも手に余る大仕事でな。時間さえあれば必ずやり遂げられるのだが、プトゥス聖堂騎士団がそれを待ってはくれん。今すぐ動かねばならぬ。だから、認めるのはしゃくだが、パクス・クランクの力が要るのだ。
+私の愛弟子{{m|Qガール}}が、昇るための登攀機を設計してくれた。この拠点と現地とで少しずつ組み上げるつもりだったが、さすがの我らにも手に余る大仕事でな。時間さえあれば必ずやり遂げられるのだが、プトゥス聖堂騎士団がそれを待ってはくれん。今すぐ動かねばならぬ。だから、認めるのはしゃくだが、パクス・クランクの力が要るのだ。
 
 ### Barathrum | node:WhatNow#0 / choice:>PaxKlanq#0 | direct
 > Who is Pax Klanq?

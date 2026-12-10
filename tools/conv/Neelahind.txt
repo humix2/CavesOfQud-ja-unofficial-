@@ -339,8 +339,8 @@
 まだ確信が持てない。もう少し考えさせてくれ。
 
 ### Neelahind | node:KithAndKinExclusion#0 | text#0
-> I'm afraid that well is poisoned due to your false accusation: =thief.name= isn't the culprit.
-悪いけど、前に見当違いの告発をしたせいで、その線はもう信用できないんだ。=thief.name=は犯人じゃない。
+> I'm afraid that well is poisoned due to your false accusation: =thief.name|strip= isn't the culprit.
+悪いけど、前に見当違いの告発をしたせいで、その線はもう信用できないんだ。=thief.name|strip=は犯人じゃない。
 
 ### Neelahind | node:KithAndKinExclusion#0 | text#1
 > Hmm. But the only fur there was from a hindren's pelt, and kendren warriors fight to the death. With no corpse and no other fur, it seems unlikely that a hindren fought an outsider.
@@ -391,7 +391,7 @@
 いや、違うよ。エスキンドは、わずかな持ち物でも大事に使い切る人だ。宝と引き換えにあれだけの水を手に入れたのなら、一滴だってなくしたりしない。
 
 ### Neelahind | node:KithAndKinExclusion#0 | text#13
-> Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchent.
+> Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchant.
 ああ、いや、エスキンドはソルトバックが死ぬほど怖いんだ。ドロマドの商人と取引できるほど近づくなんて、ありえないよ。
 
 ### Neelahind | node:KithAndKinExclusion#0 | text#14
@@ -427,16 +427,16 @@
 あ。
 
 ### Neelahind | node:KithAndKinAccusation#0 | text#0
-> Oh. Yes, this does indicate that some kind of =motive.influence= transpired, and =thief.name= was trying to hide it.
+> Oh. Yes, this does indicate that some kind of =motive.influence= transpired, and =thief.name|strip= was trying to hide it.
 >
 > So what you're saying is....
-ああ。たしかに、何らかの=motive.influence=があって、=thief.name=がそれを隠そうとしていた、ということになるね。
+ああ。たしかに、何らかの=motive.influence=があって、=thief.name|strip=がそれを隠そうとしていた、ということになるね。
 
 つまり、あなたが言いたいのは……。
 
 ### Neelahind | node:KithAndKinAccusation#0 / choice:>KithAndKinFinale#0 | direct
-> That's right. By concealing =all.influence=, it was =thief.name= who stole Kindrish!
-そのとおり。=all.influence=を隠していた=thief.name=こそ、キンドリッシュを盗んだ犯人だ！
+> That's right. By concealing =all.influence=, it was =thief.name|strip= who stole Kindrish!
+そのとおり。=all.influence=を隠していた=thief.name|strip=こそ、キンドリッシュを盗んだ犯人だ！
 
 ### Neelahind | node:KithAndKinAccusation#0 / choice:>End#0 | direct
 > I'm still not completely certain. Let me ponder it more.

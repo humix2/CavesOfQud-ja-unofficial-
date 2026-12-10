@@ -71,12 +71,12 @@
 まだだ。
 
 ### Otho | node:Signal#0 | text#0
-> The signal is a repeat transmission being broadcast from an unknown source.=V0tinkeraddendum= One of our tinkers, &mQ Girl&y, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.
+> The signal is a repeat transmission being broadcast from an unknown source. =V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.
 >
-> We've long known the location of a fully functioning &Wbaetyl&y within the bowels of the great hall &CBethesda Susa&y. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.
-あの信号は、正体の分からない発信元から繰り返し送られてきているものだ。=V0tinkeraddendum= 我らの職人のひとり、&mQガール&yが、長波探知機を組んでいる最中に見つけた。あいにく暗号化されていて、ここには解読する手段がない。だが、この件では君の力を借りられるかもしれない。
+> We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.
+あの信号は、正体の分からない発信元から繰り返し送られてきているものだ。=V0tinkeraddendum= 我らの職人のひとり、{{m|Qガール}}が、長波探知機を組んでいる最中に見つけた。あいにく暗号化されていて、ここには解読する手段がない。だが、この件では君の力を借りられるかもしれない。
 
-大広間&Cベテスダ・スーサ&yの奥深くに、完全に動く&Wベテル&yがあることは、我々も昔から知っている。メカニマス教団はそのまわりを聖地として清め、神殿を建てた。Qガールは信号を解読する方法を編み出したと言っているが、それにはベテルの計算力が要る。君が教団の施設に忍び込めれば、ベテルを動かして信号を解読できるだろう。
+大広間{{C|ベテスダ・スーサ}}の奥深くに、完全に動く{{W|ベテル}}があることは、我々も昔から知っている。メカニマス教団はそのまわりを聖地として清め、神殿を建てた。Qガールは信号を解読する方法を編み出したと言っているが、それにはベテルの計算力が要る。君が教団の施設に忍び込めれば、ベテルを動かして信号を解読できるだろう。
 
 ### Otho | node:Signal#0 / choice:>Baetyl?#0 | direct
 > What is a baetyl?
@@ -103,12 +103,12 @@
 少し考えさせてくれ。
 
 ### Otho | node:Bethesda1#0 | text#0
-> Good, =factionaddress:Barathrumites=. Speak to &mQ Girl&y in the workshop. She'll encode her instructions for the baetyl onto a copy of the disk.
+> Good, =factionaddress:Barathrumites=. Speak to {{m|Q Girl}} in the workshop. She'll encode her instructions for the baetyl onto a copy of the disk.
 >
 > There's one more thing. The baetyl is located beneath the ancient cryobarrios of the Eaters. Time has worked to erode the mechanisms that contain their cryogenic mist. That freezing vapor billows out of the chambers freely now, cooling the entire cavern. You will want to procure warm clothing to protect =player.reflexive=.
 >
 > The spoils of the Mechanimists are yours to keep. Remember, =factionaddress:Barathrumites=, Barathrum will look kindly upon your service.
-よろしい。工房の&mQガール&yに話したまえ。ベテル向けの手順を、ディスクの写しに書き込んでくれるはずだ。
+よろしい。工房の{{m|Qガール}}に話したまえ。ベテル向けの手順を、ディスクの写しに書き込んでくれるはずだ。
 
 もうひとつ。ベテルは、喰らう者たちの古い冷凍区画の下にある。長い年月のうちに、冷凍の霧を閉じ込めておく仕掛けが傷んでしまった。今では凍える霧が部屋から好き放題にあふれ出し、洞窟全体を冷やしている。身を守るために、暖かい服を手に入れておくといい。
 
@@ -167,10 +167,10 @@
 ああ。
 
 ### Otho | node:Overripe#0 | text#0
-> Barathrum needs you for an undertaking of great importance. You must journey to &COmonporch&y far to the north. There the Spindle stretches from earth to sky. Unfortunately, a troublesome merchant from the Consortium of Phyta has relocated there and declared xerself Earl of Omonporch. We need you to broker a deal so that we may lease control of the Spindle. Failing that, you'll need to dispose of the self-appointed Earl.
+> Barathrum needs you for an undertaking of great importance. You must journey to {{C|Omonporch}} far to the north. There the Spindle stretches from earth to sky. Unfortunately, a troublesome merchant from the Consortium of Phyta has relocated there and declared xerself Earl of Omonporch. We need you to broker a deal so that we may lease control of the Spindle. Failing that, you'll need to dispose of the self-appointed Earl.
 >
 > Be careful on your approach to Omonporch, =factionaddress:Barathrumites=. So far east into the reaches of Qud, the Putus Templar lie in wait.
-バラサラムは、きわめて重要な企てに君の力を必要としている。はるか北の&Cオモンポーチ&yへ向かってくれ。あそこでは、スピンドルが大地から天まで伸びている。困ったことに、フィタ・コンソーシアムの厄介な商人がそこへ移り住み、オモンポーチ伯を名乗っている。スピンドルの管理権を借り受けられるよう、話をつけてきてほしい。それが無理なら、自称伯爵には消えてもらうしかない。
+バラサラムは、きわめて重要な企てに君の力を必要としている。はるか北の{{C|オモンポーチ}}へ向かってくれ。あそこでは、スピンドルが大地から天まで伸びている。困ったことに、フィタ・コンソーシアムの厄介な商人がそこへ移り住み、オモンポーチ伯を名乗っている。スピンドルの管理権を借り受けられるよう、話をつけてきてほしい。それが無理なら、自称伯爵には消えてもらうしかない。
 
 オモンポーチへ近づくときは用心したまえ。クッドの東の奥では、プトゥス聖堂騎士団が待ち構えている。
 
@@ -463,7 +463,7 @@
 喜んでくれたまえ。スリンスたちは、見習いにふさわしいと証明してみせた。我らの団の教えを守り、それに尽くすかぎり、彼らはここで暮らすことになる。
 
 ### Otho | node:SlynthSettled#0 / choice:>Start#0 | direct
-> My thanks again, Otho
+> My thanks again, Otho.
 重ねてありがとう、オソ。
 
 ### Q Girl | node:Start#0 | text#0
@@ -583,10 +583,10 @@
 ありがとう、Qガール。
 
 ### Gritgate Intercom | node:Start#0 | text#0
-> &B[&CVoice transmitting through panel&B]&y
+> {{B|[{{C|Voice transmitting through panel}}]}}
 >
 > Be gone, wayfarer. This is no place for you.
-&B[&Cパネルから声が聞こえる&B]&y
+{{B|[{{C|パネルから声が聞こえる}}]}}
 
 立ち去れ、旅の者。ここはお前の来る場所ではない。
 
