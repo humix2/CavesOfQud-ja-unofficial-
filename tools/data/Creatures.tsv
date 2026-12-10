@@ -1,0 +1,84 @@
+# クリーチャーの手訳。英文<TAB>訳
+# 英語のまま残すもの: 村の歴史・英雄名を組み立てる断片（xtagTextFragments・HeroNameTitle*。組み立てる側の文も英語）、
+# 飛び道具の擬音動詞（PassByVerb）、材料名（Plank・HardMaterial）、内部名（NameForStatus）、代名詞セット
+# 話しかけたとき
+{{emote|*soft growling*}}	{{emote|*低くうなっている*}}
+{{emote|*idly grazes*}}	{{emote|*のんびり草を食んでいる*}}
+{{emote|*idly flaps wings*}}	{{emote|*のんびり羽ばたいている*}}
+{{emote|*sitting open invitingly*}}	{{emote|*誘うように口を開けている*}}
+{{emote|*raucous croaking*}}	{{emote|*騒がしく鳴いている*}}
+{{emote|*stares at you unblinking*}}	{{emote|*まばたきもせずこちらを見つめている*}}
+{{emote|*sharp clicking*}}~▶{{emote|*soft buzzing*}}	{{emote|*カチカチと鋭く鳴らしている*}}~{{emote|*かすかに羽音を立てている*}}
+{{emote|*exudes loudly*}}~▶{{emote|*soft gushing*}}	{{emote|*音を立てて染み出している*}}~{{emote|*静かにあふれ出している*}}
+{{w|*soft hissing*}}	{{w|*静かにシューシューいっている*}}
+{{emote|*ribbits*}}	{{emote|*ケロケロ鳴いている*}}
+{{emote|*idly weaving*}}	{{emote|*のんびり巣を編んでいる*}}
+{{emote|*inscrutably being*}}	{{emote|*計り知れぬさまで存在している*}}
+{{emote|*sniffles and sneezes*}}	{{emote|*鼻をすすり、くしゃみをしている*}}
+{{emote|*idly undulating*}}	{{emote|*のんびりうねっている*}}
+{{emote|*beep boop*}}~▶{{emote|*boop beep*}}~▶{{emote|*beep boop beep*}}~▶{{emote|*boop beep boop*}}	{{emote|*ピッ ポッ*}}~{{emote|*ポッ ピッ*}}~{{emote|*ピッ ポッ ピッ*}}~{{emote|*ポッ ピッ ポッ*}}
+{{emote|*pounds chest*}}	{{emote|*胸を叩いている*}}
+{{emote|*The plant gives no indication of understanding*.}}	{{emote|*植物は理解したそぶりを見せない*。}}
+# 撫でたとき
+=subject.T= =verb:growl= softly.	=subject.T=は低くうなった。
+=subject.T= =verb:chirp=.	=subject.T=はさえずった。
+=subject.T= =verb:meow=.	=subject.T=はニャアと鳴いた。
+=subject.T= =verb:shloop=.	=subject.T=はシュルッと音を立てた。
+=subject.T= =verb:croak=.	=subject.T=はゲコッと鳴いた。
+=subject.T= =verb:bark=.	=subject.T=はワンと吠えた。
+=subject.T= =verb:gurgle=.	=subject.T=はゴボゴボと音を立てた。
+=subject.T= =verb:buzz=.	=subject.T=はブーンと羽音を立てた。
+=subject.T= =verb:spurt=.	=subject.T=はぴゅっと噴き出した。
+=subject.T= =verb:hiss=.	=subject.T=はシューッと息を吐いた。
+{{emote|*xxxff*}}	{{emote|*ズズズフ*}}
+=subject.T= =verb:slither=.	=subject.T=はするすると這った。
+=subject.T= =verb:beep= and =verb:boop=.	=subject.T=はピッ、ポッと鳴った。
+=subject.T= =verb:gibber=.	=subject.T=はキャッキャとわめいた。
+=subject.T= =verb:sway= gently.	=subject.T=はそっと揺れた。
+=subject.T= =verb:squish=.	=subject.T=はぐにゅっと潰れた。
+# 生来の武器
+claw	爪
+pincer	はさみ
+hoof	ひづめ
+Burrowing Claws	掘削爪
+Burrowing Pincers	掘削ばさみ
+Burrowing Hooves	掘削ひづめ
+# 説明文など
+There is sharp, persistent ticking emanating outward.	鋭く絶え間ないカチカチという音が響いている。
+=pronouns.Subjective= =verb:gulp:afterpronoun= and =verb:shiver:afterpronoun= tufts off =pronouns.possessive= rime-tarped nostrils.	ごくりと喉を鳴らし、霜に覆われた鼻の穴から房状の霜を震い落とす。
+Thatched together out of scrap metal, =pronouns.subjective= =verb:teeter:afterpronoun=. What was the artist and maker thinking while banging metal into a likeness? =pronouns.Subjective= =verb:occupy:afterpronoun= a point between poles on several axes: halfway between chimp and human, halfway between child and adult. =pronouns.Subjective= =verb:are:afterpronoun= small, and there are shadows under =pronouns.possessive= chrome cheek.	くず鉄を継ぎ合わせて作られ、よろよろと揺れている。金属を叩いて似姿に仕立てたとき、作り手は何を思っていたのだろう？ いくつもの軸で両極の間に位置している。チンパンジーと人間の中間、子どもと大人の中間に。小柄で、クロムの頬の下には影が落ちている。
+What a savory smell! Teach me to cook the favorite dish of the Stilt pilgrims.	なんておいしそうな匂い！ スティルトの巡礼者たちの好物の作り方を教えて。
+You know why I'm here, Slog.	なぜ来たかはわかっているだろう、スロッグ。
+# 工房など（商人の住みか）
+the workshop of =subject.refname:long:withTitles:LairName|strip=	=subject.refname:long:withTitles:LairName|strip=の工房
+You discover the workshop of =subject.refname:long:withTitles:LairName|strip=.	=subject.refname:long:withTitles:LairName|strip=の工房を見つけた。
+scriptorium	写字室
+the scriptorium of =subject.refname:long:withTitles:LairName|strip=	=subject.refname:long:withTitles:LairName|strip=の写字室
+You discover the scriptorium of =subject.refname:long:withTitles:LairName|strip=.	=subject.refname:long:withTitles:LairName|strip=の写字室を見つけた。
+kitchen	厨房
+the kitchen of =subject.refname:long:withTitles:LairName|strip=	=subject.refname:long:withTitles:LairName|strip=の厨房
+You discover the kitchen of =subject.refname:long:withTitles:LairName|strip=.	=subject.refname:long:withTitles:LairName|strip=の厨房を見つけた。
+the distillery of =subject.refname:long:withTitles:LairName|strip=	=subject.refname:long:withTitles:LairName|strip=の蒸留所
+You discover the distillery of =subject.refname:long:withTitles:LairName|strip=.	=subject.refname:long:withTitles:LairName|strip=の蒸留所を見つけた。
+organ market	臓器市場
+the organ market of =subject.refname:long:withTitles:LairName|strip=	=subject.refname:long:withTitles:LairName|strip=の臓器市場
+You discover the organ market of =subject.refname:long:withTitles:LairName|strip=.	=subject.refname:long:withTitles:LairName|strip=の臓器市場を見つけた。
+# 称号・異名
+, Who Parts Limbs	、四肢を分かつ者
+, Who Knits The Icy Lattice	、氷の格子を編む者
+, Who Plies The Umbral Path	、陰の道を往く者
+the Burrower	掘り進む者
+Elder	長老
+the Old	老いたる者
+Mayor	村長
+Ciderer	サイダー職人
+Ape God	猿神
+of the Cloaca	総排泄腔の
+the Sky-Bear	天空熊
+High Priest of the Rock	岩の大祭司
+Earl of Omonporch	オモンポーチ伯
+reprogrammed conservator	再プログラムされた保全者
+the Penitent	悔悛者
+cyclopean merchant	一つ目の商人
+Shomer	ショーメル
+servant of Ptoh in the Cosmic Wood	宇宙の森のプトーの僕
