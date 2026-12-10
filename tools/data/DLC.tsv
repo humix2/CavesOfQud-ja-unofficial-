@@ -1,0 +1,294 @@
+# DLC Diaspora のデータ（StreamingAssets/DLC/Diaspora）の手訳。英文<TAB>訳
+# 雛形はゲームに無いので build_ja.py の make_dlc_examples が作る（tools/report/dlc-examples）。
+# 訳さないもの: 英語の文法に渡す語（PassByVerb・adjunctNoun・RefractLight の Verb）、NameForStatus、スキル（Skills.Diaspora.ja.xml で手作り）
+#
+# ---- 能力（Abilities）
+<p>Change the orientation of your domecast astrolabe.</p><br /><switch Name="EastWestMode"><case Value="true"><p>Current Orientation: East/West</p></case><default><p>Current Orientation: North/South</p></default></switch>	<p>ドーム投影アストロラーベの向きを切り替える。</p><br /><switch Name="EastWestMode"><case Value="true"><p>現在の向き: 東西</p></case><default><p>現在の向き: 南北</p></default></switch>
+<p>You subdue a dog or snapjaw into joining you.</p><br /><p>Ego + character level attack vs. MA + character level</p><statline Name="Cooldown" />	<p>犬かスナップジョーを屈服させて仲間にする。</p><br /><p>エゴ＋キャラクターレベルの攻撃 対 MA＋キャラクターレベル</p><statline Name="Cooldown" />
+<p>You kick with all your hindfoot limbs.</p><statline Name="Cooldown" />	<p>すべての後ろ脚で蹴りつける。</p><statline Name="Cooldown" />
+<p>You take root.</p><br /><statline Name="MovementSave" DisplayName="Resist movement save" /><statline Name="BonusAV" DisplayName="AV" /><statline Name="BonusStrength" DisplayName="Strength bonus" /><statline Name="BonusAgility" DisplayName="Agility bonus" /><statline Name="BonusWillpower" DisplayName="Willpower bonus" />	<p>根を張る。</p><br /><statline Name="MovementSave" DisplayName="移動への抵抗セーブ" /><statline Name="BonusAV" DisplayName="AV" /><statline Name="BonusStrength" DisplayName="筋力ボーナス" /><statline Name="BonusAgility" DisplayName="敏捷ボーナス" /><statline Name="BonusWillpower" DisplayName="意志力ボーナス" />
+<p>You puff your gas bags moving up to 4 spaces.</p>	<p>ガス袋を膨らませ、最大4マス移動する。</p>
+<p>You trim yourself into a shape pleasing to a faction for bonus reputation.</p><p>Bonus rep: 200 + 10*level</p>	<p>勢力の好む形に自分を刈り込み、評判のボーナスを得る。</p><p>評判ボーナス: 200 + 10×レベル</p>
+<p>Camouflage yourself.</p>	<p>周囲に溶け込んで身を隠す。</p>
+<p>You beat your chest and taunt opponents that can see you.</p>	<p>胸を叩き、自分が見えている敵を挑発する。</p>
+<p>You attempt to knock adjacent opponents prone with your ferocious roar.</p>	<p>猛々しい咆哮で、隣接する敵を転倒させようとする。</p>
+<p>When toggled on, arrows fired from your smart bow attempt to path to the nearest hostile target.</p>	<p>オンにすると、スマートボウから放った矢が最も近い敵へ向かおうとする。</p>
+<p>When toggled on, you keep visibility on your target even if you don't have line of sight. When toggled on, arrows fired from your homing bow attempt to path to your target.</p>	<p>オンにすると、視線が通っていなくても標的を見失わない。また、ホーミングボウから放った矢が標的へ向かおうとする。</p>
+<p>When toggled on, you keep visibility on your target even if you don't have line of sight. When toggled on, arrows fired from your homing bow attempt to path to your target. </p>	<p>オンにすると、視線が通っていなくても標的を見失わない。また、ホーミングボウから放った矢が標的へ向かおうとする。</p>
+<p>You release a fragrance that temporarily attracts nearby creatures to you.</p><statline Name="Cooldown" />	<p>香りを放ち、近くのクリーチャーを一時的に引き寄せる。</p><statline Name="Cooldown" />
+<p>You spit a puddle of digestive acid.</p><br /><p>Covers the area in brackish acid.</p><statline Name="Area" /><statline Name="Range" /><statline Name="Cooldown" />	<p>消化酸の水たまりを吐き出す。</p><br /><p>範囲を塩気のある酸で覆う。</p><statline Name="Area" /><statline Name="Range" /><statline Name="Cooldown" />
+<p>Your psionic hand makes secondary autoattacks.</p><statline Name="Cooldown" />	<p>サイオニックの手が追加の自動攻撃を行う。</p><statline Name="Cooldown" />
+<p>You scrounge the environment for food.</p>	<p>あたりを探って食べ物を見つける。</p>
+<p>When toggled on, you automatically attack hostiles with a spear from two spaces away rather than move into the empty space.</p>	<p>オンにすると、空いたマスへ移動する代わりに、2マス先の敵を自動的に槍で攻撃する。</p>
+<p>Pushes all adjacent creatures back 1 space and attempt to trip opponents (Strength / Agility save; difficulty 30)</p><br /><statline Name="Cooldown" />	<p>隣接するクリーチャーをすべて1マス押し返し、敵の転倒を試みる（筋力／敏捷セーブ、難易度30）。</p><br /><statline Name="Cooldown" />
+<p>You make a spear attack against an opponent at +2 PV. If you hit and penetrate you impale your opponent on your spear.</p><p>Impaled opponents take 1-2 cumulative bleeding damage each round. (Toughness save; difficulty 35)</p><p>Attacking an opponent with the impaling weapon automatically hits and penetrates 1x above what it normally would.</p><p>Creatures become unimpaled if you attack something else, you move, or they move.</p><br /><statline Name="Cooldown" />	<p>PV+2で敵に槍攻撃する。命中かつ貫通すると、相手を槍で串刺しにする。</p><p>串刺しにされた相手は毎ラウンド1-2の累積する出血ダメージを受ける（頑健セーブ、難易度35）。</p><p>串刺しにしている武器で攻撃すると自動的に命中し、通常より1段階多く貫通する。</p><p>自分が別の相手を攻撃するか、自分か相手が移動すると串刺しは解ける。</p><br /><statline Name="Cooldown" />
+<p>For the next 10 rounds, Swipe and Impale have Cooldown 1.</p><p>Additionally, whenever an opponent moves next to you from a non-adjacent space, you get a free attack at them with your primary hand spear.</p><br /><statline Name="Cooldown" />	<p>10ラウンドの間、《薙ぎ払い》と《串刺し》のクールダウンが1になる。</p><p>さらに、離れたマスから敵が隣に移動してくるたび、利き手の槍で無償の攻撃を行う。</p><br /><statline Name="Cooldown" />
+<p>Pounce to an empty space or onto a creature.</p><br /><statline Name="Cooldown" />	<p>空いたマスかクリーチャーへ飛びかかる。</p><br /><statline Name="Cooldown" />
+<p>Playfully pounce to an empty space or onto a creature.</p><br /><statline Name="Cooldown" />	<p>空いたマスかクリーチャーへじゃれるように飛びかかる。</p><br /><statline Name="Cooldown" />
+<p>While wielding a polearm, you can attack creatures two spaces away.</p>	<p>長柄武器を持っている間、2マス先のクリーチャーを攻撃できる。</p>
+#
+# ---- 遺伝型（Genotypes）と職能（Subtypes）
+Mutated Ape	突然変異した類人猿
+Mutated Bear	突然変異した熊
+Mutated Beetle	突然変異した甲虫
+Mutated Bird	突然変異した鳥
+Mutated Bush	突然変異した灌木
+Mutated Cat	突然変異した猫
+Mutated Chameleon	突然変異したカメレオン
+Mutated Crab	突然変異した蟹
+Mutated Dog	突然変異した犬
+Mutated Equine	突然変異した馬
+Mutated Flower	突然変異した花
+Mutated Frog	突然変異した蛙
+Mutated Tree	突然変異した樹木
+Mutated Vine	突然変異した蔓
+Animal Stock	動物の系統
+Plant Stock	植物の系統
+stock	系統
+Escaped Pet	逃げ出したペット
+Wild Animal	野生動物
+Escaped Houseplant	逃げ出した観葉植物
+Wild Plant	野生植物
+Escaped =genotype=	逃げ出した=genotype=
+Wild =genotype=	野生の=genotype=
+Propeller	プロペラー
+Starsteer	スターステア
+Man of Kelp	昆布の人
+Delphine	デルフィン
+Humanoid Callings	人型の職能
+Priest	司祭
+Prophet	預言者
+Tumbler	転がり草
+Greybark	老樹皮
+Wallflower	壁の花
+Dew Merchant	露商人
+Tree God	樹神
+Scrambler	這い回り
+Traitor	裏切り者
+calling	職能
+choose calling	職能を選択
+caste	カースト
+choose caste	カーストを選択
+{{B|The Great Rondures on the Ocean of Iber}}	{{B|イベルの大洋に浮かぶ大ロンデュール}}
+#
+# ---- 変異（Mutations）
+those with muzzles	鼻づらを持つ者
+Muzzle	鼻づら
+<p>Your face bears a muzzle.</p>	<p>顔に鼻づらがある。</p>
+<statline Name="Damage" DisplayName="Damage increment" />	<statline Name="Damage" DisplayName="ダメージ増分" />
+those with broad paws	幅広の前足を持つ者
+Broad Paws	幅広の前足
+<p>Your paws are broad, clawed, and effective beaters.</p><p>Can be switched to attack as a Cudgel or Short Blade.</p>	<p>前足は幅広で爪があり、打撃に向いている。</p><p>棍棒か短刀として攻撃するよう切り替えられる。</p>
+those with broad fists	幅広の拳を持つ者
+Broad Fists	幅広の拳
+<p>Your fists are broad and effective beaters.</p>	<p>拳は幅広で、打撃に向いている。</p>
+those with giant claws	巨大なはさみを持つ者
+Giant Claw	巨大なはさみ
+<p>You have a giant claw.</p><p>Can be switched to attack as an Axe or Cudgel.</p>	<p>巨大なはさみがある。</p><p>斧か棍棒として攻撃するよう切り替えられる。</p>
+those with sharp claws	鋭い爪を持つ者
+Claws	爪
+<p>Your <stat Name="ClawsName" /> are sharp and effective dicers.</p>	<p><stat Name="ClawsName" />は鋭く、切り裂くのに向いている。</p>
+the hooved	蹄を持つ者
+Hooves	蹄
+<p>You have hooves.</p>	<p>蹄がある。</p>
+those with tails	尾を持つ者
+Tail	尾
+<p>You have a dexterous tail.</p>	<p>器用な尾がある。</p>
+<switch Name="Agility"><case Value="0" /><default><p><stat Name="Agility" Filters="signed" /> Agility</p></default></switch><switch Name="DV"><case Value="0" /><default><p><stat Name="DV" Filters="signed" /> DV</p></default></switch><saveline Name="MoveSave" HideValue="0" />	<switch Name="Agility"><case Value="0" /><default><p>敏捷 <stat Name="Agility" Filters="signed" /></p></default></switch><switch Name="DV"><case Value="0" /><default><p>DV <stat Name="DV" Filters="signed" /></p></default></switch><saveline Name="MoveSave" HideValue="0" />
+those with prehensile tails	物をつかめる尾を持つ者
+Prehensile Tail	物をつかめる尾
+<p>You can manipulate objects with your tail.</p><p>Functions as a hand.</p><p>Grants one missile weapon slot.</p>	<p>尾で物を扱える。</p><p>手として機能する。</p><p>射撃武器のスロットが1つ増える。</p>
+<p><stat Name="AttackChance" />% chance for your prehensile tail to deliver an additional melee attack whenever you make a melee attack</p>	<p>近接攻撃のたび、<stat Name="AttackChance" />%の確率で尾が追加の近接攻撃を行う</p>
+those who teleport others	他者を転送する者
+Teleport Others	他者転送
+<p>You teleport nearby creatures to random nearby locations.</p>	<p>近くのクリーチャーを近くのランダムな場所へ転送する。</p>
+<p>Every creature and item within the radius around you is teleported to a random space within the radius.</p><statline Name="Radius" /><statline Name="Cooldown" Unit="round" />	<p>周囲の半径内にあるすべてのクリーチャーとアイテムを、半径内のランダムなマスへ転送する。</p><statline Name="Radius" /><statline Name="Cooldown" Unit="ラウンド" />
+propagators	殖える者
+Cloning	クローン
+<p>You bud clones of yourself that follow you around.</p>	<p>あとをついてくる自分のクローンを芽吹かせる。</p>
+<switch Name="LevelMatch"><case Value="raise"><p>{{rules|You bud one more permanent clone of yourself.}}</p></case><default><p>You create a permanent clone of yourself whenever you rank up this mutation.</p><p>Can only be ranked up once per level and cannot be rapidly advanced.</p></default></switch>	<switch Name="LevelMatch"><case Value="raise"><p>{{rules|自分の永続するクローンをもう1体芽吹かせる。}}</p></case><default><p>この変異のランクが上がるたび、自分の永続するクローンを1体作る。</p><p>ランクを上げられるのはレベルごとに1回だけで、急速成長もできない。</p></default></switch>
+berry bearers	実をつける者
+Explosive Berries	爆裂ベリー
+<p>You bear exploding fruit that you can toss at enemies or use to protect yourself.</p>	<p>敵に投げつけたり身を守ったりするのに使える、爆発する実をつける。</p>
+<p>You grow exploding berries on your body that you can throw. They deal damage and knock your enemies back.</p><p>Berry damage: <stat Name="FruitDamage" /></p><p>Berry knockback force: <stat Name="FruitForce" /></p><p>You throw berries as if your Strength and Agility were each greater by <stat Name="ThrowBonus" />.</p><p>Max number of berries: <stat Name="MaxFruit" /></p><p>Rate of berry growth: 1 per <stat Name="GrowthRounds" Unit="round" /></p><p>When exposed, melee attacks made against you that hit have a <stat Name="CrushChance" />% chance to explode a berry, damaging creatures around you and knocking them back. You can hide your berries to prevent this chance.</p>	<p>体に投げられる爆裂ベリーが実る。ダメージを与え、敵を吹き飛ばす。</p><p>ベリーのダメージ: <stat Name="FruitDamage" /></p><p>ベリーの吹き飛ばしの力: <stat Name="FruitForce" /></p><p>ベリーは、筋力と敏捷がそれぞれ<stat Name="ThrowBonus" />高いものとして投げる。</p><p>ベリーの最大数: <stat Name="MaxFruit" /></p><p>ベリーの成長速度: <stat Name="GrowthRounds" Unit="ラウンド" />ごとに1個</p><p>ベリーを出している間、自分に命中した近接攻撃は<stat Name="CrushChance" />%の確率でベリーを破裂させ、周囲のクリーチャーにダメージを与えて吹き飛ばす。ベリーを隠せばこれを防げる。</p>
+the fragrant	芳香を放つ者
+Intoxicating Fragrance	酔わせる芳香
+<p>You produce an alluring fragrance that temporarily attracts nearby creatures to you.</p>	<p>魅惑的な香りを放ち、近くのクリーチャーを一時的に引き寄せる。</p>
+<p>Affected creatures fight for you but cannot be traded with.</p><p>Fragrance emits from you and travels further each round.</p><p>Duration: <stat Name="Duration" /></p><p>Range: Radius <stat Name="Radius" /> around you</p><p>Save difficulty: Willpower <stat Name="Save" /></p><statline Name="Cooldown" />	<p>影響を受けたクリーチャーは味方として戦うが、取引はできない。</p><p>香りは自分から放たれ、毎ラウンド遠くまで広がる。</p><p>持続時間: <stat Name="Duration" /></p><p>範囲: 自分の周囲、半径<stat Name="Radius" /></p><p>セーブの難易度: 意志力 <stat Name="Save" /></p><statline Name="Cooldown" />
+seed spitters	種を吐く者
+Seed Spitter	種吐き
+<p>You spit compacted seed matter at your enemies.</p>	<p>固めた種の塊を敵に吐きかける。</p>
+<p>You gain an additional missile weapon slot occupied by your seed spitter.</p><p>Seed spit can be set to 'spray' to shoot a spray of projectiles or 'slug' to shoot a single projectile at +2 penetration.</p><p>PV: <stat Name="PV" /></p><p>Seed damage: <stat Name="SeedDamage" /></p><p>Spray shot: <stat Name="SpraySeeds" Unit="seed" /></p><p>Slug damage: <stat Name="SlugDamage" /></p><p>Seed accrual rate: <stat Name="SpraySeeds" /> every <stat Name="AccrualRounds" Unit="round" /></p><p>Maximum number of seeds: <stat Name="MaxSeeds" /></p><p>Seed Spitter counts as a rifle.</p><p>Weapon accuracy: <stat Name="Accuracy" /></p><p>If you fire no other missile weapons as you fire your seed spitter, your seeds get an additional +2 penetration.</p>	<p>種吐きが入る射撃武器のスロットが1つ増える。</p><p>種は「散弾」にすると弾をばらまき、「単発」にすると貫通+2の弾を1発撃つ。</p><p>PV: <stat Name="PV" /></p><p>種のダメージ: <stat Name="SeedDamage" /></p><p>散弾: <stat Name="SpraySeeds" Unit="粒" /></p><p>単発のダメージ: <stat Name="SlugDamage" /></p><p>種がたまる速さ: <stat Name="AccrualRounds" Unit="ラウンド" />ごとに<stat Name="SpraySeeds" /></p><p>種の最大数: <stat Name="MaxSeeds" /></p><p>種吐きはライフルとして扱う。</p><p>武器の精度: <stat Name="Accuracy" /></p><p>種吐きを撃つときに他の射撃武器を撃たなければ、種の貫通がさらに+2される。</p>
+the barky	樹皮に覆われた者
+Thick Bark	厚い樹皮
+<p>You are protected by thick bark.</p>	<p>厚い樹皮に守られている。</p>
+<p><stat Name="AV" Filters="signed" /> AV</p><p><stat Name="AcidResist" Filters="signed" /> Acid Resistance</p><p><stat Name="ElectricResist" Filters="signed" /> Electrical Resistance</p><p>Cannot wear body armor.</p>	<p>AV <stat Name="AV" Filters="signed" /></p><p>酸耐性 <stat Name="AcidResist" Filters="signed" /></p><p>電気耐性 <stat Name="ElectricResist" Filters="signed" /></p><p>胴の防具を着られない。</p>
+those with digestive juices	消化液を持つ者
+Digestive Juices	消化液
+<p>You produce digestive juices that allow you to eat food, spit acid, and damage your enemies in melee attacks.</p>	<p>消化液を分泌する。食べ物を食べられ、酸を吐き、近接攻撃で敵にダメージを与えられる。</p>
+<switch Name="LevelMatch"><case Value="raise"><p>Increased volume of spat acid.</p></case></switch><p>You can eat food.</p><p>Photosynthesis produces starch and lignin that can be used as ingredients in cooked meals.</p><p>Your melee attacks deal an extra <stat Name="LowDamage" /> to <stat Name="HighDamage" /> acid damage on hit.</p><p>You spit small pools of brackish acid.</p><statline Name="Area" /><statline Name="Range" /><statline Name="Cooldown" />	<switch Name="LevelMatch"><case Value="raise"><p>吐く酸の量が増える。</p></case></switch><p>食べ物を食べられる。</p><p>光合成でデンプンとリグニンができ、料理の材料に使える。</p><p>近接攻撃が命中すると、さらに<stat Name="LowDamage" />～<stat Name="HighDamage" />の酸ダメージを与える。</p><p>塩気のある酸の小さな水たまりを吐く。</p><statline Name="Area" /><statline Name="Range" /><statline Name="Cooldown" />
+the green-skinned	緑の肌の者
+Photosynthesis	光合成
+<p>You replenish yourself by absorbing sunlight.</p>	<p>日光を吸収して栄養を補う。</p>
+<p>You can bask in the sunlight instead of eating a meal to gain a special metabolizing effect for <stat Name="DurationDay" Unit="day" />.</p><switch Name="BonusPhysical"><case Value="0" /><default><p><stat Name="BonusPhysical" Filters="signed" /> Strength</p><p><stat Name="BonusPhysical" Filters="signed" /> Agility</p><p><stat Name="BonusPhysical" Filters="signed" /> Toughness</p></default></switch><switch Name="BonusMental"><case Value="0" /><default><p><stat Name="BonusMental" Filters="signed" /> Intelligence</p><p><stat Name="BonusMental" Filters="signed" /> Willpower</p><p><stat Name="BonusMental" Filters="signed" /> Ego</p></default></switch><switch Name="BonusResist"><case Value="0" /><default><p><stat Name="BonusResist" Filters="signed" /> Heat Resistance</p><p><stat Name="BonusResist" Filters="signed" /> Cold Resistance</p><p><stat Name="BonusResist" Filters="signed" /> Acid Resistance</p><p><stat Name="BonusResist" Filters="signed" /> Electric Resistance</p></default></switch><switch Name="StarchServings"><case Value="0" /><default><p>While in the sunlight, you accrue starch and lignin that you can use as ingredients in meals you cook (max <stat Name="StarchServings" Unit="serving" /> of each).</p></default></switch><p><stat Name="BonusCamoflage" Filters="signed" /> DV while occupying the same space as foliage</p>	<p>食事の代わりに日光を浴びて、<stat Name="DurationDay" Unit="日" />の間、特別な代謝の効果を得られる。</p><switch Name="BonusPhysical"><case Value="0" /><default><p>筋力 <stat Name="BonusPhysical" Filters="signed" /></p><p>敏捷 <stat Name="BonusPhysical" Filters="signed" /></p><p>頑健 <stat Name="BonusPhysical" Filters="signed" /></p></default></switch><switch Name="BonusMental"><case Value="0" /><default><p>知力 <stat Name="BonusMental" Filters="signed" /></p><p>意志力 <stat Name="BonusMental" Filters="signed" /></p><p>エゴ <stat Name="BonusMental" Filters="signed" /></p></default></switch><switch Name="BonusResist"><case Value="0" /><default><p>熱耐性 <stat Name="BonusResist" Filters="signed" /></p><p>冷気耐性 <stat Name="BonusResist" Filters="signed" /></p><p>酸耐性 <stat Name="BonusResist" Filters="signed" /></p><p>電気耐性 <stat Name="BonusResist" Filters="signed" /></p></default></switch><switch Name="StarchServings"><case Value="0" /><default><p>日なたにいる間、料理の材料に使えるデンプンとリグニンがたまる（それぞれ最大<stat Name="StarchServings" Unit="食分" />）。</p></default></switch><p>草木と同じマスにいる間、DV <stat Name="BonusCamoflage" Filters="signed" /></p>
+those with motile roots	歩く根を持つ者
+Motile Roots	歩く根
+<p>You bear motile roots capable of ambulation.</p>	<p>歩くことのできる根がある。</p>
+those with gas bags	ガス袋を持つ者
+Gas Bags	ガス袋
+<p>You float on gas bags.</p>	<p>ガス袋で浮かんでいる。</p>
+#
+# ---- クリーチャー（Objects/Creatures）
+Most of the shape and mass on the dirt-powered fur mound is in the head, where a shameless maw opens up like a cave mouth. A tetrad of incised teeth are chipped from chewed-through soil fossils, and a little button of a nose points the way to the next loamy meal.	土を糧にする毛玉の形と重さのほとんどは頭にあり、そこでは恥じらいのない口が洞窟の入り口のように開いている。4本の切歯は噛み砕いた土の化石で欠け、ボタンのような小さな鼻が次の土の食事のありかを指している。
+weeater	ウィーター
+nutchuck weeater	木の実投げウィーター
+nutchucker	木の実投げ
+chewed nut	かじった木の実
+chomping weeater	かじりつきウィーター
+snapping bite	噛みつき
+matron weeater	ウィーターの女親分
+burrow	巣穴
+Dug out dirt exposes the layer cake of earth in miniature; broken roots, tiny worms, and bits of glass are sedimented over the cross-section.	掘り出された土は、大地の層を小さく見せている。断面には折れた根、小さな虫、ガラスのかけらが積み重なっている。
+ingrown tugger	食い込みたぐり
+A wallbound crown glistens under spectral dust, and its feelers nab prey to fling them through hairline cracks in spacetime.	壁に根づいた冠が幽かな塵の下できらめき、その触手は獲物を捕らえて時空の細いひび割れへと放り込む。
+grapnels	引っかけ鉤
+wink dog	ウィンク犬
+The pup's forepaws are perched on the sharp edge of anticipation, and =pronouns.subjective= =verb:pant:afterverb= in the joyous ideation of what might come next. A swirl of dust and hair, conjured from somewhere across the room, halo =pronouns.possessive= long snout.	子犬の前足は期待の鋭い縁に乗り、次に何が来るのかを楽しく思い描いて息を弾ませている。部屋の向こうのどこかから呼び出された塵と毛の渦が、その長い鼻先を後光のように囲んでいる。
+=subject.T= =verb:bark=!	=subject.T=は吠えた！
+jolly walker	陽気な歩き草
+=pronouns.Possessive= taproot is forked into a pair of high-stepping leglikes; =pronouns.possessive= greens sprout sunward in confidence. Driven by glacial floods and other migratory currents, =pronouns.subjective= and =pronouns.possessive= dirtfolk yanked each other from their fey garden and paraded together across the maddened world.	主根は高く足を上げる一対の脚のようなものに分かれ、緑の葉は自信たっぷりに陽の方へ伸びている。氷河の洪水やほかの移ろう流れに押され、この草とその土の仲間たちは妖しい庭から互いを引き抜き、狂った世界を一緒に練り歩いてきた。
+treasure grass	宝草
+Blades under inflorescence bend bent against the wind in stewardship of a shiny clutter.	花序の下の葉は風に逆らってたわみ、きらきらしたがらくたを守っている。
+blade of grass	草の葉
+giant treasure grass	巨大な宝草
+Giant blades under inflorescence bend bent against the wind in stewardship of a shiny clutter.	花序の下の巨大な葉は風に逆らってたわみ、きらきらしたがらくたを守っている。
+giant blade of grass	巨大な草の葉
+perch	止まり岩
+A sudden butte cuts a dark bevel in the horizon. Would you like to investigate?	切り立ったビュートが地平線に暗い斜面を刻んでいる。調べてみますか？
+desert sphinx	砂漠のスフィンクス
+snow sphinx	雪のスフィンクス
+sea sphinx	海のスフィンクス
+jungle sphinx	密林のスフィンクス
+moon sphinx	月のスフィンクス
+Axiothea	アクシオテア
+There was a day, after a caravan of camelfolk and strangers from the great sockets of earth clipped the edge of the salt marsh, then shrank to dreamscale on the horizon, when the village cat pricked its ears. The moisture farmers are trained in the art of noticing, and they walked the creature's eyeline to a pile of baskets blown over by an unfelt wind. Under one such, in the long shadows of Hindsun, a pup with ears full of salt slept quiet. =pronouns.Subjective= woke (eventually), and then ate, and barked, and joyfully bounced. Then came the sleeping again. The farmers smiled, knowing the skin chill of a new life rhythym is felt but a handful of times before all feeling is memory.	ラクダ族と大地の大きな窪みから来た異邦人の隊商が塩沼のへりをかすめ、地平線の上で夢ほどの大きさに縮んでいったあとのある日、村の猫が耳をぴんと立てた。湿気農家は気づく術を心得ており、猫の視線をたどって、感じられない風に吹き倒された籠の山へ行き着いた。そのひとつの下、ハインドサンの長い影の中で、耳に塩を詰まらせた子犬が静かに眠っていた。子犬は（やがて）目を覚まし、食べ、吠え、うれしそうに跳ね回った。それからまた眠りについた。農夫たちは微笑んだ。新しい命の律動に肌がぞくりとするのは、あらゆる感覚が思い出に変わるまでのうちにほんの数えるほどしかないと知っていたから。
+#
+# ---- 体の部位など（Objects/Data）
+tail wrap	尾の覆い
+A cocoon for the tail was stitched with unknown intent.	尾のための繭が、何の意図でか縫い上げられている。
+spear	槍
+A spear tip of considerable length runs through a strange pole arm.	かなりの長さの槍の穂先が、奇妙な長柄を貫いている。
+#
+# ---- アイテム（Objects/Items）
+[Augment]	[増強具]
+Weapon mods on this item transfer to the natural weapon its equipped on. Maximum number of weapon mods: 2	このアイテムの武器の改造は、装着した生まれつきの武器に引き継がれる。武器の改造の最大数: 2
+{{y|iron}} maw	{{y|鉄}}の顎具
+Iron jaws for outfitting a muzzle are joined at the hinge point.	鼻づらに着ける鉄の顎が、蝶番でつながれている。
+{{b|carbide}} maw	{{b|カーバイド}}の顎具
+Carbide jaws for outfitting a muzzle are joined at the hinge point.	鼻づらに着けるカーバイドの顎が、蝶番でつながれている。
+{{K|fullerite}} maw	{{K|フラーレン}}の顎具
+Fullerite jaws for outfitting a muzzle are joined at the hinge point.	鼻づらに着けるフラーレンの顎が、蝶番でつながれている。
+{{K|{{crysteel|crysteel}} maw}}	{{K|{{crysteel|クリスティール}}の顎具}}
+Crysteel jaws for outfitting a muzzle are joined at the hinge point.	鼻づらに着けるクリスティールの顎が、蝶番でつながれている。
+{{y|iron}} cestus	{{y|鉄}}のセスタス
+A wedge of leather-strapped iron forms a snug fit over a variety of paw-likes.	革紐で留めた鉄のくさびが、さまざまな前足にぴったり合う。
+{{b|carbide}} cestus	{{b|カーバイド}}のセスタス
+A wedge of leather-strapped carbide forms a snug fit over a variety of paw-likes.	革紐で留めたカーバイドのくさびが、さまざまな前足にぴったり合う。
+{{K|fullerite}} cestus	{{K|フラーレン}}のセスタス
+A wedge of leather-strapped fullerite forms a snug fit over a variety of paw-likes.	革紐で留めたフラーレンのくさびが、さまざまな前足にぴったり合う。
+{{K|{{crysteel|crysteel}} cestus}}	{{K|{{crysteel|クリスティール}}のセスタス}}
+A prism of leather-strapped crysteel forms a snug fit over a variety of paw-likes.	革紐で留めたクリスティールの角柱が、さまざまな前足にぴったり合う。
+{{w|bronze}} spear	{{w|青銅}}の槍
+Across the length of a tall wood shaft a blade of bell bronze sharpens to a spear point.	長い木の柄の先で、鐘青銅の刃が槍の穂先へと研ぎ澄まされている。
+{{y|iron}} spear	{{y|鉄}}の槍
+The early freckles of rust checker the beak of the polearm.	長柄の穂先に、錆の始まりのそばかすがまだらに散っている。
+{{Y|steel}} spear	{{Y|鋼}}の槍
+A bright and narrowing blade runs through a socket at the tip end of a wooden shaft.	木の柄の先の受け口に、明るく細くなっていく刃が差し込まれている。
+{{b|carbide}} spear	{{b|カーバイド}}の槍
+Azure metal sharpens to a point two arms' lengths from the wielder.	使い手から腕二本分の先で、紺碧の金属が鋭くとがっている。
+{{B|folded carbide}} spear	{{B|積層カーバイド}}の槍
+Bright cobalt burns in light beyond the long shaft, like a soldering torch.	長い柄の先で、明るいコバルトがはんだごての炎のように光の中に燃えている。
+{{K|fullerite}} spear	{{K|フラーレン}}の槍
+A scarred pole lengthens out frem the wielder's grip toward the razor point of matte and starless metal.	傷だらけの柄が使い手の手元から伸び、つやのない星なき金属の鋭い穂先へと続いている。
+{{K|{{crysteel|crysteel}} spear}}	{{K|{{crysteel|クリスティール}}の槍}}
+Blast furnaces sucked the tidal energy out of the planet, heated carbon to solar temperatures, and poured it into hexagonal molds. The emerald tongs used to retrieve the casts atomized and vented vanadium -- the green glint -- into the manifold, imperfecting the metal and conferring its characteristic hue.	溶鉱炉は惑星から潮汐のエネルギーを吸い上げ、炭素を太陽の温度まで熱して六角形の型に流し込んだ。鋳物を取り出すエメラルドのやっとこは、バナジウム――緑のきらめき――を霧状にして炉の管へ吐き出し、金属に不純を与えてあの独特の色合いをもたらした。
+{{K|flawless {{crysteel|crysteel}} spear}}	{{K|無垢の{{crysteel|クリスティール}}の槍}}
+Blast furnaces sucked the tidal energy out of the planet, heated carbon to solar temperatures, and poured it into hexagonal molds. The emerald tongs used to retrieve the casts atomized and vented vanadium -- the green glint -- into the manifold, imperfecting the metal and conferring its characteristic hue. Casts mottled with dust particles were culled and fed to lithovores, leaving only the perfect hexagonal prisms.	溶鉱炉は惑星から潮汐のエネルギーを吸い上げ、炭素を太陽の温度まで熱して六角形の型に流し込んだ。鋳物を取り出すエメラルドのやっとこは、バナジウム――緑のきらめき――を霧状にして炉の管へ吐き出し、金属に不純を与えてあの独特の色合いをもたらした。塵の粒でまだらになった鋳物は選り分けられて岩食いに与えられ、完璧な六角柱だけが残された。
+{{zetachrome|zetachrome}} spear	{{zetachrome|ゼータクローム}}の槍
+Quark-gluon plasma rapidly cooled and was extinguished on the voidpeaks of the early universe, except where the globules got trapped in 6D kinks of spacetime. There they glided in the slipstream for billions of years until beings discovered them, built machines to extract and cool them, and reheat them in their stellar furnaces.	クォーク・グルーオン・プラズマは初期宇宙の虚無の峰で急速に冷えて消えたが、その小球が時空の6次元のねじれに閉じ込められた所だけは例外だった。そこで小球は何十億年も流れに乗って滑り続け、やがて何者かが見つけて、取り出して冷やす機械を造り、星の炉で再び熱した。
+rear parasol	尾の日傘
+A colorful canopy spirals in the fashionable patterns of the Pale Sea's northwest rim, where rivalrous urodeles shade themselves from the high salt sun.	色とりどりの天蓋が、淡海の北西のほとりで流行りの模様に渦を巻いている。そこでは張り合う有尾類たちが、高く昇った塩の太陽から身を隠している。
+iron tail club	鉄の尾槌
+A hunk of iron sits secured across the lower tail for lashing and smashing.	尾の下のほうに鉄の塊が固定され、打ちつけて叩き潰せるようになっている。
+tail netting	尾の網
+Tightrope is slung across the tail axis for the caudal creature to haul extra goods.	尾の軸にぴんと張った綱が渡され、尾のある生き物が余分な荷物を運べるようになっている。
+tail fin	尾びれ
+A sleek and hydrodynamic fin refashions an animal's tail into a water-wading fluke.	なめらかで水の抵抗の少ないひれが、動物の尾を水をかく尾びれに作り変える。
+kite sail	凧の帆
+Lizards on the Sunderlies' plank of the world leap from karst comb to comb, buoyed by the hot updrafts that scramble the crumbling bowl out of Moghra'yi.	サンダーリーズの世界の板の上で、トカゲたちはカルストの峰から峰へと跳ぶ。モグラヤイの崩れかけた盆地からわき上がる熱い上昇気流に乗って。
+This item increases Jump distance by 2.	このアイテムはジャンプの距離を2増やす。
+carbide tail club	カーバイドの尾槌
+A hunk of carbide sits secured across the lower tail for lashing and smashing.	尾の下のほうにカーバイドの塊が固定され、打ちつけて叩き潰せるようになっている。
+vanity mirror	化粧鏡
+The grooved handle (for wrapping a tail around) allows for pivots on the overhead angle. Marginalia in the codices of the Great Library at Nanru gave the first animal fashioners the idea. It's unknown whether the illustrators of the deep past were documenting a contemporary trend or imagining a more fashionable future.	溝の入った柄（尾を巻きつけるためのもの）で、頭上の角度を変えられる。ナンルの大図書館の写本の余白の書き込みが、最初の動物の仕立て屋にこの着想を与えた。遠い昔の挿絵画家が当時の流行を記録したのか、もっとおしゃれな未来を思い描いたのかはわからない。
+rubber sheath	ゴムの鞘
+A 'gutted worm' of insulation keeps the imperiled animal grounded.	「はらわたを抜いた虫」のような絶縁体が、危うい動物を接地させておく。
+electric kite sail	電動の凧の帆
+Cleverer lizards across from Irisveld took the fan-and-pole design of the honeycombed Sunderlies and attached a wingbeat motor. The innovation is likely a result of their proximity to the thousand-bird flocks of the Bowl.	イリスヴェルドの対岸に住むもっと賢いトカゲたちは、蜂の巣状のサンダーリーズの扇と竿の作りに、羽ばたきのモーターを取りつけた。この工夫はおそらく、彼らが盆地の千羽の鳥の群れの近くに住んでいたことから生まれたのだろう。
+When powered, this item increases Jump distance by 3 and allows the wearer to Jump over creatures.	電力があると、このアイテムはジャンプの距離を3増やし、着用者はクリーチャーを跳び越えられる。
+lightning rod	避雷針
+Magnetic pylons draw ambient charge and stiffen the hairs or bristles along a natural tail. The pole is scorched from old electrocutions.	磁気の鉄塔が周りの電荷を集め、生まれつきの尾の毛や剛毛を逆立たせる。竿には昔の感電で焦げた跡がある。
+fullerite tail club	フラーレンの尾槌
+A hunk of fullerite sits secured across the lower tail for lashing and smashing.	尾の下のほうにフラーレンの塊が固定され、打ちつけて叩き潰せるようになっている。
+oscillating tail fan	首振り尾扇風機
+A worm gear sweeps the fan blades side to side, blowing dust and other toxins off equipping tail.	ウォームギアが羽根を左右に振り、着けた尾から塵やほかの毒を吹き飛ばす。
+crysteel tail club	クリスティールの尾槌
+A hunk of crysteel sits secured across the lower tail for lashing and smashing.	尾の下のほうにクリスティールの塊が固定され、打ちつけて叩き潰せるようになっている。
+rondure garboard	ロンデュールの竜骨翼板
+fishing spear	漁槍
+Old razor turrets of ocean-bit metal jut from an ancient polearm. They are pennanted in kelp. Across how many seas, on how many sun-cherished beaches, has this pike pierced the tree roots and cast its shaft skyward?	海に噛まれた金属の古い剃刀のような突起が、太古の長柄から突き出している。昆布の旗をなびかせて。いくつの海を越え、いくつの陽に愛された浜で、この槍は木の根を貫き、柄を空へ掲げてきたのだろう？
+{{b|sea skin}}	{{b|海の皮}}
+Diaphanous rubber was peeled from the forum-drums of sunken arcologies, hung out to dry in the sun-cherished sea air, and then snipped to the svelt figures of the delphine. The suit is a fair compromise for when the chill ocean waters render the caste's playful unabashedness harmful.	透けるようなゴムが沈んだアーコロジーの広場の太鼓から剥がされ、陽に愛された海の空気で干され、デルフィンのしなやかな体に合わせて切り抜かれた。冷たい海の水がこのカーストの遊び好きな屈託のなさを害にしてしまうときの、ほどよい妥協の服だ。
+{{moon|moon}} ebber	{{moon|月}}の引き潮クラゲ
+Brightening blue shines from the bell of a shallow water jelly. When the tides recede, it blooms in airflight and skims the surface waves like a wisp of the sea.	浅瀬のクラゲの傘から、明るさを増す青が輝く。潮が引くと空へ花開き、海の霧のように波の表をかすめて飛ぶ。
+{{g|a}}{{G|l}}{{W|g}}{{w|a}}{{c|l}} {{C|h}}{{G|a}}{{g|i}}{{w|r}} {{W|t}}{{C|a}}{{c|n}}{{g|g}}{{G|l}}{{W|e}}	{{g|藻}}{{G|の}}{{W|髪}}{{w|の}}{{c|も}}{{C|つ}}{{G|れ}}
+Tresses of sea fronds shoot out along the spine where the holdfasts have glued themselves beneath the human skin. A whole ecology is braided into symbiosis, not just the man and kelp, but other breeds of algae who've attached to the papery blades, too, and the sea bugs who feed on them.	付着根が人の皮膚の下に張りついた背骨に沿って、海藻の房が伸びている。人と昆布だけでなく、紙のような葉に取りついたほかの藻や、それを食べる海の虫までもが、ひとつの生態系として共生に編み込まれている。
+{{B|smart}} bow	{{B|スマート}}ボウ
+When toggled on, arrows fired from this bow attempt to path to the nearest hostile target.	オンにすると、この弓から放った矢が最も近い敵へ向かおうとする。
+A miniature machine gripper on the nock loop attaches a microscopic servo to loaded arrows that torques them toward viable targets.	弦受けの小さな機械のつかみが、つがえた矢に極小のサーボを取りつけ、狙える標的へ矢をねじ向ける。
+{{R|homing}} bow	{{R|ホーミング}}ボウ
+When toggled on, you keep visibility on your target even if you don't have line of sight. When toggled on, arrows fired from this bow attempt to path to your target.	オンにすると、視線が通っていなくても標的を見失わない。また、この弓から放った矢が標的へ向かおうとする。
+A miniature machine gripper on the nock loop attaches a microscopic precision servo to loaded arrows that torques them toward a specific target.	弦受けの小さな機械のつかみが、つがえた矢に極小の精密サーボを取りつけ、特定の標的へ矢をねじ向ける。
+{{shrinkray|shrink ray}}	{{shrinkray|縮小光線銃}}
+Double helices on the glass-bound barrel encode the epigenetic wetware patch that compresses the target's biomatter by an integer factor.	ガラスで覆われた銃身の二重らせんには、標的の生体物質を整数分の一に圧縮するエピジェネティックなウェットウェアのパッチが書き込まれている。
+{{C|shrink ray}}	{{C|縮小光線}}
+{{c|drillpoint}} arrow	{{c|ドリル}}の矢
+Spiral flutes on the arrowhead bore through contacted walls.	矢じりのらせんの溝が、当たった壁を掘り抜く。
+{{W|mapper}} bolt	{{W|地図描き}}のボルト
+A microscopic servo on the crest and infrared reader in the tip guide the bolt through cave corridors and alcoves.	矢羽の極小のサーボと先端の赤外線読み取り器が、ボルトを洞窟の通路やくぼみへと導く。
+{{g|m}}apper bolt	{{g|地}}図描きのボルト
+A cranial oloid projects an overlay across the jeweled sky of night, letting starsteers navigate the rondures far from the mewling beasts of the shoreline and out toward the dark of the sea, to commune with the zaratan.	頭蓋のオロイドが宝石をちりばめた夜空に重ね絵を映し、スターステアたちが岸辺の鳴きわめく獣から遠く離れて、ロンデュールを海の闇へと進め、ザラタンと語り合えるようにする。
+{{Y|domecast astrolabe}}	{{Y|ドーム投影アストロラーベ}}
+Toggleable between east/west and north/south. Whenever you move on the world map, in addition to the tile you move into, you attempt to discover locations in the tile reflected from your current position across the toggled axis.	東西と南北を切り替えられる。ワールドマップで移動するたび、移動先のタイルに加えて、現在地から切り替えた軸を挟んで反対側にあるタイルの場所も見つけようとする。
+#
+# ---- 変異で付く体の部位（Objects/MutationEquipment）
+muzzle	鼻づら
+Snout	鼻先
+broad paw	幅広の前足
+Burrowing Broad Paws	穴掘りの幅広の前足
+broad fist	幅広の拳
+hoof	蹄
+Burrowing Hooves	穴掘りの蹄
+claw	爪
+talon	鉤爪
+Talons	鉤爪
+Burrowing Talons	穴掘りの鉤爪
+giant claw	巨大なはさみ
+tail	尾
+tactile pad	触覚のパッド
+thick bark	厚い樹皮
+Bark, thick	厚い樹皮
+seed spitter	種吐き
+Compacted seed matter that's been stuffed into the leaf-mitt of a coiled tendril.	巻きひげの葉の手袋に詰め込まれた、固めた種の塊。
+seed slug	種の弾
+seed	種

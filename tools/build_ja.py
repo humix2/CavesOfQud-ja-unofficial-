@@ -551,7 +551,10 @@ def build_data(example_path, out_path, qroots, report):
     if ex is None:
         return
     HAND.clear()
-    HAND.update(load_hand(os.path.basename(example_path).replace(".example.xml", "")))
+    name = os.path.basename(example_path).replace(".example.xml", "")
+    if name.startswith("DLC."):
+        HAND.update(load_hand("DLC"))  # DLC の手訳はまとめて tools/data/DLC.tsv
+    HAND.update(load_hand(name))
     HAND_NORM.clear()
     for k, v in HAND.items():
         HAND_NORM.setdefault(norm_mixed(k), v)
@@ -577,6 +580,142 @@ def write_xml(root, path):
         f.write('<?xml version="1.0" encoding="utf-8"?>\n')
         f.write(ET.tostring(root, encoding="unicode"))
         f.write("\n")
+
+
+MARK = "▶"
+
+# Name によって訳す属性が変わる要素（tag の Value は Name="Gender" なら訳さない、など）
+NAME_DEPENDENT = {"tag", "property", "stag", "part", "builder", "xtag"}
+
+# DisplayName が無いとき Name がそのまま表示される要素
+NAME_AS_DISPLAY = {"mutation", "subtype"}
+
+# (ルート要素, 要素の道筋, キー属性, 表示属性)
+DLC_EXTRA_SCHEMA = [
+    ("genotypes", ("genotype", "subtypes"), {"Name"}, {"Title"}),
+    ("genotypes", ("genotype", "subtypes", "subtype"), {"Name"}, {"DisplayName"}),
+    ("genotypes", ("category",), {"Name"}, {"GenotypeDisplayName", "GenotypeNoun"}),
+    ("subtypes", ("class", "subtype"), {"Name"}, {"DisplayName", "CombinedName"}),
+    ("subtypes", ("class", "category", "subtype"), {"Name"}, {"DisplayName"}),
+]
+
+
+def example_schema(example_dir):
+    """Base の雛形から、ルート要素ごとに「要素の道筋 → キー属性・表示属性・本文が訳す対象か」を集める。"""
+    schema = {}
+    for p in glob.glob(os.path.join(example_dir, "*.example.xml")):
+        name = os.path.basename(p)
+        if name.startswith("Strings") or name in SKIP_DATA:
+            continue
+        ex = load_xml(p)
+        if ex is None:
+            continue
+        sc = schema.setdefault(ex.tag, {})
+
+        def walk(el, path):
+            for c in el:
+                if not isinstance(c.tag, str):
+                    continue
+                cp = path + (c.tag,)
+                e = sc.setdefault(cp, {"keys": set(), "disp": set(), "text": False, "load": None, "by_name": {}})
+                for k, v in c.attrib.items():
+                    if v.startswith(MARK):
+                        e["disp"].add(k)
+                        if c.get("Name") is not None:
+                            e["by_name"].setdefault(c.get("Name"), set()).add(k)
+                    elif k == "Load":
+                        e["load"] = v
+                    else:
+                        e["keys"].add(k)
+                if (c.text or "").lstrip().startswith(MARK):
+                    e["text"] = True
+                else:
+                    walk(c, cp)
+        walk(ex, ())
+    return schema
+
+
+def make_dlc_examples(game, out_dir):
+    """DLC のデータ XML から、Base の雛形と同じ形の雛形（訳す所に ▶）を作る。
+    ゲームは DLC の雛形を同梱していないため。出力名は DLC.<フォルダ>.<ファイル>.example.xml。"""
+    dlc_root = os.path.join(os.path.dirname(game), "DLC")
+    if not os.path.isdir(dlc_root):
+        return []
+    schema = example_schema(os.path.join(game, "ExampleLanguage"))
+    # Base のデータに無い形（DLC だけが使う）を足す
+    for root_tag, path_, keys, disp in DLC_EXTRA_SCHEMA:
+        e = schema.setdefault(root_tag, {}).setdefault(path_, {"keys": set(), "disp": set(), "text": False, "load": None, "by_name": {}})
+        e["keys"].update(keys)
+        e["disp"].update(disp)
+    if os.path.isdir(out_dir):
+        shutil.rmtree(out_dir)
+    made = []
+    # 他の DLC（ペットなど）は持っていない人もいるので、Diaspora だけを対象にする
+    for path in sorted(glob.glob(os.path.join(dlc_root, "Diaspora", "**", "*.xml"), recursive=True)):
+        src = load_xml(path)
+        if src is None or src.tag not in schema:
+            continue
+        sc = schema[src.tag]
+
+        def gen(el, path_):
+            e = sc.get(path_)
+            if e is None:
+                return None
+            out = ET.Element(el.tag)
+            has = False
+            for k in e["keys"]:
+                if el.get(k) is not None:
+                    out.set(k, el.get(k))
+            if e["load"] is not None:
+                out.set("Load", e["load"])
+            disp = e["disp"]
+            if el.tag in NAME_DEPENDENT:
+                disp = e.get("by_name", {}).get(el.get("Name"), set())
+            for k in disp:
+                v = el.get(k)
+                if v is None:
+                    # 属性の代わりに同名の子要素（<bearerDescription>）で書かれていることがある
+                    for c in el:
+                        if isinstance(c.tag, str) and c.tag.lower() == k.lower() and not len(c):
+                            v = (c.text or "").strip()
+                # 遺伝型の中の subtype は職能そのものの表示名を受け継ぐので、明示されたものだけを訳す
+                if v is None and k == "DisplayName" and el.tag in NAME_AS_DISPLAY and src.tag != "genotypes":
+                    v = el.get("Name")  # ゲームの雛形も Name を表示名として出している
+                if v:
+                    out.set(k, MARK + v)
+                    has = True
+            if e["text"]:
+                if (el.text or "").strip() or len(el):
+                    out.text = MARK + (el.text or "")
+                    for c in el:
+                        out.append(copy.deepcopy(c))
+                    has = True
+            else:
+                for c in el:
+                    if not isinstance(c.tag, str):
+                        continue
+                    g = gen(c, path_ + (c.tag,))
+                    if g is not None:
+                        out.append(g)
+                        has = True
+            return out if has else None
+
+        root = ET.Element(src.tag)
+        for c in src:
+            if isinstance(c.tag, str):
+                g = gen(c, (c.tag,))
+                if g is not None:
+                    root.append(g)
+        if not len(root):
+            continue
+        rel = os.path.relpath(path, dlc_root).replace("\\", "/")[:-4].split("/")
+        name = ".".join(["DLC"] + rel[1:]) if len(rel) > 1 else "DLC." + rel[0]
+        root.set("Lang", "example")
+        root.set("Encoding", "utf-8")
+        out_path = os.path.join(out_dir, name + ".example.xml")
+        write_xml(root, out_path)
+        made.append(out_path)
+    return made
 
 
 def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
@@ -621,6 +760,13 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
         out_path = os.path.join(loc_out, name.replace(".example.", ".ja."))
         if os.path.exists(out_path):
             report.append((name + "（手作り）", 0, 0))
+            continue
+        build_data(p, out_path, qroots, report)
+    # DLC（Diaspora など）のデータ。雛形を作ってから同じ手順で訳す（手訳は tools/data/DLC.<…>.tsv）
+    for p in make_dlc_examples(game, os.path.join(ROOT, "tools", "report", "dlc-examples")):
+        out_path = os.path.join(loc_out, os.path.basename(p).replace(".example.", ".ja."))
+        if os.path.exists(out_path):
+            report.append((os.path.basename(p) + "（手作り）", 0, 0))
             continue
         build_data(p, out_path, qroots, report)
     with open(report_path, "w", encoding="utf-8", newline="\n") as f:

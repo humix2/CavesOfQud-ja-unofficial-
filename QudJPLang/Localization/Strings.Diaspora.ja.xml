@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DLC Diaspora のキャラクター作成画面の説明文（手訳）。
+  ゲームは遺伝型・職能の extrainfo と遺伝型の分類の説明行を、文字列テーブルから次の Context で引く（英文が ID）:
+    genotype.<Name>.extrainfo / subtype.<Name>.extrainfo / genotypeCategory.<Name>.description
+  DLC 側の文は雛形（Strings.example.xml）に入っていないので、ここで直接書く。
+-->
+<strings Lang="ja" Encoding="utf-8">
+  <!-- 遺伝型の分類 -->
+  <string Context="genotypeCategory.Mutated Animal.description" ID="Mutations. Starting mutation points vary." Value="変異あり。初期の変異ポイントは種によって異なる。" />
+  <string Context="genotypeCategory.Mutated Animal.description" ID="Different species traits based on animal stock" Value="動物の系統によって異なる種族特性" />
+  <string Context="genotypeCategory.Mutated Animal.description" ID="Trait rankup instead of mutation point every 4th level" Value="4レベルごとに変異ポイントの代わりに特性のランクが上がる" />
+  <string Context="genotypeCategory.Mutated Animal.description" ID="Moderate starting attributes" Value="初期能力値は中程度" />
+  <string Context="genotypeCategory.Mutated Animal.description" ID="Slanted attribute progression based on animal stock" Value="動物の系統に応じて偏った能力値の成長" />
+  <string Context="genotypeCategory.Mutated Animal.description" ID="500 starting reputation with species faction" Value="同じ種の勢力との初期評判 500" />
+  <string Context="genotypeCategory.Mutated Animal.description" ID="-600 reputation with {{C|the Putus Templar}}" Value="{{C|プトゥス騎士団}}との評判 -600" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Mutations. Starting mutation points vary." Value="変異あり。初期の変異ポイントは種によって異なる。" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Unique locomotion method of choice" Value="選べる独自の移動手段" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Species traits: Photosynthesis and Regeneration" Value="種族特性: 光合成と再生" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="More species traits based on plant stock" Value="植物の系統に応じたさらなる種族特性" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Trait rankup instead of mutation point every 4th level" Value="4レベルごとに変異ポイントの代わりに特性のランクが上がる" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Moderate starting attributes" Value="初期能力値は中程度" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Slanted attribute progression based on plant stock" Value="植物の系統に応じて偏った能力値の成長" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Puts out new limb growth every 6 levels" Value="6レベルごとに新しい肢が伸びる" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Bonus reputation with species faction and Consortium of Phyta" Value="同じ種の勢力とフィタ連合との評判にボーナス" />
+
+  <!-- 動物の遺伝型 -->
+  <string Context="genotype.Mutated Ape.extrainfo" ID="Species trait: Broad Fists rank 2 with fast progression." Value="種族特性: 幅広の拳（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Ape.extrainfo" ID="10 mutation points" Value="変異ポイント 10" />
+  <string Context="genotype.Mutated Ape.extrainfo" ID="+2 Strength" Value="筋力 +2" />
+  <string Context="genotype.Mutated Ape.extrainfo" ID="Strength-tilted attribute progression." Value="筋力寄りの能力値の成長" />
+  <string Context="genotype.Mutated Ape.extrainfo" ID="Can taunt enemies into melee." Value="敵を挑発して接近戦に誘い込める" />
+  <string Context="genotype.Mutated Ape.extrainfo" ID="+15 hitpoints" Value="HP +15" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="Species trait: Broad Paws rank 2 with fast progression." Value="種族特性: 幅広の前足（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="Species trait: Muzzle rank 2 with medium progression." Value="種族特性: 鼻づら（ランク2、成長普通）" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="Species traits: Tail, Night Vision, and Thick Fur." Value="種族特性: 尾、暗視、密毛" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="6 mutation points" Value="変異ポイント 6" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="+2 Strength" Value="筋力 +2" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="+1 Toughness" Value="頑健 +1" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="Strength-tilted attribute progression." Value="筋力寄りの能力値の成長" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="+1 AV" Value="AV +1" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="+20 hitpoints" Value="HP +20" />
+  <string Context="genotype.Mutated Beetle.extrainfo" ID="+2 Agility" Value="敏捷 +2" />
+  <string Context="genotype.Mutated Beetle.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Beetle.extrainfo" ID="Starts with muzzle. Rank increases every 3 levels." Value="鼻づらを持って始まる。3レベルごとにランクが上がる。" />
+  <string Context="genotype.Mutated Beetle.extrainfo" ID="May growl to subdue another dog or snapjaw into joining your party. Can subdue an extra canine every 5 levels." Value="うなって犬かスナップジョーを屈服させ、仲間にできる。5レベルごとに従えられる犬が1匹増える。" />
+  <string Context="genotype.Mutated Beetle.extrainfo" ID="+5 movespeed" Value="移動速度 +5" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Wings rank 6 with medium progression." Value="種族特性: 翼（ランク6、成長普通）" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Talons with fast progression." Value="種族特性: 鉤爪（成長速い）" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Beak with fast progression." Value="種族特性: くちばし（成長速い）" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Tail with medium progression." Value="種族特性: 尾（成長普通）" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="6 mutation points" Value="変異ポイント 6" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="Ego-tilted attribute progression." Value="エゴ寄りの能力値の成長" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="Starts knowing ten pieces of gossip." Value="噂話を10個知った状態で始まる" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Claws rank 2 with fast progression." Value="種族特性: 爪（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Muzzle with fast progression." Value="種族特性: 鼻づら（成長速い）" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Tail rank 2 with fast progression." Value="種族特性: 尾（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Species traits: Night Vision and Thick Fur." Value="種族特性: 暗視、密毛" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="8 mutation points" Value="変異ポイント 8" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="+2 Agility" Value="敏捷 +2" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Agility-tilted attribute progression." Value="敏捷寄りの能力値の成長" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Can pounce over creatures and attack on landing." Value="クリーチャーを跳び越えて飛びかかり、着地と同時に攻撃できる" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Tail rank 3 with fast progression." Value="種族特性: 尾（ランク3、成長速い）" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Sticky Tongue with medium progression." Value="種族特性: 粘着舌（成長普通）" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Rostrum with medium progression." Value="種族特性: 吻（成長普通）" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="8 mutation points" Value="変異ポイント 8" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Can camoflouge to avoid detection by hostile creatures." Value="周囲に溶け込み、敵に見つからないようにできる" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="Species trait: Giant Claw with fast progression." Value="種族特性: 巨大なはさみ（成長速い）" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="Species trait: Carapace with medium progression." Value="種族特性: 甲殻（成長普通）" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="4 mutation points" Value="変異ポイント 4" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="Has many limbs." Value="肢がたくさんある" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="Can rifle through trash for a chance at a random item." Value="ごみをあさって、ランダムなアイテムを見つけられることがある" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="Species trait: Muzzle rank 2 with fast progression." Value="種族特性: 鼻づら（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="Species trait: Tail rank 2 with fast progression." Value="種族特性: 尾（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="Species traits: Night Vision and Thick Fur." Value="種族特性: 暗視、密毛" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="10 mutation points" Value="変異ポイント 10" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="+1 Agility" Value="敏捷 +1" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="May growl to subdue another dog or snapjaw into joining your party. Can subdue an extra canine every 5 levels." Value="うなって犬かスナップジョーを屈服させ、仲間にできる。5レベルごとに従えられる犬が1匹増える。" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="+10 movespeed" Value="移動速度 +10" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="Species trait: Hooves rank 2 with fast progression." Value="種族特性: 蹄（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="Species trait: Muzzle with fast progression." Value="種族特性: 鼻づら（成長速い）" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="Species trait: Tail with medium progression." Value="種族特性: 尾（成長普通）" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="6 mutation points" Value="変異ポイント 6" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="+1 Strength" Value="筋力 +1" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="Can deliver a powerful kick." Value="強烈な蹴りを放てる" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="Can shove enemies aside while sprinting." Value="全力疾走中に敵を押しのけられる" />
+  <string Context="genotype.Mutated Equine.extrainfo" ID="+20 move speed" Value="移動速度 +20" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Sticky Tongue rank 4 with fast progression." Value="種族特性: 粘着舌（ランク4、成長速い）" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Snout with medium progression." Value="種族特性: 鼻先（成長普通）" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="Species defect: Amphibious." Value="種族の欠点: 両生" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="10 mutation points" Value="変異ポイント 10" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="Greatly reduced Jump cooldown and can jump over creatures." Value="ジャンプのクールダウンが大きく短く、クリーチャーを跳び越えられる" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="+2 Jump range and additional +1 every 8 levels." Value="ジャンプの射程 +2、さらに8レベルごとに +1" />
+
+  <!-- 植物の遺伝型 -->
+  <string Context="genotype.Mutated Bush.extrainfo" ID="Species trait: Photosynthesis rank 2 with slow progression." Value="種族特性: 光合成（ランク2、成長遅い）" />
+  <string Context="genotype.Mutated Bush.extrainfo" ID="Species trait: Regeneration with slow progression." Value="種族特性: 再生（成長遅い）" />
+  <string Context="genotype.Mutated Bush.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Bush.extrainfo" ID="Can trim self to look like other factions." Value="自分を刈り込んで、ほかの勢力の姿に似せられる" />
+  <string Context="genotype.Mutated Bush.extrainfo" ID="Can pass turns to disengage from hostile creatures who lose line of sight." Value="ターンを過ごすことで、こちらを見失った敵から離脱できる" />
+  <string Context="genotype.Mutated Flower.extrainfo" ID="Species trait: Intoxicating Fragrance with medium progression." Value="種族特性: 酔わせる芳香（成長普通）" />
+  <string Context="genotype.Mutated Flower.extrainfo" ID="Species trait: Photosynthesis rank 2 with slow progression." Value="種族特性: 光合成（ランク2、成長遅い）" />
+  <string Context="genotype.Mutated Flower.extrainfo" ID="Species trait: Regeneration with slow progression." Value="種族特性: 再生（成長遅い）" />
+  <string Context="genotype.Mutated Flower.extrainfo" ID="+2 Ego" Value="エゴ +2" />
+  <string Context="genotype.Mutated Flower.extrainfo" ID="Extreme Ego-tilted attribute progression with Strength regression." Value="エゴに大きく偏り、筋力が下がっていく能力値の成長" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="Species trait: Thick Bark with medium progression." Value="種族特性: 厚い樹皮（成長普通）" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="Species trait: Photosynthesis rank 2 with slow progression." Value="種族特性: 光合成（ランク2、成長遅い）" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="Species trait: Regeneration with slow progression." Value="種族特性: 再生（成長遅い）" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="+2 Toughness" Value="頑健 +2" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="+1 Strength" Value="筋力 +1" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="Strength and Toughness-tilted attribute progression." Value="筋力と頑健寄りの能力値の成長" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="+50 hitpoints and an additional +5 per level" Value="HP +50、さらにレベルごとに +5" />
+  <string Context="genotype.Mutated Tree.extrainfo" ID="-30 movespeed" Value="移動速度 -30" />
+  <string Context="genotype.Mutated Vine.extrainfo" ID="Species trait: Photosynthesis rank 2 with slow progression." Value="種族特性: 光合成（ランク2、成長遅い）" />
+  <string Context="genotype.Mutated Vine.extrainfo" ID="Species trait: Regeneration with slow progression." Value="種族特性: 再生（成長遅い）" />
+  <string Context="genotype.Mutated Vine.extrainfo" ID="+1 Agility" Value="敏捷 +1" />
+  <string Context="genotype.Mutated Vine.extrainfo" ID="Agility-tilted attribute progression." Value="敏捷寄りの能力値の成長" />
+  <string Context="genotype.Mutated Vine.extrainfo" ID="Can walk on walls as long as they remain adjacent to at least one open space." Value="空いたマスに1つ以上接している間は、壁の上を歩ける" />
+  <string Context="genotype.Mutated Vine.extrainfo" ID="100 base movespeed when wallwalking" Value="壁を歩いているときの基本移動速度 100" />
+
+  <!-- 職能・カースト -->
+  <string Context="subtype.Escaped Pet.extrainfo" ID="+1 Attribute Point" Value="能力値ポイント +1" />
+  <string Context="subtype.Escaped Pet.extrainfo" ID="Starts with random junk" Value="ランダムながらくたを持って始まる" />
+  <string Context="subtype.Wild Animal.extrainfo" ID="+2 Attribute Points" Value="能力値ポイント +2" />
+  <string Context="subtype.Wild Animal.extrainfo" ID="+1 Mutation Point" Value="変異ポイント +1" />
+  <string Context="subtype.Wild Animal.extrainfo" ID="+100 Skill Points" Value="スキルポイント +100" />
+  <string Context="subtype.Wild Animal.extrainfo" ID="Must start in the wilds" Value="荒野から始める必要がある" />
+  <string Context="subtype.Escaped Houseplant.extrainfo" ID="+1 Attribute Point" Value="能力値ポイント +1" />
+  <string Context="subtype.Escaped Houseplant.extrainfo" ID="Starts with random junk" Value="ランダムながらくたを持って始まる" />
+  <string Context="subtype.Wild Plant.extrainfo" ID="+2 Attribute Points" Value="能力値ポイント +2" />
+  <string Context="subtype.Wild Plant.extrainfo" ID="+1 Mutation Point" Value="変異ポイント +1" />
+  <string Context="subtype.Wild Plant.extrainfo" ID="+100 Skill Points" Value="スキルポイント +100" />
+  <string Context="subtype.Wild Plant.extrainfo" ID="Must start in the wilds" Value="荒野から始める必要がある" />
+  <string Context="subtype.Man of Kelp.extrainfo" ID="Algae colony symbiote occupies back" Value="共生する藻の群体が背中を占める" />
+  <string Context="subtype.Man of Kelp.extrainfo" ID="Algae colony can puff sea breath and absorb melee attacks" Value="藻の群体は海の息吹を放ち、近接攻撃を吸収できる" />
+</strings>

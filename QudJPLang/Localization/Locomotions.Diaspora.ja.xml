@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DLC Diaspora の移動手段（StreamingAssets/DLC/Diaspora/Locomotions/Locomotions.xml）の手訳。
+  ゲームに雛形が無いので手で書く。説明（extra）は追記されるため、<extras Load="Replace"> で英語を消してから入れる。
+-->
+<locomotions Lang="ja" Encoding="utf-8">
+  <category Name="Mutated Plant">
+    <locomotion Name="Gas Bags">
+      <displayName>ガス袋</displayName>
+      <extras Load="Replace">
+        <extra>転倒・滑りが起きず、地面の地形を通っても悪影響を受けない</extra>
+        <extra>起動アビリティ「膨らむ」: 一方向へ最大4マス移動する。クールダウン30</extra>
+        <extra>ガスを生む変異のランクがすべて +2</extra>
+      </extras>
+    </locomotion>
+    <locomotion Name="Motile Roots">
+      <displayName>歩く根</displayName>
+      <extras Load="Replace">
+        <extra>起動アビリティ「根を張る」: 強制移動への抵抗 +20、AV +2、筋力・敏捷・意志力 +20%</extra>
+        <extra>再び動こうとすると、根を抜くのに1ターンかかる</extra>
+      </extras>
+    </locomotion>
+    <locomotion Name="Wheeled Pot">
+      <displayName>車輪付きの鉢</displayName>
+      <extras Load="Replace">
+        <extra>3倍の速さで全力疾走する</extra>
+        <extra>突撃の距離 +1</extra>
+        <extra>普段より遠くまで滑りやすい</extra>
+        <extra>根の装備を外せない</extra>
+      </extras>
+    </locomotion>
+  </category>
+</locomotions>
