@@ -1,0 +1,425 @@
+# スキル（Skills）の手訳。英文<TAB>訳
+# Snippet（小文字の短い句）は歴史文の「〜の秘訣を授けた」などに入る名詞句
+# 能力値は Statistics.tsv と同じ訳（筋力・敏捷・頑健・知力・意志力・自我）。daze=朦朧、stun=気絶、penetrate=貫通
+Acrobatics	曲芸
+You are skilled at acrobatics.	曲芸に長けている。
+acrobatics	曲芸
+Swift Reflexes	素早い反射
+You gain a +5 bonus to your DV when flinching away from missile attacks.	飛び道具の攻撃から身をかわすとき、DVに +5のボーナスを得る。
+reacting swiftly	素早い反応
+Spry	身軽
+You gain a +2 bonus to your DV.	DVに +2のボーナスを得る。
+being spry	身軽さ
+Jump	跳躍
+You jump into an unoccupied square within range 2. You cannot jump over a square occupied by a creature, unless you have an ability (such as flight) that augments your jump.	距離2以内の空いているマスへ跳ぶ。クリーチャーのいるマスは跳び越えられない。ただし、飛行など跳躍を補う能力があれば別。
+jumping	跳躍
+Tumble	転身
+You gain a +1 bonus to your DV. Additionally, Juke's cooldown is reduced to 20.	DVに +1のボーナスを得る。さらに、すり抜けのクールダウンが20に短くなる。
+tumbling	転身
+Axe	斧
+You are skilled with axes.	斧の扱いに長けている。
+the axe	斧
+Axe Proficiency	斧の習熟
+You get +2 to hit with axes.	斧の命中に +2。
+Cleave	断ち割り
+Whenever you hit an opponent with an axe, there's a 75% chance you cleave their armor, giving them a -1 penalty to their AV. This penalty can stack a number of times up to half your Str modifier, rounded up, +1 on a critical hit.	斧で敵に命中するたび、75%の確率で鎧を断ち割り、相手のAVに -1のペナルティを与える。このペナルティは筋力修正の半分（切り上げ）まで重なり、クリティカルなら +1回重なる。
+cleaving	断ち割り
+Charging Strike	突撃打
+When you charge with an axe and hit, if you cleave their armor, they get an additional -1 penalty to their AV. If you have Dismember, your chance to dismember when charging with an axe is doubled. When you charge with a cudgel and hit, you automatically daze your opponent.	斧で突撃して命中し、鎧を断ち割ったとき、相手のAVにさらに -1のペナルティを与える。四肢切断を持っていれば、斧での突撃で四肢を切断する確率が2倍になる。棍棒で突撃して命中すると、必ず相手を朦朧とさせる。
+charging and striking	突撃と打撃
+Dismember	四肢切断
+Activated; cooldown 30. Axe attack. If you hit and penetrate, you dismember one of their limbs at random and they start bleeding (1-2 damage per turn. toughness save; difficulty 35). Additionally, your axe attacks that penetrate have a percentage chance to dismember: 3% for one-handed axes and 6% for two-handed axes.	発動型。クールダウン30。斧による攻撃。命中して貫通すると、相手の肢をランダムに1本切り落とし、出血させる（毎ターン1-2ダメージ。頑健セーブ、難易度35）。さらに、貫通した斧の攻撃には一定の確率で四肢を切断する効果がある。片手斧は3%、両手斧は6%。
+dismembering	四肢切断
+Hook and Drag	引っかけ引きずり
+Activated; cooldown 50. You grab an opponent's limb with the heel of your axe. If successful, you pull your opponent with you as you move and make a free attack with your axe. Your opponent gets a chance to resist the move (strength save; difficulty 20 + your Str modifier) and a chance to break free at the start of their turn (same save). Lasts for 9 rounds or until you dismember the opponent.	発動型。クールダウン50。斧の刃の付け根で敵の肢を引っかける。成功すると、移動するたびに相手を引きずり、斧で無償の攻撃を行う。相手は引っかけに抵抗でき（筋力セーブ、難易度20 + 自分の筋力修正）、自分のターンの始めにも振りほどく機会がある（同じセーブ）。9ラウンドか、相手の四肢を切断するまで続く。
+hooking and dragging	引っかけと引きずり
+Decapitate	斬首
+Heads are added to the list of possible limbs you can dismember. Chopping off the only head of a creature kills them instantly. If the creature has multiple heads, they start bleeding profusely (2-3 damage per turn. toughness save; difficulty 35).	切断できる部位に頭が加わる。頭が1つしかないクリーチャーの頭を切り落とすと即死させる。頭が複数あれば、激しく出血させる（毎ターン2-3ダメージ。頑健セーブ、難易度35）。
+decapitating	斬首
+Berserk!	狂戦士化！
+Activated; cooldown 100.\nYou enter a blood frenzy, and for 5 rounds your chance to dismember with axe attacks is 100%. To use Berserk, Dismember must be off cooldown, and using Berserk puts Dismember on cooldown.	発動型。クールダウン100。\n血に狂い、5ラウンドのあいだ斧の攻撃で四肢を切断する確率が100%になる。使うには四肢切断がクールダウン中でないことが必要で、使うと四肢切断がクールダウンに入る。
+going berserk	狂戦士化
+Bow and Rifle	弓とライフル
+You are skilled with bows and rifles.	弓とライフルの扱いに長けている。
+the bow and the rifle	弓とライフル
+Steady Hands	揺るがぬ両手
+For the purpose of determining your accuracy with bows and rifles, your agility is treated as if it were 4 points higher.	弓とライフルの命中精度を決めるとき、敏捷が4高いものとして扱う。
+Draw a Bead	狙い定め
+You spend a turn to draw a bead on a target and mark it. Whenever you fire at a marked target with a bow or rifle, your agility is treated as if it were 2 points higher for the purpose of determining your accuracy. You may only mark one target at a time. Targets get unmarked if you lose vision of them.	1ターンかけて標的に狙いを定め、印を付ける。印を付けた標的を弓かライフルで撃つとき、命中精度を決めるうえで敏捷が2高いものとして扱う。印を付けられるのは一度に1体だけ。標的が見えなくなると印は外れる。
+drawing a bead	狙い定め
+Suppressive Fire	制圧射撃
+You fire at a marked target. If your shot penetrates, your target is suppressed and can't move for 3-5 rounds. Then your target is unmarked.	印を付けた標的を撃つ。弾が貫通すると標的は制圧され、3-5ラウンド動けなくなる。その後、標的の印は外れる。
+suppressive fire	制圧射撃
+Flattening Fire	なぎ倒し射撃
+As long as your target is surrounded by 6 or more solid obstacles, Suppressive Fire is upgraded to Flattening Fire. Flattening Fire also knocks your target prone and disarms them.	標的が6つ以上の固い障害物に囲まれているあいだ、制圧射撃はなぎ倒し射撃に強化される。なぎ倒し射撃は標的を転倒させ、武器も取り落とさせる。
+flattening fire	なぎ倒し射撃
+Wounding Fire	負傷射撃
+You fire at a marked target. For each penetration on each shot that hits, your target bleeds 1 point of damage per round (save: 20 + max damage of the weapon). Then your target is unmarked.	印を付けた標的を撃つ。命中した弾の貫通1回ごとに、標的は毎ラウンド1ダメージの出血を負う（セーブ：20 + 武器の最大ダメージ）。その後、標的の印は外れる。
+wounding fire	負傷射撃
+Disorienting Fire	撹乱射撃
+As long as your target can't see or hear any faction allies, Wounding Fire is upgraded to Disorienting Fire. Disorienting Fire also reduces your target's DV and MA by 4.	標的に同じ派閥の味方が見えず聞こえもしないあいだ、負傷射撃は撹乱射撃に強化される。撹乱射撃は標的のDVとMAも4下げる。
+disorienting fire	撹乱射撃
+Sure Fire	必中射撃
+You fire at a marked target with no accuracy penalty (the accuracy of your weapon still matters). Then your target is unmarked.	印を付けた標的を、命中精度のペナルティなしで撃つ（武器そのものの精度は影響する）。その後、標的の印は外れる。
+sure fire	必中射撃
+Beacon Fire	灯火射撃
+As long as your target is flaming, luminous, or phosphorescent, Sure Fire is upgraded to Beacon Fire. Beacon Fire shots are also treated as critical hits.	標的が燃えているか、光っているか、燐光を放っているあいだ、必中射撃は灯火射撃に強化される。灯火射撃の弾はクリティカルとしても扱う。
+beacon fire	灯火射撃
+Ultra Fire	極致射撃
+Cooldown 100. You fire at a marked target. Your shot combines the effects of all the other Fire powers you have.	クールダウン100。印を付けた標的を撃つ。その一発には、持っている他の射撃の技すべての効果が合わさる。
+ultra fire	極致射撃
+Cooking and Gathering	料理と採集
+You are skilled at cooking and gathering meal ingredients.	料理と、食材の採集に長けている。
+cooking and gathering	料理と採集
+Meal Preparation	食事の支度
+While at a campfire, you can cook from recipes, choose up to two ingredients to cook with, and preserve fresh foods.\nMeals cooked from recipes bestow special status effects. Meals cooked with selected ingredients bestow dynamically-generated status effects.\nPreserved foods are used as meal ingredients.	焚き火のそばで、レシピから料理したり、材料を2つまで選んで料理したり、生の食べ物を保存食にしたりできる。\nレシピの料理は特別な効果をもたらす。材料を選んで作った料理は、その場で生成される効果をもたらす。\n保存食は料理の材料に使う。
+meal preparation	食事の支度
+Harvestry	収穫
+You can harvest fresh ingredients and other usable parts from plants.	植物から新鮮な材料や使える部位を収穫できる。
+harvestry	収穫
+Butchery	解体
+You can butcher fresh ingredients and other usable parts from animal corpses.	動物の死体から新鮮な材料や使える部位を解体して取れる。
+butchery	解体
+Spicer	スパイス使い
+When you choose ingredients to cook with, you can choose up to three instead of two. Meals cooked with three ingredients bestow more powerful status effects.	料理の材料を2つではなく3つまで選べる。3つの材料で作った料理は、より強い効果をもたらす。
+spicing	スパイス使い
+Carbide Chef	カーバイドシェフ
+Whenever you gain a level, and 5% of the time you explore a new map, you become inspired for two days. While inspired, the next time you cook a meal by choosing ingredients, you get a choice of three dynamically-generated effects to apply. You create a recipe for the chosen effect.	レベルが上がるたび、また新しいマップを探索したとき5%の確率で、2日間ひらめきを得る。ひらめいているあいだ、次に材料を選んで料理するとき、その場で生成される3つの効果から1つを選べる。選んだ効果のレシピができる。
+the carbide chef	カーバイドシェフ
+Cudgel	棍棒
+You are skilled with crushing and bludgeoning weapons.	打ち砕き殴りつける武器の扱いに長けている。
+the cudgel	棍棒
+Cudgel Proficiency	棍棒の習熟
+You get +2 to hit with cudgels.	棍棒の命中に +2。
+Bludgeon	殴打
+Whenever you hit with a cudgel, there's a 50% chance to daze your opponent (-4 int, -4 agi, -10 movespeed) for 3-4 rounds. If you daze a dazed opponent, they're stunned for 1 round instead (cannot take actions and 0 DV).	棍棒で命中するたび、50%の確率で相手を3-4ラウンド朦朧とさせる（知力 -4、敏捷 -4、移動速度 -10）。すでに朦朧としている相手なら、代わりに1ラウンド気絶させる（行動できず、DV 0）。
+bludgeoning	殴打
+When you charge with a cudgel and hit, you automatically daze your opponent. When you charge with an axe and hit, if you cleave their armor, they get an additional -1 penalty to their AV. If you have Dismember, your chance to dismember when charging with an axe is doubled.	棍棒で突撃して命中すると、必ず相手を朦朧とさせる。斧で突撃して命中し、鎧を断ち割ったとき、相手のAVにさらに -1のペナルティを与える。四肢切断を持っていれば、斧での突撃で四肢を切断する確率が2倍になる。
+Conk	脳天打ち
+Activated; cooldown 10.\nYou make an attack with a cudgel at an adjacent opponent. If you hit, you automatically daze them for 3-4 rounds. Dazing a dazed opponent stuns them. Conking a stunned opponent instead knocks them unconscious for 30-40 rounds (unconscious opponents wake up dazed when they take damage).	発動型。クールダウン10。\n隣の敵を棍棒で攻撃する。命中すると、必ず3-4ラウンド朦朧とさせる。朦朧としている相手は気絶する。気絶している相手なら、代わりに30-40ラウンド意識を失わせる（意識を失った相手は、ダメージを受けると朦朧とした状態で目を覚ます）。
+conking	脳天打ち
+Backswing	返し打ち
+Whenever you make a cudgel attack with your primary hand, there's a 25% chance you make an additional free attack with the same hand.	利き手で棍棒の攻撃をするたび、25%の確率で同じ手でもう1回無償の攻撃を行う。
+the backswing	返し打ち
+Slam	叩きつけ
+Activated; cooldown 50. You make an attack with a cudgel at an adjacent opponent with +1 to your penetration roll. If you hit, you slam your opponent backwards up to 3 spaces, pushing other creatures and breaking through walls if their AVs are less than 5 times your Strength modifier. Opponents who get pushed are stunned for 1 round plus an additional round for each space pushed. Opponents who are pushed through or against walls take extra weapon damage for each wall. Gigantic opponents don't get pushed but are still stunned for 1 round. Destroys a wall or door if its AV is under 5 times your Strength modifier.	発動型。クールダウン50。隣の敵を、貫通ロール +1で棍棒により攻撃する。命中すると相手を最大3マス後ろへ叩き飛ばし、他のクリーチャーを押しのけ、AVが筋力修正の5倍未満の壁は突き破る。押された相手は1ラウンドと、押されたマス数と同じラウンドだけ気絶する。壁を突き破ったり壁に叩きつけられたりした相手は、壁1つにつき武器のダメージを追加で受ける。巨大な相手は押されないが、1ラウンド気絶する。AVが筋力修正の5倍未満の壁や扉を壊す。
+slamming	叩きつけ
+Demolish	粉砕
+Activated; cooldown 100.\nFor the next 5 rounds, your chance to daze with cudgel attacks is 100% and Slam has no cooldown. To use Demolish, Slam must be off cooldown, and using Demolish puts Slam on cooldown.	発動型。クールダウン100。\nこれから5ラウンドのあいだ、棍棒の攻撃で朦朧とさせる確率が100%になり、叩きつけのクールダウンがなくなる。使うには叩きつけがクールダウン中でないことが必要で、使うと叩きつけがクールダウンに入る。
+demolishing	粉砕
+Customs and Folklore	慣習と伝承
+You are familiar with the customs and folklore of Qud.	クードの慣習と伝承に通じている。
+customs and folklore	慣習と伝承
+Tactful	心づかい
+Whenever you begin the water ritual with a new creature, you gain 25 bonus reputation. If you purchase this power after you treat with a creature, you gain 25 bonus reputation the next time you treat with them.	初めての相手と水の儀式を始めるたび、評判に25のボーナスを得る。ある相手と儀式をしたあとでこの技を覚えた場合は、次にその相手と儀式をしたときに25のボーナスを得る。
+being tactful	心づかい
+Trash Divining	ごみ占い
+Whenever you rifle through trash, there's a 5% chance you piece together clues and learn a random secret.	ごみをあさるたび、5%の確率で手がかりをつなぎ合わせ、ランダムな秘密を知る。
+trash divining	ごみ占い
+Single Weapon Fighting	単一武器戦闘
+You may choose not to make offhand attacks in exchange for mastery with a single weapon.	利き手でない側の攻撃をしない代わりに、ひとつの武器を極めることを選べる。
+single weapon fighting	単一武器戦闘
+Opportune Attacks	好機の攻撃
+Whenever you score a critical hit with a melee weapon while single-weapon fighting, the cooldowns of up to two random weapon or shield skills are immediately refreshed.	単一武器戦闘中に近接武器でクリティカルを出すたび、武器か盾のスキルからランダムに2つまでクールダウンがすぐに終わる。
+opportune attacks	好機の攻撃
+Weapon Expertise	武器の熟達
+Whenever you make a melee attack while single-weapon fighting, there's a 50% chance you immediately make a second attack for free.	単一武器戦闘中に近接攻撃をするたび、50%の確率ですぐにもう1回無償の攻撃を行う。
+single weapon expertise	単一武器の熟達
+Penetrating Strikes	貫通打
+While single-weapon fighting, your melee attacks always penetrate one extra time.	単一武器戦闘中、近接攻撃は必ず1回多く貫通する。
+penetrating strikes	貫通打
+Weapon Mastery	武器の極意
+Whenever you make a melee attack while single-weapon fighting, immediately make a second attack for free.	単一武器戦闘中に近接攻撃をするたび、すぐにもう1回無償の攻撃を行う。
+single weapon mastery	単一武器の極意
+Multiweapon Fighting	多武器戦闘
+You are skilled at multiweapon fighting. Your chance to attack with offhand weapons is increased.	複数の武器で戦うことに長けている。利き手でない側の武器で攻撃する確率が上がる。
+dual wielding	二刀流
+Flurry	乱撃
+Activated; cooldown 60. You make an attack with every weapon-wielding limb, including extra limbs granted by mutation or technology.	発動型。クールダウン60。武器を持つすべての肢で攻撃する。変異や技術で増えた肢も含む。
+flurrying	乱撃
+Multiweapon Proficiency	多武器の習熟
+Your chance to strike with each of your offhand weapons is increased by 20%.	利き手でない側の各武器で攻撃する確率が20%上がる。
+striking with the offhand	利き手でない側の攻撃
+Multiweapon Expertise	多武器の熟達
+Your chance to strike with each of your offhand weapons is increased by 35%.	利き手でない側の各武器で攻撃する確率が35%上がる。
+ambidexterity	両手利き
+Multiweapon Mastery	多武器の極意
+Your chance to strike with each of your offhand weapons is increased by 50%.	利き手でない側の各武器で攻撃する確率が50%上がる。
+multiweapon fighting	多武器戦闘
+Endurance	持久
+You are skilled at enduring harsh conditions and situations.	過酷な環境や状況に耐えることに長けている。
+endurance	持久
+Shake It Off	振り払い
+Each round you are dazed or stunned, you have a (Toughness-10)% chance to shake off the effect. You also take 25% less damage from poison.	朦朧か気絶しているあいだ、毎ラウンド（頑健-10）%の確率でその効果を振り払う。毒から受けるダメージも25%減る。
+shaking it off	振り払い
+Swimming	水泳
+Reduces the movement speed penalty when swimming (normally 50 points) by 25 points.	泳ぐときの移動速度のペナルティ（通常50）を25減らす。
+swimming	水泳
+Poison Tolerance	毒耐性
+You take 25% less damage from poison.	毒から受けるダメージが25%減る。
+poison tolerance	毒耐性
+Weathered	風雪慣れ
+You take 15% less damage from heating and cooling effects. Additionally, the severities of effects that change your temperature are reduced by 15%.	熱や冷気の効果から受けるダメージが15%減る。さらに、体温を変える効果の強さが15%弱まる。
+weathering	風雪慣れ
+Juicer	トニック常用者
+You may ingest one additional tonic without it reacting adversely to the tonic you have already ingested.	すでに摂ったトニックと悪い反応を起こさずに、トニックをもう1つ摂れる。
+juicing	トニックの常用
+Calloused	皮膚の硬化
+Your natural AV improves to 1.	素のAVが1になる。
+being calloused	皮膚の硬化
+Longstrider	健脚
+You may sprint for an additional 10 turns.	全力疾走を10ターン長く続けられる。
+longstriding	健脚
+Physic	医術
+You are skilled at physicking.	医術に長けている。
+physic	医術
+Staunch Wounds	止血
+Bandages you apply are much more effective at stopping bleeding.	自分が巻く包帯で、出血がずっと止まりやすくなる。
+staunching wounds	止血
+Nostrums	秘薬
+You can treat bleeding, poison, illness, and disease onset for you and your companions at a campfire.	焚き火のそばで、自分と仲間の出血・毒・病気・発病の兆しを治療できる。
+brewing nostrums	秘薬作り
+Amputate Limb	肢の切除
+You can voluntarily amputate your own limbs and the limbs of infected companions.	自分の肢や、感染した仲間の肢を自ら切除できる。
+amputating limbs	肢の切除
+Apothecary	薬師
+Healing tonics you apply last an extra round.	自分が使う回復のトニックの効果が1ラウンド長く続く。
+administering healing	治療の施し
+Heavy Weapon	重火器
+You are skilled with heavy weapons.	重火器の扱いに長けている。
+heavy weapons	重火器
+Strapping Shoulders	たくましい肩
+You shoulder your weapons more effectively. Heavy weapons count for half their weight toward your encumbrance.	武器をうまく担げる。重火器の重さは、所持重量に半分だけ数える。
+the strapping shoulder	たくましい肩
+Tank	重戦車
+You suffer no movement penalty while wielding a heavy weapon.	重火器を構えていても移動のペナルティを受けない。
+tanking	重戦車
+Sweep	掃射
+You fire 5 shots with your heavy weapon, sweeping over a 90 degree cone. Your heavy weapon is reloaded before each shot.	重火器で90度の扇形をなぎ払うように5発撃つ。1発ごとに重火器を装填し直す。
+sweeping a gun back and forth	銃の掃射
+Long Blade	長剣
+You are skilled with long thrusting and slashing blades.	突き斬る長い刃の扱いに長けている。
+the long blade	長剣
+Long Blade Proficiency	長剣の習熟
+You gain access to two stances.\nAggressive stance: With a long blade in your primary hand, your long blade and short blade attacks gain +1 to your penetration roll but -2 to hit.\nDefensive stance: While wielding a long blade in your primary hand, you gain +2 DV.	2つの構えを使えるようになる。\n攻めの構え：利き手に長剣を持つと、長剣と短刀の攻撃は貫通ロールに +1、命中に -2。\n守りの構え：利き手に長剣を持っているあいだ、DVに +2。
+Lunge	突進突き
+Activated; cooldown 15.\nAggressive stance: Lunge through an empty space at an opponent and attack with +2 to your penetration roll. You must move through the empty space.\nDefensive stance: Attack an opponent then lunge backward 2 spaces.\nDueling stance: Attack an opponent with +1 to your penetration roll. The attack is guaranteed to hit and penetrate at least once.	発動型。クールダウン15。\n攻めの構え：空いたマスを抜けて敵へ踏み込み、貫通ロール +2で攻撃する。空いたマスを通る必要がある。\n守りの構え：敵を攻撃し、2マス後ろへ跳びのく。\n決闘の構え：貫通ロール +1で敵を攻撃する。攻撃は必ず命中し、少なくとも1回貫通する。
+lunging	突進突き
+Swipe	薙ぎ払い
+Activated; cooldown 15.\nAggressive stance: Make an attack against all adjacent opponents.\nDefensive stance: Push all adjacent creatures back 1 space and attempt to trip opponents (strength/agility save; difficulty 30).\nDueling stance: Attack an opponent and attempt to disarm them (strength save; difficulty 25 + your Agi modifier). The attack is guaranteed to hit and penetrate at least once.	発動型。クールダウン15。\n攻めの構え：隣にいるすべての敵を攻撃する。\n守りの構え：隣にいるすべてのクリーチャーを1マス押し返し、敵を転ばせようとする（筋力か敏捷のセーブ、難易度30）。\n決闘の構え：敵を攻撃し、武器を奪おうとする（筋力セーブ、難易度25 + 自分の敏捷修正）。攻撃は必ず命中し、少なくとも1回貫通する。
+swiping	薙ぎ払い
+Dueling Stance	決闘の構え
+You gain access to dueling stance. While wielding a long blade in your primary hand, you get +2 to hit with long blades and short blades.	決闘の構えを使えるようになる。利き手に長剣を持っているあいだ、長剣と短刀の命中に +2。
+dueling stance	決闘の構え
+Improved Aggressive Stance	攻めの構え・改
+Your penetration bonus in aggressive stance is increased to +2, but your to-hit penalty is increased to -3.	攻めの構えの貫通ボーナスが +2に上がるが、命中のペナルティも -3に増える。
+improved aggressive stance	攻めの構え・改
+Improved Defensive Stance	守りの構え・改
+Your DV bonus in defensive stance is increased to +3.	守りの構えのDVボーナスが +3に上がる。
+improved defensive stance	守りの構え・改
+Improved Dueling Stance	決闘の構え・改
+Your to-hit bonus in dueling stance is increased to +3.	決闘の構えの命中ボーナスが +3に上がる。
+improved dueling stance	決闘の構え・改
+En Garde!	アン・ガルド！
+Activated; cooldown 100. For the next 10 rounds, Lunge and Swipe have no cooldown.	発動型。クールダウン100。これから10ラウンドのあいだ、突進突きと薙ぎ払いのクールダウンがなくなる。
+yelling 'en garde!'	「アン・ガルド！」の掛け声
+Persuasion	説得
+You are skilled at convincing others.	人を説き伏せることに長けている。
+persuasion	説得
+Menacing Stare	威圧の眼差し
+You stare down a nearby opponent and send them fleeing in terror.	近くの敵をにらみつけ、恐怖で逃げ出させる。
+the menacing stare	威圧の眼差し
+Intimidate	威嚇
+Cooldown 50. You try to terrify adjacent, hostile creatures (1d8 + [Ego modifier] penetration roll vs. MA). On success, a frightened creature flees from you for 6d4 rounds.	クールダウン50。隣にいる敵対的なクリーチャーをおびえさせようとする（1d8 + [自我修正]の貫通ロール 対MA）。成功すると、おびえたクリーチャーは6d4ラウンドのあいだ逃げ出す。
+intimidating	威嚇
+Berate	罵倒
+Cooldown 50. You shame a nearby creature for 6d6 rounds, giving it a -4 penalty to DV, to-hit, Ego, Willpower and a -10% penalty to quickness.	クールダウン50。近くのクリーチャーを6d6ラウンドのあいだ辱め、DV・命中・自我・意志力に -4、クイックネスに -10%のペナルティを与える。
+berating	罵倒
+Snake Oiler	いかさま売り
+For purposes of bartering, your ego is treated as though it were 4 points higher.	取引のとき、自我が4高いものとして扱う。
+hustling	口八丁
+Proselytize	勧誘
+You persuade an intelligent creature to join you.	知性あるクリーチャーを説き伏せ、仲間にする。
+proselytizing	勧誘
+Inspiring Presence	鼓舞
+Your words embolden your companions.	あなたの言葉が仲間を奮い立たせる。
+being inspiring	鼓舞
+Pistol	拳銃
+You are skilled with pistols of various kinds.	さまざまな拳銃の扱いに長けている。
+the pistol	拳銃
+Steady Hand	揺るがぬ片手
+For purposes of determining your accuracy with pistols, your agility is treated as if it were 4 points higher.	拳銃の命中精度を決めるとき、敏捷が4高いものとして扱う。
+Akimbo	二丁拳銃
+Whenever you make a ranged attack while wielding multiple guns, you fire a shot with each of them.	複数の銃を構えて遠隔攻撃をするたび、それぞれの銃で1発ずつ撃つ。
+akimbo	二丁拳銃
+Weak Spotter	弱点看破
+You are 5% more likely to score critical hits with pistols (standard chance is 5%).	拳銃でクリティカルを出す確率が5%上がる（通常は5%）。
+spotting weakness	弱点看破
+Sling and Run	走り撃ち
+You receive no accuracy penalties for firing pistols while running.	走りながら拳銃を撃っても命中精度のペナルティを受けない。
+slinging and running	走り撃ち
+Disarming Shot	武器落とし撃ち
+You have an agility-based chance to disarm your opponent when you score a hit with a pistol.	拳銃で命中したとき、敏捷に応じた確率で相手の武器を落とさせる。
+disarming with a gun	銃による武器落とし
+Dead Shot	急所撃ち
+Critical hits you score with pistols are more deadly.	拳銃で出したクリティカルの威力が増す。
+critical aim	急所狙い
+Empty the Clips	弾倉を空に
+Cooldown 200. For 20 rounds, firing a pistol only takes half a round instead of a full round.	クールダウン200。20ラウンドのあいだ、拳銃を撃つのに1ラウンドではなく半ラウンドしかかからない。
+emptying the clips	弾倉を空にすること
+Fastest Gun in the Rust	錆の地最速の銃
+The action cost of firing pistols is reduced by 25%.	拳銃を撃つ行動コストが25%減る。
+the lightning-quick draw	電光石火の早撃ち
+Self-discipline	自己鍛錬
+You are skilled at maintaining self-discipline.	己を律することに長けている。
+self-discipline	自己鍛錬
+Meditate	瞑想
+While meditating, you regenerate three times as fast, and negative status effects wear out three times as fast. The only action you can take while meditating is Wait. You stop meditating if you take damage in a single round exceeding (Willpower*3)-60. If you rest for 10 or more turns, you automatically begin meditating.	瞑想中は3倍の速さで回復し、悪い状態異常も3倍の速さで切れる。瞑想中にできる行動は「待機」だけ。1ラウンドに（意志力×3）-60を超えるダメージを受けると瞑想が止まる。10ターン以上休むと、自動で瞑想を始める。
+meditation	瞑想
+Fasting Way	断食の道
+You hunger and thirst at one-half the normal rate.\nMetabolic effects from meals last twice as long.	飢えと渇きの進み方が通常の半分になる。\n食事による代謝の効果が2倍長く続く。
+fasting	断食
+Iron Mind	鉄の心
+Each round you are confused, you have a (Willpower-10)% chance to shake off the effect.	混乱しているあいだ、毎ラウンド（意志力-10）%の確率でその効果を振り払う。
+the iron mind	鉄の心
+Lionheart	獅子の心
+Each round you are terrified, you have a (Willpower-10)% chance to shake off the effect.	恐怖に陥っているあいだ、毎ラウンド（意志力-10）%の確率でその効果を振り払う。
+the lionheart	獅子の心
+Conatus	コナトゥス
+conatus	コナトゥス
+Mind over Body	肉体を超える心
+You hunger and thirst at one-sixth rate.\nMetabolic effects from meals last six times as long.\nYou suffer no penalty for becoming famished.	飢えと渇きの進み方が通常の6分の1になる。\n食事による代謝の効果が6倍長く続く。\n飢餓状態になってもペナルティを受けない。
+putting the mind over the body	肉体を超える心
+Shield	盾
+You are skilled at wielding shields.	盾の扱いに長けている。
+the shield	盾
+Block	ブロック
+As long as you wield a shield, there is a 50% chance you block one melee attack per round. When you block an attack, you add the shield's AV bonus to your AV for that attack. If you equip multiple shields, the one block per round limit is per shield, and you only can attempt to block a given attack once, using your best usable shield.	盾を構えているあいだ、1ラウンドに1回、50%の確率で近接攻撃をブロックする。ブロックした攻撃に対しては、盾のAVボーナスを自分のAVに加える。盾を複数装備している場合、1ラウンドに1回の制限は盾ごとにかかる。ただし同じ攻撃をブロックしようとできるのは1回だけで、使える中で最も良い盾を使う。
+blocking	ブロック
+Shield Slam	盾の体当たり
+Activated; cooldown 40. You attempt to knock an opponent down and deal (Str modifier)d2 + your shield's AV bonus in damage. Your opponent gets a chance to resist (strength save; difficulty 20 + your Str modifier). Whenever you charge an opponent with a shield equipped, you get a free Shield Slam attack against them.	発動型。クールダウン40。敵を突き倒そうとし、（筋力修正）d2 + 盾のAVボーナスのダメージを与える。相手は抵抗できる（筋力セーブ、難易度20 + 自分の筋力修正）。盾を装備して敵に突撃するたび、無償で盾の体当たりを行う。
+shield slamming	盾の体当たり
+Deft Blocking	巧みなブロック
+Your chance to block with a shield improves to 75%.	盾でブロックする確率が75%に上がる。
+blocking deftly	巧みなブロック
+Swift Blocking	素早いブロック
+You may block an additional attack per round per shield.	盾1つにつき、1ラウンドにもう1回攻撃をブロックできる。
+blocking swiftly	素早いブロック
+Staggering Block	よろめかせるブロック
+Whenever you block an opponent's attack, there is a (Strength*2)-35% chance that your opponent is stunned for 1d2 rounds.	敵の攻撃をブロックするたび、（筋力×2）-35%の確率で相手を1d2ラウンド気絶させる。
+staggering blocks	よろめかせるブロック
+Shield Wall	盾の壁
+For the next three rounds, you automatically block all incoming melee attacks (may not be used with bucklers).	これから3ラウンドのあいだ、受ける近接攻撃をすべて自動でブロックする（バックラーでは使えない）。
+forming a wall with your shield	盾の壁を築くこと
+Short Blade	短刀
+You are skilled with small one-handed knives and blades.	片手で扱う小さなナイフや刃物の扱いに長けている。
+the short blade	短刀
+Short Blade Expertise	短刀の熟達
+You get +1 to hit with short blades. Also, the action costs of attacking with a short blade in your primary hand is reduced by 25%.	短刀の命中に +1。さらに、利き手の短刀で攻撃する行動コストが25%減る。
+Bloodletter	血抜き
+Your short blade attacks that penetrate have a 75% chance to cause your opponent to bleed (0-1 damage per turn. toughness save; difficulty 20 + your Agi modifier). The opponent saves to stop bleeding each round, and the save difficulty decreases by 1 each round. This effect can stack a number of times equal to 1 plus your Agi modifier.	貫通した短刀の攻撃は、75%の確率で相手を出血させる（毎ターン0-1ダメージ。頑健セーブ、難易度20 + 自分の敏捷修正）。相手は毎ラウンド出血を止めるセーブを行い、その難易度は毎ラウンド1ずつ下がる。この効果は1 + 敏捷修正の回数まで重なる。
+bloodletting	血抜き
+Jab	ジャブ
+Whenever you make an offhand attack with a short blade, you immediately make another attack with that same weapon. Flurry attacks do not trigger this.	利き手でない側の短刀で攻撃するたび、すぐに同じ武器でもう1回攻撃する。乱撃の攻撃ではこの効果は起きない。
+jabbing	ジャブ
+Hobble	足払い斬り
+You make an attack with a short blade in your primary hand, looking for a weak spot in your opponent's armor. If you hit, you penetrate exactly once and hobble them (-50% movespeed for 16-20 rounds).	利き手の短刀で、相手の鎧の弱いところを狙って攻撃する。命中すると、ちょうど1回だけ貫通し、相手の足を鈍らせる（16-20ラウンドのあいだ移動速度 -50%）。
+hobbling	足払い斬り
+Pointed Circle	刃の輪
+Whenever you juke an opponent while wielding a short blade in your primary hand, you make a free attack. If you have Bloodletter, the attack's chance to cause bleeding is 100%.	利き手に短刀を持って敵をすり抜けるたび、無償の攻撃を行う。血抜きを持っていれば、この攻撃で出血させる確率は100%。
+the pointed circle	刃の輪
+Rejoinder	切り返し
+Once per turn, when an opponent misses you with a melee attack, there's a 40% chance you make a free attack with a short blade you're wielding.	1ターンに1回、敵の近接攻撃が外れたとき、40%の確率で手にしている短刀で無償の攻撃を行う。
+rejoindering	切り返し
+Shank	刺し込み
+Activated; cooldown 10 (primary) or 20 (offhand). You make a melee attack with a short blade in your primary hand (preferred) or offhand. If you hit, the attack gets +2 to penetration rolls for each negative status effect your opponent suffers from.	発動型。クールダウン10（利き手）または20（利き手でない側）。利き手（優先）か、利き手でない側の短刀で近接攻撃する。命中すると、相手にかかっている悪い状態異常1つにつき、貫通ロールに +2を得る。
+shanking	刺し込み
+Tactics	戦術
+You are aware of basic combat tactics.	基本的な戦術を心得ている。
+tactics	戦術
+Hurdle	障害越え
+You receive no penalty to your DV while sprinting and can jump without interrupting your sprint.	全力疾走中もDVにペナルティを受けず、疾走を止めずに跳躍できる。
+hurdling	障害越え
+Deft Throwing	巧みな投擲
+Your throw range is increased by 3 and your throw variance is halved when throwing at a target inside your throw range.	投擲の射程が3伸び、射程内の標的に投げるときのばらつきが半分になる。
+throwing	投擲
+Charge	突撃
+You charge forward two or three squares and perform a melee attack with +1 to your penetration roll.	前へ2か3マス突撃し、貫通ロール +1で近接攻撃を行う。
+charging	突撃
+Kickback	蹴り返し
+Whenever you fire a missile weapon at a target in melee range, you attempt to kick the target backwards.	近接の間合いにいる標的へ射撃武器を撃つたび、標的を後ろへ蹴り飛ばそうとする。
+kicking back	蹴り返し
+Juke	すり抜け
+Activated; cooldown 40. You move one square at no action cost. You may swap squares with a hostile opponent.	発動型。クールダウン40。行動コストなしで1マス動く。敵対する相手と場所を入れ替わることもできる。
+juking	すり抜け
+Tinkering	細工
+You are skilled at examining, building, repairing and modding artifacts.	遺物を調べ、作り、直し、改造することに長けている。
+tinkering	細工
+Gadget Inspector	機械鑑定
+You are much more successful at examining artifacts, and you can deploy wiring.	遺物を調べるのがずっとうまくいき、配線を敷ける。
+inspecting gadgets	機械鑑定
+Disassemble	分解
+You can disassemble scrap and artifacts for bits. You get the most significant bit from the item schematic plus a 50% chance to receive each remaining bit.	スクラップや遺物を分解してビットを取り出せる。設計図の中で最も重要なビットを必ず得て、残りのビットもそれぞれ50%の確率で得る。
+disassembling	分解
+Reverse Engineer	リバースエンジニアリング
+Whenever you disassemble an item, you have a 25% chance to learn how to build the item. If the item was modded, you also have a 15% chance per mod to learn the mod.	アイテムを分解するたび、25%の確率でその作り方を覚える。改造されたアイテムなら、改造1つにつき15%の確率でその改造も覚える。
+reverse engineering	リバースエンジニアリング
+Scavenger	廃品漁り
+Whenever you step over garbage, you astutely rifle through it and occasionally discover scrap. Additionally, you harvest extra scrap from robots you destroy.	ごみの上を通るたび、抜け目なくあさって、ときどきスクラップを見つける。さらに、壊したロボットから取れるスクラップが増える。
+scavenging	廃品漁り
+Repair	修理
+You may repair broken items with Bits.	壊れたアイテムをビットで直せる。
+repairing	修理
+Deploy Turret	タレット設置
+You may deploy missile weapons as static turrets.	射撃武器を据え置きのタレットとして設置できる。
+deploying turrets	タレット設置
+Lay Mine / Set Bomb	地雷設置／爆弾設置
+You may lay down grenades as mines or set them as bombs.	グレネードを地雷として置いたり、爆弾として仕掛けたりできる。
+laying mines and setting bombs	地雷と爆弾の設置
+Tinker I	細工I
+You may build items from low-tier schematics and you get 1 free schematic. You can also recharge energy cells and capacitors.	低ティアの設計図からアイテムを作れ、設計図を1つ無料で得る。エネルギーセルとコンデンサーの充電もできる。
+Tinker II	細工II
+You may build items from medium-tier schematics and you get 1 free schematic.	中ティアの設計図からアイテムを作れ、設計図を1つ無料で得る。
+advanced tinkering	高度な細工
+Tinker III	細工III
+You may build items from high-tier schematics and you get 1 free schematic.	高ティアの設計図からアイテムを作れ、設計図を1つ無料で得る。
+masterful tinkering	熟練の細工
+Wayfaring	野外行動
+You are skilled at wilderness survival.	荒野で生き延びることに長けている。
+wayfaring	野外行動
+Make Camp	野営
+Start a campfire for cooking meals and preserving foods.	料理や保存食作りのための焚き火をおこす。
+making camp	野営
+Mind's Compass	心の羅針盤
+Doubles the chance of regaining your bearings when you are lost.\nReduces chance of getting lost by about 15%.\nYou travel on the world map twice as quickly.	道に迷ったとき、方角を取り戻す確率が2倍になる。\n道に迷う確率が約15%下がる。\nワールドマップを2倍の速さで移動する。
+the mind's compass	心の羅針盤
+Wilderness Lore: Flower Fields	荒野の知恵：花畑
+Doubles the chance of interesting encounters while traveling through the flower fields on the world map.\nReduces the chance of getting lost in the flower fields from base 12% to 1%.\nOn the world map, you travel through the flower fields twice as quickly.	ワールドマップで花畑を旅するとき、興味深い出来事に出会う確率が2倍になる。\n花畑で道に迷う確率が基本の12%から1%に下がる。\nワールドマップで花畑を2倍の速さで移動する。
+navigating the flower fields	花畑の道行き
+Wilderness Lore: Marshes	荒野の知恵：湿地
+Doubles the chance of interesting encounters while traveling through the salt marshes and watervine fields on the world map.\nReduces the chance of getting lost in the salt marshes and watervine fields from base 12% to 1%.\nOn the world map, you travel through the salt marshes and watervine fields twice as quickly.	ワールドマップで塩性湿地とウォーターヴァイン畑を旅するとき、興味深い出来事に出会う確率が2倍になる。\n塩性湿地とウォーターヴァイン畑で道に迷う確率が基本の12%から1%に下がる。\nワールドマップで塩性湿地とウォーターヴァイン畑を2倍の速さで移動する。
+navigating the marshes	湿地の道行き
+Wilderness Lore: Hills and Mountains	荒野の知恵：丘と山
+Doubles the chance of interesting encounters while traveling through the hills and mountains on the world map.\nReduces the chance of getting lost in the hills and mountains from base 12% to 1%.\nOn the world map, you travel through the hills and mountains twice as quickly.	ワールドマップで丘と山を旅するとき、興味深い出来事に出会う確率が2倍になる。\n丘と山で道に迷う確率が基本の12%から1%に下がる。\nワールドマップで丘と山を2倍の速さで移動する。
+navigating the hills and mountains	丘と山の道行き
+Wilderness Lore: Canyons	荒野の知恵：峡谷
+Doubles the chance of interesting encounters while traveling through the desert canyons on the world map.\nReduces the chance of getting lost in the desert canyons from base 12% to 1%.\nOn the world map, you travel through the desert canyons twice as quickly.	ワールドマップで砂漠の峡谷を旅するとき、興味深い出来事に出会う確率が2倍になる。\n砂漠の峡谷で道に迷う確率が基本の12%から1%に下がる。\nワールドマップで砂漠の峡谷を2倍の速さで移動する。
+navigating the desert canyons	砂漠の峡谷の道行き
+Wilderness Lore: Salt Dunes	荒野の知恵：塩の砂丘
+Doubles the chance of interesting encounters while traveling through the salt dunes on the world map.\nReduces the chance of getting lost in the salt dunes from base 10% to 1%.\nOn the world map, you travel through the salt dunes twice as quickly.	ワールドマップで塩の砂丘を旅するとき、興味深い出来事に出会う確率が2倍になる。\n塩の砂丘で道に迷う確率が基本の10%から1%に下がる。\nワールドマップで塩の砂丘を2倍の速さで移動する。
+navigating the salt desert	塩の砂漠の道行き
+Wilderness Lore: Jungles	荒野の知恵：密林
+Doubles the chance of interesting encounters while traveling through the jungles on the world map.\nReduces the chance of getting lost in the jungles from base 12% to 1%.\nOn the world map, you travel through the jungles twice as quickly.	ワールドマップで密林を旅するとき、興味深い出来事に出会う確率が2倍になる。\n密林で道に迷う確率が基本の12%から1%に下がる。\nワールドマップで密林を2倍の速さで移動する。
+navigating the jungles	密林の道行き
+Wilderness Lore: Rivers and Lakes	荒野の知恵：川と湖
+Doubles the chance of interesting encounters while traveling across rivers and lakes on the world map.\nReduces the chance of getting lost in rivers and lakes from base 12% to 1%.\nOn the world map, you travel across rivers and lakes twice as quickly.	ワールドマップで川と湖を渡るとき、興味深い出来事に出会う確率が2倍になる。\n川と湖で道に迷う確率が基本の12%から1%に下がる。\nワールドマップで川と湖を2倍の速さで渡る。
+navigating the rivers and lakes	川と湖の道行き
+Wilderness Lore: Ruins	荒野の知恵：遺跡
+Doubles the chance of interesting encounters while traveling through chrome ruins on the world map.\nReduces the chance of getting lost in ruins from base 12% to 1%.\nOn the world map, you travel through ruins twice as quickly.	ワールドマップでクロームの遺跡を旅するとき、興味深い出来事に出会う確率が2倍になる。\n遺跡で道に迷う確率が基本の12%から1%に下がる。\nワールドマップで遺跡を2倍の速さで移動する。
+navigating ruins	遺跡の道行き
+Nonlinearity	非線形性
+You extend.	あなたは広がっている。
+nonlinearity	非線形性
+Tomorrowful	明日を知る者
+Your precognitive visions last twice as long.	予知の幻視が2倍長く続く。
+experiencing tomorrow today	今日のうちに明日を生きること

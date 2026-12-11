@@ -86,7 +86,7 @@ disintegrators	分解者たち
 those who dominate the wills of others	他者の意志を支配する者たち
 those who project their egos onto the physical realm	自我を物質界に投射する者たち
 bubble folk	泡の民
-architects of force walls	力場壁の建築家たち
+architects of force walls	力場の壁を築く者たち
 kindlers	火をつける者たち
 manipulators of light	光を操る者たち
 those who tap the Mass Mind	集合精神に触れる者たち
@@ -154,7 +154,7 @@ the socially repugnant	人に疎まれる者たち
 <p>Creates 9 contiguous squares of immobile forcefield.</p><statline Name="Duration" DisplayName="Duration" /><statline Name="Cooldown" DisplayName="Cooldown" /><p>You may fire missile weapons through the forcefield.</p>	<p>動かない力場を、つながった 9 マスに作る。</p><statline Name="Duration" DisplayName="持続時間" /><statline Name="Cooldown" DisplayName="クールダウン" /><p>力場越しに射撃武器を撃てる。</p>
 <p>You produce ambient light within a radius of <stat Name="Radius" />.</p><p>You may focus the light into a laser beam, temporarily reducing the radius of your ambient light by 1.</p><statline Name="LaserDamageInc" DisplayName="Laser damage increment" /><statline Name="LaserPen" DisplayName="Laser penetration" /><p>Ambient light recharges at a rate of 1 unit every <stat Name="AmbientRegrowthDuration" Unit="round" /> until it reaches its maximum value.</p><p><stat Name="ReflectChance" />% chance to reflect light-based damage</p>	<p>半径 <stat Name="Radius" /> に光を放つ。</p><p>光を集めてレーザー光線にでき、そのあいだ光の半径が 1 縮む。</p><statline Name="LaserDamageInc" DisplayName="レーザーのダメージ増分" /><statline Name="LaserPen" DisplayName="レーザーの貫通力" /><p>光は最大になるまで <stat Name="AmbientRegrowthDuration" Unit="ラウンド" />ごとに 1 ずつ戻る。</p><p><stat Name="ReflectChance" />% の確率で光によるダメージを反射する</p>
 <p>Refreshes all mental mutations</p><statline Name="CooldownNoWillpower" DisplayName="Cooldown" Unit="round" /><p>Cooldown is not affected by Willpower.</p><p>Each use attracts slightly more attention from psychic interlopers.</p><switch Name="LevelMatch"><case Value="true"><p>Small chance each round for another esper to steal your powers</p></case><default><p>{{rules|Decreased chance for another esper to steal your powers}}</p></default></switch><p>-200 reputation with {{w|the Seekers of the Sightless Way}}</p>	<p>精神変異のクールダウンをすべて戻す</p><statline Name="CooldownNoWillpower" DisplayName="クールダウン" Unit="ラウンド" /><p>クールダウンは意志力の影響を受けない。</p><p>使うたびに、精神の侵入者の注意を少しずつ引きつける。</p><switch Name="LevelMatch"><case Value="true"><p>毎ラウンド、わずかな確率で別のエスパーに力を奪われる</p></case><default><p>{{rules|別のエスパーに力を奪われる確率が下がる}}</p></default></switch><p>{{w|盲目の道の探求者}}の評判 -200</p>
-<p>When you suffer a mental attack while Mental Mirror is off cooldown, you gain +<stat Name="BonusMA" /> mental armor (MA).</p><p>If the attack then fails to penetrate your MA, it's reflected back at your attacker.</p><statline Name="Cooldown" DisplayName="Cooldown" />	<p>精神鏡がクールダウン中でないときに精神攻撃を受けると、精神アーマー（MA）+<stat Name="BonusMA" /> を得る。</p><p>その攻撃が MA を貫けなければ、攻撃者へ跳ね返す。</p><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>When you suffer a mental attack while Mental Mirror is off cooldown, you gain +<stat Name="BonusMA" /> mental armor (MA).</p><p>If the attack then fails to penetrate your MA, it's reflected back at your attacker.</p><statline Name="Cooldown" DisplayName="Cooldown" />	<p>精神の鏡がクールダウン中でないときに精神攻撃を受けると、精神アーマー（MA）+<stat Name="BonusMA" /> を得る。</p><p>その攻撃が MA を貫けなければ、攻撃者へ跳ね返す。</p><statline Name="Cooldown" DisplayName="クールダウン" />
 <p>You may activate this power and then later revert to the point in time when you activated it.</p><p>Duration between use and reversion: <stat Name="Duration" /></p><statline Name="Cooldown" DisplayName="Cooldown" />	<p>この力を使っておくと、あとで使った時点まで時間を巻き戻せる。</p><p>使ってから巻き戻すまでの時間: <stat Name="Duration" /></p><statline Name="Cooldown" DisplayName="クールダウン" />
 <p>You bear a psionic hand that floats around you.</p>	<p>身のまわりに浮かぶサイオニックの手を持つ。</p>
 <p><stat Name="AttackChance" />% chance for your psionic hand to deliver an additional melee attack whenever you make a melee attack</p>	<p>近接攻撃のたびに、サイオニックの手が <stat Name="AttackChance" />% の確率で追加の近接攻撃を行う</p>
@@ -167,3 +167,212 @@ the socially repugnant	人に疎まれる者たち
 <statline Name="Cooldown" DisplayName="Cooldown" />	<statline Name="Cooldown" DisplayName="クールダウン" />
 <p>Creatures within <stat Name="Range" /> tiles are slowed according to how close they are to you.</p><p>Distance 1: creatures receive a <stat Name="QuicknessPenalty1" />% Quickness penalty</p><p>Distance 4: creatures receive a <stat Name="QuicknessPenalty4" />% Quickness penalty</p><p>Distance 7: creatures receive a <stat Name="QuicknessPenalty7" />% Quickness penalty</p><statline Name="Duration" DisplayName="Duration" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p><stat Name="Range" /> マス以内のクリーチャーは、自分に近いほど遅くなる。</p><p>距離 1: クイックネス -<stat Name="QuicknessPenalty1" />%</p><p>距離 4: クイックネス -<stat Name="QuicknessPenalty4" />%</p><p>距離 7: クイックネス -<stat Name="QuicknessPenalty7" />%</p><statline Name="Duration" DisplayName="持続時間" /><statline Name="Cooldown" DisplayName="クールダウン" />
 <statline Name="Duration" DisplayName="Duration" /><statline Name="Copies" DisplayName="Copies" /><statline Name="Cooldown" DisplayName="Cooldown" />	<statline Name="Duration" DisplayName="持続時間" /><statline Name="Copies" DisplayName="複製の数" /><statline Name="Cooldown" DisplayName="クールダウン" />
+# ---- 2026-12-11 の自作訳: 変異の名前・説明。BiomeEpithet（名詞）・BiomeAdjective（形容詞）は精神のバイオームのゾーン名に入る
+{{W|Morphotypes}}	{{W|形態型}}
+Chimera	キメラ
+<p>You only manifest physical mutations, and all of your mutation choices when manifesting a new mutation are physical.</p><br /><p>Whenever you manifest a new mutation, one of your choices will also cause you to grow a new limb at random.</p>	<p>肉体変異しか発現せず、新しい変異を発現するときの選択肢もすべて肉体変異になる。</p><br /><p>新しい変異を発現するたび、選択肢のひとつは、ランダムな新しい肢も生えるものになる。</p>
+Esper	エスパー
+<p>You only manifest mental mutations, and all of your mutation choices when manifesting a new mutation are mental.</p>	<p>精神変異しか発現せず、新しい変異を発現するときの選択肢もすべて精神変異になる。</p>
+Unstable Genome	不安定なゲノム
+<p>You gain one extra mutation each time you buy this, but the mutations don't manifest right away.</p><p>Whenever you gain a level, there's a 33% chance that your genome destabilizes and you get to choose from 3 random mutations.</p>	<p>これを買うたびに変異が1つ増えるが、すぐには発現しない。</p><p>レベルが上がるたび、33%の確率でゲノムが不安定になり、ランダムな3つの変異から1つを選べる。</p>
+{{G|Physical Mutations}}	{{G|肉体変異}}
+Adrenal Control	副腎制御
+<p>You regulate your body's release of adrenaline.</p>	<p>体のアドレナリンの放出を調節する。</p>
+Beak	くちばし
+<p>Your face bears a sightly <stat Name="BeakName" />.</p><br /><p>+1 Ego</p><p>You occasionally peck at your opponents.</p><p><gametext>+200 reputation with {{w|=faction:Birds=}}</gametext></p>	<p>顔に見栄えのいい<stat Name="BeakName" />がある。</p><br /><p>自我+1</p><p>ときどき相手をつつく。</p><p><gametext>{{w|=faction:Birds=}}からの評判+200</gametext></p>
+Burrowing Claws	掘削爪
+<p>You bear spade-like claws that can burrow through the earth.</p><switch Name="SharpClawsSynergy"><case Value="true"><br /><p>{{rules|Because you have {{G|Claws}} as a species trait, {{G|Burrowing Claws}} gets bonus ranks equal to half your {{G|Claws}} rank, rounded down.}}</p></case></switch>	<p>大地を掘り進めるシャベルのような爪を持つ。</p><switch Name="SharpClawsSynergy"><case Value="true"><br /><p>{{rules|種族の特性として{{G|爪}}を持つので、{{G|掘削爪}}は{{G|爪}}のランクの半分（切り捨て）のボーナスランクを得る。}}</p></case></switch>
+Carapace	甲殻
+<p>You are protected by a durable carapace.</p>	<p>丈夫な甲殻に守られている。</p>
+Corrosive Gas Generation	腐食性ガス生成
+<p>You release a burst of <stat Name="GasName" /> around yourself.</p>	<p>自分のまわりに<stat Name="GasName" />を噴き出す。</p>
+Double-muscled	二重筋肉
+<p>You are possessed of hulking strength.</p>	<p>図体に見合った怪力を持つ。</p>
+Electrical Generation	発電
+<p>You accrue electrical charge that you can use and discharge to deal damage.</p>	<p>電気をため、それを使ったり放電してダメージを与えたりできる。</p>
+Electromagnetic Pulse	電磁パルス
+<p>You generate an electromagnetic pulse that disables nearby artifacts and machines.</p>	<p>電磁パルスを発し、近くの遺物や機械を停止させる。</p>
+Flaming Ray	火炎光線
+<p>You emit a ray of flame<switch Name="BodyPartName"><case Value="" /><default> from your <stat Name="BodyPartName" /></default></switch>.</p>	<p><switch Name="BodyPartName"><case Value="" /><default><stat Name="BodyPartName" />から</default></switch>炎の光線を放つ。</p>
+Freezing Ray	凍結光線
+<p>You emit a ray of frost<switch Name="BodyPartName"><case Value="" /><default> from your <stat Name="BodyPartName" /></default></switch>.</p>	<p><switch Name="BodyPartName"><case Value="" /><default><stat Name="BodyPartName" />から</default></switch>冷気の光線を放つ。</p>
+Heightened Hearing	聴覚強化
+<p>You are possessed of unnaturally acute hearing.</p>	<p>不自然なほど鋭い聴覚を持つ。</p>
+Heightened Quickness	クイックネス強化
+<p>You are gifted with tremendous speed.</p>	<p>驚くほどの速さに恵まれている。</p>
+Horns	角
+<p><gametext>=horns.A.name.or.plural= =horns.verb:jut= out of your head.</gametext></p>	<p><gametext>頭から=horns.A.name.or.plural=が突き出している。</gametext></p>
+Metamorphosis	変身
+<p>You assume the form of any creature you touch.</p>	<p>触れたどんなクリーチャーの姿にもなれる。</p>
+Multiple Arms	多腕
+<p>You have an extra set of arms.</p>	<p>腕がもう一組ある。</p>
+Multiple Legs	多脚
+<p>You have an extra set of legs.</p>	<p>脚がもう一組ある。</p>
+Night Vision	暗視
+<p>You see in the dark.</p>	<p>暗闇でも目が見える。</p>
+Phasing	位相移動
+<p>You may phase through solid objects for brief periods of time.</p>	<p>短いあいだ、位相をずらして固い物をすり抜けられる。</p>
+Photosynthetic Skin	光合成皮膚
+<p>You replenish yourself by absorbing sunlight through your hearty green skin.</p>	<p>丈夫な緑の皮膚から日の光を吸収して、自分を養う。</p>
+Quills	針毛
+<p>Hundreds of needle-pointed quills cover your body.</p>	<p>針のように尖った何百本もの針毛が体を覆っている。</p>
+Regeneration	再生
+<p>Your wounds heal very quickly.</p>	<p>傷がとても早く治る。</p>
+Sleep Gas Generation	睡眠ガス生成
+Slime Glands	粘液腺
+<p>You produce a viscous slime that you can spit at things.</p><br /><p>Covers an area with slime</p><statline Name="Range" DisplayName="Range" /><statline Name="Area" DisplayName="Area" /><statline Name="Cooldown" DisplayName="Cooldown" /><p>You can walk over slime without slipping.</p>	<p>物に吐きかけられる、ねばつく粘液を作り出す。</p><br /><p>範囲を粘液で覆う</p><statline Name="Range" DisplayName="射程" /><statline Name="Area" DisplayName="範囲" /><statline Name="Cooldown" DisplayName="クールダウン" /><p>粘液の上を滑らずに歩ける。</p>
+Spinnerets	出糸突起
+<p>You can spin sticky silk webs.</p>	<p>ねばつく糸の巣を張れる。</p>
+Stinger (Confusing Venom)	毒針（混乱毒）
+<p>You bear a tail with a stinger that delivers <stat Name="VenomType" /> venom to your enemies.</p><switch Name="TailSynergy"><case Value="true"><br /><p>{{rules|Because you have {{G|Tail}} as a species trait, your stinger can penetrate more than once.}}</p></case></switch>	<p>敵に<stat Name="VenomType" />毒を注ぎ込む毒針のついた尾を持つ。</p><switch Name="TailSynergy"><case Value="true"><br /><p>{{rules|種族の特性として{{G|尾}}を持つので、毒針は2回以上貫通できる。}}</p></case></switch>
+Stinger (Paralyzing Venom)	毒針（麻痺毒）
+Stinger (Poisoning Venom)	毒針（中毒毒）
+Thick Fur	厚い毛皮
+<p>You are covered in a thick coat of fur, which protects you from the elements.</p><p /><p>+5 Heat Resistance</p><p>+5 Cold Resistance</p><p>+100 reputation with {{w|apes}}, {{w|baboons}}, {{w|bears}}, and {{w|grazing hedonists}}</p>	<p>厚い毛皮に覆われ、風雨から守られている。</p><p /><p>熱耐性+5</p><p>冷気耐性+5</p><p>{{w|類人猿}}・{{w|ヒヒ}}・{{w|クマ}}・{{w|草を食む快楽主義者}}からの評判+100</p>
+Triple-jointed	三重関節
+<p>Your joints stretch much further than usual.</p>	<p>関節がふつうよりずっと大きく曲がる。</p>
+Two-headed	双頭
+<p>You have two heads.</p>	<p>頭が二つある。</p>
+Two-hearted	二つの心臓
+<p>You have two hearts.</p>	<p>心臓が二つある。</p>
+Wings	翼
+<p>You fly.</p>	<p>空を飛ぶ。</p>
+{{R|Physical Defects}}	{{R|肉体の欠陥}}
+Albino	アルビノ
+<p>Your skin, hair, and eyes are absent of pigment.</p><br /><p>You regenerate hit points at one-fifth the usual rate in the daylight.</p>	<p>皮膚と髪と目に色素がない。</p><br /><p>日中はHPの回復がふつうの5分の1の速さになる。</p>
+Amphibious	両生
+<p>Your skin must be kept moist with fresh water.</p><br /><p>You pour water on yourself rather than drinking it to quench your thirst.</p><p>You require about two-thirds more water than usual.</p><p>+100 reputation with {{w|frogs}}</p>	<p>皮膚を真水で湿らせておかなければならない。</p><br /><p>渇きをいやすには、水を飲むのではなく体にかける。</p><p>ふつうより3分の2ほど多くの水が要る。</p><p>{{w|カエル}}からの評判+100</p>
+Brittle Bones	もろい骨
+<p>Your bones are brittle.</p><br /><p>You suffer 50% more damage from bludgeoning attacks, falling, and other sources of concussive damage.</p>	<p>骨がもろい。</p><br /><p>殴打攻撃や落下など、衝撃によるダメージを50%多く受ける。</p>
+Nerve Poppy	痛覚鈍麻
+<p>You lack a developed sense of pain.</p><br /><p>You only know your general state of health and not your precise number of hit points.</p>	<p>痛みの感覚が育っていない。</p><br /><p>体のおおよその具合しか分からず、正確なHPは分からない。</p>
+Carnivorous	肉食
+<p>You eat meat exclusively.</p><br /><p>You get no satiation from foods that aren't meat.</p><p>If you eat raw food that isn't meat, there's a 50% chance you become ill for 2 hours.</p><p>You can't cook with plant or fungus ingredients.</p><p>You don't get ill when you eat raw meat.</p><p>You can eat raw meat without being famished.</p>	<p>肉しか食べない。</p><br /><p>肉でない食べ物では腹がふくれない。</p><p>肉でない生の食べ物を食べると、50%の確率で2時間具合が悪くなる。</p><p>植物や菌類の材料で料理できない。</p><p>生肉を食べても具合が悪くならない。</p><p>飢えていなくても生肉を食べられる。</p>
+Cold-Blooded	冷血
+<p>Your vitality depends on your temperature; at higher temperatures, you are more lively. At lower temperatures, you are more torpid.</p><br /><p>Your base quickness score is reduced by 10.</p><p>Your quickness increases as your temperature increases and decreases as your temperature decreases.</p><p>+100 reputation with {{w|unshelled reptiles}}</p>	<p>活力が体温に左右される。体温が高いほど活発になり、低いほど鈍くなる。</p><br /><p>基本のクイックネスが10下がる。</p><p>クイックネスは体温が上がると上がり、下がると下がる。</p><p>{{w|甲羅のない爬虫類}}からの評判+100</p>
+Electromagnetic Impulse	電磁衝動
+<p>You involuntarily release electromagnetic pulses, deactivating robots and artifacts around yourself.</p><br /><p>Small chance each round you're in combat that you release an electromagnetic pulse with radius 3, deactivating robots and artifacts (including those you carry) for 11-20 rounds.</p>	<p>意図せず電磁パルスを放ち、まわりのロボットや遺物を停止させてしまう。</p><br /><p>戦闘中は毎ラウンド、わずかな確率で半径3の電磁パルスを放ち、ロボットと遺物（持っている物も含む）を11～20ラウンド停止させる。</p>
+Hooks for Feet	鉤の足
+<p>You have <stat Name="BlueprintName" /> for feet.</p><br /><p>You cannot wear shoes.</p>	<p>足が<stat Name="BlueprintName" />になっている。</p><br /><p>靴を履けない。</p>
+Irritable Genome	気まぐれなゲノム
+<p>Your genome is irritable and unpredictable.</p><br /><p>Whenever you spend a mutation point, the next mutation point you gain will be spent randomly.</p><p>Whenever you buy a new mutation, you get a random one instead of a choice of three.</p>	<p>ゲノムが過敏で予測できない。</p><br /><p>変異ポイントを使うたび、次に得る変異ポイントはランダムに使われる。</p><p>新しい変異を買うと、3つから選ぶのではなく、ランダムな変異を1つ得る。</p>
+Myopic	近視
+<p>You are nearsighted.</p><br /><p>You can only see up to a radius of 10.</p>	<p>近眼だ。</p><br /><p>半径10までしか見えない。</p>
+Spontaneous Combustion	自然発火
+<p>You spontaneously erupt into flames.</p><br /><p>Small chance each round you're in combat that you spontaneously erupt into flames.</p>	<p>ひとりでに燃え上がる。</p><br /><p>戦闘中は毎ラウンド、わずかな確率でひとりでに燃え上がる。</p>
+Tonic Allergy	トニックアレルギー
+<p>You are allergic to tonics.</p><br /><p>The chance your mutant physiology reacts adversely to a tonic is increased to 33%.</p><p>If you react adversely this way to a salve or ubernostrum tonic, the adverse reaction effect is chosen randomly from among other tonic effects. You will still heal.</p>	<p>トニックにアレルギーがある。</p><br /><p>変異した体がトニックに悪い反応を起こす確率が33%に上がる。</p><p>サルヴかユーバーノストラムのトニックでこの悪い反応が起きると、その効果はほかのトニックの効果からランダムに選ばれる。回復はする。</p>
+{{G|Mental Mutations}}	{{G|精神変異}}
+Beguiling	魅惑
+encomium	賛辞
+<p>You beguile a nearby creature into serving you loyally.</p>	<p>近くのクリーチャーを魅惑し、忠実に仕えさせる。</p>
+Burgeoning	繁茂
+burgeoning	芽吹く
+<p>You cause plants to spontaneously grow in a nearby area, hindering your enemies.</p>	<p>近くの範囲にひとりでに植物を生やし、敵を妨げる。</p>
+Clairvoyance	千里眼
+panopticon	パノプティコン
+You briefly gain vision of a nearby area.	近くの範囲を少しのあいだ見通せる。
+<statline Name="VisionRadius" DisplayName="Vision radius" /><statline Name="VisionDuration" DisplayName="Vision duration" Unit="round" /><statline Name="Cooldown" Unit="round" DisplayName="Cooldown" />	<statline Name="VisionRadius" DisplayName="視界の半径" /><statline Name="VisionDuration" DisplayName="視界の持続時間" Unit="ラウンド" /><statline Name="Cooldown" Unit="ラウンド" DisplayName="クールダウン" />
+Vision radius	視界の半径
+Vision duration	視界の持続時間
+Confusion	混乱
+psychic maze	精神の迷宮
+You confuse nearby enemies.	近くの敵を混乱させる。
+Cryokinesis	クライオキネシス
+frost meadow	霜の草原
+You chill a nearby area with your mind.	心の力で近くの範囲を冷やす。
+Disintegration	分解
+rapidly resonating	激しく共鳴する
+You disintegrate nearby matter.	近くの物質を分解する。
+Domination	支配
+theater of wills	意志の劇場
+<p>You garrote an adjacent creature's mind and control its actions while your own body lies dormant.</p>	<p>隣のクリーチャーの心を締め上げ、自分の体を眠らせたまま、その行動を操る。</p>
+Ego Projection	自我投射
+psychically refractive	精神を屈折させる
+Through sheer force of will, you perform uncanny physical feats.	意志の力だけで、人間離れした身体の技をやってのける。
+Force Bubble	力場の泡
+bubbly	泡立つ
+You generate a forcefield around yourself.	自分のまわりに力場を生み出す。
+Force Wall	力場の壁
+force bastion	力の砦
+You generate a wall of force that protects you from your enemies.	敵から身を守る力の壁を生み出す。
+Kindle	着火
+kindling	焚きつけの
+<p>You ignite a small fire with your mind.</p><br /><statline Name="Range" DisplayName="Range" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>心の力で小さな火をつける。</p><br /><statline Name="Range" DisplayName="射程" /><statline Name="Cooldown" DisplayName="クールダウン" />
+Light Manipulation	光操作
+illuminated	照らされた
+<p>You manipulate light to your advantage.</p>	<p>光を操って自分に有利にする。</p>
+Mass Mind	集合精神
+mindmoot	心の寄り合い
+<p>You tap into the aggregate mind and steal power from other espers.</p>	<p>集合精神につながり、ほかのエスパーから力を盗む。</p>
+Mental Mirror	精神の鏡
+mirrorsteppe	鏡の草原
+<p>You reflect mental attacks back at your attackers.</p>	<p>精神攻撃を、攻撃してきた者にはね返す。</p>
+Precognition	予知
+future site	未来の地
+<p>You peer into your near future.</p>	<p>近い未来をのぞき見る。</p>
+Psychometry	サイコメトリー
+retrocognate	過去を知る
+<p>You read the history of artifacts by touching them, learning what they do and how they were made.</p>	<p>遺物に触れてその来歴を読み、何をする物か、どう作られたかを知る。</p>
+Pyrokinesis	パイロキネシス
+flame meadow	炎の草原
+<p>You heat a nearby area with your mind.</p>	<p>心の力で近くの範囲を熱する。</p>
+<switch Name="LevelMatch"><case Value="true"><p>Toasts affected area over 3 rounds</p></case><case Value="raise"><p>{{rules|Increased toast temperature intensity}}</p></case><default><p>{{rules|Decreased toast temperature intensity}}</p></default></switch><statline Name="Range" DisplayName="Range" /><statline Name="Area" DisplayName="Area" /><statline Name="DamageRound1" DisplayName="Round 1 damage" /><statline Name="DamageRound2" DisplayName="Round 2 damage" /><statline Name="DamageRound3" DisplayName="Round 3 damage" /><statline Name="Cooldown" DisplayName="Cooldown" />	<switch Name="LevelMatch"><case Value="true"><p>範囲を3ラウンドかけて焼く</p></case><case Value="raise"><p>{{rules|焼く温度の強さが上がる}}</p></case><default><p>{{rules|焼く温度の強さが下がる}}</p></default></switch><statline Name="Range" DisplayName="射程" /><statline Name="Area" DisplayName="範囲" /><statline Name="DamageRound1" DisplayName="1ラウンド目のダメージ" /><statline Name="DamageRound2" DisplayName="2ラウンド目のダメージ" /><statline Name="DamageRound3" DisplayName="3ラウンド目のダメージ" /><statline Name="Cooldown" DisplayName="クールダウン" />
+Round 1 damage	1ラウンド目のダメージ
+Round 2 damage	2ラウンド目のダメージ
+Round 3 damage	3ラウンド目のダメージ
+Sense Psychic	精神感知
+naked	むき出しの
+<p>You can sense other mental mutants through the psychic aether.</p><br /><p>You detect the presence of psychic enemies within a radius of <stat Name="Radius" />.</p><p>There's a chance you identify detected enemies.</p>	<p>精神のエーテルを通して、ほかの精神変異者を感じ取れる。</p><br /><p>半径<stat Name="Radius" />以内にいる精神の敵の存在を察知する。</p><p>察知した敵の正体が分かることがある。</p>
+Spacetime Vortex	時空の渦
+warped	ゆがんだ
+<p>You sunder spacetime, sending things nearby careening through a tear in the cosmic fabric.</p>	<p>時空を引き裂き、近くの物を宇宙の織物の裂け目へと吹き飛ばす。</p>
+Stunning Force	衝撃の力
+telekinetic	念動の
+<p>You invoke a concussive force in a nearby area, throwing enemies back and stunning them.</p>	<p>近くの範囲に衝撃の力を呼び起こし、敵を吹き飛ばして気絶させる。</p>
+Sunder Mind	精神破壊
+psychic graveyard	精神の墓場
+<p>You sunder the mind of an enemy, leaving them reeling in pain.</p>	<p>敵の心を引き裂き、痛みによろめかせる。</p>
+Syphon Vim	活力吸収
+slaughterfield	屠りの野
+<p>You bond with a nearby organic creature and leech its life force.</p>	<p>近くの生き物と結びつき、その生命力を吸い取る。</p>
+Telepathy	テレパシー
+telepathic	心の通う
+<p>You may communicate with others through the psychic aether.</p><br /><p>Chat with anyone in vision</p><p>Takes you much less time to issue orders to companions</p>	<p>精神のエーテルを通して、ほかの者と意思を通わせられる。</p><br /><p>見えている相手なら誰とでも話せる</p><p>仲間に指示を出す時間がずっと短くなる</p>
+Teleportation	テレポート
+spacetime karst	時空のカルスト
+<p>You teleport to a nearby location.</p>	<p>近くの場所へテレポートする。</p>
+Teleport Other	他者テレポート
+hermitage	隠れ里
+<p>You teleport an adjacent creature to a random nearby location.</p>	<p>隣のクリーチャーを、近くのランダムな場所へテレポートさせる。</p>
+Time Dilation	時間の遅延
+time prism	時のプリズム
+<p>You distort time around your person in order to slow down your enemies.</p>	<p>自分のまわりの時間をゆがめ、敵の動きを遅くする。</p>
+Temporal Fugue	時間遁走
+spacetime hub	時空の結節点
+<p>You quickly pass back and forth through time creating multiple copies of yourself.</p>	<p>時間をすばやく行き来して、自分の写し身をいくつも作り出す。</p>
+{{R|Mental Defects}}	{{R|精神の欠陥}}
+Amnesia	健忘
+pastless	過去のない
+<p>You forget things and places.</p><br /><p>Whenever you learn a new secret, there's a small chance you forget a secret.</p><p>Whenever you return to a map you previously visited, there's a small chance you forget the layout.</p>	<p>物事や場所を忘れる。</p><br /><p>新しい秘密を知るたび、わずかな確率で秘密を1つ忘れる。</p><p>前に訪れたマップに戻るたび、わずかな確率でその地形を忘れる。</p>
+Blinking Tic	瞬間移動癖
+blinking	明滅する
+<p>You teleport about uncontrollably.</p><br /><p>Small chance each round you're in combat that you randomly teleport to a nearby location.</p>	<p>意図せずあちこちにテレポートしてしまう。</p><br /><p>戦闘中は毎ラウンド、わずかな確率で近くのランダムな場所へテレポートする。</p>
+Dystechnia	機械音痴
+regressive	退行した
+<p>You are befuddled by technological complexity.</p><br /><p>You're much worse at examining artifacts.</p><p>You can't have artifacts identified for you because you don't understand their explanations.</p><p>When you fail severely during artifact examination, the artifact explodes.</p>	<p>技術の複雑さに頭が混乱する。</p><br /><p>遺物を調べるのがずっと下手になる。</p><p>説明が理解できないので、遺物を鑑定してもらうこともできない。</p><p>遺物の調査でひどく失敗すると、その遺物が爆発する。</p>
+Evil Twin	邪悪な双子
+selfmoot	自分たちの寄り合い
+<p>Acting on some inscrutable impulse, a parallel version of yourself travels through space and time to destroy you.</p><br /><p>Each time you embark on a new location, there's a small chance your evil twin has tracked you there and attempts to kill you.</p>	<p>計り知れない衝動にかられて、並行世界の自分が時空を越えてあなたを滅ぼしにやって来る。</p><br /><p>新しい場所に踏み込むたび、わずかな確率で邪悪な双子があとを追ってきて、あなたを殺そうとする。</p>
+Narcolepsy	ナルコレプシー
+drowsy	まどろむ
+<p>You fall asleep involuntarily from time to time.</p><br /><p>Small chance each round you're in combat that you fall asleep for 20-29 rounds.</p>	<p>ときどき意図せず眠り込んでしまう。</p><br /><p>戦闘中は毎ラウンド、わずかな確率で20～29ラウンド眠り込む。</p>
+Psionic Migraines	精神性偏頭痛
+blaring	鳴り響く
+<p>You suffer from powerful psionic migraines that render your head extremely sensitive.</p><br /><p>You can't wear hats or helmets.</p>	<p>激しい精神性の偏頭痛に苦しみ、頭がひどく敏感になっている。</p><br /><p>帽子も兜もかぶれない。</p>
+Quantum Jitters	量子のゆらぎ
+jittery	ゆらぐ
+<p>Your willful acts sometimes dent spacetime.</p><br /><p>Whenever you use an activated ability, there's a small chance your focus slips and you dent spacetime in the local region, causing 1-2 spacetime vortices to appear. This chance increases the longer you go without using an activated ability.</p>	<p>意志による行いが、ときどき時空をへこませる。</p><br /><p>発動型アビリティを使うたび、わずかな確率で集中が途切れて近くの時空をへこませ、時空の渦を1～2個生じさせる。この確率は、発動型アビリティを使わない時間が長いほど上がる。</p>
+Socially Repugnant	嫌われ者
+wretchmoot	嫌われ者の寄り合い
+<p>Others find it difficult to tolerate you in social settings.</p><br /><p>-50 reputation with every faction</p>	<p>人づきあいの場で、ほかの者はあなたに我慢がならない。</p><br /><p>すべての勢力からの評判-50</p>

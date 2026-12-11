@@ -65,7 +65,7 @@ You learn {{W|=skill.name=}}!	{{W|=skill.name=}}を覚えた！
 serving	皿
 =item.A.name= into =servingNum= =servingType.pluralize#servingNum= of =servingName=	=item.A.name=を=servingName==servingNum==servingType=に
 =item.a.name= into =servingNum= =servingType.pluralize#servingNum= of =servingName=	=item.a.name=を=servingName==servingNum==servingType=に
-=num= =item.pluralize= into =servingNum= =servingType.pluralize#servingNum= of =servingName=	=item.pluralize= =num=個を=servingName==servingNum==servingType=に
+=num= =item.pluralize= into =servingNum= =servingType.pluralize#servingNum= of =servingName=	=item.shortsingle= =num=個を=servingName==servingNum==servingType=に
 =item.DisplayNameOnlyDirect=: how many do you want to preserve? (max =equals= =item.count=)	=item.DisplayNameOnlyDirect=: いくつ保存食にしますか？（最大 =item.count=）
 You preserved:\n\n=preserveItem=.	保存食にした:\n\n=preserveItem=
 \n{{y|[up to =n= remaining]}}	\n{{y|[あと=n=個まで]}}

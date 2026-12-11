@@ -261,8 +261,8 @@ def main():
         seen.add(key)
         bare = MARKUP_RE.sub("", VAR_RE.sub("", sid))
         if (not re.search(r"[A-Za-z]{2,}", bare) and not VERB_VAR_RE.search(sid)
-                and (ctx, sid) not in CTX_DICT):
-            continue  # 訳す語が無い（記号・色指定・変数・"A-Z" のような 1 文字だけ）
+                and (ctx, sid) not in CTX_DICT and sid not in d):
+            continue  # 訳す語が無い（記号・色指定・変数・"A-Z" のような 1 文字だけ）。手訳に書いたもの（|pluralize を外す等）は出す
         if (ctx, sid) in CTX_DICT:
             ja, how = CTX_DICT[(ctx, sid)], "dict"
         else:

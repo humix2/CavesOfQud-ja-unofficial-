@@ -50,13 +50,13 @@
   <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Beak with fast progression." Value="種族特性: くちばし（成長速い）" />
   <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Tail with medium progression." Value="種族特性: 尾（成長普通）" />
   <string Context="genotype.Mutated Bird.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
-  <string Context="genotype.Mutated Bird.extrainfo" ID="6 mutation points" Value="変異ポイント 6" />
+  <string Context="genotype.Mutated Bird.extrainfo" ID="10 mutation points" Value="変異ポイント 10" />
   <string Context="genotype.Mutated Bird.extrainfo" ID="Ego-tilted attribute progression." Value="エゴ寄りの能力値の成長" />
   <string Context="genotype.Mutated Bird.extrainfo" ID="Starts knowing ten pieces of gossip." Value="噂話を10個知った状態で始まる" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Claws rank 2 with fast progression." Value="種族特性: 爪（ランク2、成長速い）" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Muzzle with fast progression." Value="種族特性: 鼻づら（成長速い）" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Tail rank 2 with fast progression." Value="種族特性: 尾（ランク2、成長速い）" />
-  <string Context="genotype.Mutated Cat.extrainfo" ID="Species traits: Night Vision and Thick Fur." Value="種族特性: 暗視、密毛" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Species traits: Night Vision, Thick Fur, and Carnivorous." Value="種族特性: 暗視、密毛、肉食" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="8 mutation points" Value="変異ポイント 8" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="+2 Agility" Value="敏捷 +2" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Agility-tilted attribute progression." Value="敏捷寄りの能力値の成長" />
@@ -67,11 +67,11 @@
   <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
   <string Context="genotype.Mutated Chameleon.extrainfo" ID="8 mutation points" Value="変異ポイント 8" />
   <string Context="genotype.Mutated Chameleon.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
-  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Can camoflouge to avoid detection by hostile creatures." Value="周囲に溶け込み、敵に見つからないようにできる" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Can camouflage to avoid detection by hostile creatures." Value="周囲に溶け込み、敵に見つからないようにできる" />
   <string Context="genotype.Mutated Crab.extrainfo" ID="Species trait: Giant Claw with fast progression." Value="種族特性: 巨大なはさみ（成長速い）" />
   <string Context="genotype.Mutated Crab.extrainfo" ID="Species trait: Carapace with medium progression." Value="種族特性: 甲殻（成長普通）" />
   <string Context="genotype.Mutated Crab.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
-  <string Context="genotype.Mutated Crab.extrainfo" ID="4 mutation points" Value="変異ポイント 4" />
+  <string Context="genotype.Mutated Crab.extrainfo" ID="6 mutation points" Value="変異ポイント 6" />
   <string Context="genotype.Mutated Crab.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
   <string Context="genotype.Mutated Crab.extrainfo" ID="Has many limbs." Value="肢がたくさんある" />
   <string Context="genotype.Mutated Crab.extrainfo" ID="Can rifle through trash for a chance at a random item." Value="ごみをあさって、ランダムなアイテムを見つけられることがある" />
@@ -96,7 +96,7 @@
   <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Snout with medium progression." Value="種族特性: 鼻先（成長普通）" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Species defect: Amphibious." Value="種族の欠点: 両生" />
-  <string Context="genotype.Mutated Frog.extrainfo" ID="10 mutation points" Value="変異ポイント 10" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="12 mutation points" Value="変異ポイント 12" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Greatly reduced Jump cooldown and can jump over creatures." Value="ジャンプのクールダウンが大きく短く、クリーチャーを跳び越えられる" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="+2 Jump range and additional +1 every 8 levels." Value="ジャンプの射程 +2、さらに8レベルごとに +1" />

@@ -1,2 +1,285 @@
-# 手訳。英文<TAB>訳
+# 食べ物（Foods）の手訳。英文<TAB>訳
+# xtagGrammar の iArticle（some）・adjunctNoun（portion など）・massNoun（true/false。真偽値）は英語の文法用なので訳さない
 {{nectar|nectar}}	{{nectar|蜜}}
+{{y|[{{C|=number=}} =number.pluralize:serving=]}}	{{y|[{{C|=number=}}食分]}}
+The meat is tough but the meal is filling.	肉は硬いが、腹はふくれる。
+{{r|raw bear meat}}	{{r|生のクマ肉}}
+Raw bear flesh is tinctured in its own spilled blood.	生のクマの肉が、こぼれた自らの血に染まっている。
+It tastes awful, but it meets the bare necessities.	ひどい味だが、最低限の腹の足しにはなる。
+{{r|raw pig meat}}	{{r|生のブタ肉}}
+Raw pig flesh is tinctured in its own spilled blood.	生のブタの肉が、こぼれた自らの血に染まっている。
+It would taste better salted.	塩を振ればもっとうまいだろう。
+{{r|raw boar meat}}	{{r|生のイノシシ肉}}
+Raw boar flesh is tinctured in its own spilled blood.	生のイノシシの肉が、こぼれた自らの血に染まっている。
+{{r|raw barkbiter meat}}	{{r|生のバークバイター肉}}
+Raw barkbiter flesh is tinctured in its own spilled blood.	生のバークバイターの肉が、こぼれた自らの血に染まっている。
+{{y|raw beetle meat}}	{{y|生の甲虫肉}}
+Bug muscle is heaped and plated on broken shell.	虫の筋肉が、割れた殻の上に盛りつけてある。
+The taste is bitter and salty.	苦くて塩辛い。
+{{r|raw goat meat}}	{{r|生のヤギ肉}}
+Raw goat flesh is tinctured in its own spilled blood.	生のヤギの肉が、こぼれた自らの血に染まっている。
+The meat strips dissolve into salt and fat.	細切りの肉が、塩と脂に溶けていく。
+{{r|raw scorpiock meat}}	{{r|生のスコーピオック肉}}
+Bug muscle is heaped and plated on broken exobone.	虫の筋肉が、割れた外骨格の上に盛りつけてある。
+It's tangy.	ぴりっと酸っぱい。
+{{r|raw frog meat}}	{{r|生のカエル肉}}
+Frog leg is tinctured in its own spilled blood.	カエルの脚が、こぼれた自らの血に染まっている。
+{{Y|raw fish meat}}	{{Y|生の魚肉}}
+Flesh of cheek and jowl is tinged with the smell of salt.	頬とあごの身に、かすかに潮の香りがする。
+It's flaky and tasty.	ほろほろとほぐれて、うまい。
+{{r|raw worm meat}}	{{r|生のワーム肉}}
+Worm flesh is tinctured in its own spilled slick.	ワームの肉が、こぼれた自らの粘液に染まっている。
+{{G|dawnglider tail}}	{{G|ドーングライダーの尾}}
+A mosaic of keeled scales coils like a wound rope. It's crusted with char and smells like smoke.	竜骨状のうろこのモザイクが、巻いた縄のようにとぐろを巻いている。焦げがこびりつき、煙のにおいがする。
+It tastes of spiced char with a swelling heat.	スパイスの効いた焦げの味がして、じわじわと熱さが広がる。
+{{r|albino ape heart}}	{{r|白子猿の心臓}}
+A four-chambered slab of wet and raw tissue slumps under its own sopping weight.	濡れた生の組織でできた四つの部屋の塊が、たっぷり含んだ水気の重みでたわんでいる。
+It's chewy and tastes of warm rust.	歯ごたえがあり、温かい錆の味がする。
+{{r|ogre ape heart}}	{{r|鬼猿の心臓}}
+{{K|black puma}} haunch	{{K|黒ピューマ}}の腿肉
+Pinches of opal black fur stick to the wet leg meat.	濡れた脚の肉に、オパールのような黒い毛がところどころ貼りついている。
+Smokey and tasty.	燻されていて、うまい。
+{{r|tongue twist}}	{{r|舌のねじり}}
+A triad of tongues are twined together in a fibrous twist. They gleam with a coat of saliva.	三枚の舌が、筋張ったねじれに編み合わされている。唾液にまみれて光っている。
+The taste is familiar on your tongue.	舌になじみのある味がする。
+eyeless crab legs	メクラガニの脚
+Jointed and spined legs are arrayed in a pool of bone jelly.	節ととげのある脚が、骨のゼリーのたまりに並べてある。
+eyeless king crab legs	メクラタラバガニの脚
+Enormous jointed and spined legs are arrayed in a pool of bone jelly.	節ととげのある巨大な脚が、骨のゼリーのたまりに並べてある。
+{{R|fire ant gaster}}	{{R|ヒアリの腹部}}
+A halo of smoke lifts off the calcified orb.	石灰化した球から、煙の輪が立ちのぼっている。
+It's a tough chew with red-hot spice.	噛みごたえが強く、焼けつくように辛い。
+{{W|spark tick scutum}}	{{W|スパークティックの背板}}
+A paper-thin bowl of bone is etched with the bright and furcate marks of lightning.	紙のように薄い骨の椀に、枝分かれした稲妻の跡が明るく刻まれている。
+It crackles on your taste buds.	舌の上でぱちぱちとはじける。
+{{B|voider gland}}	{{B|ヴォイダーの腺}}
+It melts in your mouth.	口の中でとろける。
+Space is partitioned across three displacement chambers to create negative pressure around the shunting organ.	空間が三つの転位室に仕切られ、転送器官のまわりに負圧を生んでいる。
+{{m|psychal gland}}	{{m|精神腺}}
+A labyrinth of nerves poke through their limpid tissue wrapper.	迷路のような神経が、澄んだ組織の包みから突き出している。
+The gland ruptures with a pop and fills your mouth with a cold fluid. Someone else's memories seep into your own	腺がぷちりと破れ、冷たい液が口を満たす。誰かの記憶が、自分の記憶にしみ込んでくる
+{{Y|compacted bone matter}}	{{Y|圧縮された骨の塊}}
+Ageless bone was pulverized and compacted inside the scarred intestine of a bone worm.	太古の骨が、ボーンワームの傷だらけの腸の中で砕かれ、固められたもの。
+There's a satisfying crunch.	心地よい歯ごたえがある。
+The gland ruptures with a pop and fills your mouth with its foul fluid.	腺がぷちりと破れ、ひどい味の液が口を満たす。
+{{r|flamebeard gland}}	{{r|フレイムビアードの腺}}
+Aromatic dew dampens the deflated flaps of tissue and scorches the surrounding air.	香る露がしぼんだ組織のひだを湿らせ、まわりの空気を焦がしている。
+{{R|elder flamebeard gland}}	{{R|長老フレイムビアードの腺}}
+{{c|sleetbeard gland}}	{{c|スリートビアードの腺}}
+Aromatic dew dampens the deflated flaps of tissue and freezes the surrounding air.	香る露がしぼんだ組織のひだを湿らせ、まわりの空気を凍らせている。
+{{c|elder sleetbeard gland}}	{{c|長老スリートビアードの腺}}
+{{g|tartbeard gland}}	{{g|タートビアードの腺}}
+Aromatic dew dampens the deflated flaps of tissue and stings the surrounding air.	香る露がしぼんだ組織のひだを湿らせ、まわりの空気をぴりつかせている。
+{{G|elder tartbeard gland}}	{{G|長老タートビアードの腺}}
+{{y|nullbeard gland}}	{{y|ヌルビアードの腺}}
+Aromatic dew dampens the deflated flaps of tissue and polarizes the surrounding air.	香る露がしぼんだ組織のひだを湿らせ、まわりの空気を偏らせている。
+{{Y|elder nullbeard gland}}	{{Y|長老ヌルビアードの腺}}
+{{g|gallbeard gland}}	{{g|ゴールビアードの腺}}
+{{G|elder gallbeard gland}}	{{G|長老ゴールビアードの腺}}
+{{w|dreambeard gland}}	{{w|ドリームビアードの腺}}
+Aromatic dew dampens the deflated flaps of tissue and makes humid the surrounding air.	香る露がしぼんだ組織のひだを湿らせ、まわりの空気を湿らせている。
+{{W|elder dreambeard gland}}	{{W|長老ドリームビアードの腺}}
+{{c|stillbeard gland}}	{{c|スティルビアードの腺}}
+Aromatic dew dampens the deflated flaps of tissue and arrests the surrounding air.	香る露がしぼんだ組織のひだを湿らせ、まわりの空気を止めている。
+{{C|elder stillbeard gland}}	{{C|長老スティルビアードの腺}}
+{{b|mazebeard gland}}	{{b|メイズビアードの腺}}
+Aromatic dew dampens the deflated flaps of tissue and obfuscates the surrounding air.	香る露がしぼんだ組織のひだを湿らせ、まわりの空気をかき乱している。
+{{B|elder mazebeard gland}}	{{B|長老メイズビアードの腺}}
+{{W|yondercane}}	{{W|ヨンダーケイン}}
+The fluted stem of tasseled yonderbrush bends to a farpoint out of focus.	房のついたヨンダーブラッシュの溝のある茎が、ぼやけた彼方の一点へとしなっている。
+It tastes like far away.	遠くの味がする。
+vinewafer	ヴァインウエハース
+A little nub of cork swells with moisture. It was watered over hot weeks by a splayed frond, vested with inhuman patience, who sucked one mote of rain from a hundred-mile wind.	コルクの小さなこぶが水気でふくらんでいる。広がった葉が、人ならぬ忍耐で百マイルの風から一粒の雨を吸い取り、暑い幾週ものあいだ潤してきたものだ。
+{{K|dreadroot tuber}}	{{K|ドレッドルートの塊茎}}
+Earth scars brook the cinnamon bulb, warped by the pressures of soil and chrome to a shape that encodes a chiliad of ruin.	シナモン色の球根に大地の傷が走っている。土とクロームの圧力にゆがめられ、千年の荒廃を刻んだ形になっている。
+starapple	スターアップル
+Juice drips off the bright skin sheathing the quincunx core. To eyes wet with hunger, it shines like a garnet in the vulcan salt.	五つ目の芯を包む鮮やかな皮から果汁がしたたる。飢えに潤んだ目には、火山の塩の中のガーネットのように輝いて見える。
+spine fruit	とげの実
+A rib of fractus shoots a wet and pointy pear off its sunbloated greenery.	フラクタスの肋が、日にふくれた緑から、みずみずしく尖った洋ナシを突き出している。
+plump mushroom	ふっくらキノコ
+Beneath a cap of spread gills, the stem contours to a bursting waist. The fungus is fat on the dead of its sliver of loam.	ひだを広げた傘の下で、柄がはちきれそうな胴へとふくらんでいる。わずかな土の中の死骸を糧に肥えたキノコだ。
+smoldered mushroom	燻しキノコ
+The truffle is encrusted with a wine-colored char residue born of gases unknown to the world-surface. Deep, deep in the earth and across the Pale Sea, it was smoldered to succulence.	地上では知られぬガスから生まれた、ワイン色の焦げがトリュフにこびりついている。大地の奥深く、蒼白の海の向こうで、汁気たっぷりに燻されたものだ。
+{{C|luminous}} hoarshroom	{{C|光る}}霜キノコ
+Rime sparkles on the lampshade cap that glows with soft biolumin.	やわらかな生物光を放つランプシェードのような傘に、霧氷がきらめいている。
+Duration: 180-220 rounds\nYou cast light in radius 2.\nFor the first 5 rounds after imbibing, you gain 0.6 hit points per level (minimum 3) each round.\n+20 cold resistance\nYou cannot be poisoned.	持続時間：180-220ラウンド\n半径2を照らす。\n摂取から5ラウンドのあいだ、毎ラウンド、レベルあたり0.6（最低3）のHPを回復する。\n冷気耐性+20\n毒を受けない。
+{{o|Eater's flesh}}	{{o|喰らう者の肉}}
+Sight senses blur on spongent craters of a swollen coral moon. Is this the flesh of gods?	ふくれたサンゴの月の、海綿のようなクレーターを見ていると目がかすむ。これが神々の肉なのだろうか？
+{{lah|lah petals}}	{{lah|ラーの花びら}}
+Pungent, ochre-toned petals look like an aromatic herb, but their savory flavor is closer to broth than tisane.	鼻をつく黄土色の花びらは香草のように見えるが、その風味はハーブティーよりもスープに近い。
+Savory, but not particularly satisfying.	風味はいいが、あまり腹にはたまらない。
+clump of {{C|grave moss}}	{{C|墓苔}}のかたまり
+Bleached cyan grave moss has grown into a rare and supple clump.	色あせた青緑の墓苔が、珍しくしなやかなかたまりに育っている。
+It crunches into flakes in your mouth.	口の中でさくさくと崩れる。
+{{W|banana}}	{{W|バナナ}}
+Its spline is richly hued in ripeness, and Spindle glitter dots the peel.	熟して筋が色濃くなり、皮にはスピンドルのきらめきが点々と散っている。
+{{w|yuckwheat stem}}	{{w|ヤックウィートの茎}}
+It tastes disgustingly bitter.	吐き気がするほど苦い。
+Children cry at the crisp snip of a yuckwheat stem, as they have for hundreds of years. They bawl, and flail, and writhe from their mothers' grasps, deaf to reassurances of the plant's medical potency. Snipped and crushed, the stem tastes acidic on their tongues and their faces contort in children's agony. But they sleep better at night, so their mothers say.	ヤックウィートの茎をぱちんと切る音がすると、子どもたちは泣き出す。何百年も前からそうだ。泣きわめき、暴れ、薬効があるのだとなだめる声にも耳を貸さず、母親の腕の中で身をよじる。切って潰した茎は舌に酸っぱく、子どもらしい苦悶に顔がゆがむ。それでも夜はよく眠れるのだと、母親たちは言う。
+lagroot tuber	ラグルートの塊茎
+Starchy dendrites were slashed from the earth and shaved down.	でんぷん質の枝根を土から切り取り、削ったもの。
+{{K|vanta petals}}	{{K|ヴァンタの花びら}}
+Light drips off the lunes' boundaries of influence and seeps into the void.	三日月形の花びらの縁から光がしたたり、虚無へとしみ込んでいく。
+They're freezing with the absence of heat and light.	熱も光もなく、凍えるように冷たい。
+{{m|urberry}}	{{m|原初の実}}
+Prototypically delicious.	典型的なまでにおいしい。
+Earth-dense juice pressures the berry skin into a perfect and light-curving sphere. Inside, a pip encodes a millionfold instruction set for the shape of shapes.	大地のように濃い果汁が皮を押し広げ、光を曲げるほど完璧な球にしている。中の種には、あらゆる形の形を決める百万重の命令が刻まれている。
+{{C-C-c-m-m-c-C-C sequence|arsplice}} seed	{{C-C-c-m-m-c-C-C sequence|アースプライス}}の種
+Millennia of chymified metropolis that's fed the grass-coral-fungi hybrid shadow-forking in its guts are resorbed inside the seed coat of an eco wad.	草とサンゴと菌の混成体を、その内で影のように枝分かれさせながら養ってきた、幾千年分の消化された大都市。それが生態の塊の種皮の内に吸い戻されている。
+Beams of snug warmth sprout like fractals inside your body.	心地よい温もりの光が、体の中でフラクタルのように芽吹く。
+{{B|bop cheek}}	{{B|ボップの頬肉}}
+It's a choice cut of laminated sponge. It jiggles to the touch.	層になった海綿の上等な切り身。触るとぷるぷる揺れる。
+It's chewier than anything you've eaten before.	これまで食べたどんなものより歯ごたえがある。
+{{Y|mirror shard}}	{{Y|鏡のかけら}}
+A shard of glass shines on sharp edges, its crack patterns characteristic of geologic pressure-tempering.	鋭い縁の光るガラス片。ひびの模様は、地質の圧力で焼き入れされたものに特有のものだ。
+It's sharp and shimmering.	鋭く、きらきらしている。
+bundle of noisegrass	ノイズグラスの束
+Starbright grass peaked at a local maximum of meaning and then was cut and bundled.	星のように明るい草が、意味の極大に達したところで刈られ、束ねられたもの。
+It tastes of fuzz.	ざらついた雑音のような味がする。
+{{r|qudzu stem}}	{{r|クードズの茎}}
+A stalk of red celery is floured in the abraded dust of centuries.	赤いセロリの茎が、何世紀ものあいだに削れた塵にまぶされている。
+{{R|lover's blossom}}	{{R|恋人の花}}
+The heart of the jilted lover burns under embered petals, pinched to anguish in citrine anthers and laid on a weeping bed of sepal jade.	捨てられた恋人の心が、熾火のような花びらの下で燃えている。黄水晶の葯に苦悶へと締めつけられ、翡翠のがくの泣き濡れた床に横たえられて。
+humble pie	へりくだりのパイ
+Seasoning the minced meat that's trapped under the crust is a smidge of yyffur dust, shaved from the stalk of the eponymous mushroom and finely ground. The whole mushroom is much too powerful for a mammalian psyche (consuming one would obliterate the ego in mere moments), but a smidge of dust on a tasty pie can remind one of one's place in the cosmos.	パイ皮の下に閉じ込められたひき肉には、イッファーの粉がひとつまみ効かせてある。同じ名のキノコの柄から削り、細かく挽いたものだ。キノコをまるごと食べれば哺乳類の心には強すぎる（一本で、自我はあっという間に消し飛ぶ）。だが、おいしいパイにひとつまみの粉なら、宇宙における自分の分際を思い出させてくれる。
+-1 Ego permanently	自我が永久に-1
+It tastes bitter.\nYour {{Y|Ego}} is reduced by {{C|1}}	苦い味がする。\n{{Y|自我}}が{{C|1}}下がった
+{{G|ripe cucumber}}	{{G|熟したキュウリ}}
+A long and warted neck of mint green was fruited on a fertile vine and picked crisp.	ミントグリーンのいぼのある長い首が、肥えたつるに実り、みずみずしいうちに摘まれたもの。
+The bite is crisp, and then it bursts into water.	かじるとしゃきっとして、それから水がはじける。
+{{m|taco suprema}}	{{m|タコ・スプレマ}}
+A divine crisp dissolves into salted manna.	神々しいほどの歯ざわりが、塩味のマナへと溶けていく。
+Thin and ancient paper, a palimpsest of grease, wraps the crisp saddle of fried wafer. Seven strata of congealed nectar fill the crispy cleft.	油の染みが幾重にも重なった、薄く古びた紙が、揚げた皮のぱりっとした鞍を包んでいる。ぱりぱりの割れ目には、固まった蜜が七層に詰まっている。
+{{crystalline|crystal of Eve}}	{{crystalline|イヴの結晶}}
+Psychal energy hovers near the zero-point as soft fuzz but peaks in the tetrahedral habit. This crystal was cracked off a root-bouquet before the system could develop chime-sentience. It vibrates with nascent thought and feeling.	精神の力は、やわらかなざわめきとしてゼロ点の近くを漂うが、四面体の結晶ではその頂に達する。この結晶は、根の花束が鐘の音の知性を育むより前に割り取られたものだ。芽生えたばかりの思考と感情に震えている。
+The crystal shatters and concentrated thoughtstuff swells in tide and soaks your mind.	結晶が砕け、濃縮された思考の素が潮のように満ちて心にしみ込む。
+hunk of {{W|cheese}}	{{W|チーズ}}のかたまり
+Cheesecloth sticks to the greasy faces of a pigwrought cuboid. For two years microbes have colonized its faces, ripening it to high taste.	豚の乳で作った直方体の脂ぎった面に、チーズクロスが貼りついている。二年のあいだ微生物がその面に住みつき、豊かな味に熟成させた。
+{{r|rubber tree seed}}	{{r|ゴムの木の種}}
+Smooth and sunstriped shells insulate the explosive treeshoot to come.	日の縞が入ったなめらかな殻が、やがて勢いよく伸びる若木を包み守っている。
+{{R|starapple jam}}	{{R|スターアップルのジャム}}
+Sweet starapples were mashed, set over an open flame, left out to cool, and jarred for later use. Bits of stringy pulp lay suspended in the fruity aether.	甘いスターアップルを潰して直火にかけ、冷ましてから、あとで使うために瓶に詰めたもの。筋のある果肉のかけらが、果実のエーテルの中に浮かんでいる。
+{{M|spine fruit jam}}	{{M|とげの実のジャム}}
+The spiny fruit of fracti were mashed, set over an open flame, left out to cool, and jarred for later use. Bits of spiny pulp lay suspended in the fruity aether.	フラクタスのとげのある実を潰して直火にかけ、冷ましてから、あとで使うために瓶に詰めたもの。とげのある果肉のかけらが、果実のエーテルの中に浮かんでいる。
+{{g|vinewafer sheaf}}	{{g|ヴァインウエハースの束}}
+Bunched wafers reaped from the moisture-sucking watervine plant and bound by twine.	水を吸うウォーターヴァインから摘んだウエハースを集め、ひもで束ねたもの。
+{{K|pickled mushrooms}}	{{K|キノコの酢漬け}}
+Plucked from the dirt, they live their new lives wading in the brine.	土から摘まれ、塩水に浸かって新しい暮らしを送っている。
+{{C|freeze-dried hoarshrooms}}	{{C|凍結乾燥した霜キノコ}}
+Wrinkled toadstools were cooled and dehydrated in their own hoarfrost.	しわの寄ったキノコを、自らの霜で冷やして水気を抜いたもの。
+{{g|pickles}}	{{g|ピクルス}}
+Warted fruits are set as islands in an ocean of brine and jarred in a world glass. They rot at salt's pace now.	いぼのある実が塩水の海に島のように浮かべられ、ひとつの世界のようなガラス瓶に詰められている。今は塩の歩みでゆっくりと朽ちていく。
+{{R|fire ant gaster paste}}	{{R|ヒアリの腹部のペースト}}
+Calefaction was ground in a mortar, simmered in brine, and congealed.	熱そのものを乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{W|cured dawnglider tail}}	{{W|塩漬けのドーングライダーの尾}}
+Salt has blanched the prism of colors out of the cuts of coiled meat, but a tinge of the smell of smoke remains.	巻いた肉の切り身からは塩で色のきらめきが抜けたが、煙のにおいがかすかに残っている。
+salthopper chip	ソルトホッパーチップ
+Chitin was shaved from the exoskeletal flank of a caught salthopper and dry-beaten to a snappy crisp.	捕らえたソルトホッパーの外骨格の脇腹からキチン質を削り、乾かして叩き、ぱりっとさせたもの。
+{{Y|phase silk}}	{{Y|位相の絹}}
+Spooled thread cut from the dual-dimensional hearth-mesh of a phase spider.	位相グモの二次元にまたがる巣から切り取り、巻き取った糸。
+{{B|fermented yondercane}}	{{B|発酵させたヨンダーケイン}}
+Weeks old salt crystals line the fluted valleys of a wet stalk.	湿った茎の溝に、何週間もたった塩の結晶が並んでいる。
+{{w|fermented yuckwheat stem}}	{{w|発酵させたヤックウィートの茎}}
+Weeks old salt crystals huddle in the stem's elbowed forks.	茎の曲がった分かれ目に、何週間もたった塩の結晶が身を寄せ合っている。
+{{B|voider gland paste}}	{{B|ヴォイダーの腺のペースト}}
+Air-shunting arciforms were ground in a mortar, simmered in brine, and congealed.	空気を転送する弓形の器官を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{W|spark tick plasma}}	{{W|スパークティックのプラズマ}}
+The scutum was scraped dry, smashed, and ground. Bits of the tick were squeezed of its magnetic lifeblood and vialed.	背板をからからに削って砕き、挽いた。ダニのかけらからは磁気を帯びた血を搾り、小瓶に詰めた。
+dried {{lah|lah petals}}	干した{{lah|ラーの花びら}}
+Dried, these thick yellow-brown petals bear a closer resemblance to meat jerky than most other flowers.	干すと、この分厚い黄褐色の花びらは、たいていの花よりもジャーキーに近くなる。
+{{K|dried vanta petals}}	{{K|干したヴァンタの花びら}}
+Light drips off the dried lunes' boundaries of influence and seeps into the void.	干した三日月形の花びらの縁から光がしたたり、虚無へとしみ込んでいく。
+{{Y|bone meal}}	{{Y|骨粉}}
+Ageless bone was pulverized and compacted inside the scarred intestine of a bone worm. Then it was ground into meal.	太古の骨が、ボーンワームの傷だらけの腸の中で砕かれ、固められたもの。それをさらに挽いて粉にした。
+{{C|crushed grave moss}}	{{C|砕いた墓苔}}
+Grave moss grew into a rare and supple clump, which was then crushed and placed on a spice tray.	珍しくしなやかなかたまりに育った墓苔を砕き、香辛料の皿に載せたもの。
+{{W|mashed lag}}	{{W|ラグのマッシュ}}
+Peeled lagroot tuber was mashed, salted, and jarred.	皮をむいたラグルートの塊茎を潰し、塩をして瓶に詰めたもの。
+{{W|sun-dried banana}}	{{W|干しバナナ}}
+Moisture was baked out of fruit by the salt sun, but Spindle glitter still alights the disc-chip.	塩の太陽に焼かれて水気は抜けたが、輪切りにはまだスピンドルのきらめきが宿っている。
+{{m|psychal gland paste}}	{{m|精神腺のペースト}}
+Memory-soaked nerves were ground in a mortar, simmered in brine, and congealed.	記憶のしみた神経を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{Y|mirror dust}}	{{Y|鏡の粉}}
+An artifact of the mirror world was shattered and ground to fine dust.	鏡の世界の遺物を砕き、細かい粉に挽いたもの。
+{{w|canned Have-It-All}}	{{w|缶詰ハヴ・イット・オール}}
+The stencil on the tin depicts an animal with claws, or are they hooves? Snoods (or horns? antlers?) pucker its nose and brow. Shaggy, knotted fur, or ruffled feathers, sheath it from the heat (or cold).	缶に刷られた絵には、かぎ爪のある動物が描かれている。いや、ひづめだろうか？ 肉垂れ（それとも角？ 枝角？）が鼻と額にしわを寄せている。もじゃもじゃにもつれた毛か、逆立った羽毛が、暑さ（か寒さ）からその身を包んでいる。
+crusty loaf	皮のかたいパン
+Every autumn, many gulch dwellers hike to the Stiltgrounds to purchase the Fall wine. They return to their homes, steep wheat bran in the wine, and leaven dough in their clay ovens. A few are luckier; fungus grove dwellers need only step outside to harvest yeast, and friends to fungi need only shake their yeast-ridden appendages.	毎年秋になると、峡谷に住む多くの者がスティルトの地まで歩いて秋のワインを買いに行く。家に戻るとふすまをワインに浸し、粘土のかまどで生地を発酵させる。もっと運のいい者もいる。キノコの林に住む者は外に出るだけで酵母が採れるし、菌類の友なら酵母だらけの肢を振るだけでいい。
+{{g|Ekuemekiyyen greens}}	{{g|エクエメキイェの青菜}}
+Malachite leaves and pistachios are bound by star twine. The greens puff gallantly at the absence of toxins in the air.	孔雀石色の葉とピスタチオが、星のひもで束ねられている。空気に毒がないことに、青菜は誇らしげに胸を張っている。
+food cube	フードキューブ
+Spongy foodstuff molded into a slate-hued cube of perfect proportions. What forces married the messiness of eating with the precision of cubes?	ふわふわした食べ物を、完璧な比率の石板色の立方体に固めたもの。食べるという散らかった営みと、立方体の精密さを結びつけたのは、いったいどんな力なのだろう？
+{{r|fermented tongue}}	{{r|発酵させた舌}}
+A chopped tongue was soured in its own saliva and twisted around a stick.	刻んだ舌を自らの唾液で酸っぱくし、棒に巻きつけたもの。
+{{B|sliced bop cheek}}	{{B|ボップの頬肉の薄切り}}
+A choice cut of laminated sponge was carved into serving slices. They jiggle to the touch.	層になった海綿の上等な切り身を、取り分けやすく薄切りにしたもの。触るとぷるぷる揺れる。
+{{m-M-m-M sequence|wild}} rice	{{m-M-m-M sequence|ワイルド}}ライス
+Plum-white rice hulls fizzle to the touch and their awns groan an erratic and lyrical sound.	プラムのような白さのもみ殻は触れるとしゅわしゅわと鳴り、のぎは気まぐれで歌うような音を漏らす。
+{{dreamsmoke|dream smoke}}	{{dreamsmoke|夢の煙}}
+Dreamstuff was quickened into memory and bottled before it could evaporate to emotional humidity.	夢の素を記憶へと急がせ、感情の湿り気に蒸発してしまう前に瓶に詰めたもの。
+{{W|barkbiter jerky}}	{{W|バークバイターのジャーキー}}
+Bear flesh was cut into neat strips, salted, and smoked.	クマの肉をきれいな細切りにし、塩をして燻したもの。
+{{w|bear jerky}}	{{w|クマのジャーキー}}
+boar jerky	イノシシのジャーキー
+Boar flesh was cut into neat strips, salted, and smoked.	イノシシの肉をきれいな細切りにし、塩をして燻したもの。
+{{K|beetle jerky}}	{{K|甲虫のジャーキー}}
+Mashed beetle meat was cut into neat strips, salted, and smoked.	潰した甲虫の肉をきれいな細切りにし、塩をして燻したもの。
+{{g|croc jerky}}	{{g|ワニのジャーキー}}
+Croc flesh was cut into neat strips, salted, and smoked.	ワニの肉をきれいな細切りにし、塩をして燻したもの。
+{{Y|crab jerky}}	{{Y|カニのジャーキー}}
+Crab legs were cut into neat strips, salted, and smoked.	カニの脚をきれいな細切りにし、塩をして燻したもの。
+{{w|frog jerky}}	{{w|カエルのジャーキー}}
+Frog meat was cut into neat strips, salted, and smoked.	カエルの肉をきれいな細切りにし、塩をして燻したもの。
+{{w|goat jerky}}	{{w|ヤギのジャーキー}}
+Goat flesh was cut into neat strips, salted, and smoked.	ヤギの肉をきれいな細切りにし、塩をして燻したもの。
+worm jerky	ワームのジャーキー
+Worm meat was cut into neat strips, salted, and smoked.	ワームの肉をきれいな細切りにし、塩をして燻したもの。
+{{W|scorpiock jerky}}	{{W|スコーピオックのジャーキー}}
+Mashed scorpiock meat was cut into neat strips, salted, and smoked.	潰したスコーピオックの肉をきれいな細切りにし、塩をして燻したもの。
+{{Y|fish jerky}}	{{Y|魚のジャーキー}}
+Fish meat was cut into neat strips, salted, and smoked.	魚の肉をきれいな細切りにし、塩をして燻したもの。
+Mist-damp tissues were ground in a mortar, simmered in brine, and congealed.	霧に湿った組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{r|flamebeard gland paste}}	{{r|フレイムビアードの腺のペースト}}
+Scorched tissue was ground in a mortar, simmered in brine, and congealed.	焦げた組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{R|concentrated flamebeard gland paste}}	{{R|濃縮フレイムビアードの腺のペースト}}
+{{c|sleetbeard gland paste}}	{{c|スリートビアードの腺のペースト}}
+Frosted tissue was ground in a mortar, simmered in brine, and congealed.	霜のついた組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{c|concentrated sleetbeard gland paste}}	{{c|濃縮スリートビアードの腺のペースト}}
+{{g|tartbeard gland paste}}	{{g|タートビアードの腺のペースト}}
+Tart tissue was ground in a mortar, simmered in brine, and congealed.	酸っぱい組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{G|concentrated tartbeard gland paste}}	{{G|濃縮タートビアードの腺のペースト}}
+{{y|nullbeard gland paste}}	{{y|ヌルビアードの腺のペースト}}
+Hexagonal tissue was ground in a mortar, simmered in brine, and congealed.	六角形の組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{Y|concentrated nullbeard gland paste}}	{{Y|濃縮ヌルビアードの腺のペースト}}
+{{g|gallbeard gland paste}}	{{g|ゴールビアードの腺のペースト}}
+Toxic tissue was ground in a mortar, simmered in brine, and congealed.	毒のある組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{G|concentrated gallbeard gland paste}}	{{G|濃縮ゴールビアードの腺のペースト}}
+{{w|dreambeard gland paste}}	{{w|ドリームビアードの腺のペースト}}
+Deflated tissue was ground in a mortar, simmered in brine, and congealed.	しぼんだ組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{W|concentrated dreambeard gland paste}}	{{W|濃縮ドリームビアードの腺のペースト}}
+{{c|stillbeard gland paste}}	{{c|スティルビアードの腺のペースト}}
+Still tissue was ground in a mortar, simmered in brine, and congealed.	静まった組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{C|concentrated stillbeard gland paste}}	{{C|濃縮スティルビアードの腺のペースト}}
+{{b|mazebeard gland paste}}	{{b|メイズビアードの腺のペースト}}
+Strange tissue was ground in a mortar, simmered in brine, and congealed.	奇妙な組織を乳鉢ですり潰し、塩水で煮て、固めたもの。
+{{B|concentrated mazebeard gland paste}}	{{B|濃縮メイズビアードの腺のペースト}}
+{{Y|starch}}	{{Y|でんぷん}}
+{{G|lignin}}	{{G|リグニン}}
+congealed {{shade|shade oil}}	固めた{{shade|シェイドオイル}}
+Shade oil was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	シェイドオイルを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+congealed {{blaze|blaze}}	固めた{{blaze|ブレイズ}}
+Blaze was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	ブレイズを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+congealed {{Y|salve}}	固めた{{Y|サルヴ}}
+Salve was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	サルヴを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+{{soul|soul curd}}	{{soul|魂の凝乳}}
+Ubernostrum was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	ユーバーノストラムを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+drop of {{nectar|nectar}}	{{nectar|蜜}}のしずく
+Eaters' nectar was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	喰らう者の蜜を注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+congealed {{G|hulk}} {{w|honey}}	固めた{{G|ハルク}}{{w|ハニー}}
+Hulk honey was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	ハルクハニーを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+congealed {{skulk|skulk}}	固めた{{skulk|スカルク}}
+Skulk was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	スカルクを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+congealed {{love|love}}	固めた{{love|ラブ}}
+Love was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	ラブを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。
+congealed {{rubbergum|rubbergum}}	固めた{{rubbergum|ラバーガム}}
+Rubbergum was extracted from its injector, thickened in the acrid air, and bottled for culinary use.	ラバーガムを注射器から抜き出し、刺激臭のある空気の中でとろみをつけ、料理用に瓶に詰めたもの。

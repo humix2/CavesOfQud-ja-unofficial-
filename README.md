@@ -42,13 +42,15 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 | 言語の登録 | [QudJPLang/Languages.xml](QudJPLang/Languages.xml)。Language の一覧に「日本語」を出します |
 | 日本語フォント | [QudJPLang/JapaneseFont.cs](QudJPLang/JapaneseFont.cs)。Windows 標準の日本語フォントを起動時に登録します。[SubMeshAlphaFix.cs](QudJPLang/SubMeshAlphaFix.cs) は、ツールチップで日本語が透明になる問題を直します |
 | データの訳（アイテム・クリーチャー・変異・書物など） | [tools/build_ja.py](tools/build_ja.py) が、ゲームの雛形 `ExampleLanguage/*.example.xml` に沿って QudJP の訳から `*.ja.xml` を作ります。QudJP の XML に訳が無い項目（スキル名・操作メニュー・能力値など）は、UI 辞書を英文の完全一致で引いて埋めます。QudJP の XML は通常版向けの「データ定義の丸ごと上書き」なので、そのまま置くと DLC 版ではワールド生成が止まります。訳せる部分（名前・説明など）だけを取り出し、古い書き方の変数（`{year}` など）は今の形（`=now.year=`）に直します |
-| 文法 | [QudJPLang/TranslatorJapanese.cs](QudJPLang/TranslatorJapanese.cs)。ゲームが言語「日本語」のときに使う文法クラスです。冠詞を付けない、持ち主を「〇〇の」で前に付ける、列挙を「A、B、C」「AとB」にする、数を算用数字にする、日本語の文字の前後でも改行する、を受け持ちます。この文法クラスを通らない英語の規則（所有格の 's・不定冠詞 a/an・複数形の -s）は [GrammarPatches.cs](QudJPLang/GrammarPatches.cs) で、日本語のときだけ差し替えます |
+| 文法 | [QudJPLang/TranslatorJapanese.cs](QudJPLang/TranslatorJapanese.cs)。ゲームが言語「日本語」のときに使う文法クラスです。冠詞を付けない、持ち主を「〇〇の」で前に付ける、列挙を「A、B、C」「AとB」にする、数を算用数字にする、日本語の文字の前後でも改行する、を受け持ちます。この文法クラスを通らない英語の規則（所有格の 's・不定冠詞 a/an・複数形の -s）は [GrammarPatches.cs](QudJPLang/GrammarPatches.cs) で、日本語のときだけ差し替えます。物の名前を組み立てるとき、日本語の語同士（「彫り刻まれた」＋「青銅の短剣」）の間には空白を入れません（`JapaneseDescriptionBuilder`）。文字数で折り返すときは、全角 1 文字を半角 1.7 文字分と数えます（英語版の 1.5 だと、行末の数文字が次の短い行に落ちていた） |
 | プレイヤーの代名詞 | [QudJPLang/Localization/PronounSets.ja.xml](QudJPLang/Localization/PronounSets.ja.xml)。プレイヤーが主語の文で you → あなた になります |
 | 会話 | QudJP の訳を [tools/conv/](tools/conv/) の自作訳で差し替え、`Strings.Conversations.ja.xml` にまとめます |
 | DLC で増えたデータ | DLC 側のデータ（`StreamingAssets/DLC/Diaspora`）には雛形がありません。build_ja.py の `make_dlc_examples` が、Base の雛形から「どのタグのどの属性を訳すか」を読み取り、DLC の XML から雛形もどき（`tools/report/dlc-examples/DLC.<フォルダ>.<ファイル>.example.xml`）を作ります。訳は [tools/data/DLC.tsv](tools/data/DLC.tsv) の手訳で埋めます。雛形に乗らないもの（遺伝型の説明文・移動手段・スキル）は [QudJPLang/Localization/](QudJPLang/Localization/) に手訳の XML を置きます（例: [Skills.Diaspora.ja.xml](QudJPLang/Localization/Skills.Diaspora.ja.xml)、[Strings.Diaspora.ja.xml](QudJPLang/Localization/Strings.Diaspora.ja.xml)）。同じ名前の手訳 XML があれば、生成したものより優先します |
 | クエストの経験値 | 訳の XML を読むとクエストの定義が読み直され、経験値などが消えます。[tools/fix_quests_xml.py](tools/fix_quests_xml.py) が、元の Quests.xml から訳さない属性を `Quests.ja.xml` に写します |
 | アビリティ欄の能力名 | [QudJPLang/AbilityNamePatch.cs](QudJPLang/AbilityNamePatch.cs)。セーブに英語で保存された能力名を、表示のときだけ UI 辞書で訳します |
-| 取りこぼし対策 | [QudJPLang/Fallback.cs](QudJPLang/Fallback.cs)。多言語対応を通らずコードで英語のまま組み立てられる文（行動のメッセージ・メニュー・ポップアップなど）を、表示の直前に UI 辞書・メッセージのパターン（`Data/ui-*.tsv`）で訳します。QudJP Lite から移植したものです |
+| 本の折り返し | [QudJPLang/BookWrap.cs](QudJPLang/BookWrap.cs)。ゲームは本の文章を空白でしか折り返さないので、日本語を含む段落にだけ、ページを作る前に 1 行の文字数で改行を入れます（QudJP Lite から移植） |
+| マップに浮かぶ文字 | [QudJPLang/MapTextJa.cs](QudJPLang/MapTextJa.cs)。叫び声やダメージ表示など、マップ上に浮かぶ文字を日本語フォントで出します |
+| 取りこぼし対策 | [QudJPLang/Fallback.cs](QudJPLang/Fallback.cs)。多言語対応を通らずコードで英語のまま組み立てられる文（行動のメッセージ・メニュー・ポップアップ・防具の耐性の行など）を、表示の直前に UI 辞書・メッセージのパターン（Data/ui-*.tsv）で訳します。QudJP Lite から移植したものです |
 | コードの中の文（メニュー・メッセージ・ポップアップなど） | 文字列テーブル `Strings.ja.xml` を生成します（下記） |
 
 #### 文字列テーブル（Strings.ja.xml）
@@ -74,6 +76,20 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 | `tools/data/<名前>.tsv` | データの手訳（QudJP の訳より優先）。`<名前>` は雛形のファイル名（`Books`・`Liquids`・`Manual` など）、DLC 分は `DLC` | `英語<TAB>訳`（改行は `\n`）。▶ と前後の空白を無視して引く |
 
 訳の文体・用語集は [docs/translation-style.md](docs/translation-style.md) にあります。チュートリアルは「です・ます」、メッセージログは「だ・である」です。
+
+#### QudJP の訳から自作訳への置き換え
+
+QudJP の訳に頼らず、自作の訳だけにしていく途中です。`tools/data/<名前>.tsv` の手訳は QudJP の訳より優先されるので、分類ごとに手訳で埋めれば、その分類は自作訳に置き換わります。自作の訳だけでどこまで訳せているかは、次のように確かめます。
+
+```powershell
+./deploy.ps1 -NoQudJP   # QudJP の代わりに空のものを使って組み立てる
+```
+
+集計は `tools/report/noqudjp/`（`coverage-data.tsv`・`untranslated.tsv`・`compare.html`）に出ます。配置先も `-ModsPath` を付けなければ `tools/report/noqudjp/Mods` で、ゲームの Mods フォルダと `tools/strings` の集計は書き換えません。
+
+置き換え済みの分類（2026-12-11 時点）: スキル・アビリティ・派閥・千年紀の派閥・カーストと職能・遺伝型・キャラクター作成の画面・DLC のスキル・食べ物・設定・クエスト・ワールドとゾーン名・ワールドマップの地形・ゾーンの地形・壁・能力値・バイオーム・改造・操作メニュー・正体不明の物と料理の効果の種類・突然変異（隠しを含む）・物理現象（ガス）・液体など。自作訳だけのデータの訳ありは約 8,000 / 16,500 件です。残りの大きなものは、クリーチャー・アイテム・家具・隠しオブジェクト・書物（あわせて約 5,700 件）、UI 辞書（QudJP 分 約 8,600 件）、メッセージのパターン（QudJP 分 約 650 件）です。
+
+設定の選択肢（`Values="Fit|▶Fit,Cover|▶Cover"`）は、`値|表示名` の表示名だけを手訳で置き換えます（build_ja.py）。英語の名前の組み立てに使う語（ゾーンの地形の材料名 `stag`、冠詞、真偽値、操作メニューの `preferToHighlight` と同じ綴りの語など）は訳しません。
 
 検査だけをやり直したいときは、次のように実行します。
 
@@ -127,4 +143,5 @@ Lite は、共用の訳データ（`tools/conv`、`tools/ui-*.tsv`、`tools/term
 ## ライセンス・クレジット
 
 - 翻訳データの多くは QudJP（Steam ワークショップ 3718988020、MIT License、© ToaruPen & Contributors）のものです。配置時に `LICENSE-QudJP.txt` を同梱します
+- [QudJPLang/MapTextJa.cs](QudJPLang/MapTextJa.cs)の考え方（浮かぶ文字のフォントの差し替え、タイル文字の粒子の出し直し）は、「ケイブス・オブ・クアド 日本語化パッチ」（髭匠さん、MIT License）を参考にしました。コードは書き直したもので、訳文は使っていません
 - Caves of Qud は Freehold Games の作品です。このリポジトリは非公式の個人プロジェクトで、Freehold Games とは関係ありません

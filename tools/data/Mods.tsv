@@ -5,3 +5,90 @@ melee weapons	近接武器
 armor	防具
 ammo and energy cells	弾薬とエネルギーセル
 grenades	手榴弾
+# TinkerDisplayName は改造メニューでの改造の名前。Description は「名前: 効果」
+lacquered	漆塗り
+Lacquered: This item cannot rust.	漆塗り：この品は錆びない。
+sturdy	頑丈
+Sturdy: This item cannot break.	頑丈：この品は壊れない。
+slender	細身
+Slender: This item weighs less than normal.	細身：この品はふつうより軽い。
+willowy	しなやか
+Willowy: This item weighs much less than normal.	しなやか：この品はふつうよりずっと軽い。
+fitted with suspensors	サスペンサー付き
+jewel-encrusted	宝石ちりばめ
+Jewel-Encrusted: This item is much more valuable than usual and grants the wearer +100 reputation with water barons.	宝石ちりばめ：この品はふつうよりずっと価値が高く、身につけると水の男爵からの評判+100。
+drum-loaded	ドラム弾倉
+Drum-loaded: This weapon may hold 20% additional ammo.	ドラム弾倉：この武器は弾薬を20%多く込められる。
+scoped	スコープ付き
+Scoped: This weapon has increased accuracy.	スコープ付き：この武器は命中率が上がる。
+liquid-cooled	液冷式
+fitted with a beamsplitter	ビームスプリッター付き
+nanon	ナノン
+sharp	鋭利
+Sharp: +1 to penetration rolls	鋭利：貫通ロール+1
+masterwork	名品
+Masterwork: This weapon scores critical hits twice as often.	名品：この武器はクリティカルヒットが2倍出やすい。
+displacer	転位
+morphogenetic	形態形成
+serrated	鋸刃
+Serrated: This weapon has a 3% chance to dismember opponents.	鋸刃：この武器は3%の確率で相手の体の部位を切り落とす。
+gigantic	巨大
+electrified	帯電
+freezing	凍結
+flaming	火炎
+counterweighted	釣り合いおもり付き
+reinforced	補強
+Reinforced: +1 AV	補強：AV+1
+flexiweaved	フレキシ織り
+recycling	リサイクル
+Recycling: This item collects, purifies, and stores up to 8 drams of the wearer's wastewater.	リサイクル：この品は身につけた者の排水を集めて浄化し、8ドラムまでためる。
+disguise	変装
+visored	バイザー付き
+Visored: +1 DV	バイザー付き：DV+1
+padded	詰め物入り
+lanterned	ランタン付き
+Lanterned: This item provides light.	ランタン付き：この品は明かりになる。
+fitted with filters	フィルター付き
+two-faced	二つの顔
+Two-faced: This item grants an additional face slot.	二つの顔：この品は顔の装備枠を1つ増やす。
+of terrifying visage	恐ろしい形相
+Terrifying visage: This item reduces the cooldowns of Berate, Intimidate, and Menacing Stare by 10 rounds. Additionally, it takes up both a head and face slot.	恐ろしい形相：この品は「罵倒」「威嚇」「威圧の眼差し」のクールダウンを10ラウンド縮める。また、頭と顔の両方の装備枠を使う。
+of serene visage	穏やかな形相
+Serene visage: +1 Willpower and reduces the cooldown of Meditate by 40 rounds. Additionally, this item takes up both a head and face slot.	穏やかな形相：意志力+1、「瞑想」のクールダウンを40ラウンド縮める。また、この品は頭と顔の両方の装備枠を使う。
+co-processor	コプロセッサー
+spiked	とげ付き
+refractive	屈折
+six-fingered	六本指
+Six-Fingered: +1 Agility	六本指：敏捷+1
+gesticulating	身ぶり
+feathered	羽根飾り
+Feathered: This item grants the wearer +250 reputation with birds.	羽根飾り：身につけると鳥からの評判+250。
+scaled	うろこ飾り
+Scaled: This item grants the wearer +250 reputation with unshelled reptiles.	うろこ飾り：身につけると甲羅のない爬虫類からの評判+250。
+wooly	毛織り
+Wooly: This item grants resistance to heat and cold.	毛織り：この品は熱と冷気への耐性を与える。
+snail-encrusted	カタツムリまみれ
+Snail-Encrusted: This item grants the wearer +250 reputation with mollusks.	カタツムリまみれ：身につけると軟体動物からの評判+250。
+spring-loaded	ばね仕掛け
+Spring-loaded: +5-10 movespeed	ばね仕掛け：移動速度+5～10
+fitted with cleats	スパイク底
+polarized	偏光
+nav	ナビ
+nulling	無効化
+high-capacity	大容量
+metered	計量器付き
+radio-powered	無線給電
+illuminated	彩飾
+Illuminated: This book is adorned with decorative marginalia and illustrations. It's worth 30% more.	彩飾：この本には余白の飾りと挿絵が施されている。価値が30%高い。
+extradimensional	異次元
+Extradimensional: This item has recently materialized, inheriting some properties from its home dimension.	異次元：この品は最近実体化したもので、元の次元の性質をいくらか受け継いでいる。
+airfoil	翼型
+phase-conjugate	位相共役
+electromagnetically-shielded	電磁遮蔽
+jacked	ジャック付き
+overloaded	過負荷
+phase-harmonic	位相調和
+engraved	彫刻
+Engraved: This item is engraved with a depiction of a historical event.	彫刻：この品には歴史上の出来事が彫られている。
+painted	彩色
+Painted: This item is painted with a depiction of a historical event.	彩色：この品には歴史上の出来事が描かれている。

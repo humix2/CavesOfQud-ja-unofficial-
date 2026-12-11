@@ -14,8 +14,9 @@ namespace QudJPLang
     //   - 持ち主: 「the snapjaw's 盾」ではなく「スナップジョーの盾」と前に付ける
     //   - 列挙: 「A、B、C」「AとB」「AかB」
     //   - 数詞: 算用数字
-    // 所有格（'s）・不定冠詞（a/an）・複数形（-s）のうち、このクラスを通らずゲームが英語の規則で直接付ける
-    // ものは GrammarPatches.cs で差し替える。
+    //   - 物の名前の組み立て: 日本語の語同士の間に空白を入れない（JapaneseDescriptionBuilder）
+    // 複数形（-s）・所有格（'s）はこのクラスでは差し替えられない（ゲームが英語の規則で直接付ける）ので、
+    // 文字列テーブルの訳から |pluralize などを外して避ける（docs/translation-style.md）。
     [LanguageProvider("ja")]
     public class TranslatorJapanese : TranslatorBase
     {
@@ -57,6 +58,18 @@ namespace QudJPLang
             }
             BreakBeforeIndex = -1;
             ReplaceIfBroken = false;
+        }
+
+        // ---- 文字の幅（文字数で折り返すときの数え方。半角 1 文字を 1 とする）
+        // 英語版は漢字・かなを 1.5、全角の記号（（）など）を 1 と数える。実際の表示では全角は半角のおよそ 1.6 倍あり、
+        // 文字数で折り返した行が画面の幅からはみ出して、行末の数文字だけが次の短い行に落ちる。少し広めの 1.7 で数える
+        public override float GetGraphemeWidth(ReadOnlySpan<char> c)
+        {
+            if (!c.IsEmpty && IsCJK(c[0]))
+            {
+                return 1.7f;
+            }
+            return base.GetGraphemeWidth(c);
         }
 
         private static bool CanBreakBetween(ReadOnlySpan<char> s, int i)
@@ -211,6 +224,17 @@ namespace QudJPLang
             return word + "の";
         }
 
+        // ---- 物の名前の組み立て: 日本語の語同士（「彫り刻まれた」＋「青銅の短剣」）の間に空白を入れない
+        public override DescriptionBuilder CreateDescriptionBuilder(int Cutoff = int.MaxValue, bool BaseOnly = false)
+        {
+            // 英語版（TranslatorBase）と同じ値で作る
+            return new JapaneseDescriptionBuilder
+            {
+                Cutoff = int.MaxValue,
+                BaseOnly = BaseOnly
+            };
+        }
+
         // ---- ゾーン名: 形容詞と名詞の間に空白を入れない（日本語のとき）
         public override void MutateZoneName(MutateZoneNameParams Params)
         {
@@ -296,6 +320,105 @@ namespace QudJPLang
         public override string Multiplicative(long num)
         {
             return num == 0 ? "一度も" : num + "回";
+        }
+    }
+
+    // 物の名前（形容詞・名前・付け足し）をつなぐクラス。前の語の終わりと次の語の頭が
+    // どちらも日本語の文字なら空白を入れない。色指定（{{x|...}}・&x・^x）は飛ばして見る
+    public class JapaneseDescriptionBuilder : DescriptionBuilder
+    {
+        protected override bool ShouldAddSpaceBetween(ReadOnlySpan<char> Building, string Adding)
+        {
+            char last = LastVisible(Building);
+            char first = FirstVisible(Adding);
+            if (last != '\0' && first != '\0' && TranslatorJapanese.IsCJK(last) && TranslatorJapanese.IsCJK(first))
+            {
+                return false;
+            }
+            return base.ShouldAddSpaceBetween(Building, Adding);
+        }
+
+        private static char LastVisible(ReadOnlySpan<char> s)
+        {
+            int i = s.Length - 1;
+            while (i >= 0)
+            {
+                char c = s[i];
+                if (c == '}' || c == '|')
+                {
+                    // "}}" の閉じ、または "{{x|" の区切り（色の名前は前にあるので飛ばす）
+                    if (c == '|')
+                    {
+                        int open = LastIndexOfOpen(s, i);
+                        if (open < 0)
+                        {
+                            return c;
+                        }
+                        i = open - 1;
+                        continue;
+                    }
+                    i--;
+                    continue;
+                }
+                if (i >= 1 && (s[i - 1] == '&' || s[i - 1] == '^'))
+                {
+                    i -= 2;
+                    continue;
+                }
+                return c;
+            }
+            return '\0';
+        }
+
+        // s[pipe] が "{{x|" の '|' なら "{{" の位置を返す
+        private static int LastIndexOfOpen(ReadOnlySpan<char> s, int pipe)
+        {
+            for (int j = pipe - 1; j >= 1; j--)
+            {
+                if (s[j] == '{' && s[j - 1] == '{')
+                {
+                    return j - 1;
+                }
+                if (s[j] == '}' || s[j] == ' ')
+                {
+                    break;
+                }
+            }
+            return -1;
+        }
+
+        private static char FirstVisible(string s)
+        {
+            if (string.IsNullOrEmpty(s))
+            {
+                return '\0';
+            }
+            int i = 0;
+            while (i < s.Length)
+            {
+                if (s[i] == '{' && i + 1 < s.Length && s[i + 1] == '{')
+                {
+                    int pipe = s.IndexOf('|', i + 2);
+                    if (pipe < 0)
+                    {
+                        return s[i];
+                    }
+                    i = pipe + 1;
+                    continue;
+                }
+                if ((s[i] == '&' || s[i] == '^') && i + 1 < s.Length)
+                {
+                    i += 2;
+                    continue;
+                }
+                if (s[i] == '}')
+                {
+                    i++;
+                    continue;
+                }
+                return s[i];
+            }
+            return '\0';
         }
     }
 }

@@ -49,7 +49,7 @@ You don't own =container.the.name:withIndicativeProximal=. Are you sure you want
 Grants you =mutationName= at rank =tier=.	ランク=tier=の=mutationName=を得る。
 Grants you =mutationName=.	=mutationName=を得る。
 =subject.Does:blow= into the conch of the Aji =subject.to.the.direction:noHere=.	=subject.T=はアジのほら貝を吹いた。
-Grants =count= =arm.name|pluralize= with =hand.pluralize=	=hand.pluralize=付きの=arm.name=が=count=本生える
+Grants =count= =arm.name|pluralize= with =hand.pluralize=	=hand=付きの=arm.name=が=count=本生える
 Grants =count= =arm.name|pluralize=	=arm.name=が=count=本生える
 =subject.Does:make= no sound.	=subject.T=は音を立てない。
 =subject.Does:fail= to =verb= anything useful from =object.the.name= =subject.formatDirection:ifAny#direction=.	=subject.T=は=object.the.name=から何も役立つものを得られなかった。

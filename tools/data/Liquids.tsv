@@ -87,3 +87,72 @@ wax	蝋
 {{m|wine}}	{{m|ワイン}}
 wine	ワイン
 warm static	ウォームスタティック
+# ---- 2026-12-11 の自作訳: 液体の形容詞（adjective・smeared*）は名前の前に付くので「〜の」「〜した」の連体形で書く
+{{G|acidic}}	{{G|酸性の}}
+{{G|acid-covered}}	{{G|酸まみれの}}
+{{K|asphalt}}	{{K|アスファルト}}
+{{K|tarry}}	{{K|タール質の}}
+{{K|tarred}}	{{K|タールまみれの}}
+{{g|algal}}	{{g|藻の混じった}}
+{{g|algae-covered}}	{{g|藻まみれの}}
+algae	藻
+{{r|blood}}	{{r|血}}
+{{r|bloody}}	{{r|血まみれの}}
+blood	血
+{{nervous|nervous}}	{{nervous|神経質な}}
+brain brine	脳髄汁
+{{cider|spiced}}	{{cider|スパイスの効いた}}
+{{cider|fragrant}}	{{cider|香りのいい}}
+{{cloning|homogenized}}	{{cloning|均質化した}}
+{{C|convalessence}}	{{C|コンヴァレッセンス}}
+{{C|luminous}}	{{C|光る}}
+convalessence	コンヴァレッセンス
+{{Y|unctuous}}	{{Y|ぬるぬるした}}
+{{G|green goo}}	{{G|緑のねば液}}
+{{G|gooey}}	{{G|ねばねばした}}
+Poisonous goo burns your eyes.	毒のあるねば液が目にしみる。
+{{w|honeyed}}	{{w|蜜の混じった}}
+honey	蜜
+{{w|sticky}}	{{w|べたべたした}}
+{{K|inky}}	{{K|墨のような}}
+{{lava|lava}}	{{lava|溶岩}}
+{{lava|magmatic}}	{{lava|マグマの混じった}}
+lava	溶岩
+{{lava|lava-covered}}	{{lava|溶岩まみれの}}
+Inexplicably, you drank lava.	どういうわけか、溶岩を飲んだ。
+{{neutronic|neutron}} {{Y|flux}}	{{neutronic|中性子}}{{Y|束}}
+{{neutronic|neutronic}}	{{neutronic|中性子の混じった}}
+{{neutronic|neutral}}	{{neutronic|中性化した}}
+{{K|oily}}	{{K|油っぽい}}
+{{K|black ooze}}	{{K|黒い軟泥}}
+{{K|oozing}}	{{K|じくじくした}}
+Putrid ooze splashes into your mouth. You gag at the awful taste.	腐った軟泥が口に飛び込んだ。ひどい味にえずく。
+You feel sick!	気分が悪い！
+{{c|primordial soup}}	{{c|原初のスープ}}
+{{c|soupy}}	{{c|どろりとした}}
+The liquids stop reacting.	液体の反応が止まった。
+{{putrid|putrid}}	{{putrid|腐った}}
+{{Y|salty}}	{{Y|塩気のある}}
+salt	塩
+{{Y|salt-encrusted}}	{{Y|塩のこびりついた}}
+{{w|brackish}}	{{w|汽水の}}
+{{W|sappy}}	{{W|樹液まみれの}}
+{{slimy|slime}}	{{slimy|粘液}}
+{{slimy|slimy}}	{{slimy|ぬめった}}
+{{w|brown sludge}}	{{w|茶色のヘドロ}}
+{{w|sludgy}}	{{w|ヘドロまみれの}}
+Brown sludge splashes into your mouth. You wince at the metallic taste.	茶色のヘドロが口に飛び込んだ。金属の味に顔をしかめる。
+{{radiant|radiant}}	{{radiant|輝く}}
+You drank the bright cream of the Palladium Reef and were quickened.	パラジウム礁の輝くクリームを飲み、速くなった。
+Brightness burns your mouth and inspirits you.\n\nYour Quickness is permanently increased by {{rules|=boost=}}.	輝きが口を焼き、あなたを奮い立たせる。\n\nクイックネスが永久に{{rules|=boost=}}上がった。
+{{Y|dilute}}	{{Y|薄まった}}
+{{B|wet}}	{{B|濡れた}}
+{{B|fresh water}}	{{B|真水}}
+{{Y|molten wax}}	{{Y|溶けた蝋}}
+{{Y|waxen}}	{{Y|蝋の混じった}}
+{{Y|waxy}}	{{Y|蝋まみれの}}
+{{m|lush}}	{{m|酔わせる}}
+{{Y|warm static}}	{{Y|ぬくい静電}}
+{{Y|entropic}}	{{Y|エントロピーの}}
+You poured the raw entropy of the universe onto things and caused them to glitch into other things.	宇宙のむき出しのエントロピーを物に注ぎ、別の物へと化けさせた。
+You poured the raw entropy of the universe on the ground and caused the space around you to glitch.	宇宙のむき出しのエントロピーを地面に注ぎ、まわりの空間をおかしくさせた。

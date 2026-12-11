@@ -1,0 +1,67 @@
+# キャラクター作成の画面（EmbarkModules）の手訳。英文<TAB>訳
+# 説明文（description）は空白・改行の違いを無視して引くので、英文は 1 行に詰めて書く。訳の改行は \n
+:choose game mode:	:ゲームモードを選択:
+Game Modes	ゲームモード
+Tutorial	チュートリアル
+Learn the basics of Caves of Qud.	\nCaves of Qud の基本を学ぶ。\n
+Classic	クラシック
+Permadeath: lose your character when you die.	\nパーマデス：死ぬとキャラクターを失う。\n
+Roleplay	ロールプレイ
+Checkpointing at settlements.	\n集落でチェックポイントを記録する。\n
+Wander	放浪
+{{c|∙}} Most creatures begin neutral to you. {{c|∙}} No XP for killing. {{c|∙}} More XP for discoveries and performing the water ritual. {{c|∙}} Checkpointing at settlements.	\n{{c|∙}} ほとんどのクリーチャーが最初は中立\n{{c|∙}} 倒しても経験値を得ない\n{{c|∙}} 発見と水の儀式で得る経験値が多い\n{{c|∙}} 集落でチェックポイントを記録する\n
+Daily	デイリー
+{{c|∙}} One chance with a fixed character and world seed. {{c|∙}} Currently in day {{W|=now.dayOfYear=}} of {{W|=now.year=}}.	\n{{c|∙}} 決められたキャラクターと世界のシードで、挑戦は一度きり\n{{c|∙}} 現在 {{W|=now.year=}} 年の {{W|=now.dayOfYear=}} 日目\n
+CharTypes	キャラクターの種類
+:choose character type:	:キャラクターの種類を選択:
+Presets	プリセット
+Pick from several preset characters. Once you get comfortable, you can customize them.	\n用意されたキャラクターから選ぶ。慣れてきたら手を加えることもできる。\n
+New	新規
+Create a new character.	\n新しいキャラクターを作る。\n
+Random	ランダム
+Roll a random character.	\nキャラクターをランダムに作る。\n
+Library	ライブラリ
+Choose a character from your build library.	\nビルドライブラリからキャラクターを選ぶ。\n
+Last	前回
+Replay the last character you played.	\n前回遊んだキャラクターでもう一度遊ぶ。\n
+Build Library	ビルドライブラリ
+:build library:	:ビルドライブラリ:
+Genotypes	遺伝型
+:choose genotype:	:遺伝型を選択:
+Pregens	プリセット
+:choose preset:	:プリセットを選択:
+Praetorian Prime	近衛兵の鑑
+{{c|∙}} Charge-based melee fighter {{c|∙}} Starts with night vision {{c|∙}} {{W|Most survivable}} starting build	\n{{c|∙}} 突撃を軸にした近接戦闘型\n{{c|∙}} 最初から暗視を持つ\n{{c|∙}} {{W|最も生き残りやすい}}初期ビルド\n
+First Gardener	最初の庭師
+{{c|∙}} Hybrid melee and ranged fighter {{c|∙}} Starts with cooking and gathering {{c|∙}} {{W|Highly survivable}} starting build	\n{{c|∙}} 近接と遠隔を兼ねる戦闘型\n{{c|∙}} 最初から料理と採集を持つ\n{{c|∙}} {{W|かなり生き残りやすい}}初期ビルド\n
+First Child of the Hearth	炉の長子
+{{c|∙}} Melee fighter and extreme bruiser {{c|∙}} Starts with carbide hand bones {{c|∙}} {{W|Highly survivable}} starting build	\n{{c|∙}} 近接戦闘型の、とびきりの殴り屋\n{{c|∙}} 最初からカーバイドの手骨を持つ\n{{c|∙}} {{W|かなり生き残りやすい}}初期ビルド\n
+Marsh Taur	沼のタウル
+{{c|∙}} Charge-based melee fighter {{c|∙}} Ability to freeze enemies {{c|∙}} Highly maneuverable {{c|∙}} {{W|Most survivable}} starting build	\n{{c|∙}} 突撃を軸にした近接戦闘型\n{{c|∙}} 敵を凍らせる能力\n{{c|∙}} 機動力が高い\n{{c|∙}} {{W|最も生き残りやすい}}初期ビルド\n
+Dream Tortoise	夢見るリクガメ
+{{c|∙}} Melee fighter {{c|∙}} Highly-armored {{c|∙}} Emits sleep gas to disable enemies {{c|∙}} {{W|Highly survivable}} starting build	\n{{c|∙}} 近接戦闘型\n{{c|∙}} 重装甲\n{{c|∙}} 眠りのガスを出して敵の動きを封じる\n{{c|∙}} {{W|かなり生き残りやすい}}初期ビルド\n
+Gunwing	ガンウィング
+{{c|∙}} Primarily ranged fighter {{c|∙}} Quick and maneuverable {{c|∙}} Flies {{c|∙}} {{W|Highly survivable}} starting build	\n{{c|∙}} 遠隔中心の戦闘型\n{{c|∙}} 素早く機動力が高い\n{{c|∙}} 飛べる\n{{c|∙}} {{W|かなり生き残りやすい}}初期ビルド\n
+Star-Eye Esper	星眼のエスパー
+{{c|∙}} Mental-based ranged fighter {{c|∙}} Effective crowd control and map vision {{c|∙}} {{W|Medium survivable}} starting build	\n{{c|∙}} 精神の力で戦う遠隔戦闘型\n{{c|∙}} 集団の足止めと広い視界に優れる\n{{c|∙}} {{W|ほどほどに生き残りやすい}}初期ビルド\n
+Firefrond	炎葉
+{{c|∙}} Hybrid melee fighter and mental caster {{c|∙}} Ability to set enemies on fire {{c|∙}} Causes harvestable plants to grow nearby {{c|∙}} {{W|Challenging}} starting build	\n{{c|∙}} 近接戦闘と精神の術を兼ねる型\n{{c|∙}} 敵に火をつける能力\n{{c|∙}} 近くに収穫できる植物を生やす\n{{c|∙}} {{W|手ごわい}}初期ビルド\n
+bzzzt	ビビビッ
+{{c|∙}} Hybrid melee fighter and electrical attacker {{c|∙}} Burrower and trap-setter {{c|∙}} Starts with night vision {{c|∙}} {{W|Challenging}} starting build	\n{{c|∙}} 近接戦闘と電撃を兼ねる型\n{{c|∙}} 穴を掘り、罠を仕掛ける\n{{c|∙}} 最初から暗視を持つ\n{{c|∙}} {{W|手ごわい}}初期ビルド\n
+Subtypes	サブタイプ
+:choose subtype:	:サブタイプを選択:
+Subtypes with Category	分類つきサブタイプ
+Locomotions	移動手段
+:choose locomotive mode:	:移動手段を選択:
+Mutations	変異
+:choose mutations:	:変異を選択:
+:choose attributes:	:能力値を選択:
+Attributes	能力値
+Cybernetics	サイバネティクス
+:choose cybernetic implant:	:サイバネティクスのインプラントを選択:
+Summary	まとめ
+:build summary:	:ビルドのまとめ:
+Customize	カスタマイズ
+:customize character:	:キャラクターをカスタマイズ:
+Starting Location	開始地点
+:choose starting location:	:開始地点を選択:

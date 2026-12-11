@@ -1,0 +1,10 @@
+# 文字列テーブルの手訳 17: 複数形の変数（|pluralize・.pluralize）を外した文
+# pluralize は日本語の語にも英語の規則で s を付ける（「突然変異」→「突然変異s」）ので、訳では使わない。物の名前は =○○.shortsingle=（単数の短い名前）にする
+=term|pluralize|title=	=term=
+=name|pluralize=	=name=
+=head.variant.type.name|pluralize=	=head.variant.type.name=
+Your type of creature may not buy =subject.mutationTerm|pluralize=.	あなたの種族は=subject.mutationTerm=を購入できない。
+Fabricate =sample.name:asIfKnown:short|pluralize=	=sample.name:asIfKnown:short=を生成
+Two =subject.pluralize= come into contact and both explode!	2つの=subject.shortsingle=が接触し、両方とも爆発した！
+=amount|color#amountColor= =ingredientDisplayName.pluralize#amount=	=ingredientDisplayName= =amount|color#amountColor=
+=chefName|'s= =displayName=	=chefName=の=displayName=

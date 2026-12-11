@@ -292,3 +292,42 @@ seed spitter	種吐き
 Compacted seed matter that's been stuffed into the leaf-mitt of a coiled tendril.	巻きひげの葉の手袋に詰め込まれた、固めた種の塊。
 seed slug	種の弾
 seed	種
+# DLC のスキル（槍・長柄武器・飛びかかり・あさり）
+the spear	槍
+You are skilled with the two-handed use of spears.	槍を両手で扱うことに長けている。
+Spear	槍
+spears	槍
+You can make spear attacks up to two spaces away.	2マス先まで槍で攻撃できる。
+Spear Proficiency	槍の習熟
+the phalanx formation	ファランクスの陣形
+You may make spear attacks through adjacent allies.	隣の味方越しに槍で攻撃できる。
+Phalanx	ファランクス
+swiping	薙ぎ払い
+Activated; cooldown 15. Push all adjacent creatures back 1 space and attempt to trip opponents.	発動型。クールダウン15。隣にいるすべてのクリーチャーを1マス押し返し、敵を転ばせようとする。
+Swipe	薙ぎ払い
+repelling	押し返し
+Whenever you make a spear attack against an adjacent opponent, there is a 25% chance you push them back one space.	隣の敵を槍で攻撃するたび、25%の確率で1マス押し返す。
+Repel	押し返し
+pole vaulting	棒高跳び
+If you have a spear equipped in your main hand, you get +1 to your Jump range and can jump over creatures.	利き手に槍を装備していると、跳躍の距離が+1され、クリーチャーを跳び越えられる。
+Pole Vault	棒高跳び
+impaling	串刺し
+Activated; Cooldown 25. Spear attack at +2 PV. If you hit and penetrate, you impale your opponent on your spear. Impaled opponents take cumulative bleeding damage each round, and attacking an opponent with the impaling weapon automatically hits and penetrates 1x above what it normally would. Creatures become unimpaled if you attack something else, you move, or they move.	発動型。クールダウン25。PV+2で槍攻撃する。命中かつ貫通すると、相手を槍で串刺しにする。串刺しにされた相手は毎ラウンド累積する出血ダメージを受け、串刺しにしている武器で攻撃すると自動的に命中し、通常より1段階多く貫通する。自分が別の相手を攻撃するか、自分か相手が移動すると串刺しは解ける。
+Impale	串刺し
+improved repelling	押し返し・改
+Your pushback chance against opponents increases to 40%.	敵を押し返す確率が40%に上がる。
+Improved Repel	押し返し・改
+jousting	馬上槍試合
+Whenever you hit an opponent with a spear while charging or sprinting, you automatically attempt to impale them.	突撃中か全力疾走中に槍で敵に命中するたび、自動的に串刺しにしようとする。
+Joust	ジョスト
+assuming the form of the Hedgehog	ハリネズミの型をとること
+Activated; cooldown 100. For the next 10 rounds, Swipe and Impale have Cooldown 1. Additionally, whenever an opponent moves next to you from a non-adjacent space, you get a free attack at them with your primary hand spear.	発動型。クールダウン100。10ラウンドの間、薙ぎ払いと串刺しのクールダウンが1になる。さらに、離れたマスから敵が隣に移動してくるたび、利き手の槍で無償の攻撃を行う。
+The Hedgehog	ハリネズミ
+the polearm	長柄武器
+You are skilled with shafted weapons.	柄の長い武器の扱いに長けている。
+reaching	間合いの長さ
+You may attack creatures up to two tiles away.	2マス先までのクリーチャーを攻撃できる。
+pouncing	飛びかかり
+You pounce to a square or creature within range 3.	距離3以内のマスかクリーチャーへ飛びかかる。
+scrounging	あさり
+Scrounge around for food when you are hungry.	空腹のとき、あたりをあさって食べ物を探す。

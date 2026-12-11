@@ -74,7 +74,7 @@ Your =attribute.statCapDisplayName= isn't high enough to buy =powerEntry.name=!	
 you can no longer interact with =object.the.name=	=object.the.name=をもう操作できない
 =object.the.name= can no longer be disassembled	=object.the.name=はもう分解できない
 You start disassembling =object.the.name=.	=object.the.name=の分解を始めた。
-build =object.pluralize:direct=	=object.pluralize:direct=を作る
+build =object.pluralize:direct=	=object.shortsingle=を作る
 mod items with the =mods.andList= =mods.pluralize:mod=	品物に=mods.andList=の改造を施す
 Eureka! You may now =fragments.andList=.	ひらめいた！ これで=fragments.andList=ことができる。
 Eureka! You may now =fragments.andList=... and were able to work out how without needing to destroy =object.isplural:these:this one=!	ひらめいた！ これで=fragments.andList=ことができる…しかも、壊さずにやり方を突き止められた！

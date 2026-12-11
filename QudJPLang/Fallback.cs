@@ -256,7 +256,8 @@ namespace QudJPLang
                 {
                     int close = text.IndexOf("}}", start, StringComparison.Ordinal);
                     int bar = text.IndexOf('|', start);
-                    if (close > 0 && bar > 0 && bar < close && bar + 1 < end && text[bar + 1] == '['
+                    // {{w|[k]}} のキー表示、または装備欄の主に使う手の印 {{G|*}}
+                    if (close > 0 && bar > 0 && bar < close && bar + 1 < end && (text[bar + 1] == '[' || (text[bar + 1] == '*' && close == bar + 2))
                         && close - start <= 16 && text.IndexOf("{{", start + 2, close - start - 2, StringComparison.Ordinal) < 0)
                     {
                         start = close + 2;

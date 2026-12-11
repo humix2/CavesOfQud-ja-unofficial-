@@ -35,3 +35,247 @@ Log warnings when loading strings XML if string is not present in current String
 Enable example language selection	見本の言語を選べるようにする
 Enables selecting the Examples language files from the language picker.	言語の選択で、見本（Examples）の言語ファイルを選べるようにします。
 Mods	MOD 設定
+
+# 選択肢（Values の表示名）。数字や PS・XBox などの固有名はそのまま
+Alternate	代替
+auto	自動
+auto x1.25	自動×1.25
+auto x1.5	自動×1.5
+Average	普通
+Classic	クラシック
+Compact	コンパクト
+Cover	全面
+Default	既定
+Diaspora	ディアスポラ
+Easy	易しい
+Fit	全体
+Flip	反転
+Full	フル
+Full Height	縦いっぱい
+Impossible	不可能
+KBM	キーボード・マウス
+Left	左
+Right	右
+Modern	モダン
+No Warning	警告しない
+None	なし
+Pixel Perfect	ピクセルパーフェクト
+PS Filled	PS（塗りつぶし）
+XBox Filled	XBox（塗りつぶし）
+Software	ソフトウェア
+Standard	標準
+System	システム
+Tough	手ごわい
+Very Tough	とても手ごわい
+Unlimited	無制限
+Unset	未設定
+VSync	垂直同期
+Tumescent	水ぶくれ
+Quenched	潤っている
+Thirsty	喉が渇いた
+Parched	からから
+Dehydrated	脱水
+# 分類
+Sound	サウンド
+Display	表示
+Controls	操作
+Accessibility	アクセシビリティ
+UI	UI
+Legacy UI	旧UI
+Automation	自動化
+Autoget	自動取得
+Prompts	確認
+Performance	性能
+App Settings	アプリの設定
+Debug	デバッグ
+# 項目
+Main volume	全体の音量
+Sound effects	効果音
+Sound effects volume	効果音の音量
+Music	音楽
+Music volume	音楽の音量
+Ambient sounds	環境音
+Ambient volume	環境音の音量
+Interface sounds	インターフェースの音
+Interface volume	インターフェースの音量
+Combat sounds	戦闘の音
+Combat volume	戦闘の音量
+Fire crackling sounds	火のはぜる音
+Brightness	明るさ
+Contrast	コントラスト
+Fullscreen	フルスクリーン
+Fullscreen resolution	フルスクリーンの解像度
+Frame rate	フレームレート
+Enable tile graphics	タイルグラフィックを有効にする
+Display vignette effect	周辺減光の効果を表示する
+Display scanlines	走査線を表示する
+Display combat animations	戦闘のアニメーションを表示する
+Display floating damage numbers	ダメージの数値を浮かせて表示する
+Display modern visual effects	モダンな視覚効果を表示する
+Display ASCII visual effects	ASCIIの視覚効果を表示する
+Disable floor textures	床のテクスチャを無効にする
+Disable blood splatters	血しぶきを無効にする
+Disable smoke effects	煙の効果を無効にする
+Disable modern, tile-based graphical effects	タイルを使うモダンな描画効果を無効にする
+Control Mapping	操作の割り当て
+Control bindings	操作の割り当て
+Key repeat delay	キーのリピート開始までの時間
+Key repeat rate	キーのリピート速度
+Allow mouse input	マウスの入力を許可する
+Allow mouse movement	マウスでの移動を許可する
+Allow scroll wheel to zoom	スクロールホイールでのズームを許可する
+Limit the input buffer to two commands	入力の先行受付を2コマンドまでにする
+Disable fullscreen color effects (for color blindness)	画面全体の色の効果を無効にする（色覚多様性向け）
+Display bits with alphanumerics instead of dots (for color blindness)	ビットを点ではなく英数字で表示する（色覚多様性向け）
+Disable most tile-based flashing effects	タイルを使う点滅効果をほぼ無効にする
+Disable tile-based screen-warping effects	タイルを使う画面のゆがみ効果を無効にする
+Disable fullscreen screen-warping effects	画面全体のゆがみ効果を無効にする
+Enable modern UI	モダンUIを有効にする
+UI scale	UIの拡大率
+Enable modern UI character sheet	モダンUIのキャラクターシートを有効にする
+Character sheet scale percentage	キャラクターシートの拡大率（%）
+Play area scale	プレイ画面の拡大方法
+Controls how the play area will scale in the area not used by the UI.\n\n{{W|Fit}}: Fits the whole play area on screen. May necessitate letterboxing.\n{{W|Cover}}: Ensures the play area covers the screen. Minimizes letterboxing.\n{{W|Pixel Perfect}}: Sizes the play area to an integer multiple of the pixel art. Maximizes sharpness.	UIに使われていない領域で、プレイ画面をどう拡大するかを決めます。\n\n{{W|全体}}：プレイ画面全体が画面に収まるようにします。上下や左右に余白が出ることがあります。\n{{W|全面}}：プレイ画面が画面全体を覆うようにします。余白を最小にします。\n{{W|ピクセルパーフェクト}}：プレイ画面をドット絵の整数倍の大きさにします。最もくっきりします。
+Pixel perfect tile graphic scale	ピクセルパーフェクト時のタイルの倍率
+Ability bar mode	アビリティバーの表示
+Show minimap	ミニマップを表示する
+Show nearby objects list	近くの物の一覧を表示する
+Nearby objects list: show only current cell's contents	近くの物の一覧：今いるマスの中身だけを表示する
+Nearby objects list: show liquid pools	近くの物の一覧：液体のたまりを表示する
+Nearby objects list: show plants	近くの物の一覧：植物を表示する
+Nearby objects list: show only show takeable objects	近くの物の一覧：拾える物だけを表示する
+Message log font size (pt)	メッセージログの文字の大きさ（pt）
+Dock message log && minimap	メッセージログとミニマップを固定する
+Dock background opacity	固定時の背景の不透明度
+Mouse cursor appearance	マウスカーソルの見た目
+Automatically hide mouse cursor when inactive	操作がないときはマウスカーソルを自動で隠す
+Gamepad button appearance	ゲームパッドのボタンの見た目
+Display overlay keyboard for input on supported devices	対応機器では入力にオーバーレイキーボードを表示する
+Zoom sensitivity	ズームの感度
+Tooltip delay (ms)	ツールチップが出るまでの時間（ミリ秒）
+Color your character's glyph based on health status	キャラクターの記号を体力の状態で色分けする
+Ignore all effects that recolor your character's glyph other than health status	体力の状態以外でキャラクターの記号の色を変える効果をすべて無視する
+Allow mutations to recolor your character's glyph	突然変異がキャラクターの記号の色を変えるのを許可する
+Display mouse-clickable zone transition arrows	クリックできるゾーン移動の矢印を表示する
+Pressing shift hides the sidebar	Shiftを押すとサイドバーを隠す
+When zoomed out to max zoom, remove the UI frame from the main gameplay screen	最大までズームアウトしたとき、プレイ画面からUIの枠を外す
+Always highlight stairs	階段を常に強調表示する
+Add a line separator at the end of each round during combat	戦闘中、各ラウンドの終わりに区切り線を入れる
+Indent body parts by attachment on the Equipment screen	装備画面で、体の部位をつながり方に応じて字下げする
+Display detailed weapon penetration and damage in weapon names	武器の名前に貫通とダメージの詳細を表示する
+Take corpses when using the 'take all' command	「すべて取る」で死体も取る
+Enable a 'drop all' interaction on items in your inventory	所持品の物に「すべて置く」の操作を加える
+Navigate inventory and equipment panes with left/right pagination instead of movement binds	所持品・装備の欄の切り替えに、移動キーではなく左右のページ送りを使う
+Equip/unequip highlighted item when pressing right or left, respectively, on the Equipment screen	装備画面で、右を押すと選んだ物を装備し、左を押すと外す
+Expand the equipment or inventory pane when focused	選んでいる装備・所持品の欄を広げる
+Character sheet size	キャラクターシートの大きさ
+Move tutorial to the end of the game mode list	チュートリアルをゲームモードの一覧の最後に移す
+Show collector's seals on the main menu	メインメニューにコレクターの印章を表示する
+Display ability icons on the sidebar	サイドバーにアビリティのアイコンを表示する
+Display contents of current cell in a popup	今いるマスの中身をポップアップで表示する
+Color hit hearts per the target's remaining HP	命中時のハートを相手の残りHPで色分けする
+Show number of items in each inventory category	所持品の分類ごとに個数を表示する
+Display location instead of name on the sidebar	サイドバーに名前ではなく現在地を表示する
+Always map directions to numpad	方向を常にテンキーに割り当てる
+Map Shift+directions to menu pagination binds (doesn't work for numpad bindings)	Shift＋方向をメニューのページ送りに割り当てる（テンキーの割り当てでは働かない）
+Always pass A-Z hotkeys through to the legacy UI	A～Zのショートカットキーを常に旧UIに渡す
+Automatically drink fresh water when thirsty	喉が渇いたら真水を自動で飲む
+Thirst threshold for automatic drinking	自動で飲む渇きの度合い
+Automatically douse and light torches	たいまつを自動で消し・灯す
+Automatically disassemble scrap	スクラップを自動で分解する
+Difficulty threshold for ignoring hostile creatures	敵対する生き物を無視する難しさの基準
+Range threshold for ignoring hostile creatures	敵対する生き物を無視する距離の基準
+Attack ignored hostiles that you move adjacent to during autoexplore	自動探索中に隣り合った、無視している敵を攻撃する
+Interrupt held movement when hostiles are nearby	敵が近くにいるときは移動の長押しを止める
+Interrupt held movement when entering an unexplored zone	未探索のゾーンに入ったら移動の長押しを止める
+Use text autoact interrupt indicator instead of flashing red box	自動行動の中断を、点滅する赤い枠ではなく文字で知らせる
+Search containers while autoexploring	自動探索中に入れ物を調べる
+Automatically dig through walls by moving into them when wielding a digging implement	掘る道具を持っているときは、壁に向かって移動すると自動で掘り進む
+Automatically save when moving to a different zone	別のゾーンに移るときに自動で保存する
+Maximum automove cells/sec and autoattack actions/sec	自動移動（マス/秒）と自動攻撃（回/秒）の最大速度
+Autoget ammo	弾薬を自動で拾う
+Autoget primitive ammo	原始的な弾薬を自動で拾う
+Autoget copper, silver, and gold nuggets	銅・銀・金の塊を自動で拾う
+Autoget trade goods	交易品を自動で拾う
+Autoget food	食べ物を自動で拾う
+Autoget fresh water	真水を自動で拾う
+Autoget liquids from containers you've dropped	自分が置いた入れ物から液体を自動で取る
+Autoget special items	特別な物を自動で拾う
+Autoget artifacts	遺物を自動で拾う
+Autoget scrap	スクラップを自動で拾う
+Autoget books	本を自動で拾う
+Autoget weightless items	重さのない物を自動で拾う
+Autoget if hostiles are nearby	敵が近くにいても自動で拾う
+Autoget from adjacent cells	隣のマスからも自動で拾う
+Prompt before moving to the world map	ワールドマップに出る前に確認する
+Prompt before autowalking to stairs	階段まで自動で歩く前に確認する
+Prompt before swimming	泳ぐ前に確認する
+Prompt before drinking and moving into certain dangerous liquids	危険な液体を飲む前や、その中に入る前に確認する
+Prompt list of items when getting from the ground, even if there's only one	地面から拾うとき、1つしかなくても一覧を出す
+Threshold for low hitpoint warning	HP低下の警告を出す基準
+Show popups when you dismember or decapitate someone	誰かの手足や首を切り落としたときにポップアップを出す
+Show ability-on-cooldown prompts as message log entries instead of popups	アビリティがクールダウン中という知らせを、ポップアップではなくメッセージログに出す
+Show scavenged items as message log entries instead of popups	あさって見つけた物を、ポップアップではなくメッセージログに出す
+Display popups when noting information in your journal	日誌に情報を書き留めたときにポップアップを出す
+Display verbose level up messages for companions	仲間のレベルアップを詳しく表示する
+Default the selection on death prompts in Roleplay mode to 'View final messages' instead of 'Reload checkpoint'	ロールプレイモードで死んだときの選択の初期値を「チェックポイントから再開」ではなく「最後のメッセージを見る」にする
+Enable mods	MODを有効にする
+Allow scripting mods (scripting mods may contain malicious code!)	スクリプトを含むMODを許可する（悪意あるコードを含むおそれがあります！）
+Write compiled mod assemblies to disk	コンパイルしたMODのアセンブリをディスクに書き出す
+Enable Harmony debug output	Harmonyのデバッグ出力を有効にする
+Check memory usage and show a warning when it's high	メモリ使用量を調べ、多いときは警告を出す
+Flush zones to cache early (for low memory environments)	ゾーンを早めにキャッシュへ書き出す（メモリの少ない環境向け）
+Garbage collect after each zone flush (for low memory environments)	ゾーンを書き出すたびにガベージコレクションする（メモリの少ない環境向け）
+Do not generate floor texture objects	床のテクスチャのオブジェクトを生成しない
+Throttle animations (for low CPU environments)	アニメーションを間引く（CPUの弱い環境向け）
+Show advanced options	詳細な設定を表示する
+Keep Caves of Qud active in background	バックグラウンドでもCaves of Qudを動かし続ける
+Number of rolling backup saves	ローリングバックアップの保存数
+When you load a save from the main menu rolling backups of loaded saves will be maintained in your data folder (<...>/CavesOfQud/Local/Session) up to this number.	メインメニューからセーブを読み込むと、読み込んだセーブのローリングバックアップをこの数までデータフォルダー（&lt;...&gt;/CavesOfQud/Local/Session）に残します。
+Send anonymous gameplay statistics	匿名のプレイ統計を送る
+Disable input warning	入力の警告を無効にする
+Don't delete Classic mode saved games on death	死んでもクラシックモードのセーブを消さない
+Enable save and load	セーブとロードを有効にする
+Get prompted to confirm deaths	死ぬ前に確認する
+Enable unfinished and unsupported content	未完成・非対応のコンテンツを有効にする
+Allow creatures to have multiple defects	生き物が複数の欠陥を持つのを許可する
+Enable color menu for text input	文字入力に色のメニューを使えるようにする
+Disable achievements	実績を無効にする
+Show quickstart option during character creation	キャラクター作成でクイックスタートを選べるようにする
+Disable brain hijacking on player-controlled characters	プレイヤーが操るキャラクターの脳の乗っ取りを無効にする
+Disable zone caching	ゾーンのキャッシュを無効にする
+Disable limit on zone build tries	ゾーン生成の試行回数の上限をなくす
+Pregenerate zone names for wish support	願い（wish）用にゾーン名を前もって生成する
+Show reputation with a creature's factions when looking at them	生き物を見たとき、その勢力との評判を表示する
+Show XML conversation and node names during conversation	会話中にXMLの会話名とノード名を表示する
+Show the full zone ID during zone creation	ゾーン生成中に完全なゾーンIDを表示する
+Show damage penetration debug text	ダメージの貫通のデバッグ表示を出す
+Show saving throw debug text	セービングスローのデバッグ表示を出す
+Show lost chance debug text	取り逃した確率のデバッグ表示を出す
+Show debug text for stat shifts	能力値の変動のデバッグ表示を出す
+Show encounter chance debug text	遭遇率のデバッグ表示を出す
+Show travel speed debug text	移動速度のデバッグ表示を出す
+Show debug info on objects	物にデバッグ情報を表示する
+Show attitude info on objects	物に態度の情報を表示する
+Indicate special encounters on the worldmap	ワールドマップに特別な遭遇を示す
+Indicate biomes on the worldmap	ワールドマップにバイオームを示す
+Draw population placement hint maps when building zones	ゾーン生成時に、配置のヒントマップを描画する
+Draw population placement regions when building zones	ゾーン生成時に、配置の範囲を描画する
+Draw creature pathfinding	生き物の経路探索を描画する
+Wait for keypress when drawing pathfinding	経路探索の描画でキー入力を待つ
+Draw navigation weight maps on each step	一歩ごとに移動の重みマップを描画する
+Draw cellular automata when used in map generation	マップ生成で使うセル・オートマトンを描画する
+Draw reachability maps on zone generation	ゾーン生成時に到達可能範囲のマップを描画する
+Draw semantic tag info when building zones	ゾーン生成時に意味タグの情報を描画する
+Draw visibility flood fill	視界の塗りつぶしを描画する
+Draw audibility flood fill	聞こえる範囲の塗りつぶしを描画する
+Draw olfaction flood fill	においの範囲の塗りつぶしを描画する
+Draw electrical arc history for last few rounds	ここ数ラウンドの電弧の履歴を描画する
+Write played sound file names to message log	再生した音のファイル名をメッセージログに書く
+Disable preloading of sounds	音の事前読み込みを無効にする
+Perform inventory consistency checks	所持品の整合性を検査する
+Show error popups	エラーのポップアップを出す
+Disable conflict checking when rebinding controls	操作を割り当て直すときの重複チェックを無効にする
+Enable workaround for Steam Deck shift key bug	Steam DeckのShiftキーの不具合への対処を有効にする
+Strip color formatting from UI text	UIの文字から色の書式を取り除く
+Auto	自動

@@ -1,0 +1,16 @@
+# 文字列テーブルの手訳 18: アビリティ名・照準画面の見出しを変異名（tools/data/Mutations.tsv の自作訳）にそろえる
+Stunning Force	衝撃の力
+Force Bubble	力場の泡
+Force Wall	力場の壁
+Mental Mirror	精神の鏡
+Spacetime Vortex	時空の渦
+Sunder Mind	精神破壊
+Teleport Other	他者テレポート
+Teleport Others	他者転送
+Time Dilation	時間の遅延
+Flaming Ray	火炎光線
+Freezing Ultraray	凍結の極光線
+Freezing Ray	凍結光線
+Metamorphosis	変身
+=subject.it.does:emit= a ray of frost per Freezing Ray at rank 5-6.	ランク5～6の凍結光線と同様に冷気の光線を放つ。
+End Metamorphosis	変身を終える

@@ -6,3 +6,605 @@ imperial sarcophagus of =sultan:2=	=sultan:2=の皇帝の石棺
 imperial sarcophagus of =sultan:3=	=sultan:3=の皇帝の石棺
 imperial sarcophagus of =sultan:4=	=sultan:4=の皇帝の石棺
 imperial sarcophagus of =sultan:5=	=sultan:5=の皇帝の石棺
+# ---- 2026-12-11 の自作訳（1）。NameForStatus（ServoMotors など）は状態表示の名前なので訳す
+communications panel	通信パネル
+Metal slats diffuse the volume of a two-way speaker. A small button pops from the bottom corner.	金属の羽板が、双方向スピーカーの音を散らしている。下の隅から小さなボタンが飛び出している。
+Intercom	インターホン
+Bell of Rest	安らぎの鐘
+switch	スイッチ
+control switch	制御スイッチ
+Buttons are set in a vertical pair across a rectangle of scrawled-on metal.	落書きされた長方形の金属板に、ボタンが縦に二つ並んでいる。
+A solitary button is center-set in a rectangle of scrawled-on metal.	落書きされた長方形の金属板の真ん中に、ボタンがひとつだけある。
+chrome platform	クロームの台
+A black and grated metal platform is meadowed with the dust of time. It's crisscrossed with the tracks of tiny lifethings.	黒い格子の金属の台に、時の埃が草地のように積もっている。小さな生き物の足跡が縦横に走っている。
+Sphinx scenes of post-Edification glamour are arrayed in gold and sunken relief around the lip of the black marble fount. The tracery of its bright veins spikes the eye but, downwell, recedes into a starless depth.	黒大理石の泉のふちに、建立以後の華やかさを伝えるスフィンクスの場面が、金と沈み彫りで並んでいる。明るい筋の模様は目を刺すが、井戸の下へ向かうにつれて、星のない深みへと退いていく。
+sacred well	聖なる井戸
+marble dais	大理石の壇
+Smooth cerulean marble looks like holographic light annealed into solid rock. It's edged and cornered with gold.	なめらかな空色の大理石は、ホログラムの光を焼きなまして固い岩にしたかのようだ。縁と角は金で飾られている。
+archway	アーチ
+It's an open portal of stacked stone.	石を積んだ、開いた門口だ。
+door	扉
+The slate is touched with years of handprints and a ring of rust flakes off the top of the hinges. The door continues, though, its stubborn assertion of 'in' and 'out'.	板には長年の手の跡がつき、蝶番の上からは錆の輪がはがれ落ちている。それでも扉は、「内」と「外」の頑固な主張を続けている。
+At some moment in the door's past, an indweller unspooled their will to curiosity and cut an aperture for sight through the boundary.	扉の過去のある時、中の住人が好奇心に身をゆだね、境に覗き穴を切り開いた。
+Rail to rail panels are bulwarked by a crossbar for reinforcement of the in and out margin.	横木から横木まで渡した板が、内と外の境を固めるかんぬきで補強されている。
+Metals cut by the cosine saw were fit-welded and put to steel frame. The lock stile is padded in chrome.	コサインのこぎりで切った金属をぴたりと溶接し、鋼の枠に取りつけてある。錠のある縦框はクロームで覆われている。
+A furrowed metal plate is fit to the arch of the doorway, and a slide panel is cut from its center.	溝のある金属板が戸口のアーチにはめ込まれ、その真ん中に引き戸の板が切り出されている。
+The two slates are touched with years of with handprints and a ring of rust flakes off the top of all its the hinges. The doors continues, though, their stubborn assertion of 'in' and 'out'.	二枚の板には長年の手の跡がつき、すべての蝶番の上からは錆の輪がはがれ落ちている。それでも扉は、「内」と「外」の頑固な主張を続けている。
+At some moment in the double door's past, an indweller unspooled their will to curiosity and cut an aperture for sight through the boundary.	両開きの扉の過去のある時、中の住人が好奇心に身をゆだね、境に覗き穴を切り開いた。
+Metals cut by the cosine saw were fit-welded and put to a double-wide steel frame. The lock stiles are padded in chrome.	コサインのこぎりで切った金属をぴたりと溶接し、二倍幅の鋼の枠に取りつけてある。錠のある縦框はクロームで覆われている。
+A pair of furrowed metal plates are fit to the arch of the double doorway, and a slide panel is cut from their centers.	溝のある二枚の金属板が両開きの戸口のアーチにはめ込まれ、その真ん中に引き戸の板が切り出されている。
+glass door	ガラスの扉
+Panes of see-through and polished glass are fit on a slide rail.	透きとおった磨きガラスの板が、引き戸のレールにはめてある。
+tinted glass door	色ガラスの扉
+A pane of transparent glass.	透明なガラスの板。
+Panes of polished glass were frosted dark and fit on a slide rail.	磨きガラスの板を暗いすりガラスにして、引き戸のレールにはめてある。
+security door	保安扉
+A furrowed metal plate is fit to the arch of the doorway, and a sliding panel sits recessed in the center. The panel is impressed with the mold of a key card.	溝のある金属板が戸口のアーチにはめ込まれ、真ん中に引き戸の板がくぼんで収まっている。板にはキーカードの型が押されている。
+fused security door	溶着した保安扉
+A furrowed metal plate is fit to the arch of the doorway. Its hinges and rails were melted and fused to the wallframe.	溝のある金属板が戸口のアーチにはめ込まれている。蝶番とレールは溶けて、壁の枠に溶着している。
+slumping metal door	傾いた金属の扉
+A elephant slab of copper-painted metal slumps out of its ancient doorframe. The handle is kept still by an ornate mechanical lock.	銅色に塗られた巨大な金属板が、古い戸枠から傾いてはみ出している。取っ手は凝った機械仕掛けの錠で動かないようになっている。
+A elephant slab of silver-painted metal slumps out of its ancient doorframe. The handle is kept still by an ornate mechanical lock.	銀色に塗られた巨大な金属板が、古い戸枠から傾いてはみ出している。取っ手は凝った機械仕掛けの錠で動かないようになっている。
+A elephant slab of gold-painted metal slumps out of its ancient doorframe. The handle is kept still by an ornate mechanical lock.	金色に塗られた巨大な金属板が、古い戸枠から傾いてはみ出している。取っ手は凝った機械仕掛けの錠で動かないようになっている。
+Death Gate	死の門
+Patinae have transformed the cyclopean bronze doors into great shelves of seafoam and coral. Lyrical death is depicted on the panels in high relief: chained cables lift inverted pyramids through a calcified village, gaseous fire, and vaults of brine. Skeleton harpists traipse across the freize, and goats chew copper bones on the cornices.	緑青が巨大な青銅の扉を、海の泡とサンゴの大きな棚に変えている。扉板には、詩情ある死が高浮き彫りで描かれている。鎖の索が、逆さのピラミッドを石灰化した村と、ガスの火と、塩水の丸天井を抜けて持ち上げている。骸骨の竪琴弾きたちが帯状の装飾を歩き回り、軒蛇腹ではヤギが銅の骨をかじっている。
+Life Gate	生の門
+Patinae have transformed the cyclopean bronze doors into great shelves of seafoam and coral. The theatre of life is depicted on the panels in high relief: palm leaves lift pyramids into the star-ribboned sky, and water pours over the lip of an oinochoe. Lovers yoke across the freize, and goats chew copper cud on the cornices.	緑青が巨大な青銅の扉を、海の泡とサンゴの大きな棚に変えている。扉板には、生の劇場が高浮き彫りで描かれている。ヤシの葉がピラミッドを星の帯の空へと持ち上げ、水が酒注ぎの口からあふれている。恋人たちが帯状の装飾の上で寄り添い、軒蛇腹ではヤギが銅の反芻物をかんでいる。
+ornately engraved marble door with plaque	銘板のある華麗な彫刻の大理石の扉
+Bright tracery charts a life time of meaning through the black marble void of the door's surface. A family name is inscribed on a memorial plaque.	扉の表面の黒大理石の虚空に、明るい模様がひとつの生涯の意味をたどっている。記念の銘板に、一族の名が刻まれている。
+Gate to Brightsheol	ブライトシェオルへの門
+brinestalk gate	ブラインストークの門
+Brinestalk is shaved into pickets and set across an iron-latched rail.	ブラインストークを削って杭にし、鉄の掛け金のついた横木に並べてある。
+iron gate	鉄の門
+Iron pickets are set across a latched rail.	掛け金のついた横木に、鉄の杭が並べてある。
+power line	電線
+Copper, aluminum, and glass fiber were rounded into an electrical conduit.	銅とアルミニウムとガラス繊維を丸めて、電気の導管にしたもの。
+high-voltage power line	高圧電線
+Copper, carbon, and glass fiber were rounded into a robust electrical conduit.	銅と炭素とガラス繊維を丸めて、丈夫な電気の導管にしたもの。
+glass hydraulic pipe	ガラスの水圧管
+Glass was blown into a machine artery.	ガラスを吹いて、機械の動脈にしたもの。
+Glass was blown into a machine artery and ion-colored to fluorescent green-yellow with uranium.	ガラスを吹いて機械の動脈にし、ウランで蛍光の黄緑色にイオン着色したもの。
+wooden machinery	木製の機械
+Wood was shaved, cut to smooth-volumed shafts, and fit inside gearboxes to convey motion in continuity.	木を削ってなめらかな軸に切り、ギアボックスに組み込んで、動きを途切れず伝えるようにしたもの。
+{{w|wooden}} wind turbine	{{w|木製の}}風車
+Sailcloth is fastened to brined wooden arms that rotate by windsong and turn the central shaft.	塩水にさらした木の腕に帆布が留めてあり、風の歌で回って中央の軸を回す。
+Gearbox	ギアボックス
+millstone	石臼
+Circles of limestone, porous and oyster-gray with the shells of old things, are arranged in vertical slabs and turned against each other to grind fibrous grains into flours.	古い生き物の殻で穴だらけのカキ色をした石灰岩の円盤が、縦に並べられ、すり合わせて回されて、繊維の多い穀物を粉に挽く。
+{{w|wooden}} water wheel	{{w|木製の}}水車
+Wood paddles black with wet-rot catch the force of the babbling brook and set the wheel to the slow motion of centuries.	湿った腐れで黒ずんだ木の羽根板が、せせらぎの力を受けて、車を何世紀もかけるようなゆっくりとした動きで回す。
+powered armillary sphere	動力式の天球儀
+ServoMotors	サーボモーター
+kiln	窯
+A burnished steel jacket hugs a smoldering fire pit. Scorchstrokes of many materials cake its sides.	磨かれた鋼の覆いが、くすぶる火床を抱えている。さまざまな素材の焦げ跡が側面にこびりついている。
+Heating	加熱
+electric generator	発電機
+A cased rotor is fed charge through a handcrank and supplemented by solar heat. Its scratched metal surfaces vibrate at ground frequency.	覆いに収めた回転子に、手回しのクランクで電気を送り、太陽の熱で補っている。傷だらけの金属の表面が、地の周波数で震えている。
+induction charging station	誘導充電台
+Induction coils are rooted under a cork pad, where electric juice is transferred to battery cells.	コルクの台の下に誘導コイルが埋め込まれ、そこで電気の汁が電池のセルへ移される。
+{{B|hydraulic}} irrigator	{{B|水圧式の}}灌漑機
+Magnetized steel drives a diaphragm upward and life water is propelled through chrome pipes to thirsty plants.	磁化した鋼が振動板を押し上げ、命の水がクロームの管を通って渇いた植物へと送られる。
+IrrigationSystem	灌漑装置
+Barathrum clock with {{M|Q Girl}} {{Y|pendulum}}	{{M|Qガール}}の{{Y|振り子}}付きバラサラム時計
+Q Girl replaced the old oscillator on this Barathrum clock with a swing pendulum. Now the several hours per day that Time cheats from its observers are reduced to mere minutes.	Qガールが、このバラサラム時計の古い発振器を振り子に取り替えた。おかげで、時が見る者から一日に何時間もかすめ取っていたのが、ほんの数分ですむようになった。
+hydraulic brass foaminator	水圧式の真鍮発泡機
+During the enterprise of invention, you sometimes require the use of a shapeless gray foam. Or, at the very least, you might require it one day, and so some tinker prudently got ahead of the problem and invented the brass foaminator. Inscribed on the base: 'All the foam, none of the sadness at maybe one day needing foam and not having it'.	発明の営みのなかでは、ときに形のない灰色の泡が要る。少なくとも、いつか要るかもしれない。そこでどこかの職人が先回りして、真鍮の発泡機を発明した。台座には「泡はたっぷり。いつか泡が要るのに手元にないという悲しみは、まるでなし」と刻まれている。
+FoamSystems	発泡装置
+gas burner	ガスバーナー
+Gas is pushed through a hose and ignited into flame. Dew gives texture to the hose barbs.	ガスがホースを押し通され、火がついて炎になる。ホースの継ぎ手には露がついている。
+PilotLight	種火
+powered telescope	動力式の望遠鏡
+rock tumbler	岩石研磨機
+Rubber lines the inner topology of a motorized barrel. A kettle of ebon carbide grit sits in the underchamber ready to abrade.	モーターで回る樽の内側の形にそって、ゴムが張られている。下の室には、真っ黒な炭化物の研磨砂を入れた釜が、削る準備をして据えてある。
+Tumbling	研磨
+lathe	旋盤
+Handwheel and spindle turn to sand off matter and gift the world with helices and round things. Metal dust accrues on the ground beneath.	ハンドルと主軸が回って物を削り、世界にらせんや丸い物を贈る。下の床には金属の粉がたまっている。
+Rotation	回転
+{{W|solar}} power station	{{W|太陽光}}発電所
+Photovoltaics are arrayed across two socketed lunes. They spin for optimal range and confer sun energy to a vacuum-cased flywheel.	二枚の三日月形の受け台に太陽電池が並んでいる。それらは最もよい向きへ回り、真空の覆いに収めたはずみ車に太陽の力を渡す。
+KineticLossManager	運動損失管理
+{{W|solar}} {{c|pumping station}}	{{W|太陽光}}{{c|揚水所}}
+Sunrays are captured by photovoltaics across the foundation around a chrome cylinder, and the heat is used to pump water into pipes for dispersal.	クロームの円筒のまわりの土台に並んだ太陽電池が日の光を捕らえ、その熱で水を管へ汲み上げて配る。
+HydraulicLossManager	水圧損失管理
+food processor	食品加工機
+Wired metal squares a cabinet of drawers and burners for toasting, pickling, and freeze-drying.	配線された金属が、焼く・漬ける・凍結乾燥するための引き出しとバーナーの戸棚を四角く囲っている。
+universal charging station	万能充電台
+Shelves, pads, slates, and cradles are worked from metal like a chrome honeycomb. Electrical power gets concentrated into battery-juice and served into its docked cells.	棚や台や板や受け台が、クロームの蜂の巣のように金属で作られている。電力は電池の汁へと濃縮され、差し込まれたセルに注がれる。
+{{B|hydraulic}} turbine	{{B|水圧式の}}タービン
+Perfect-cut chrome rotors are stacked along a generator shaft, and wide fin blades catch the fluid push and spin electric yarn.	完璧に切り出されたクロームの回転子が発電機の軸に沿って重ねられ、幅の広いひれ状の羽根が流れの押す力を受けて、電気の糸を紡ぐ。
+hydraulic press	水圧プレス
+Down a traverse beam of plate shear metal thrusts a hydraulic piston. Its flat bottom is scratched into grooves by bits of trash.	鋼板の横梁を伝って、水圧ピストンが突き下ろされる。その平らな底は、ごみのかけらで溝状に傷ついている。
+force projector	フォースプロジェクター
+Inside the glass and steel chassis, a sea of force fluid churns in turbulence. It's then pulverized into solid matter by the dynamo and projected into space as a field.	ガラスと鋼の筐体の中で、力の液体の海が渦を巻いて乱れている。それが発電機で砕かれて固い物質になり、場として空間に投射される。
+flux gauge	流束計
+Four flanged couplings form a cross with a wavegraph readout at the center. As liquids and gases pipe through, flux readings appear in neon strings.	フランジの付いた四つの継ぎ手が十字をなし、真ん中に波形の表示がある。液体やガスが流れると、流束の値がネオンの文字列で現れる。
+FluxCapacitor	流束コンデンサー
+electrodicus	エレクトロディクス
+Two copper bulbs form a spark gap that facilitates current along a path of ionized gas. The thing snaps and sparks at you.	二つの銅の球が放電間隙をなし、電離したガスの道筋に沿って電流を流す。こちらに向かってぱちぱちと火花を飛ばしてくる。
+ArcGenerator	アーク発生器
+unicomputer	ユニコンピューター
+Inside a metal chassis, amber glyphs ride the scanlines painted by a cathode ray. Frustum keys are arranged in quiet rows.	金属の筐体の中で、琥珀色の文字が陰極線の描く走査線に乗っている。錐台のキーが静かに列をなしている。
+Processor	処理装置
+liquid-cooled unicomputer	液冷式ユニコンピューター
+loudspeaker	拡声器
+Magnetized innards digest electrical signals and belch out the waveform, while a diaphragm breaths dust onto a brass grill.	磁化した内部が電気信号を消化して波形を吐き出し、振動板が真鍮の格子に埃を吹きかける。
+Speaker	スピーカー
+glass furnace	ガラス炉
+Soda ash and limestone flow down a series of hot crucibles and canals toward the batch blanket, where glass is then retrieved and refined.	ソーダ灰と石灰岩が、熱いるつぼと水路を次々に流れて原料層へ向かい、そこでガラスが取り出されて精製される。
+Smelting	精錬
+wire extruder	ワイヤー押出機
+A glinting spindle of steel is spiraled with grooves for stripping wire from raw nuggets and ingots.	きらめく鋼の軸に、原石の塊や鋳塊からワイヤーを引き出すためのらせんの溝が刻まれている。
+Extrusion	押し出し
+broadcast power station	送電所
+Metal was braided into electromagnetic scaffolding, and through it the modulator molds the clay of the baseband and divulges the shape of the new signal.	金属を編んで電磁の足場にし、それを通して変調器がベースバンドの粘土をこね、新しい信号の形を明かす。
+{{C|fusion}} power station	{{C|核融合}}発電所
+Bits of tiny matter are smashed together behind the lune of a chrome cylinder, and the heat is used to pump electricity downgrid.	クロームの円筒の三日月形の陰で、ごく小さな物質のかけらがぶつけ合わされ、その熱で電気を送電網へ送り出す。
+{{C|fusion}} pumping station	{{C|核融合}}揚水所
+Bits of tiny matter are smashed together behind the lune of a glass cylinder, and the heat is used to pump water into pipes for dispersal.	ガラスの円筒の三日月形の陰で、ごく小さな物質のかけらがぶつけ合わされ、その熱で水を管へ汲み上げて配る。
+industrial fan	工業用の送風機
+Cyclopean blades shaped to the airfoil are housed inside a metallic ring nicked with the scars of time. In the distant past, someone directed the course of air at grand scales.	翼の形をした巨大な羽根が、時の傷が刻まれた金属の輪の中に収まっている。遠い昔、誰かが壮大な規模で空気の流れを操っていた。
+glass printer	ガラス印刷機
+Behind the pane of a bronzed frame are the programmable instruments of glassmaking: stove and blowpipe for hot work, oiler and wheel for cold.	青銅色の枠のガラス板の奥に、プログラムできるガラス作りの道具がある。熱い作業には炉と吹き竿、冷たい作業には油差しと砥石車。
+GlassFabrication	ガラス製造
+regeneration tank	再生槽
+Tetraxenonoglass walls and convalesscent gel recreate the conditions of the amnion where reptile, bird, and mammal embryos are nurtured to whole life.	テトラキセノノガラスの壁と回復のゲルが、爬虫類や鳥や哺乳類の胚がまるごとの命へと育まれる羊膜の環境を再現している。
+FluidCirculation	液体循環
+RegenerationSystems	再生装置
+TemperatureControl	温度制御
+psionic sarcophagus	精神の石棺
+It's worked from otherworldly limestone. The stone was quarried from a drift-world spinning about a darkling star whose weak luminescence didn't bleach the voidstuff from the rock's coral. Now it insulates its slumberer from the rays of materiality and conducts them to the psychic aether.	異世界の石灰岩で作られている。その石は、暗い星のまわりを回る漂流世界から切り出された。星の弱い光は、岩のサンゴから虚無の素を抜き去りはしなかった。今それは、眠る者を物質の光線から守り、その光線を精神のエーテルへと導いている。
+PsiAmp	サイ増幅器
+gate	門
+Water ribbons climb bone-blanched marble columns in high relief. They mount the archivolt and snake between helical rings before a sharp turn upward on the keystone. Here becomes there.	骨のように白い大理石の柱を、水のリボンが高浮き彫りでよじ登っている。それは飾り迫縁を登り、らせんの輪のあいだをくねって、要石で鋭く上へ曲がる。ここが、あそこになる。
+ruined gate	崩れた門
+# ---- 2026-12-12 の自作訳（2）。NeedsSignalTemplate（ZoneAdjust の識別名）は訳さない
+Water ribbons in high relief crumble off the broken marble. Pieces of the arch that once enclosed the forward motion of travelers now lie on smooth backs somewhere else.	高浮き彫りの水のリボンが、割れた大理石から崩れ落ちている。かつて旅人の歩みを囲っていたアーチのかけらは、今はどこか別の所で、なめらかな背を下にして転がっている。
+becoming nook	変容の小部屋
+A rectangle of neutrofoam imprinted with the human form hangs beneath an arch of glass. Across the foam at eye level, glyphs loop on an elliptical screen. Surgical machinery, obscured by blinding light, beetles out from the underside of an enclosing dome.	ガラスのアーチの下に、人の形がくぼんだ長方形のニュートロフォームが掛かっている。フォームの目の高さには楕円の画面があり、文字がくり返し流れている。まぶしい光にかすんだ手術の機械が、覆いかぶさる丸屋根の裏側から突き出している。
+conveyor drive unit	コンベヤーの駆動装置
+Grease drips from an engine of bright chrome and stains the idlers. Pulley wheels are positioned at odd angles to churn flat rubber belts through space.	輝くクロームの機関から油がしたたり、遊び車を汚している。滑車がちぐはぐな角度に据えられ、平たいゴムのベルトを宙に送り続けている。
+conveyor belt	ベルトコンベヤー
+Putrid dross sticks to the grooves of flat black di-rubber.	平たい黒のジゴムの溝に、腐ったかすがこびりついている。
+Bone-grey ash sticks to the grooves of flat black di-rubber.	平たい黒のジゴムの溝に、骨のように灰色の灰がこびりついている。
+rubber curtains	ゴムのカーテン
+Under a tarnished metal frame hangs a sheet of black rubber cut into pliable curtain strips.	くすんだ金属の枠の下に、しなやかな短冊に切った黒いゴムのカーテンが下がっている。
+catch basin	受け水盤
+Stoneware catches the tiny bit of moisture surrendered by the bone-dry air.	からからに乾いた空気が手放すわずかな水気を、炻器が受け止める。
+air well	空気井戸
+Stone was carved and shaped into a rough dome with square, even-spaced windows to let air flow. The small difference in temperature inside the dome causes dew to condense from air and accumulate in a catch basin below.	石を彫って粗い丸屋根にし、空気が通るよう四角い窓を等間隔に開けてある。丸屋根の中のわずかな温度差で空気から露が結び、下の受け水盤にたまる。
+solar still	太陽熱蒸留器
+Heat from the salt sun evaporates brackish water. When the water condenses again, it's separated into its pure and impure elements: salt gloms on the still, while freshwater collects in the basin.	塩の太陽の熱が汽水を蒸発させる。水がふたたび結露するとき、きれいな成分と濁った成分に分かれる。塩は蒸留器にこびりつき、真水は水盤にたまる。
+solar condenser	太陽熱凝縮器
+Chrome flanges maximize the surface area for evaporated air to re-settle as distilled dew.	クロームのフランジが表面積を最大にし、蒸発した空気がふたたび蒸留された露となって降りるようにしている。
+CoolingSystem	冷却装置
+CollectionSystem	集水装置
+chromeling signal relay	クロームリングの信号中継器
+Sine waves breaking on the glass lune encode the behavioral primitives of the enclave's mechanical children. The electron field sucks them through the antenna and into the aether.	ガラスの三日月に打ち寄せる正弦波が、この居留地の機械の子らのふるまいの基本を符号にしている。電子の場がそれをアンテナに吸い込み、エーテルへと送り出す。
+SignalGenerator	信号発生器
+{{r|reclamation cist}}	{{r|回収の石櫃}}
+A coffin of steel, brass, and cathode tube conceals an array of precision instruments used to suck organ-matter from the dead and deliver it back to kith and kin.	鋼と真鍮と陰極管の棺に、精密な器具が並んで隠れている。死者から臓器の素材を吸い出し、身内のもとへ返すための道具だ。
+rotating machine arm	回転する機械の腕
+Metalfoam is packed and plated into a colossal simulacrum of the bio-arm, where the heads of the biceps and triceps brachii gleam. Colossal joints chirr at the effort of rotation.	メタルフォームを詰めてめっきし、生身の腕の巨大な模造品にしてある。上腕二頭筋と三頭筋の頭が光っている。巨大な関節が、回る力みにきしむ。
+locking machine arm	締めつける機械の腕
+Metalfoam is packed and plated into a colossal simulacrum of the bio-arm, where the heads of the biceps and triceps brachii gleam. Brass pinchers snap the kinesis out of their target.	メタルフォームを詰めてめっきし、生身の腕の巨大な模造品にしてある。上腕二頭筋と三頭筋の頭が光っている。真鍮のはさみが、つかんだ相手の動きをぱちんと止める。
+stairwell teleporter	階段のテレポーター
+A brass hem surrounds a foam shunting pad, and the above-head fretwork is braided into the once-familiar glyphs of exit symbology.	真鍮の縁がフォームの転送台を囲み、頭上の透かし細工は、かつてなじみのあった出口の記号の文字に編まれている。
+quantum rippler	量子さざなみ機
+Out of a gold-plated box, kaleidoscopic tiles and tones harmonize over several dimensions.	金めっきの箱から、万華鏡のような模様と音色がいくつもの次元にわたって響き合う。
+norm core	規準核
+Diamond manifolds pressurize quartz into its Ω form, crystallizing spacetime along the ley lines in the local region. Drops of normality condensate on the flue refract light into an inner dimension.	ダイヤモンドの多岐管が石英をΩ形へと加圧し、このあたりの地脈に沿って時空を結晶させる。煙道に結んだ正常性の凝縮のしずくが、光を内なる次元へと屈折させる。
+FieldProjector	場の投射装置
+norm core mk I	規準核 mk I
+norm core mk II	規準核 mk II
+norm core mk III	規準核 mk III
+full-scale recompositer	全身再構成機
+A fullerite hem surrounds a foam landing pad, and the above-head fretwork is braided into the once-familiar glyphs of recomposition and return symbology.	フラーレンの縁がフォームの着地台を囲み、頭上の透かし細工は、かつてなじみのあった再構成と帰還の記号の文字に編まれている。
+overgrown foam pad	草におおわれたフォームの台
+Tracery on the fullerite hem is melted bright white and drips onto the cracked foam pad. Lily sprouts quicken in the cracks and push forth; life creeps outward.	フラーレンの縁の模様が溶けてまっ白になり、ひびの入ったフォームの台にしたたっている。ひびの中でユリの芽が息づいて伸び出し、命が外へと這い広がっている。
+reshaping nook	再成形の小部屋
+The characteristic glass arch marks the enclosure as a becoming nook gutted and wire-stripped for a new purpose. A claw extends for soldering and shaping, and in the underdrum, a wheel spins wet clay fresh and ready for sunslag fermentation.	特徴的なガラスのアーチから、この囲いが、中身と配線をはがされて新しい用途に変えられた変容の小部屋だとわかる。はんだ付けと成形のための爪が伸び、下の胴では、輪が湿った粘土を回して、サンスラグで発酵させられるよう新しく整えている。
+golem	ゴーレム
+reshaping pad	再成形の台
+A crude stone hem surrounds a foam landing pad, and the above-head fretwork is braided into the new-fangled glyphs of reshaping and return symbology.	粗い石の縁がフォームの着地台を囲み、頭上の透かし細工は、目新しい再成形と帰還の記号の文字に編まれている。
+wooden bookshelf	木の本棚
+Wood planks are nailed at orthogonal angles, and dust sleeps on the paper jackets.	木の板が直角に釘で打ちつけられ、紙のカバーの上で埃が眠っている。
+bed	ベッド
+Fabrics were stuffed with watervine chaff and laid across wooden slats in the style of the hillfolk.	布にウォーターヴァインのもみがらを詰め、丘の民のやり方で木のすのこに敷いてある。
+bedroll	寝袋
+A goat wool bed fastened with canvas ties.	帆布のひもで留めたヤギの毛の寝床。
+crib	ゆりかご
+Wood slats are megaliths to a child. Feather pillows are cold meadows. Here are the boundaries of their dusk-world.	木の格子は子どもにとって巨石だ。羽根の枕はひんやりした草原だ。ここが、その子の夕暮れの世界の果てだ。
+folding cot	折りたたみ式の簡易ベッド
+Watervine canvas is stretched and folded over wood legs.	ウォーターヴァインの帆布を、木の脚の上に張って折りたたんである。
+hammock	ハンモック
+Brinestraw was braided into a rope lattice saddle for slinging between two old oaks and napping. The fibers on the middle-sag are extra frayed from the center-mass strain of a reclining ass.	ブラインストローを編んで縄の格子の鞍にし、二本の古いオークのあいだに吊って昼寝ができるようにしてある。真ん中のたるみの繊維は、寝そべった尻の重みがかかって、ひときわすり切れている。
+four-poster bed	天蓋つきベッド
+Wood was meticulously turned into columns and ornamentally whittled. Quilted downs were bartered from the seamstresses on the banks of the River Svy, layered as a cake and frosted with pillows. Here the moneyed slumberer finds a favored ingress to the dreaming dale.	木を念入りにろくろで挽いて柱にし、飾り彫りを施してある。スヴィ川の岸の縫い子たちと物々交換で手に入れた羽毛のキルトを、ケーキのように重ね、枕で飾り立ててある。金持ちの眠り手は、ここから夢の谷へ好んで入っていく。
+peptic bed	整調ベッド
+Plastic white as salt bleach was contoured for peaceful slumber, convalescence, and realignment of the humours.	塩の漂白剤のように白いプラスチックを、安らかな眠りと、療養と、体液の調え直しのための形に成形してある。
+waterbed	ウォーターベッド
+Wooden slats are laid on right angles in the style of the hillfolk. In place of a chaff cushion, however, lies a plastic mattress pumped with unctuous water, an alternative favored by raft-floaters who pine for the waves of the lake.	丘の民のやり方で、木のすのこが直角に組んである。ただし、もみがらのクッションの代わりに、とろりとした水を詰めたプラスチックのマットレスが置いてある。湖の波を恋しがる筏暮らしの者たちに好まれる品だ。
+bedger	ベッドジャー
+Historians of leisure divide all epochs into the following three ages: the span before ursine creatures evolve or civilizations rise to admire them, the span between ursine prominence and a civilization's capacity to fashion divans in their likeness, and thence the span until the civilization's fall.	余暇の歴史家は、あらゆる時代を次の三つに分ける。熊のような生き物が進化する前、あるいはそれを称える文明が興る前の時代。熊が目立つようになってから、文明がその姿をかたどった長椅子を作れるようになるまでの時代。そしてそこから、文明が滅ぶまでの時代だ。
+OrthopedicAdaptations	整形の適応
+hyperbiotic bed	超生体ベッド
+Hidden micro-reactors smash together particles, generate heat, and power the biotic machine apparatus that rejuvenates the weary slumberer.	隠れた小型の炉が粒子をぶつけ合わせて熱を生み、疲れた眠り手を若返らせる生体機械の装置を動かしている。
+HyperbioticSystems	超生体装置
+chair	椅子
+Planks of wood are nailed together at right angles in the style of the marsh dwellers.	沼地の民のやり方で、木の板が直角に釘で打ちつけてある。
+floor cushion	座布団
+Stuffed with watervine chaff and glowcrow feathers, this buttoned pillow lets folk repose with crossed legs.	ウォーターヴァインのもみがらとグロウクロウの羽根を詰めた、ボタン留めのクッション。あぐらをかいてくつろげる。
+kline	寝椅子
+Convivia in the limen, the boundary between sun-baked Moghra'yi and the shade of the Spindle, involves the mulling of cider, holography, and the arrangement of klinai at right angles.	日に焼けたモグラヤイとスピンドルの日陰のあいだの境界、リーメンでの宴には、温めたりんご酒と、ホログラフィーと、直角に並べた寝椅子が欠かせない。
+bench	長椅子
+Planks of wood are nailed together simply to form the austere seat.	木の板を簡単に釘で打ちつけた、そっけない腰かけ。
+stool	スツール
+Nothing is in situ, everything is in motion, and the seated must prepare for the next moment where the memory of leisure is burned in neurotic effigy. The stool abides these truths.	何ひとつその場にとどまらず、すべては動いている。座る者は、くつろぎの記憶が神経症の人形のように焼かれる次の瞬間に備えなければならない。スツールはこの真理に耐えている。
+canvas folding chair	帆布の折りたたみ椅子
+Jointed wood and knit watervine make a movable wharf for the ass.	関節のある木と編んだウォーターヴァインで、尻のための持ち運べる波止場ができている。
+throne	玉座
+The ornamentation of etched metal and precious stones designate the axis mundi.	彫った金属と宝石の飾りが、ここが世界の軸であることを示している。
+armchair	ひじ掛け椅子
+Kneaded under the salt sun by a leatherworker and stuffed with glowcrow feathers for the repose of its owner.	革職人が塩の太陽の下でもみ込み、持ち主がくつろげるようグロウクロウの羽根を詰めたもの。
+peptic chair	整調の椅子
+Plastic white as salt bleach was contoured for ideal digestion and harmony of the humors.	塩の漂白剤のように白いプラスチックを、理想的な消化と体液の調和のための形に成形してある。
+carcass kneader	体もみ機
+It's fitted with a crankshaft that turns a dimpled rubber sheet and kneads kinks out the hindparts of its sitter.	でこぼこのゴムのシートを回すクランク軸がついていて、座った者の尻のこりをもみほぐす。
+rolling chair	キャスター椅子
+Tight-fitted black mesh straightens the spine. Wheels descend from casters and locomote.	ぴんと張った黒い網が背筋を伸ばす。キャスターから車輪が下りていて、動き回れる。
+ergo chair	人間工学の椅子
+Plastic white as salt bleach was contoured to the posture for ideal rumination.	塩の漂白剤のように白いプラスチックを、思索に理想的な姿勢の形に成形してある。
+ErgonomicSystems	人間工学装置
+chairbear	チェアベア
+ErgonomicAdaptations	人間工学の適応
+torture chair	拷問椅子
+In its new context the peptic chair menaces. Dried blood paints the plastic seat, and its catheters fray like a knot of worms.	新しい使われ方をした整調の椅子は、不気味だ。乾いた血がプラスチックの座面を塗りつぶし、カテーテルが虫のかたまりのようにほつれている。
+EnhancedInterrogationSystems	強化尋問装置
+hyperbiotic chair	超生体の椅子
+Hidden micro-reactors smash together particles, generate heat, and power the biotic machine apparatus that restores life to the wounded recliner.	隠れた小型の炉が粒子をぶつけ合わせて熱を生み、もたれた傷病者に命を取り戻させる生体機械の装置を動かしている。
+{{K|grav}} chair	{{K|重力}}椅子
+Plastic smoothed on a heat lathe was kneaded into a design that evokes an Eater's intuition for how a perfect ball warps spacetime around itself.	熱した旋盤でなめらかにしたプラスチックを練り上げた意匠は、完全な球がまわりの時空をどうゆがめるかという、喰らう者の直観を思わせる。
+ContragravSystems	反重力装置
+ornate chair	華麗な椅子
+Plumpness in the cushion is gauged to the seated thinker, lancet arches press into the playful back, and claw-and-ball feet suggest a hidden life within the piece itself. This is a chair laden with meaning.	クッションのふくらみは座って考える者に合わせてあり、遊び心のある背もたれには尖頭アーチが押し込まれ、球をつかむ爪の脚は、この品そのものに秘められた命をほのめかす。意味のこもった椅子だ。
+ornate bench	華麗な長椅子
+Guild furniture makers, conspiring in a bright workroom beneath the Eaters' sun, stretched a cushion to the precise size of two ardent lovers and set a pleasing mail diamond at its right angle. The claw-and-ball feet suggest movement.	喰らう者の太陽の下、明るい工房で示し合わせたギルドの家具職人たちが、熱烈な恋人ふたりにぴったりの大きさにクッションを張り、その直角の所に心地よい鎖かたびらの菱形をあしらった。球をつかむ爪の脚が、動きを感じさせる。
+scrapasan chair	スクラパサンの椅子
+This bowl-shaped basket of scrounged textiles and padding yawns with the promise of a humble, comfortable embrace followed by a laborious escape.	あさってきた布と詰め物でできた鉢形のかごが、大口を開けている。ささやかで心地よい抱擁と、そのあとの骨の折れる脱出を約束して。
+starmchair	ヒトデ椅子
+Starfish arms are stuffed with plant matter, stiffened, and fixed around a concave disc to the perfect shape of a floor cushion for bipeds. The axial arm keeps the neck straight and upright, and a meadow of underspines administers a subtle therapeutic puncturing.	ヒトデの腕に植物を詰めて固め、くぼんだ円盤のまわりに留めて、二本足の者にぴったりの座布団の形にしてある。中心の腕が首をまっすぐ立たせ、裏の棘の草原が、ほのかな治療の刺激を与える。
+sofa	ソファ
+Rich green tufts are weaved to a dense and soft lattice, stuffed with watervine chaff and glowcrow feathers, and then hung on a angled wood frame.	濃い緑の房を密でやわらかな格子に編み、ウォーターヴァインのもみがらとグロウクロウの羽根を詰め、角度のついた木の枠に掛けてある。
+chest	収納箱
+A wood storage box with a hinged lid and latch. Notches scratched on the surface hint at the full probability array of language, and also its absence.	蝶番つきのふたと掛け金のある木の収納箱。表面に刻まれた刻み目が、言葉のありとあらゆる可能性と、言葉のないことをほのめかしている。
+A wood storage box with a hinged lid and latch. Notches scratched on the surface hint at the full probability array of language, and also its absence. A drop of spilled water is engraved on an open lock.	蝶番つきのふたと掛け金のある木の収納箱。表面に刻まれた刻み目が、言葉のありとあらゆる可能性と、言葉のないことをほのめかしている。開いた錠に、こぼれた水のしずくが彫られている。
+Surfaces of dull steel are cornered in brass and smudged with finger age. The lid is latched shut.	くすんだ鋼の表面は角が真鍮で補強され、長年の指の跡で汚れている。ふたは掛け金で閉じてある。
+fossilized remains	化石化した遺骸
+Teeth, shell, and bones were blackened into stasis by the earthy gunk.	歯と殻と骨が、土のへどろで黒ずんで固まっている。
+{{r|rust}}-chewed locker	{{r|錆}}に食われたロッカー
+Brass bands frame an old iron box eaten red by air and rain.	空気と雨で赤く食われた古い鉄の箱を、真鍮の帯が囲っている。
+medical locker	医療用ロッカー
+Surfaces of dull steel are smudged with finger age. The lid is painted with a red crux and latched shut.	くすんだ鋼の表面が、長年の指の跡で汚れている。ふたには赤い十字が描かれ、掛け金で閉じてある。
+locker	ロッカー
+A metal locker that looks worn with age.	年月ですり減って見える金属のロッカー。
+scrapable deposit box	削れる保管箱
+Metal slates partition the chrome carton into golden rectangles. Inside, artifacts await their planned abrasion and return to mineral form.	金属の板がクロームの箱を黄金比の長方形に仕切っている。中では、遺物が予定どおり削られて鉱物の姿に戻るのを待っている。
+weapon rack	武器掛け
+Wooden and chrome poles let weapons rest peacefully.	木とクロームの棒に、武器が静かに休んでいる。
+gun rack	銃掛け
+Wooden and chrome poles let guns rest peacefully.	木とクロームの棒に、銃が静かに休んでいる。
+armor rack	防具掛け
+Wooden and chrome poles let armor rest peacefully.	木とクロームの棒に、防具が静かに休んでいる。
+cybernetics rack	サイバネティクス掛け
+Chrome pegs form a lattice where bionic modules await coupling.	クロームの釘が格子をなし、生体機械の部品が取りつけられるのを待っている。
+Chrome pegs form a lattice where modules await coupling.	クロームの釘が格子をなし、部品が取りつけられるのを待っている。
+credit lockbox	クレジットの金庫
+A latched box of polished and ageproof metal is indented with numbered rectangles.	磨かれた、年を経ても朽ちない金属の箱に掛け金がかかり、番号つきの長方形がくぼみとして刻まれている。
+reliquary	聖遺物箱
+In a dusty corner of the past, nameless workers glazed striated marble and inlaid it with gold to house the heirlooms and grave goods of a slump-shouldered Eater.	過去の埃っぽい片隅で、名もない職人たちが筋模様の大理石につやを出し、金をはめ込んだ。なで肩の喰らう者の家宝と副葬品を納めるためだ。
+Cyclopean marble slates enclose an interdiction prism for imperial treasures, including the creatural and sovereign Face. Across their vast surfaces, goldwork plots the geometric sequences of life and its boundaries; water spills down the bodies of world-caryatides and curls back to the welkin.	巨大な大理石の板が、帝国の宝を納める封印の角柱を囲っている。その宝には、生き物にして君主たる「顔」も含まれる。広大な面いっぱいに、金細工が生とその境の幾何学の連なりを描いている。水が世界の女像柱たちの体を流れ落ち、渦を巻いて天へと戻っていく。
+recoming reliquary	再来の聖遺物箱
+In a dusty corner of the past, nameless workers glazed striated marble and inlaid it with amethyst to house the earthly gear of a High Eater returned.	過去の埃っぽい片隅で、名もない職人たちが筋模様の大理石につやを出し、紫水晶をはめ込んだ。帰還した高位の喰らう者の、この世の装具を納めるためだ。
+melted reliquary	溶けた聖遺物箱
+Marble striations smear into melted pink rock slag; the ageless box lies open.	大理石の筋模様が溶けた桃色の岩のかすへとにじみ、年を取らない箱が開いたまま横たわっている。
+# ---- 2026-12-12 の自作訳（3）。PresetMealMessage（調理の決まった献立の選択肢）は訳す。*material* などの古い書式の差し込みは英語のまま残す
+woven basket	編みかご
+Marsh reed was handcrossed by warp and weft into a vessel for sheaf and other dry goods.	沼地の葦を手で縦横に編んで、穀物の束やほかの乾物を入れる器にしたもの。
+sliding drawer cabinet	引き出し棚
+Slide drawers of galvanized metal are arranged in a cabinet as rectangles of assorted dimensions. Storage is fractal.	亜鉛めっきの金属の引き出しが、大きさのまちまちな長方形として棚に並んでいる。収納はフラクタルだ。
+bronze brazier	青銅の火鉢
+Burnished bronze is burned to light-in-ceremony by hot coal.	磨かれた青銅が、熱い炭で儀式の明かりとして燃やされている。
+torch sconce	たいまつの燭台
+A brightly burning handfire hangs across wood and iron.	明るく燃える手火が、木と鉄の台に掛かっている。
+A sconce of wood and iron hangs lightless.	木と鉄の燭台が、明かりもなく掛かっている。
+arc sconce	アーク灯
+Sharp points of chrome are the vertices of this utilitarian light fixture. Brightness bursts from its edges and lights the world.	とがったクロームの先端が、この実用的な照明の頂点になっている。その縁から光がはじけ、世界を照らす。
+full-spectrum bright sconce	全波長の明るい壁灯
+Sharp points of chrome are the vertices of this utilitarian light fixture. Full-spectrum brightness bursts from its edges and lights the world.	とがったクロームの先端が、この実用的な照明の頂点になっている。その縁から全波長の光がはじけ、世界を照らす。
+candelabra	枝つき燭台
+Wax weeps from the stubborn candles, drips onto the sconces, forms a waxfall through the tiers of bronze.	しぶといろうそくからろうが涙のように流れ、受け皿にしたたり、青銅の段を伝うろうの滝になっている。
+Sharp points of chrome are the vertices of this ornamental light fixture. Brightness bursts from its edges and ignites the world.	とがったクロームの先端が、この飾りの照明の頂点になっている。その縁から光がはじけ、世界に火をともす。
+vase	壺
+A large storage vase with a decorative slip. The style hints that it was fired in the home-kiln of a canyon dweller.	化粧土で飾った大きな貯蔵用の壺。その作風から、峡谷の住人が自宅の窯で焼いたものらしい。
+glass bottle	ガラス瓶
+A vessel of freeblown glass curves at the lunar arc. The style hints that it originates from the coast of the Fuming God Sea, on the far side of Moghra'yi, and that it was likely exported by the dromads.	宙吹きガラスの器が、月の弧を描いて曲がっている。その作風から、モグラヤイの向こう側にある燻る神の海の岸辺のもので、おそらくドロマドが運び出したものらしい。
+wide glass bottle	口の広いガラス瓶
+Glass was blown to a wide bowl and thin stem in the tradition of the grove-carpeted mountain lagynos. Were the style's first artisans working through the thick and ripe air of the musa wood? Did Spindle glitter dust their marvers and pipes?	木立におおわれた山のラギュノスの伝統にならって、ガラスを広い胴と細い首に吹いてある。この作風を最初に生んだ職人たちは、バショウの森の濃く熟した空気の中で働いていたのだろうか。彼らの作業台や吹き竿に、スピンドルのきらめきが降りかかっていたのだろうか。
+clay pitcher	土の水差し
+A trailed vessel was first thrown on the potter's wheel in the soft warmth of morning. A canyoneer shaped the lip with extra care to preserve the precious liquids of life.	筒描きで飾った器は、朝のやわらかなぬくもりの中で、まずろくろで挽かれた。峡谷の民が、命の大切な液体をこぼさないよう、口をことさら丁寧に形づくった。
+ewer	水差し
+Bronze was melted and cooled, shaped and etched, to deliver the water of life.	青銅を溶かして冷まし、形を整えて彫り込んだ、命の水を注ぐための器。
+clay jug	土のかめ
+Clay was rounded and kilned to store oils and wine.	粘土を丸めて窯で焼いた、油やぶどう酒を蓄えるための器。
+vessel	器
+Clay was spun on the potter's wheel and shaped into waves, fired, and glazed into a traditional vessel.	粘土をろくろで回して波の形に整え、焼いて釉薬をかけた、昔ながらの器。
+vessel of the First Sip	最初のひと口の器
+Clay was spun on the potter's wheel and shaped into waves, fired, and glazed into a ceremonial vessel. Two pictographs are panelled side-by-side: 'life' and 'drink'.	粘土をろくろで回して波の形に整え、焼いて釉薬をかけた、儀式の器。二つの絵文字が並んで描かれている。「命」と「飲む」だ。
+cracked decorative vessel	ひびの入った飾りの器
+Glazed and superheated clay lies cracked open. Two pictographs have been rendered illegible.	釉薬をかけて高温で焼いた粘土が、ひび割れて口を開けている。二つの絵文字は読めなくなっている。
+Painted crenulations wrap around the equator of this metal vase.	この金属の壺の胴まわりを、描かれた狭間模様が一周している。
+campfire	たき火
+The warming phosphor of early earth is neatly latticed by woodbrick, and functions now as a microscopic star.	原初の大地の温かな燐光が、薪の格子にきちんと組まれ、今は小さな星の役目を果たしている。
+campfire remains	たき火の跡
+A burnt out wood core is enveloped in footprinted ash.	燃え尽きた薪の芯が、足跡のついた灰に包まれている。
+clay oven	土のかまど
+Warmth radiates from the crackling fire of the thick clay oven, and with it comes the smell of scrumptious food.	分厚い土のかまどのぱちぱちと燃える火から温もりが広がり、おいしい料理の香りが漂ってくる。
+Eat fresh apple matz.	焼きたてのりんごのマッツァを食べる。
+Warmth radiates from the crackling fire of the thick clay oven, and with it comes the smell of hot starapple jam and toasted matz.	分厚い土のかまどのぱちぱちと燃える火から温もりが広がり、熱いスターアップルのジャムと焼いたマッツァの香りが漂ってくる。
+mud oven	泥のかまど
+Drink mulled mushroom cider.	温めたキノコのりんご酒を飲む。
+Warmth radiates from the crackling fire of the round mud oven, and with it comes the smell of mulled cider and brined mushrooms.	丸い泥のかまどのぱちぱちと燃える火から温もりが広がり、温めたりんご酒と塩漬けのキノコの香りが漂ってくる。
+Eat goat in sweet leaf.	ヤギの甘葉包みを食べる。
+Warmth radiates from the crackling fire of the round clay oven, and with it comes the smell of steamed goat and sweet bananas.	丸い土のかまどのぱちぱちと燃える火から温もりが広がり、蒸したヤギと甘いバナナの香りが漂ってくる。
+Eat some Tongue and Cheek.	タン・アンド・チークを食べる。
+Warmth radiates from the crackling fire of the round clay oven, and with it comes the smell of fermented tongue and congealed love.	丸い土のかまどのぱちぱちと燃える火から温もりが広がり、発酵させた舌と固めた愛の香りが漂ってくる。
+bone oven	骨のかまど
+Eat bone babka.	骨のバブカを食べる。
+Warmth radiates from the crackling fire of the round bone oven, and with it comes the smell of leavened pastry, sweet bananas, and warm skulk.	丸い骨のかまどのぱちぱちと燃える火から温もりが広がり、ふくらませた焼き菓子と、甘いバナナと、温かいスカルクの香りが漂ってくる。
+stone oven	石のかまど
+Eat some Hot and Spiny.	ホット・アンド・スパイニーを食べる。
+Warmth radiates from the crackling fire of the bright stone oven, and with it comes the smell of hot spine fruit jam and roasted tail.	明るい石のかまどのぱちぱちと燃える火から温もりが広がり、熱いトゲの実のジャムと焼いた尾の香りが漂ってくる。
+Eat mah lah soup.	マー・ラーのスープを食べる。
+Warmth radiates from the crackling fire of the thick clay oven, and with it comes the smell of lah broth and steamed matz.	分厚い土のかまどのぱちぱちと燃える火から温もりが広がり、ラーのだし汁と蒸したマッツァの香りが漂ってくる。
+electric oven	電気のかまど
+Eat the Porridge.	おかゆを食べる。
+Warmth radiates from the crackling fire of the dark electric oven, and with it comes the smell of bitter yuckwheat and boiled plasma.	暗い電気のかまどのぱちぱちと燃える火から温もりが広がり、苦いヤックウィートと煮たプラズマの香りが漂ってくる。
+crystal oven	水晶のかまど
+Warmth radiates from the crackling fire of the round crystalline oven, and with it comes the smell of cooling static. Curiously, there are no prepared meal ingredients here.	丸い水晶のかまどのぱちぱちと燃える火から温もりが広がり、冷えていく静電気の匂いが漂ってくる。妙なことに、ここには用意された料理の材料がない。
+table	テーブル
+Branches of the living tree were resorbed and reformed into trunk knots. Then, hundreds of years later, the oiled saw of a gorge woodworker disarranged the arbor geometry and flattened it for civil use. That history remains cast in two dimensions, powdered with dust and scratched in pencil.	生きた木の枝が吸収されて、幹の節に作り変えられた。それから何百年もたって、峡谷の木工職人の油を差したのこぎりが木の幾何学を崩し、暮らしに使えるよう平らにした。その歴史は今も二次元に刻まれたまま、埃をかぶり、鉛筆で引っかかれている。
+metal table	金属のテーブル
+Steel was anointed with liquid chrome, cooled, and beaten into a flat and workable surface.	鋼に液体のクロームを塗り、冷まして、平らで使いやすい面に打ち延ばしたもの。
+workbench	作業台
+Knotted wood of good moisture content holds the weight of earth at right angles. Scorch marks and salt decorate the grooves.	ほどよく湿り気を含んだ節のある木が、大地の重みを直角に支えている。焦げ跡と塩が溝を飾っている。
+metal workbench	金属の作業台
+desk	机
+Wood was salvaged from moist groves, shaved into planks, and carried to the freeholds on the Shale Bridge. There it was received by carpenters who, acclimated to the wetless air, eagerly took the rich wood for their own projects.	湿った木立から木を拾い集め、板に削って、頁岩橋の自由領へ運んだ。そこで、水気のない空気に慣れた大工たちが受け取り、その上質な木を喜んで自分たちの仕事に使った。
+A sharp rectangle seems to have been balanced on a metal pole over a smaller rectangle, forming a steady working surface. No welding scars are visible.	角のくっきりした長方形が、金属の柱の上で、もっと小さな長方形の上に釣り合わせて載せてあるようで、安定した作業面になっている。溶接の跡はどこにも見えない。
+low mensa	低い卓
+It's scratched on top where a pestle splintered the wood.	すりこぎで木がささくれた所が、上面に傷になっている。
+octagonal table	八角形のテーブル
+Decorated with painted mandalas and shaped by the geometric hand, the table honors symmetry and numerology.	描かれた曼荼羅で飾られ、幾何学の手で形づくられたこのテーブルは、対称と数秘術をたたえている。
+dresser	衣装だんす
+Wood was precisely cut into drawers and set on brass rails to house clothes.	木を正確に切って引き出しにし、真鍮のレールに載せて衣類をしまえるようにしたもの。
+book table	本のテーブル
+Dwellers in the earth-clefts fashion tables in the style of puzzle boxes. Their drawers house the stenographic imagination.	地の裂け目の住人は、からくり箱のようなテーブルを作る。その引き出しには、速記された想像がしまわれている。
+ornate table	華麗なテーブル
+Etched chromium on the lavish legs tapers to claw-and-ball feet, and on the marble surface, geometric imperfections were rasped off and flung into an iron bucket that may still exist somewhere. Eaters spoke here, and planned.	豪華な脚のクロムの彫り物は、先細りになって球をつかむ爪の足に至る。大理石の天板からは幾何学のゆがみがやすりで削り落とされ、鉄のバケツに投げ込まれた。そのバケツは、今もどこかにあるかもしれない。喰らう者たちはここで語らい、計画を練った。
+alchemist's table	錬金術師のテーブル
+A table scorched with the radial patterns of hot chemistry holds a phial rack and alembic.	熱い化学の放射状の模様で焦げたテーブルに、小瓶の棚と蒸留器が載っている。
+globe	地球儀
+In high relief, folds and knots of sandy hued shapes crown the sapphire surface of the spherical model. The juxtaposition of scales, the proportion of sea to land, and the collective wisdom harnessed to devise such a thing make your head spin.	球の模型のサファイア色の面に、砂色の形のひだや節が高浮き彫りでかぶさっている。縮尺の並べ方、海と陸の割合、そしてこんな物を考え出すために集められた知恵の総量に、頭がくらくらする。
+armillary sphere	天球儀
+Brass gears, balls, and rings turn in precise mimicry of worlds and stars.	真鍮の歯車と球と輪が、世界と星々を正確にまねて回っている。
+Barathrum clock	バラサラム時計
+Barathrum's invention records time to the momentary tick by regulating its advance with a crown wheel. On learning of its utility, the water barons commissioned the assembly of dozens more in order to take precise measurements of their reservoirs at set moments of the day.	バラサラムの発明品は、冠歯車で進み方を整えることで、時を一瞬の刻みまで記録する。その便利さを知った水の男爵たちは、一日の決まった時刻に貯水池を正確に測るため、さらに何十台も組み立てさせた。
+brass foaminator	真鍮の発泡機
+telescope	望遠鏡
+Glass lunes refract light and paint images in fictive angular size.	三日月形のガラスが光を屈折させ、見かけの角度の大きさで像を描く。
+chrome bust of K4K5	K4K5のクロームの胸像
+The delphic countenance of the Tungsten King is frozen in chrome, cast to perfect specification.	タングステン王の謎めいた顔が、寸分たがわぬ仕様で鋳造され、クロームの中に凍りついている。
+chrome bust of Mehmet I	メフメト1世のクロームの胸像
+Hard chrome was cast in the mold of soft cheeks and rounded brow; the patron king of scholarship is canonized.	やわらかな頬と丸い額の型に、硬いクロームが流し込まれている。学問の守護王が、ここに祭り上げられている。
+plant in ornate pot	華麗な鉢の植物
+Slink-green plant lobes splay out of the ancient cauldron with chromium incision. They live and breathe like their loam-bound cousins, but their bio-data was spliced with the amaranthine seed. They do not die even as the Eaters about them decompose.	クロムの刻みのある古い大釜から、しなやかな緑の葉が広がっている。土に根ざしたいとこたちと同じように生きて呼吸しているが、その生体情報には不死の種がつなぎ込まれている。まわりの喰らう者たちが朽ちていっても、これは死なない。
+chalkboard	黒板
+Sheared slate stone is powdered with the cloudy remnants of externalized thought and held aloft by the monster.	切り出した粘板岩に、外に書き出された思考の名残が白く曇った粉となってついている。それを怪物が高く掲げている。
+display breadboard	展示用のブレッドボード
+Plastic housed in grainy wood is perforated in a grid of contact points. Capacitors and inductors are fastened in the spring clips and networked with a bouquet of wire.	木目のある木に収めたプラスチックに、接点の穴が格子状に開いている。コンデンサーとコイルがばねの留め具に固定され、花束のような電線でつながれている。
+sewing machine	ミシン
+Inside the scratched metal C a needle and a bobbin prepare to punch a pair of threads into a lockstitch. Initials are carved all around its pedestal.	傷だらけの金属のCの字の中で、針とボビンが、二本の糸を本縫いに打ち込む準備をしている。台座のまわりには、頭文字がいくつも彫られている。
+mannequin	マネキン
+The biped form emerges out of a cocoon of wood and fiberglass.	二本足の形が、木とガラス繊維の繭から現れ出ている。
+gigantic mannequin	巨大なマネキン
+The biped form emerges out of a gigantic cocoon of wood and fiberglass.	二本足の形が、木とガラス繊維の巨大な繭から現れ出ている。
+light sculpture	光の彫刻
+Blue laser light bursts out of the reference beam and reimagines a wavefront sculpted on a light lathe. Air adds a layer of grain.	参照光から青いレーザー光がほとばしり、光の旋盤で削られた波面を描き直す。空気が、ざらつきの層を加えている。
+brain sculpture	脳の彫刻
+Foam plush is arranged into gyri and sulci to mimic the brain maze.	ふかふかのフォームを脳回と脳溝の形に並べ、脳の迷路をまねてある。
+unfinished sculpture	未完成の彫刻
+The wet paints of earth -- clay, slag, chrome, and dye -- slouch a half-idea with material weight. The transformation is arrested through indecision or neglect.	大地の濡れた絵の具――粘土、鉱滓、クローム、染料――が、物の重さを持った半端な着想となってだらりと垂れている。変化は、迷いか放置かで止まったままだ。
+painted column	彩色された柱
+Marble blossoms on top as a spiraling volute. The column is splattered with paint.	大理石が、てっぺんでらせんの渦巻き飾りとなって花開いている。柱には絵の具が飛び散っている。
+painting	絵画
+Nacreous oil wets the ecru linen and has dripped onto the easel. From the plane of the canvas, an image is pressed out.	真珠色の油絵の具が生成りの亜麻布を濡らし、画架にしたたっている。カンバスの平面から、ひとつの像が押し出されている。
+mushroom case	キノコの飼育箱
+Half-moon glass roofs the subterrarium and protects the corpse eaters, who have prospered inside. They are an arcology of gills.	半月形のガラスが地中飼育箱の屋根になって、中で栄えている死体喰らいたちを守っている。それはひだのアーコロジーだ。
+harp	竪琴
+Gnu-gut strings run strata across the soundboard, and rose gold caps the rich wood knee and head.\nThe frame forms half a heart; the Eaters' favorite remains.	ヌーの腸の弦が響板の上に層をなして張られ、上質な木の膝と頭はローズゴールドで覆われている。\n枠はハートの半分の形をしている。喰らう者たちのお気に入りが、今も残っている。
+rectangular bells	長方形の鐘
+Rectangle keys are arranged down the angled ladder to step upwise in pitch. Hanging on frame is a note mallet.	長方形の鍵盤が、斜めのはしごに沿って、音が一段ずつ高くなるよう並んでいる。枠には、音を鳴らす槌が掛かっている。
+hammered dulcimer	ハンマー・ダルシマー
+Strings of gnu gut are stretched across the trapezoid. The note spoon hangs in a wooden sheath.	ヌーの腸の弦が、台形の上に張られている。音を鳴らすさじが、木の鞘に下がっている。
+iron maiden	鉄の処女
+Rust-caked spines line the interior of an iron sarcophagus. Dissatisfied with the caliber of earthly punishments, its deviser sought to deprave even the restful slumber of eternity.	錆のこびりついた棘が、鉄の石棺の内側にずらりと並んでいる。考案者は、この世の罰の程度に飽き足らず、永遠の安らかな眠りさえもけがそうとした。
+hookah	水たばこ
+Smoking stems bloom from a crystal waterpipe.	水晶の水ぎせるから、煙の立つ管が花のように伸びている。
+cage	檻
+The box is wrought from chewed wire and dented iron.	かじられた針金とへこんだ鉄で作られた箱だ。
+forge	鍛冶炉
+Brinestalk splinters and smokes inside a piped hearth of old stone.	古い石の、煙突のついた炉の中で、ブラインストークがはぜて煙を上げている。
+stone anvil	石の金床
+A hunk of crude granite has been smoothed on top for metalworking and rounded at the side into a shaping horn.	粗い花崗岩の塊の上面を、金属を打つためになめらかにし、側面を丸めて成形用の角にしてある。
+This statue worked from *material* intricately depicts *creature.a**creature*:\n	*material*で作られたこの像は、*creature.a**creature*を精巧に描いている。\n
+stone statue	石像
+marble statue	大理石の像
+statue of implanted Eater	機械を埋め込んだ喰らう者の像
+Erosion has smoothed its features into abstraction, but once it stood in monument to the coupling of machine and folk.	浸食で顔立ちはなめらかになり、抽象的な形になっている。だがかつては、機械と人との結びつきの記念碑として立っていた。
+statue of Eater	喰らう者の像
+Features erupt from a stone canvas and shatter into a figure from the deep past. Hair, skin, brow, thigh: the details hatch a new emotion inside you, the sense of the strange-familiar. As you move about the petrified likeness, you wonder at how this Eater managed to incise themself into your spacetime braid.	石のカンバスから顔立ちが噴き出し、砕けて遠い過去の姿になっている。髪、肌、額、腿――その細部が、あなたの中に新しい感情を孵す。奇妙でいて見覚えのある感覚だ。石になった似姿のまわりを歩きながら、あなたは思う。この喰らう者は、どうやって自分をあなたの時空のより糸に刻み込んだのだろうか。
+statue of Oboroqoru	オボロクルの像
+This stone idol of Oboroqoru stands twenty spans tall. Its nameless sculptor chose to depict the ape god sitting cross-legged with each of his three pairs of gargantuan arms grasping each other. The idol is swathed in vines, its caretakers ceding to nature save where the herbage has threatened to obscure Oboroqoru's gentle countenance. Wreaths of flowers of every hue the forest begets -- azure, chartreuse, indigo, carnelian -- litter the base of the shrine, insignificant offerings to what appears to be a callous god.	このオボロクルの石の偶像は、高さ二十スパンある。名もない彫刻家は、猿の神があぐらをかき、三対の巨大な腕でそれぞれ互いをつかんでいる姿に彫った。偶像はつるに包まれている。世話をする者たちは自然に任せているが、草木がオボロクルの穏やかな顔を隠しそうな所だけは別だ。森が生むあらゆる色――空色、黄緑、藍、紅玉髄の赤――の花輪が祠の土台に散らばっている。冷淡に見える神への、ささやかな供え物だ。
+statue of a deer	鹿の像
+Abandoned in a tucked-away hut on Bey Lah's outskirts, this enormous statue of hornsfel languishes under a layer of withered vegetation. It depicts a majestic deer with one hoof raised from the ground, its humanlike eyes judging its surroundings and finding them wanting. The metal plaque on the base of the statue hasn't fared well over the centuries, and the only glyphs you can make out are 'K', 'R', 'S', and 'H'.	ベイ・ラーのはずれの、人目につかない小屋に打ち捨てられたこのホルンフェルスの巨大な像は、枯れた草木の層の下で朽ちかけている。片方のひづめを地面から上げた威厳ある鹿の姿で、人のような目がまわりを品定めし、物足りないと見ている。台座の金属の銘板は何世紀ものあいだに傷み、読み取れる文字は「K」「R」「S」「H」だけだ。
+statue of Nisroch	ニスロクの像
+# ---- 2026-12-12 の自作訳（4）。看板（Chat:Says）は店の呼び込み文句として短く訳す
+Nisroch the star mason is depicted here straddling the earth with his mighty legs. He dons his favorite sash, whose folds are exquisitely worked in gold.	星の石工ニスロクが、たくましい脚で大地をまたいだ姿で描かれている。お気に入りの飾り帯を締めていて、そのひだは金で見事に細工されている。
+statue of Bel	ベルの像
+The statue of Bel wears its tremendous weight in polished marble. He wields his epochal aegis, storied for obstructing a swirling gas cloud in the starry dawn.	ベルの像は、磨かれた大理石のとてつもない重みをまとっている。手にしているのは時代を画した盾で、星の夜明けに渦巻くガス雲をせき止めたと語り継がれている。
+statue of Shekhinah	シェキーナの像
+Here Shekhinah has been sculpted into permanence with magnificent cerulean marble. His body is chiseled to blessed perfection. His golden diadem crowns him Father among Fathers.	ここではシェキーナが、壮麗な空色の大理石で永遠の姿に刻まれている。その体は祝福された完璧さに彫り上げられている。黄金の冠が、彼を父祖の中の父祖として戴かせている。
+statue of Dagon	ダゴンの像
+Dagon the orator domineers the west apse with his brazen pose. His golden coronet shines splendidly in the fire's shine.	弁論家ダゴンが、ふてぶてしい姿で西の後陣を支配している。黄金の小冠が、火の明かりに見事に輝いている。
+statue of Carthax	カーサックスの像
+Carthax the athlete is depicted here mid-stride. His glistening silver hair is tied behind his head, in astral tradition, as he vaults through the firmament.	競技者カーサックスが、踏み出した途中の姿で描かれている。きらめく銀の髪を星界のならわしどおり頭の後ろで結び、天空を跳び越えていく。
+statue of Resheph	レシェフの像
+Resheph, who's called 'the Above', lifts an enigmatic finger to heal the wounds of the sick.	「上なる者」と呼ばれるレシェフが、病める者の傷を癒やそうと、謎めいた指を掲げている。
+shrine	祠
+nephilim shrine	ネフィリムの祠
+shrine to Girsh Agolgot	ギルシュ・アゴルゴットの祠
+A monstrous head slumps in old stone, etched cysts sprouting from the central chine to evoke the spread of disease from its halfgod source. Generations of moss skirt the beast's warted legs.	古い石に怪物の頭がうなだれている。背骨の中ほどから彫られたこぶが生え出し、半神を源に病が広がるさまを表している。何世代もの苔が、獣のいぼだらけの脚のまわりを縁取っている。
+shrine to Girsh Bethsaida	ギルシュ・ベトサイダの祠
+Slumping shoulders edge the valley of a cracked stone back, and two pairs of mated arms join at their hundred-knuckles in the stonecarver's depiction of the halfgod's quickening. Generations of moss skirt the beast's varicose legs.	ひび割れた石の背の谷間を、落ちた肩が縁取っている。石工が半神の胎動を描いたもので、二対のつがいの腕が、その百の拳の所で組み合わさっている。何世代もの苔が、獣の静脈の浮いた脚のまわりを縁取っている。
+shrine to Girsh Rermadon	ギルシュ・レルマドンの祠
+A spiny monstrous fish sits in a pool of stonecarved water. Underneath is the finned tail that poets have beating a foamy brine out the pipes at Maqqom to form the Hinnom lake. Generations of moss skirt its underfin.	とげだらけの怪物の魚が、石を彫った水たまりに座っている。その下にあるひれのついた尾は、詩人たちによれば、マッコムの管から泡立つ塩水をたたき出してヒンノム湖を作ったという。何世代もの苔が、その腹びれのまわりを縁取っている。
+shrine to Shug'ruith the Burrower	穴掘りシュグルイスの祠
+Chiseled spines wreathe the sinuous worldeater, who dug the earthly caves that were peopled by late-stage troglodytes. The hundred-nine eyes of legend peer across time, and generations of moss skirt the beast's banded undergirth.	彫られた棘が、くねる世界喰らいを取り巻いている。それは、のちの穴居人が住みついた大地の洞窟を掘ったものだ。伝説の百九の目が時を越えてのぞき込み、何世代もの苔が、獣の縞のある腹まわりを縁取っている。
+shrine to Girsh Qas	ギルシュ・カスの祠
+The halfgod kneels on hinds worked wide in old stone. Tiled polygons spill off the statue's base to evoke Qas's rightening of space, time, mountain, and village. Generations of moss skirt the beast's treecutter hooves.	半神が、古い石に大きく彫られた後ろ脚でひざまずいている。像の台座からは多角形のタイルがこぼれ出し、カスが空間と時間と山と村を正したことを表している。何世代もの苔が、獣の木を切り倒すひづめのまわりを縁取っている。
+shrine to Girsh Qon	ギルシュ・コンの祠
+A godswan sits in stone grace with its gigantic kite train furled to a dizzying gyre. She wears a blank and unreadable expression, to evoke the carver's sense of her as uncertainty's incubus. Generations of moss skirt the beast's down feathers.	神の白鳥が、石の優美さで座っている。巨大な凧のような尾羽は、目もくらむ渦に巻き取られている。その顔はうつろで読み取れない。彼女を不確かさの夢魔と見た彫り手の思いを表している。何世代もの苔が、獣の綿毛のまわりを縁取っている。
+ruined shrine	崩れた祠
+shrine to Resheph	レシェフの祠
+hologram of Eater	喰らう者のホログラム
+Burnt light erupts on the chromium plate and shatters into a figure from the deep past. Hair, skin, brow, thigh: the features hatch a new emotion inside you, the sense of the strange-familiar. As you move about, the figure moves in parallax; you wonder at how this Eater managed to incise themself into your spacetime braid.	焼きつけられた光がクロムの板の上で噴き出し、砕けて遠い過去の姿になっている。髪、肌、額、腿――その顔立ちが、あなたの中に新しい感情を孵す。奇妙でいて見覚えのある感覚だ。あなたが動くと、姿は視差でずれて動く。この喰らう者は、どうやって自分をあなたの時空のより糸に刻み込んだのだろうか。
+hologram of Shekhinah	シェキーナのホログラム
+Glorious Shekhinah, Argent Adonis and First Father, poses in luminous mummery. With the stature of the ageless stars, fixed and permanent, He appraises the temple erected in His honor and cocks His head in approval. Befitting the memory of His union with the Kasaphescence, He clothes His manifestation in cerulean shades, forsaking the viridians and russets of the lowly plants and clay earth.	銀のアドニスにして最初の父祖たる栄光のシェキーナが、光の仮装劇の中で姿を見せている。不変で永遠の、年を取らない星々の風格で、自らをたたえて建てられた神殿を品定めし、よしとして首をかしげる。カサフェセンスとの合一の記憶にふさわしく、その現れを空色の陰影で装い、卑しい草木の緑と粘土の大地の赤茶を捨てている。
+[Shekhinah turns toward you, His arms wide.]	[シェキーナが両腕を広げて、あなたのほうを向く。]
+stone obelisk	石のオベリスク
+Stone asserts its importance by orienting toward the firmament, whence the oldest wisdom stirs.	石は天空を向くことで、己の重みを主張している。最も古い知恵がうごめく所だ。
+ceramic amphora	陶器のアンフォラ
+The bellies of vessels are sacred, for they both carry the waters of life and project the fluid past onto the convex present.	器の腹は神聖だ。命の水を運び、流れる過去をふくらんだ現在に映し出すからだ。
+stone columbary	石の鳩舎
+Etched into this mead hall for small, winged friends are stories they cannot understand.	小さな翼の友のためのこの宴の広間には、彼らにはわからない物語が刻まれている。
+carved diptych	彫刻の二連板
+A narrative is confined to the etched boundaries of this stone, to the reductive duality of its form.	ひとつの物語が、この石の刻まれた境の中に、その形のそっけない二面性の中に閉じ込められている。
+stone stele	石碑
+Glyphs inscribed into the ancient stone are refracted into the present.	古い石に刻まれた文字が、現在へと屈折して届いている。
+stone monolith	石の一枚岩
+Moss-stuff inserts itself into the story-world evoked into being by the carved rock.	彫られた岩が呼び起こした物語の世界に、苔のようなものが入り込んでいる。
+chrome sculpture	クロームの彫刻
+From the hands of a metalworker rods and strips erupted and cooled into shape.	金属職人の手から、棒や帯が噴き出し、冷えて形になった。
+colossal orb	巨大な球体
+Reverence was paid to the orb, smoothed toward ideality and hoisted on brass legs.	理想の形へとなめらかに磨かれ、真鍮の脚に掲げられたこの球体は、あがめられてきた。
+historic hologram	歴史のホログラム
+Flickering interference patterns of light form a moire-cascading tableau.	ちらつく光の干渉縞が、モアレの流れ落ちる活人画をなしている。
+This object is a monument to a scene from the history of {{M|Kyakukya}}.\n\nUnder the Beetle Moon, folks settled here to gather goods of passage for Ape Saad Oboroqoru, and so Kyakukya was founded.\n	これは{{M|キャクキャ}}の歴史のひと場面を記念するものだ。\n\n甲虫の月の下、人々が猿のサアド・オボロクルへの通行の品を集めるためにここに住みつき、こうしてキャクキャが生まれた。\n
+This object is a monument to a scene from the history of {{M|Kyakukya}}.\n\nIn 979, Nuntu, the legendary albino ape, grew tired of bludgeoning things to death and journeyed to a root-strangled place on the River Svy. There he came upon Kyakukya and its inhabitants. The villagers of Kyakukya asked Nuntu to employ his magisterial skills and lead the village.\n	これは{{M|キャクキャ}}の歴史のひと場面を記念するものだ。\n\n979年、伝説の白い猿ヌントゥは、物を殴り殺すことに飽きて、スヴィ川のほとりの根に絡みつかれた場所へ旅をした。そこで彼はキャクキャとその住人に出会った。キャクキャの村人たちは、ヌントゥにその堂々たる力を振るって村を率いてくれるよう頼んだ。\n
+This object is a monument to a scene from the history of the {{M|Yd Freehold}}.\n\nCenturies after the height of the Gyre, the svardym Goek, Mak, and Geeub met the galgal Many Eyes while languishing inside of a reef sponge. Together they founded the Yd Freehold to live out the rest of their lives.\n	これは{{M|イド自由領}}の歴史のひと場面を記念するものだ。\n\n渦動の最盛期から何世紀ものち、スヴァーディムのゴーク、マク、ギーアブは、礁の海綿の中でくすぶっていたとき、ガルガルのメニー・アイズに出会った。彼らは共にイド自由領を築き、そこで余生を送ることにした。\n
+This object is a monument to a scene from the history of the {{M|Yd Freehold}}.\n\nIn 901, the villagers of the Yd Freehold and its founders abolished all forms of hierarchy from their settlement. The two pillars of civic life in the Freehold thus became anarchy and authenticity.\n	これは{{M|イド自由領}}の歴史のひと場面を記念するものだ。\n\n901年、イド自由領の村人と創設者たちは、集落からあらゆる形の上下関係をなくした。こうして自由領の市民生活の二本の柱は、無秩序と真正さになった。\n
+A terracotta board has been painted with ochre and ground iron.	素焼きの板に、黄土と砕いた鉄で絵の具が塗られている。
+[indistinct scribbling.]	[判読できない走り書き。]
+sign	看板
+Starapples and Cider	スターアップルとりんご酒
+Spiced Cider	香辛料入りりんご酒
+Apples. Yum.	りんご。うまいよ。
+Books	本
+Wisdom and Knowledge	知恵と知識
+Inkblots	インクのしみ
+Sweet Honey	甘いはちみつ
+Beejuice	ハチの汁
+Sticky Honey	とろとろはちみつ
+Boots Here!	ブーツあります！
+Boot and Shoe	ブーツと靴
+Shoemaker	靴屋
+Hats and Caps	帽子いろいろ
+Cover Your Frail Heads	か弱い頭を守ろう
+Stylish Hats	おしゃれな帽子
+Gloves and Mittens	手袋とミトン
+Fingercoats	指の外套
+Wear Gloves Now	今こそ手袋を
+Cloaks and Capes	マントとケープ
+Shawls, Mantles, and More	ショール、外套ほか
+Stylish Cloaks	おしゃれなマント
+Vests and Mail	胴着と鎖かたびら
+All Sorts of Armor	防具なんでも
+Chestpieces	胸当て
+Guns and Ammo	銃と弾薬
+Pistols, Rifles, and More	拳銃、ライフルほか
+Guns!	銃！
+Data Disks	データディスク
+Schematics	設計図
+Build Your Own Artifacts	遺物を自分で作ろう
+Exotic Liquids	珍しい液体
+Jewels and Jewelry	宝石と装身具
+Bejeweled Wares	宝石をちりばめた品
+Gemstones and Jewelry	原石と装身具
+Mint Smoke and Wine	ミントの煙とぶどう酒
+Waterpipe and Rest	水たばこと休息
+Smoke Lounge	喫煙室
+Explosives	爆発物
+Boomspheres	ドカン玉
+Grenades and More	グレネードほか
+Apothecary	薬屋
+Herbs and Tonics	薬草と強壮剤
+Simples	薬草
+Foodstuffs	食料品
+Sweet and Savory	甘いのもしょっぱいのも
+Spicy Foods	辛い食べ物
+Preserved Foods	保存食
+Foods and Spices	食べ物と香辛料
+Cooking Preparation	料理の下ごしらえ
+Wine	ぶどう酒
+Grapewitch Brew	ぶどう魔女の醸造酒
+Winemaker	ぶどう酒造り
+Cybernetics	サイバネティクス
+Chrome Guts	クロームの内臓
+Organs for Machine and Folk	機械と人のための臓器
+Go Away	あっち行け
+To graveyard and shrine	墓地と祠はこちら
+← To Ezra	← エズラ方面
+Salt Sundries	塩の雑貨店
+Fine Wares from the Consortium of Phyta	フィタ・コンソーシアムの上等な品
+Omonporch Gadget Repair	オモンポーチ機械修理
+Consortium Tradepost	コンソーシアム交易所
+Common Mill	共同の製粉所
+Columbarium	納骨堂
+Living Quarters	居住区
+Convalescence	療養室
+Kitchen	台所
+Library	図書室
+Market	市場
+Workshop	工房
+Many Eyes	メニー・アイズ
+Salon	サロン
+tombstone	墓石
+crypt	地下墓所
+funerary urn	骨壺
+Geometric shapes of meaning tessellate the ringed rows around the crematory vessel: stars, triquetrae, nonagons, and lunes.	意味のある幾何学の形が、火葬の器を取り巻く輪の列に敷き詰められている。星、三つ巴の結び目、九角形、三日月。
+sarcophagus	石棺
+Black marble was quarried from the vast reaches of the underearth and chiseled into a stone blanket for the dead.	地底の果てしない奥から黒大理石を切り出し、死者のための石の掛け布に彫り上げたもの。
+imperial sarcophagus	皇帝の石棺
+Cirrus clouds of neon stir inside a glass lune and beam light through the prefigured likeness of the sultan. A bleary shape thus hovers supine above the starless and gigantic black rock divan. The artist may have intended this to evoke a lightning storm over a dark plain or a lily on the pitch of a river: something to represent the bright and gaseous mind roaming over the inert body.	三日月形のガラスの中でネオンの巻雲がうごめき、あらかじめ形づくられたスルタンの似姿を通して光を放っている。こうして、ぼやけた形が、星のない巨大な黒い岩の寝椅子の上に仰向けに浮かんでいる。作り手は、暗い平原にかかる雷雨か、黒い川面のユリを思わせたかったのかもしれない。動かない体の上をさまよう、明るく気体のような心を表すものだ。
+mound of scrap and clay	がらくたと粘土の山
+Wet clay sticks to a wheel and soldering board. It's flowered with diodes, circuits, vane pumps, and magnets.	濡れた粘土が、輪とはんだ付けの板にこびりついている。ダイオードや回路やベーンポンプや磁石が、花のように散りばめられている。
+support beam	支柱
+Clay was fired around steel and erected in the rib cage for structural support.	鋼のまわりで粘土を焼き固め、構造を支えるために胸郭の中に立ててある。
+exit hatch	出口のハッチ
+A pair of retractible chrome panels are fit on oiled tracks.	引き込み式のクロームの板が二枚、油を差したレールにはめてある。
+pilot seat	操縦席
+Teal foam pads the inside back and the deep seat well, and dials deck the curved armrests. The whole chair swivels atop an ejection motor.	青緑のフォームが背もたれの内側と深い座面に詰められ、曲がったひじ掛けにはダイヤルが並んでいる。椅子はまるごと、射出用のモーターの上で回る。
+passenger seat	同乗席
+Teal foam pads the inside back and the deep seat well, and a single dial dresses the right armrest. The whole chair swivels atop an ejection motor.	青緑のフォームが背もたれの内側と深い座面に詰められ、右のひじ掛けにはダイヤルがひとつついている。椅子はまるごと、射出用のモーターの上で回る。
+pilot console	操縦盤
+Inside a metal frame damp with soup dew, a glass lune is painted with the data glyphs of navigation and two-body alignment. 3D models of a large and smaller creature rotate on their vertical axes, and a psychoelectric scan shows the status of the meld.	スープの露で湿った金属の枠の中で、三日月形のガラスに、航法と二体の位置合わせのデータの文字が描かれている。大小二つの生き物の立体模型がそれぞれの縦の軸で回り、精神電気の走査が融合の状態を示している。

@@ -88,7 +88,7 @@ slug	単発
 spray	散布
 off	オフ
 =subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= from =source=.	=subject.T=は=source=から=number.a.or.cardinal.names#sample=を作り出した。
-=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.	=subject.This==subject.descriptiveCategory|pluralize#subject=には=names.andList=の銘が刻まれている。
+=subject.This= =subject.descriptiveCategory|pluralize#subject= =subject.verb:bear= the =names.pluralize:mark= of =names.andList=.	=subject.This==subject.descriptiveCategory=には=names.andList=の銘が刻まれている。
 =subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =amount.cardinal= =result.name|pluralize=.	=subject.T=は=subject.formatDirection:ifAny#direction==object.the.name=を解体し、=amount.cardinal=個の=result.name=にした。
 =subject.Does#verb= =object.the.name= =subject.formatDirection:ifAny#direction= into =result.a.name=.	=subject.T=は=subject.formatDirection:ifAny#direction==object.the.name=を解体し、=result.a.name=にした。
 =subject.Does#verb= =count==byCountSuffix=.	=subject.T=は=count==byCountSuffix=を設置した。

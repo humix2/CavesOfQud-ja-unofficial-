@@ -80,3 +80,86 @@ the repelling	はね返す者たち
 <p>Breathes sleep gas in a cone.</p><statline Name="ConeLength" DisplayName="Cone length" Unit="tile" /><statline Name="ConeAngle" DisplayName="Cone angle" Unit="degree" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>円錐状に睡眠ガスを吐く。</p><statline Name="ConeLength" DisplayName="円錐の長さ" Unit="マス" /><statline Name="ConeAngle" DisplayName="円錐の角度" Unit="度" /><statline Name="Cooldown" DisplayName="クールダウン" />
 <p>Releases gas for <stat Name="Duration" /></p><switch Name="LevelMatch"><case Value="raise"><p>{{rules|Increased <stat Name="LevelEffectDescription" />}}</p></case><case Value="lower"><p>{{rules|Decreased <stat Name="LevelEffectDescription" />}}</p></case></switch><statline Name="Cooldown" DisplayName="Cooldown" />	<p><stat Name="Duration" />の間ガスを放つ</p><switch Name="LevelMatch"><case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" />が上がる}}</p></case><case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" />が下がる}}</p></case></switch><statline Name="Cooldown" DisplayName="クールダウン" />
 <statline Name="Area" DisplayName="Area" /><switch Name="LevelMatch"><case Value="true"><p>Creatures are pushed away from center of blast.</p></case><default><p>{{rules|Increased push force}}</p></default></switch><statline Name="Cooldown" DisplayName="Cooldown" />	<statline Name="Area" DisplayName="範囲" /><switch Name="LevelMatch"><case Value="true"><p>クリーチャーは爆心から押しのけられる。</p></case><default><p>{{rules|押しのける力が強まる}}</p></default></switch><statline Name="Cooldown" DisplayName="クールダウン" />
+Dark Vision	闇視
+<p>You see in the dark.</p>	<p>暗闇でも目が見える。</p>
+Heightened Smell	嗅覚強化
+<p>You are possessed of exceptionally acute smell.</p>	<p>並外れて鋭い嗅覚を持つ。</p>
+Gills	えら
+Infiltrate	潜入
+<p>You teleport and bring creatures along with you.</p>	<p>クリーチャーを連れてテレポートする。</p>
+Heat Absorption	熱吸収
+<p>You regenerate by absorbing heat.</p>	<p>熱を吸収して回復する。</p>
+Wall Climber	壁登り
+<p>You can move across walls, and only across walls.</p>	<p>壁の上を移動できる。壁の上しか移動できない。</p>
+Spider Webs	クモの巣
+Frost Webs	霜の巣
+<p>You fill a nearby area with frosty webs.</p><br /><statline Name="Range" DisplayName="Range" /><statline Name="Area" DisplayName="Area" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>近くの範囲を霜のついたクモの巣で埋める。</p><br /><statline Name="Range" DisplayName="射程" /><statline Name="Area" DisplayName="範囲" /><statline Name="Cooldown" DisplayName="クールダウン" />
+Range	射程
+Area	範囲
+Cooldown	クールダウン
+Acid Slime Glands	酸の粘液腺
+<p>You spit a puddle of corrosive acid.</p><br /><p>Covers the area in acidic slime.</p><statline Name="Area" DisplayName="Area" /><statline Name="Range" DisplayName="Range" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>腐食性の酸のたまりを吐き出す。</p><br /><p>範囲を酸の粘液で覆う。</p><statline Name="Area" DisplayName="範囲" /><statline Name="Range" DisplayName="射程" /><statline Name="Cooldown" DisplayName="クールダウン" />
+Sticky Tongue	ねばつく舌
+<p>You capture prey with your sticky tongue.</p>	<p>ねばつく舌で獲物を捕らえる。</p>
+Spore Puff	胞子の吹き出し
+<p>You puff with the best of them.</p>	<p>誰にも負けないほど胞子を吹き出す。</p>
+Magnetic Pulse	磁気パルス
+<p>You emit powerful magnetic pulses.</p>	<p>強力な磁気パルスを放つ。</p>
+Urchin Belching	ウニ吐き
+Waveform	波形
+<p>You dash along a waveform.</p>	<p>波形に沿って駆け抜ける。</p>
+Multiple Horns	多角
+Astral	星幽
+<p>You live in an alternate plane of reality.</p>	<p>現実の別の位相に生きている。</p>
+Decarbonizer	脱炭素化
+Lithifying Gaze	石化の凝視
+Crungling Gaze	クランジルの凝視
+Liquid Font	液体の泉
+Irisdual Beam	虹彩二重光線
+Bilge Sphincter	汚水の括約筋
+Crystallinity	結晶性
+Fear Aura	恐怖のオーラ
+<p>You scare creatures around you.</p><br /><p>You cause adjacent creatures to flee in terror.</p><statline Name="Cooldown" DisplayName="Cooldown" /><p>Additionally, you sometimes scare creatures passively.</p>	<p>まわりのクリーチャーを怖がらせる。</p><br /><p>隣のクリーチャーを恐怖で逃げ出させる。</p><statline Name="Cooldown" DisplayName="クールダウン" /><p>さらに、ときどき何もしなくてもクリーチャーを怖がらせる。</p>
+Burrowing	穴掘り
+<p>You can travel underground by burrowing.</p>	<p>穴を掘って地中を移動できる。</p>
+Liquid Spitter	液体吐き
+<p>You spit a puddle of <stat Name="Liquid" />.</p><br /><statline Name="Area" DisplayName="Area" /><statline Name="Range" DisplayName="Range" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p><stat Name="Liquid" />のたまりを吐き出す。</p><br /><statline Name="Area" DisplayName="範囲" /><statline Name="Range" DisplayName="射程" /><statline Name="Cooldown" DisplayName="クールダウン" />
+Freezing Ultraray	凍結の極光線
+<p>You emit jets of frost from your mouth.</p>	<p>口から冷気を噴き出す。</p>
+Defensive Chromatophores	防御色素胞
+<p>In stressful situations, you scintillate.</p>	<p>追いつめられると、きらきらと光る。</p>
+Fire Breath	火炎の息
+<p>You breathe fire.</p>	<p>火を吐く。</p>
+Ice Breath	氷の息
+<p>You breathe ice.</p>	<p>氷を吐く。</p>
+Normality Breath	正常性の息
+<p>You breathe normality gas.</p>	<p>正常性ガスを吐く。</p>
+Corrosive Breath	腐食の息
+<p>You breathe corrosive gas.</p>	<p>腐食性ガスを吐く。</p>
+Confusing Breath	混乱の息
+<p>You breathe confusion gas.</p>	<p>混乱ガスを吐く。</p>
+Stun Breath	気絶の息
+<p>You breathe stun gas.</p>	<p>気絶ガスを吐く。</p>
+Poison Breath	毒の息
+<p>You breathe poison gas.</p>	<p>毒ガスを吐く。</p>
+Sleep Breath	睡眠の息
+<p>You breathe sleep gas.</p>	<p>睡眠ガスを吐く。</p>
+Plasma Emission	プラズマ放出
+<p>You release a burst of <stat Name="GasName" /> around yourself.</p>	<p>自分のまわりに<stat Name="GasName" />を噴き出す。</p>
+Poison Gas Generation	毒ガス生成
+Defoliant Generation	枯れ葉剤生成
+Fungicide Generation	殺菌剤生成
+Confusion Gas Generation	混乱ガス生成
+Normality Gas Generation	正常性ガス生成
+Glitter Dust Generation	きらめく粉生成
+Invisibility	透明化
+<p>You cannot be seen.</p>	<p>姿が見えない。</p>
+Interdiction	阻止
+Ley Shifting	レイの移動
+<p>You shift spacetime in the local region.</p><br /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>近くの時空をずらす。</p><br /><statline Name="Cooldown" DisplayName="クールダウン" />
+Quantum Fugue	量子遁走
+Reflect Shame	恥の反射
+<p>You reflect the shameful countenance of nearby creatures.</p>	<p>近くのクリーチャーの恥ずべき顔を映し返す。</p>
+Repelling Force	反発の力
+<p>You invoke a repelling force in the surrounding area, throwing enemies back.</p>	<p>まわりに反発の力を呼び起こし、敵を吹き飛ばす。</p>
+A hideous specimen.	おぞましい標本。

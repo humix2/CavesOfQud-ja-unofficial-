@@ -7,14 +7,34 @@ param(
     [string]$QudJPPath = "D:\Program Files (x86)\Steam\steamapps\workshop\content\333640\3718988020",
     [string]$ModsPath  = "$env:USERPROFILE\AppData\LocalLow\Freehold Games\CavesOfQud\Mods",
     [string]$GamePath  = "D:\Program Files (x86)\Steam\steamapps\common\Caves of Qud",
-    [switch]$SkipCompileCheck
+    [switch]$SkipCompileCheck,
+    # QudJP の訳を使わず、自作の訳だけで組み立てる（自作でどこまで訳せているかを見る）。
+    # 集計は tools/report/noqudjp/ に書き出し、tools/strings の集計は書き換えない。
+    # 配置先も -ModsPath を指定しなければ tools/report/noqudjp/Mods にする（ゲームの配置を壊さない）
+    [switch]$NoQudJP
 )
 $ErrorActionPreference = 'Stop'
 
 $src   = Join-Path $PSScriptRoot 'QudJPLang'
 $tools = Join-Path $PSScriptRoot 'tools'
-$dest  = Join-Path $ModsPath 'QudJPLang'
 $base  = Join-Path $GamePath 'CoQ_Data\StreamingAssets\Base'
+$repDir = Join-Path $tools 'strings'
+$compareHtml = Join-Path $tools 'report\compare.html'
+
+if ($NoQudJP) {
+    $repDir = Join-Path $tools 'report\noqudjp'
+    $compareHtml = Join-Path $repDir 'compare.html'
+    if (-not $PSBoundParameters.ContainsKey('ModsPath')) { $ModsPath = Join-Path $repDir 'Mods' }
+    # 中身の無い QudJP の代わり（会話の自作訳を当てる土台として、空の会話ファイルだけ置く）
+    $QudJPPath = Join-Path ([IO.Path]::GetTempPath()) 'qudjplang-noqudjp'
+    if (Test-Path $QudJPPath) { Remove-Item $QudJPPath -Recurse -Force }
+    $stubLoc = Join-Path $QudJPPath 'Localization'
+    New-Item -ItemType Directory -Force $stubLoc, $repDir | Out-Null
+    foreach ($n in 'Conversations.jp.xml', 'HiddenConversations.jp.xml') {
+        [IO.File]::WriteAllText((Join-Path $stubLoc $n), "<conversations />`n")
+    }
+}
+$dest  = Join-Path $ModsPath 'QudJPLang'
 
 if (-not (Test-Path (Join-Path $QudJPPath 'Localization'))) {
     throw "QudJP の翻訳データが見つかりません: $QudJPPath`nワークショップで QudJP をサブスクライブしたままにしてください（ゲーム内では無効で OK）。"
@@ -80,14 +100,14 @@ foreach ($f in Get-ChildItem $locSrc -Recurse -Filter *.xml) {
     Copy-Item $f.FullName $to
 }
 Invoke-Py '会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'Conversations.xml') (Join-Path $qudjpWork 'Conversations.jp.xml') (Join-Path $tools 'conv')
-Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --qudjp $QudJPPath --pack-in $qudjpWork --pack-out $locDest --pack-report (Join-Path $tools 'strings\coverage-data.tsv') --pack-ui-dict (Join-Path $work 'ui-dictionary.tsv')
+Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --qudjp $QudJPPath --pack-in $qudjpWork --pack-out $locDest --pack-report (Join-Path $repDir 'coverage-data.tsv') --pack-ui-dict (Join-Path $work 'ui-dictionary.tsv')
 # 文字列テーブル。ゲームの雛形 ExampleLanguage/Strings*.example.xml の ID（英文）を、次の順で引く:
 #   tools/strings/strings-ja-*.tsv（手訳） > tools/overrides/*.xml（旧 QudJA の訳） > UI 辞書（QudJP の辞書＋ui-overrides）
 $dicts = @(Get-ChildItem (Join-Path $tools 'strings') -Filter 'strings-ja-*.tsv' | Sort-Object Name | ForEach-Object FullName) +
          @(Get-ChildItem (Join-Path $tools 'overrides') -Filter '*.xml' | Sort-Object Name | ForEach-Object FullName) +
          @(Join-Path $work 'ui-dictionary.tsv')
 $strings = Join-Path $locDest 'Strings.ja.xml'
-Invoke-Py '文字列テーブルの生成' (Join-Path $tools 'build_strings_ja.py') (Join-Path $base 'ExampleLanguage') ($dicts -join ';') (Join-Path $work 'ui-messages.tsv') (Join-Path $work 'ui-templates.tsv') $strings (Join-Path $tools 'strings\untranslated.tsv')
+Invoke-Py '文字列テーブルの生成' (Join-Path $tools 'build_strings_ja.py') (Join-Path $base 'ExampleLanguage') ($dicts -join ';') (Join-Path $work 'ui-messages.tsv') (Join-Path $work 'ui-templates.tsv') $strings (Join-Path $repDir 'untranslated.tsv')
 
 # 訳語の一括置換（tools/terms.tsv）。QudJP の訳と自作訳で呼び名をそろえる（文字列テーブルも対象）
 Invoke-Py '訳語の一括置換' (Join-Path $tools 'term_replace.py') (Join-Path $tools 'terms.tsv') $locDest
@@ -106,7 +126,13 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 # 原文と訳の比較表（tools/report/compare.html。未訳・英語のままの項目を見比べる）
-Invoke-Py '比較表の作成' (Join-Path $tools 'compare_xml.py') (Join-Path $base 'ExampleLanguage') $locDest (Join-Path $tools 'report\compare.html')
+Invoke-Py '比較表の作成' (Join-Path $tools 'compare_xml.py') (Join-Path $base 'ExampleLanguage') $locDest $compareHtml
+
+if ($NoQudJP) {
+    Write-Host "配置完了（QudJP なし・自作の訳だけ）: $dest"
+    Write-Host "集計: $repDir（coverage-data.tsv・untranslated.tsv・compare.html）"
+    return
+}
 
 # ライセンス表記（QudJP は MIT License）
 Copy-Item (Join-Path $QudJPPath 'LICENSE') (Join-Path $dest 'LICENSE-QudJP.txt')

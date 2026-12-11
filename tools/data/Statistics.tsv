@@ -57,3 +57,19 @@ nutrition	栄養
 Nutrition	栄養
 hydration	水分
 Hydration	水分
+
+Strength	筋力
+agility	敏捷
+Agility	敏捷
+Toughness	頑健
+Intelligence	知力
+Willpower	意志力
+Ego	自我
+life	ライフ
+Your {{W|Strength}} determines how much melee damage you do (by improving your armor penetration), your ability to resist forced movement, and your carry capacity.	{{W|筋力}}は、近接攻撃のダメージ（装甲の貫通を高めることで）、強制移動への抵抗、運べる重さを決める。
+Your {{W|Agility}} determines your accuracy with both melee and ranged weapons and your chance to dodge attacks.	{{W|敏捷}}は、近接・遠隔の両方の武器の命中率と、攻撃をかわす確率を決める。
+Your {{W|Toughness}} determines your number of hit points, your hit point regeneration rate, and your ability to resist poison and disease.	{{W|頑健}}は、HPの量、HPの回復速度、毒や病気への抵抗力を決める。
+Your {{W|Intelligence}} determines your number of skill points and your ability to examine artifacts.	{{W|知力}}は、得られるスキルポイントの数と、遺物を調べる力を決める。
+Your {{W|Willpower}} modifies the cooldowns of your activated abilities, determines your ability to resist mental attacks, and modifies your hit point regeneration rate.	{{W|意志力}}は、発動型アビリティのクールダウンとHPの回復速度を左右し、精神攻撃への抵抗力を決める。
+Your {{W|Ego}} determines the potency of your mental mutations, your ability to haggle with merchants, and your ability to dominate the wills of other living creatures.	{{W|自我}}は、精神の突然変異の強さ、商人との値切りの腕、ほかの生き物の意志を支配する力を決める。
+Your {{W|Temperature}} measures how hot or cold you are. Being too cold can reduce your Quickness and prevent you from taking physical actions. Being too hot can set you aflame and cause damage every round.	{{W|温度}}は、体がどれだけ熱いか冷たいかを表す。冷えすぎるとクイックネスが下がり、体を使う行動ができなくなることがある。熱すぎると体に火がつき、毎ラウンドダメージを受けることがある。

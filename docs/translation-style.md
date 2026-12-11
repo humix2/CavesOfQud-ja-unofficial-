@@ -21,6 +21,9 @@
 - 数字は算用数字。
 - `=name=` などの変数は残す。ただし `=player.reflexive=`（yourself 等）や `=pronouns.*=` のように
   **日本語の文中で英単語のまま出てしまう変数は、意味を日本語で書いて変数を外す**。
+- 複数形（`|pluralize`・`=○○.pluralize=`）と所有格（`|'s`）は訳では使わない。日本語の語にも英語の規則で
+  s や 's が付く（「突然変異s」）。`=term|pluralize|title=` → `=term=`、物の名前の `=sample.pluralize=` → `=sample.shortsingle=`。
+  数に応じた語（`=cost.pluralize:dram=`）は「ドラム」のように日本語で書いて変数を外す。
 - `{{W|trade}}` のような色付けタグは、`{{W|` と `}}` を残して中の言葉を訳す（例: `{{W|取引}}`）。
 - `~` はランダムに選ばれる別案の区切り。区切りの数を変えない。
 - `{{emote|*...*}}` の中は訳す（動作の描写）。
@@ -133,10 +136,38 @@
 | Thin World | 薄き世界 | |
 | Tomb of the Eaters / Mark of Death | 喰らう者の墓所 / 死の印 | |
 | chromeling | クロームリング | |
+| becoming nook / reshaping nook | 変容の小部屋 / 再成形の小部屋 | QudJP の「変容の僻隅」は tools/terms.tsv でこちらに置換 |
 | climber | 登攀機 | Qガールの設計 |
 | Thah | タハ | ハイドロポンのスリンス |
 | `=subject.waterRitualLiquid=-=player.siblingTerm=` | `=subject.waterRitualLiquid=で結ばれし=player.siblingTerm=よ` | 水の儀式の呼びかけ。変数は英語で出るが意味が重要なので残す |
 | Live and drink（商人など） | 生きて飲め、お客さん／旅の人 | 呼びかけ変数は相手に合わせて言い換える |
+
+## スキル・戦闘・キャラクターの用語（2026-12-11、自作訳への置き換えで決めたもの）
+
+データの手訳（tools/data）では、和文と数字・英字のあいだに空白を入れない（「DVに+2」「難易度35」）。
+
+| 英語 | 訳 | メモ |
+| --- | --- | --- |
+| True Kin / Mutated Human | トゥルーキン / 変異人類 | 遺伝型 |
+| caste / calling | カースト / 職能 | |
+| Arconaut / Greybeard / Water Merchant | アーコノート / 古老 / 水商人 | 職能 |
+| Praetorian / Artifex / Consul / Horticulturist | 近衛兵 / 工匠 / 執政官 / 園芸師 | カースト |
+| daze / stun / unconscious | 朦朧 / 気絶 / 意識を失う | |
+| penetrate / penetration roll | 貫通 / 貫通ロール | |
+| primary hand / offhand | 利き手 / 利き手でない側 | |
+| Activated; cooldown N | 発動型。クールダウンN | スキルの説明の書き出し |
+| free attack | 無償の攻撃 | 行動を消費しない追加の攻撃 |
+| stance（aggressive / defensive / dueling） | 構え（攻めの構え / 守りの構え / 決闘の構え） | |
+| Short Blade / Long Blade / Cudgel / Axe | 短刀 / 長剣 / 棍棒 / 斧 | スキル名 |
+| Bow and Rifle / Pistol / Heavy Weapon / Shield | 弓とライフル / 拳銃 / 重火器 / 盾 | スキル名 |
+| Acrobatics / Endurance / Physic / Persuasion | 曲芸 / 持久 / 医術 / 説得 | スキル名 |
+| Self-discipline / Tactics / Tinkering / Wayfaring | 自己鍛錬 / 戦術 / 細工 / 野外行動 | スキル名 |
+| Customs and Folklore / Cooking and Gathering | 慣習と伝承 / 料理と採集 | スキル名 |
+| Single Weapon Fighting / Multiweapon Fighting | 単一武器戦闘 / 多武器戦闘 | スキル名 |
+| Juke / Charge / Lunge / Swipe | すり抜け / 突撃 / 突進突き / 薙ぎ払い | |
+| bits / schematic / mod | ビット / 設計図 / 改造 | 細工 |
+| Wilderness Lore | 荒野の知恵 | |
+| water ritual | 水の儀式 | |
 
 ## 共通の会話の方針
 

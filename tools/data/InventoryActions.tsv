@@ -22,3 +22,133 @@ recall =vehicleTerm=	=vehicleTerm=を呼び戻す
 repair =vehicleTerm=	=vehicleTerm=を修理する
 start autogetting	自動で拾い始める
 stop autogetting	自動で拾うのをやめる
+interface	操作する
+wake	起こす
+dismiss	去らせる
+direct to stop flying	飛ぶのをやめるよう指示する
+read	読む
+cancel life drain	生命吸収をやめる
+direct to attack target	標的への攻撃を指示する
+attack	攻撃する
+direct to engage aggressively	積極的な交戦を指示する
+direct to come along	ついて来るよう指示する
+give items	物を渡す
+direct to move	移動を指示する
+direct to change follow distance	ついて来る距離の変更を指示する
+direct to stay there	そこに留まるよう指示する
+direct ability use	アビリティの使用を指示する
+rename	名前を変える
+untarget	標的から外す
+target	標的にする
+show effects	効果を表示
+apply	使う
+apply to	ほかの物に使う
+eat	食べる
+feed to	食べさせる
+chat	話す
+stand up	立ち上がる
+pet	なでる
+supply	補給する
+butcher	解体する
+load tonics	トニックを込める
+eject tonics	トニックを取り出す
+load into medassist module	医療補助モジュールに込める
+imprint	登録する
+activate	起動する
+look	見る
+recall story	物語を思い出す
+enter	入る
+exit	出る
+examine	調べる
+ascend	昇る
+descend	降りる
+sleep	眠る
+stand	立つ
+sit	座る
+close	閉める
+open	開ける
+deactivate	停止する
+pray	祈る
+desecrate	冒涜する
+detonate	起爆する
+blow	吹く
+raise	掲げる
+flip	切り替える
+light	灯す
+draw	描く
+build	組み立てる
+learn	覚える
+engrave	彫る
+entangle text	文字を絡ませる
+rifle	あさる
+harvest	収穫する
+smoke	吸う
+disassemble	分解する
+disassemble all	すべて分解する
+repair	修理する
+press	押す
+tattoo	入れ墨を彫る
+set target temperature	目標の温度を設定する
+incense	香を焚く
+extinguish	消す
+unseal	封を開ける
+seal	封をする
+fill	満たす
+drain	抜き取る
+drink	飲む
+pour	注ぐ
+auto-collect liquid	液体を自動で採取する
+collect liquid	液体を採取する
+clean all your items [1 dram]	持ち物をすべて洗う［1ドラム］
+change grip	持ち方を変える
+load	装填する
+unload	取り出す
+read history with Psychometry	サイコメトリーで来歴を読む
+drink charge	充電を吸う
+remove	外す
+get	拾う
+drop	置く
+drop all	すべて置く
+equip (auto)	装備する（自動）
+equip (manual)	装備する（手動）
+fight fire	火を消す
+mod with tinkering	改造する
+add notes	メモを書く
+mark unimportant	重要でない印をつける
+mark important	重要の印をつける
+remove notes	メモを消す
+clean	洗う
+recharge	充電する
+replace cell	セルを交換する
+install cell	セルを入れる
+wind	巻く
+cook	料理する
+Whip up a meal.	手早く食事を作る。
+Choose ingredients to cook with.	材料を選んで料理する。
+Cook from a recipe.	レシピから料理する。
+Preserve your fresh foods.	生鮮食品を保存食にする。
+Preserve your exotic foods.	珍しい食べ物を保存食にする。
+Stop bleeding.	出血を止める。
+Treat poison.	毒を手当てする。
+Treat illness.	病気を手当てする。
+Treat disease onset.	病気のかかり始めを手当てする。
+stop treating these as scrap	スクラップ扱いをやめる
+treat these as scrap	スクラップとして扱う
+disarm	解除する
+arm	作動させる
+set	仕掛ける
+lay	置く
+pluck	摘む
+sacrifice	捧げる
+control	操る
+direct follower to enter	従者に入るよう指示する
+eject	取り出す
+launch	発射する
+telekinetically pull toward you	念力で引き寄せる
+telekinetically pull one toward you	念力で1つ引き寄せる
+telekinetically pull towards you and take	念力で引き寄せて取る
+telekinetically pull one towards you and take	念力で1つ引き寄せて取る
+telekinetically hurl	念力で投げつける
+telekinetically hurl one	念力で1つ投げつける
+telekinetically move	念力で動かす
+telekinetically move one	念力で1つ動かす

@@ -478,6 +478,21 @@ def convert_element(ex, q, stats, owner=None):
                 out.set(k, qv)
                 stats[0] += 1
                 has = True
+        elif v is not None and "|" + MARK in v:
+            # 設定の選択肢 Values="Fit|▶Fit,Cover|▶Cover"（値|表示名）。表示名だけを手訳で置き換える
+            parts, hit = [], False
+            for p in v.split(","):
+                val, sep, disp = p.partition("|")
+                if sep and disp.startswith(MARK):
+                    tv = HAND.get(disp[1:]) or UIDICT.get(disp[1:])
+                    if has_ja(tv):
+                        disp, hit = tv, True
+                    else:
+                        disp = disp[1:]
+                parts.append(val + sep + disp)
+            out.set(k, ",".join(parts))
+            if hit:
+                has = True
     text_tr = ex.text is not None and is_tr(ex.text)
     if text_tr:
         stats[1] += 1

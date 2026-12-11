@@ -29,3 +29,151 @@ It's engraved with winding roads, a single lone figure walking them.	曲がり�
 It's engraved with crystalline roots entwining each spoke.	輻のひとつひとつに絡みつく結晶の根が彫られている。
 special mental and resistance-based	特殊な精神と耐性由来
 special physical and resistance-based	特殊な肉体と耐性由来
+# 正体不明の物（未鑑定の遺物）。DisplayCharacter（A・1 など）・adjunctNoun・massNoun は訳さない
+weird artifact	奇妙な遺物
+Dust powders the puzzling device.	不可解な装置に埃が積もっている。
+Dust powders the gigantic device.	巨大な装置に埃が積もっている。
+gigantic	巨大な
+small	小さな
+odd trinket	変わった小物
+Light gleams off the edging of a small curio.	小さな骨董品の縁に光がきらめいている。
+strange tubes	奇妙な管
+Tubes of unknown purpose splay at welded joints.	用途の知れない管が、溶接された継ぎ目から広がっている。
+strange furniture	奇妙な家具
+A sitting object of vacant intent catches dust and offlight.	何のためとも知れず置かれた物が、埃とかすかな光を受けている。
+bizarre contraption	奇怪な仕掛け
+Knobs and rivets crisscross the inscrutable machine.	計り知れない機械に、つまみと鋲が縦横に並んでいる。
+tube	管
+A strange substance fills a channel of glass.	ガラスの管を奇妙な物質が満たしている。
+strange piece of meat	奇妙な肉片
+An unknown organ bleats with the desperation of life.	正体の知れない器官が、生への必死さで鳴いている。
+strange plant	奇妙な植物
+An unfamiliar tendril of green in leaf-sheath circles itself.	葉鞘に包まれた見慣れない緑の巻きひげが、自分に巻きついている。
+pistol	拳銃
+Blemishes cross the short barrel of an unidentified gun.	正体の知れない銃の短い銃身に、傷が走っている。
+rifle	ライフル
+Blemishes cross the long barrel of an unidentified gun.	正体の知れない銃の長い銃身に、傷が走っている。
+cannon	大砲
+Smokescar blackens the iron sight and stretches down the big gun's main channel.	煙の焦げ跡が照準器を黒く汚し、大きな銃の砲身に沿って伸びている。
+bow	弓
+Stretch wire connects the nocks of an unidentified bow.	正体の知れない弓の弭（はず）を、張った線がつないでいる。
+grenade	手榴弾
+A cannister of blast is sheathed in undeciphered metal.	爆発を詰めた缶が、解読できない金属に包まれている。
+club	棍棒
+A hunk of fused material makes a beating stick.	融けて固まった素材の塊が、殴るための棒になっている。
+knife	ナイフ
+A sharp edge tops a strange hilt.	奇妙な柄の先に、鋭い刃がついている。
+sword	剣
+A blade of considerable length runs through a strange hilt.	かなりの長さの刃が、奇妙な柄を貫いている。
+axe	斧
+A bladed edge hangs over a finger-smudged haft.	指の跡で汚れた柄の上に、刃がかかっている。
+shield	盾
+A curved screen of bang-hard surface material is wielded by a welded grip.	叩いても平気な硬い素材の湾曲した板を、溶接された握りで構える。
+armor	鎧
+A shaped cuirass of unknown origin protects the good portion of a body.	出どころの知れない成形された胴鎧が、体の大部分を守る。
+helmet	兜
+A head topper was fashioned for unknown purpose.	何のためとも知れず作られた、頭にかぶる物。
+mask	仮面
+A false face was shaped to fashion and stitched with unknown intent.	知れない意図で形作られ、縫い合わされた偽りの顔。
+goggles	ゴーグル
+Rounded seers are held by a strap.	丸い覗き窓が、ひもで留められている。
+gloves	手袋
+Strange mitts will fit most wrists and fingers.	奇妙な手袋で、たいていの手首と指に合う。
+jewelry	装身具
+A rounded torc gleams for unintended eyes.	丸い首飾りが、見るはずのなかった目に向かってきらめいている。
+cloak	外套
+Fabric of some type was sutured to an unknown end.	何かの布が、知れない目的のために縫い合わされている。
+backpack	背負い袋
+A strapped sack was sewn for carrying something.	何かを運ぶために縫われた、ひも付きの袋。
+boots	ブーツ
+Blemishes of long use cross the surface of the footwear.	履き物の表面に、長く使った傷が走っている。
+bottle	瓶
+It's a vessel of well and unusual make.	よくできた、変わった作りの器だ。
+data disk	データディスク
+Bits sleep until animated inside their rectangle coffin.	ビットが、長方形の棺の中で目覚めるときまで眠っている。
+tool	道具
+The array of strange parts are summed together as a kind of tool.	奇妙な部品の寄せ集めが、一種の道具にまとまっている。
+Empty air pressurizes a channel of glass.	ガラスの管に、からっぽの空気が詰まっている。
+{{Y|milky}} tube	{{Y|乳白色の}}管
+{{K|smokey}} tube	{{K|煙色の}}管
+{{R|rosey}} tube	{{R|バラ色の}}管
+{{C|turquoise}} tube	{{C|青緑色の}}管
+{{b|cobalt}} tube	{{b|コバルト色の}}管
+{{g|mossy}} tube	{{g|苔色の}}管
+{{W|gold-flecked}} tube	{{W|金粉入りの}}管
+{{w|muddy}} tube	{{w|泥色の}}管
+{{m|violet}} tube	{{m|すみれ色の}}管
+{{y|platinum}} tube	{{y|白金色の}}管
+# 料理の材料の効果の種類（「料理に〜の効果を加える」に入る）
+artifact-based	遺物系
+water and thirst-based	水と渇き系
+secret-based	秘密系
+darkness-based	闇系
+armor-based	防御系
+simple plant-based	簡単な植物系
+powerful plant-based	強力な植物系
+electric-based	電気系
+cold-based	冷気系
+heat and fire-based	熱と火系
+love and loyalty-based	愛と忠誠系
+teleport-based	テレポート系
+regeneration and healing-based	再生と回復系
+powerful regeneration and healing-based	強力な再生と回復系
+disease prevention and curing-based	病気の予防と治療系
+acid-based	酸系
+fungus-based	菌類系
+phasing-based	位相系
+HP-based	HP系
+powerful damage reflection-based	強力なダメージ反射系
+damage reflection-based	ダメージ反射系
+simple Willpower-based	簡単な意志力系
+Strength-based	筋力系
+burrowing-based	穴掘り系
+Agility-based	敏捷系
+fear-based	恐怖系
+fire-breathing	火炎の息
+powerful fire-breathing	強力な火炎の息
+ice-breathing	氷の息
+powerful ice-breathing	強力な氷の息
+corrosive gas-breathing	腐食ガスの息
+powerful corrosive gas-breathing	強力な腐食ガスの息
+sleep gas-breathing	睡眠ガスの息
+powerful sleep gas-breathing	強力な睡眠ガスの息
+normality gas-breathing	正常性ガスの息
+powerful normality gas-breathing	強力な正常性ガスの息
+poison gas-breathing	毒ガスの息
+powerful poison gas-breathing	強力な毒ガスの息
+stun gas-breathing	気絶ガスの息
+powerful stun gas-breathing	強力な気絶ガスの息
+confusion gas-breathing	混乱ガスの息
+powerful confusion gas-breathing	強力な混乱ガスの息
+special Quickness-based	特別なクイックネス系
+special regeneration-based	特別な再生系
+simple Quickness-based	簡単なクイックネス系
+volatile density-based	不安定な密度系
+uncertain attribute-based	不確かな能力値系
+slime-spitting	粘液吐き
+simple regeneration and healing-based	簡単な再生と回復系
+simple cold-based	簡単な冷気系
+simple heat and fire-based	簡単な熱と火系
+simple disease prevention-based	簡単な病気予防系
+simple acid-based	簡単な酸系
+simple taste-based	簡単な味系
+simple cloning	簡単なクローン
+simple stability-based	簡単な安定系
+self-poisoning	自己中毒
+self-diseasing	自己感染
+rubber-based	ゴム系
+powerful rubber-based	強力なゴム系
+tongue-based	舌系
+dissociative	解離
+random	ランダム
+random, usually powerful	ランダム（たいてい強力）
+ego-based	自我系
+# 村の星形飾り（アスタリスク）
+Joppa	ジョッパ
+Grit Gate	グリット・ゲート
+Bey Lah	ベイ・ラー
+Kyakukya	キャクキャ
+Ezra	エズラ
+Chavvah	チャヴァ
