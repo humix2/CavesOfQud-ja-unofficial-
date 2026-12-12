@@ -1,0 +1,621 @@
+{
+ "lang": "ja",
+ "spice": {
+  "jaVillage": {
+   "adventurer": [
+    "旅の人",
+    "さすらいの人",
+    "旅のお方",
+    "流れの人",
+    "友よ"
+   ],
+   "revere": [
+    "崇める",
+    "敬う",
+    "尊ぶ",
+    "愛する"
+   ],
+   "gather": [
+    "集まって暮らしている",
+    "寄り集まって住んでいる",
+    "身を寄せ合って暮らしている"
+   ],
+   "profane": [
+    "冒涜する",
+    "あざける",
+    "踏みにじる",
+    "けなす"
+   ],
+   "kin": [
+    "仲間",
+    "同族",
+    "一族",
+    "同胞"
+   ],
+   "settlement": [
+    "集落",
+    "寄り合い",
+    "住みか",
+    "群れ"
+   ],
+   "love": [
+    "愛し",
+    "敬い",
+    "崇め",
+    "尊び",
+    "慈しみ"
+   ],
+   "abhor": [
+    "忌み嫌う",
+    "憎む",
+    "蔑む",
+    "退ける"
+   ],
+   "clan": [
+    "民",
+    "一族",
+    "部族",
+    "共同体"
+   ],
+   "aboveAllElse": [
+    "何はともあれ",
+    "何があろうと",
+    "礼儀さえ守るなら",
+    "われらのしきたりにより"
+   ],
+   "harm": [
+    "傷つけようとする",
+    "おとしめようとする",
+    "害そうとする",
+    "踏みにじろうとする"
+   ],
+   "group": [
+    "集団",
+    "一派",
+    "組織",
+    "一行",
+    "秘密結社",
+    "仲間うち",
+    "恋人たちの一団"
+   ],
+   "someone": [
+    "誰か",
+    "誰か",
+    "誰か",
+    "何者か",
+    "何者か",
+    "謎の人物",
+    "子ども",
+    "女",
+    "男",
+    "赤ん坊"
+   ],
+   "bless": [
+    "に祝福あれ",
+    "に感謝を",
+    "をたたえよ",
+    "に栄えあれ",
+    "に誉れあれ"
+   ],
+   "curse": [
+    "に呪いあれ",
+    "に災いあれ",
+    "に禍あれ"
+   ],
+   "personNoun": [
+    "子",
+    "後継ぎ",
+    "僭称者",
+    "亡霊",
+    "伴侶",
+    "旅人",
+    "救い主",
+    "戦士",
+    "師",
+    "司祭",
+    "ガラス職人",
+    "学者",
+    "料理人",
+    "放浪者",
+    "賢者",
+    "細工師",
+    "天文学者",
+    "剣闘士"
+   ],
+   "placeNoun": [
+    "炉端",
+    "農場",
+    "祠",
+    "湖",
+    "泉",
+    "井戸",
+    "辺境",
+    "丘",
+    "畑",
+    "川辺",
+    "ギルド会館"
+   ],
+   "noun": [
+    "夜明け",
+    "黄昏",
+    "真夜中",
+    "星",
+    "輪",
+    "鍵",
+    "塩",
+    "砂",
+    "杯",
+    "骨",
+    "種",
+    "ガラス",
+    "水袋",
+    "祭り",
+    "祈り",
+    "友",
+    "災い",
+    "恵み",
+    "炉",
+    "荷車",
+    "指",
+    "髪",
+    "宝石",
+    "時",
+    "知恵",
+    "刃"
+   ],
+   "adj": [
+    "奇妙な",
+    "気高い",
+    "賢い",
+    "卑しい",
+    "勇敢な",
+    "古い",
+    "聖なる",
+    "寡黙な",
+    "飢えた",
+    "老いた",
+    "名高い",
+    "優美な",
+    "抜け目ない",
+    "敬虔な"
+   ],
+   "adjNoun": [
+    "賢明",
+    "勇敢",
+    "謙虚",
+    "大胆",
+    "寡黙",
+    "正直",
+    "風変わり",
+    "高潔",
+    "慎重",
+    "貪欲",
+    "陽気",
+    "物静か"
+   ],
+   "sanctity": [
+    "尊さ",
+    "神聖さ",
+    "清らかさ",
+    "善さ",
+    "知恵",
+    "徳"
+   ],
+   "profanity": [
+    "冒涜",
+    "汚れ",
+    "不敬",
+    "卑しさ",
+    "醜さ"
+   ],
+   "divineFeeling": [
+    "知恵",
+    "思慮",
+    "分別",
+    "愛",
+    "神聖",
+    "神性"
+   ],
+   "profaneFeeling": [
+    "冒涜",
+    "残酷さ",
+    "不敬",
+    "汚れ",
+    "卑しさ",
+    "下劣さ"
+   ],
+   "hearth": [
+    "炉端",
+    "わが家",
+    "住まい",
+    "ねぐら"
+   ],
+   "terrainOver": {
+    "Saltdunes": [
+     "平原のただなか",
+     "毒をはらむ塩の突風の下",
+     "三日月形の砂丘に埋もれて"
+    ],
+    "Tremblezone": [
+     "平原のただなか",
+     "毒をはらむ塩の突風の下",
+     "三日月形の砂丘に埋もれて"
+    ],
+    "Saltmarsh": [
+     "ホタルの光の粒に包まれて",
+     "ブラインウィードに絡まれて",
+     "静まりかえった沼の水のなか"
+    ],
+    "Watervine": [
+     "ホタルの光の粒に包まれて",
+     "ブラインウィードに絡まれて",
+     "静まりかえった沼の水のなか"
+    ],
+    "DesertCanyon": [
+     "大地の裂け目の奥深く",
+     "迷路のような日陰の下",
+     "崩れかけた頁岩に抱かれて"
+    ],
+    "Hills": [
+     "塩のきらめく丘のあいだに抱かれて",
+     "裂けた谷間",
+     "高く昇った塩の太陽に照らされて"
+    ],
+    "Flowerfields": [
+     "虹色の土の上",
+     "スイカズラの草原",
+     "花びらの散り敷く草原のただなか"
+    ],
+    "Jungle": [
+     "息の詰まるような林冠に隠されて",
+     "根に絡めとられて大地に縛られ",
+     "クロームの壁に猿の声がこだまする場所"
+    ],
+    "DeepJungle": [
+     "息の詰まるような林冠に隠されて",
+     "根の迷路に取り巻かれて",
+     "くり抜かれた光輪の柱のなか"
+    ],
+    "Fungal": [
+     "胞子の星雲のなか",
+     "原初のスープの小川をぬけた先",
+     "万華鏡のようなキノコの下"
+    ],
+    "LakeHinnom": [
+     "藻の花が咲き乱れて",
+     "珊瑚の指が編み込まれて",
+     "海綿の多孔質の川床をぬけた先"
+    ],
+    "PalladiumReef": [
+     "ポリプの散らばる格子の下",
+     "珊瑚の指が編み込まれて",
+     "珊瑚の迷宮に折り重なって"
+    ],
+    "MoonStair": [
+     "水晶の迷宮をぬけた先",
+     "温かな静電気の池にかこまれて",
+     "黒大理石の空き地",
+     "低いうなりに包まれて"
+    ],
+    "Ruins": [
+     "クロームのアーチの下",
+     "編み込まれた錆のもつれをぬけた先",
+     "回路の石棺に葬られて"
+    ],
+    "RustWell": [
+     "クロームのアーチの下",
+     "編み込まれた錆のもつれをぬけた先",
+     "回路の石棺に葬られて"
+    ],
+    "BaroqueRuins": [
+     "クリスティールの欄干の下",
+     "星蘭の軒蛇腹の上",
+     "謎めいた帯状装飾の向こう",
+     "回路の石棺に葬られて"
+    ],
+    "Mountains": [
+     "高い砦の上",
+     "毒のジャングルを見下ろして",
+     "石灰岩に刻まれて"
+    ],
+    "RiverSvy": [
+     "スヴィ川の奔流に浸されて",
+     "塩水に朽ちて",
+     "巨人たちのクロームの亡骸の下"
+    ],
+    "Water": [
+     "川の奔流に浸されて",
+     "塩水に朽ちて",
+     "巨人たちのクロームの亡骸の下"
+    ],
+    "BananaGrove": [
+     "川の奔流に浸されて",
+     "塩水に朽ちて",
+     "巨人たちのクロームの亡骸の下"
+    ],
+    "OpalDuskwaters": [
+     "オパール川の奔流に浸されて",
+     "塩水に朽ちて",
+     "巨人たちのクロームの亡骸の下"
+    ],
+    "RiverOpal": [
+     "オパール川の奔流に浸されて",
+     "塩水に朽ちて",
+     "巨人たちのクロームの亡骸の下"
+    ],
+    "RiverYonth": [
+     "ヨンス川の奔流に浸されて",
+     "塩水に朽ちて",
+     "巨人たちのクロームの亡骸の下"
+    ],
+    "MountainStream": [
+     "沖積の奔流に浸されて",
+     "塩水に朽ちて",
+     "巨人たちのクロームの亡骸の下"
+    ]
+   }
+  },
+  "villages": {
+   "description=": [
+    "=terrainFragment=、=spice.entity:sacredThing=を=spice:jaVillage.revere.!random=人々が=spice:jaVillage.gather.!random=",
+    "=spice.entity:sacredThing=を=spice:jaVillage.revere.!random=人々が、=terrainFragment=、=spice:jaVillage.gather.!random=",
+    "=terrainFragment=、=spice.entity:profaneThing=を=spice:jaVillage.profane.!random=ために人々が=spice:jaVillage.gather.!random=",
+    "=spice.entity:profaneThing=を=spice:jaVillage.profane.!random=ために、人々が=terrainFragment=、=spice:jaVillage.gather.!random=",
+    "=terrainFragment=、=faction.the.name=とその=spice:jaVillage.kin.!random=の=spice:jaVillage.settlement.!random=がある",
+    "=faction.the.name=とその=spice:jaVillage.kin.!random=の=spice:jaVillage.settlement.!random=が、=terrainFragment=、ひっそりとある"
+   ],
+   "reasonForFounding": {
+    "farming": {
+     "defaultFoundingText=": [
+      "近くの=arableLand=のため"
+     ],
+     "sacredThing=": [
+      "=sacredThing=を愛する者のために=arableLand=を見つけること"
+     ],
+     "profaneThing=": [
+      "=arableLand=と=sacredThing=に逆らう者たち"
+     ]
+    },
+    "escapePersecution": {
+     "defaultFoundingText=": [
+      "=sacredThing=を憎む者たちの迫害を逃れるため"
+     ],
+     "sacredThing=": [
+      "=sacredThing=を愛するがゆえの迫害から逃れること"
+     ],
+     "profaneThing=": [
+      "=sacredThing=を愛する者を迫害する者たち"
+     ]
+    },
+    "monastery": {
+     "defaultFoundingText=": [
+      "=sacredThing=を観想するため"
+     ],
+     "sacredThing=": [
+      "=sacredThing=の観想"
+     ],
+     "profaneThing=": [
+      "=sacredThing=を冒涜すること"
+     ]
+    },
+    "outpost": {
+     "defaultFoundingText=": [
+      "=sacredThing=と、=activity=という営みを守るため"
+     ],
+     "sacredThing=": [
+      "=sacredThing=を守ること"
+     ],
+     "profaneThing=": [
+      "=sacredThing=を攻めること"
+     ]
+    },
+    "prospecting": {
+     "defaultFoundingText=": [
+      "=valuedOre=を探すため"
+     ],
+     "sacredThing=": [
+      "=activity=のにうってつけの場所を見つけること"
+     ],
+     "profaneThing=": [
+      "=activity=ことへの憎しみ"
+     ]
+    },
+    "proselytization": {
+     "defaultFoundingText=": [
+      "=sacredThing=の教えを広めるため"
+     ],
+     "sacredThing=": [
+      "=sacredThing=の教えを広めること"
+     ],
+     "profaneThing=": [
+      "=sacredThing=を冒涜する者たち"
+     ]
+    }
+   },
+   "SignatureHistoricObject=": [
+    "最古の=var=",
+    "最も純粋な=var=",
+    "=legendaryFigure=の=var="
+   ],
+   "grewTiredOf=": [
+    "=activity=のに飽きてしまってね",
+    "何年も=activity=日々を送っていたんだ"
+   ],
+   "immigrants": {
+    "immigrantPopReason=": [
+     "何年も=activity=日々を送ったのち、われわれはこの村に行き着き、村人たちと共に暮らすようになった。"
+    ]
+   },
+   "mayor": {
+    "reasonIBecame=": [
+     "=spice:villages.grewTiredOf.!random=。そんなとき、この村と村人たちに出会った。村人たちに、統治の腕をふるって村を率いてほしいと頼まれたのさ。"
+    ],
+    "villageTask=": [
+     "統治の腕をふるって村を率いてほしい"
+    ],
+    "introDialog=": [
+     "=spice:villages.mayor.welcome.!random=。=spice:villages.mayor.hereYoullFind.!random=。=spice:villages.mayor.youMayDrink.!random=。"
+    ],
+    "welcome=": [
+     "=spice.entity:name=の村へようこそ、=spice:jaVillage.adventurer.!random=",
+     "=spice:jaVillage.adventurer.!random=、=spice.entity:name=の村へようこそ"
+    ],
+    "hereYoullFind=": [
+     "ここには日陰と食べ物があり、錆の洞窟で宝を探すのに役立つ品々もそろっている",
+     "われらは=spice.entity:sacredThing=を=spice:jaVillage.love.!random=、=spice.entity:profaneThing=を=spice:jaVillage.abhor.!random==spice:jaVillage.clan.!random=だ"
+    ],
+    "youMayDrink=": [
+     "=spice:jaVillage.aboveAllElse.!random=、ここの真水を飲んで渇きをいやすといい"
+    ]
+   },
+   "warden": {
+    "reasonIBecame=": [
+     "=spice:villages.grewTiredOf.!random=。そんなとき、この村と村人たちに出会った。村人たちに、武芸の腕をふるって村を守ってほしいと頼まれたのさ。"
+    ],
+    "villageTask=": [
+     "武芸の腕をふるって村を守ってほしい"
+    ],
+    "introDialog=": [
+     "身の回りに気をつけろ、=spice:jaVillage.adventurer.!random=。",
+     "生きて飲め、=spice:jaVillage.adventurer.!random=。",
+     "面倒は起こすなよ、=spice:jaVillage.adventurer.!random=。",
+     "見張っているぞ、=spice:jaVillage.adventurer.!random=。"
+    ]
+   },
+   "merchant": {
+    "reasonIBecame=": [
+     "=spice:villages.grewTiredOf.!random=。そんなとき、この村と村人たちに出会って、自分の商いの店を開いた。"
+    ],
+    "villageTask=": [
+     "商いの店を開く"
+    ]
+   },
+   "tinker": {
+    "reasonIBecame=": [
+     "=spice:villages.grewTiredOf.!random=。そんなとき、この村と村人たちに出会って、工房を構えて村の機械を直すことにした。"
+    ],
+    "villageTask=": [
+     "工房を構えて村の機械を直す"
+    ]
+   },
+   "apothecary": {
+    "reasonIBecame=": [
+     "=spice:villages.grewTiredOf.!random=。そんなとき、この村と村人たちに出会って、店を開いて薬を調合することにした。"
+    ],
+    "villageTask=": [
+     "店を開いて薬を調合する"
+    ]
+   },
+   "villager": {
+    "reasonIBecame=": [
+     "=spice:villages.grewTiredOf.!random=。そんなとき、この村と村人たちに出会って、ここに落ち着いた。"
+    ],
+    "villageTask=": [
+     "ここに落ち着く"
+    ]
+   },
+   "pet": {
+    "originStorySingle=": [
+     "=petName=はある日ふらりと現れて、それから=villageActivity=ようになったんだ。",
+     "ある日ふらりと現れて、それからずっと=villageActivity=んだよ。",
+     "物心ついたころからずっとここにいて、=villageActivity=のが日課さ。",
+     "=petName=なら、物心ついたころからここにいるよ。=villageActivity=のが日課さ。",
+     "=petName=？ さあね。",
+     "本人に聞いてみな。",
+     "ここなら=valuedOre=が見つかると思ったんじゃないか。",
+     "ああ、=petName=か？ =spice.entity:sacredThing=が好きだからだろうね。"
+    ],
+    "originStoryMultiple=": [
+     "=petNames.andList=はある日ふらりと現れて、それから=villageActivity=ようになったんだ。",
+     "ある日ふらりと現れて、それからずっと=villageActivity=んだよ。",
+     "物心ついたころからずっとここにいて、=villageActivity=のが日課さ。",
+     "=petNames.andList=なら、物心ついたころからここにいるよ。=villageActivity=のが日課さ。",
+     "=petNames.andList=？ さあね。",
+     "本人たちに聞いてみな。",
+     "ここなら=valuedOre=が見つかると思ったんじゃないか。",
+     "ああ、=petNames.andList=か？ =spice.entity:sacredThing=が好きだからだろうね。"
+    ]
+   }
+  },
+  "proverbs=": [
+   "=sacredThing==spice:jaVillage.bless.!random=",
+   "=profaneThing==spice:jaVillage.curse.!random=",
+   "=spice:jaVillage.personNoun.!random=だけが=sacredThing=を知りうる",
+   "=spice:jaVillage.placeNoun.!random=には=spice:jaVillage.divineFeeling.!random=が宿る",
+   "=spice:jaVillage.placeNoun.!random=には=spice:jaVillage.profaneFeeling.!random=が潜む",
+   "=valuedOre=も=sacredThing=には及ばない",
+   "=arableLand=に種をまき、=sacredThing=を刈り取れ",
+   "=spice:jaVillage.adj.!random==spice:jaVillage.personNoun.!random=は=sacredThing=の=spice:jaVillage.sanctity.!random=を知っている",
+   "=spice:jaVillage.adj.!random==spice:jaVillage.personNoun.!random=は=profaneThing=の=spice:jaVillage.profanity.!random=を知っている",
+   "=activity=ことは=profaneThing=に通じる",
+   "=activity=ことで=sacredThing=をたたえることはできない",
+   "=villageActivity=よそ者も迎え入れよ。ただし=sacredThing=の=spice:jaVillage.sanctity.!random=は教えよ",
+   "=villageActivity=よそ者も迎え入れよ。ただし=profaneThing=の=spice:jaVillage.profanity.!random=は教えよ",
+   "=spice:jaVillage.placeNoun.!random=へは旅をするな",
+   "今日の=spice:jaVillage.noun.!random=は明日の=spice:jaVillage.noun.!random=に値する",
+   "=sacredThing=を知ることは=spice:jaVillage.noun.!random=を知ること",
+   "=sacredThing=は=sacredThing=に比べられぬ",
+   "=spice:jaVillage.personNoun.!random=にとっての=spice:jaVillage.noun.!random=のように、われらにとっての=sacredThing=",
+   "=sacredThing=は=spice:jaVillage.hearth.!random=に宿る",
+   "=spice:jaVillage.personNoun.!random=に=spice:jaVillage.sanctity.!random=を教わろうとするな",
+   "自分の=spice:jaVillage.noun.!random=から目を離すな",
+   "=spice:jaVillage.adjNoun.!random=であるより=spice:jaVillage.adjNoun.!random=であれ",
+   "あらゆる=spice:jaVillage.noun.!random=に=spice:jaVillage.sanctity.!random=を見いだせ"
+  ],
+  "proverbsCoda=": [
+   "=sacredThing==spice:jaVillage.bless.!random=",
+   "=profaneThing==spice:jaVillage.curse.!random=",
+   "=spice:jaVillage.personNoun.!random=だけが=sacredThing=を知りうる",
+   "=valuedOre=も=sacredThing=には及ばない",
+   "=arableLand=に種をまき、=sacredThing=を刈り取れ",
+   "=spice:jaVillage.adj.!random==spice:jaVillage.personNoun.!random=は=sacredThing=の=spice:jaVillage.sanctity.!random=を知っている",
+   "=spice:jaVillage.adj.!random==spice:jaVillage.personNoun.!random=は=profaneThing=の=spice:jaVillage.profanity.!random=を知っている",
+   "=activity=ことは=profaneThing=に通じる",
+   "=activity=ことで=sacredThing=をたたえることはできない",
+   "=villageActivity=よそ者も迎え入れよ。ただし=sacredThing=の=spice:jaVillage.sanctity.!random=は教えよ",
+   "=villageActivity=よそ者も迎え入れよ。ただし=profaneThing=の=spice:jaVillage.profanity.!random=は教えよ",
+   "=sacredThing=を知ることは=spice:jaVillage.noun.!random=を知ること",
+   "=sacredThing=は=sacredThing=に比べられぬ",
+   "=spice:jaVillage.personNoun.!random=にとっての=spice:jaVillage.noun.!random=のように、われらにとっての=sacredThing=",
+   "=sacredThing=は=spice:jaVillage.hearth.!random=に宿る"
+  ],
+  "gossip": {
+   "twoFaction=": [
+    "=f1=が=f2=から=item.name|strip=を盗んだ。",
+    "=f1=が=f2=に=item.name|strip=を法外な値で売りつけた。",
+    "=f1=が=f2=の指導者を殺した。",
+    "=f1=が=f2=の信仰に疑いを投げかけた。",
+    "=f1=が=f2=の女たちを侮辱した。",
+    "=f1=が=f2=をだまして真水を分けさせた。",
+    "=f1=が=f2=の畑に塩をまいた。",
+    "=f1=が=f2=の有名な定理を反証した。",
+    "=f1=が=f2=の先祖の墓を掘り返した。",
+    "=f1=が=f2=の村に火を放った。",
+    "=f1=がさいころ勝負で=f2=を何度も負かした。",
+    "=f1=が=f2=の野営地に蛇を放った。",
+    "=f1=が=f2=の敬愛する名高い詩人をけなした。",
+    "=f1=が=f2=の真水に毒を入れた。",
+    "=f1=が=f2=の指導者になりすました。",
+    "=f1=が略奪隊を率いて=f2=の野営地を襲った。",
+    "=f1=が=f2=に腐った料理を出した。",
+    "=f1=が=f2=に下品な冗談を聞かせた。",
+    "=f1=がのろしを上げて=f2=の敵に危険を知らせた。",
+    "=f1=が=f2=を地元の図書館に入れなかった。",
+    "=f1=が冒険者に、=f2=の宝物庫への地図を売りつけた。",
+    "=f1=が=f2=の果物をごっそり食べてしまった。",
+    "=f1=が=f2=のロボットのプログラムを書き換えた。",
+    "=f1=が=f2=の指導者をかたどった人形を燃やした。",
+    "=f1=が=f2=に縁起の悪い星占いを告げた。",
+    "=f1=が月の起源に疑問を唱え、=f2=の信仰を侮辱した。",
+    "=f1=がきわめてエントロピーの高い存在をたたえ、=f2=を侮辱した。"
+   ],
+   "leadIns=": [
+    "聞いたかい？",
+    "こんな話を聞いた。",
+    "人から聞いた話だ。",
+    "噂になっている。",
+    "鳥たちがさえずっていた。"
+   ]
+  }
+ }
+}

@@ -1,0 +1,103 @@
+# 生き物ごとの断片（xtagTextFragments）の手訳。tools/gen_village_spice.py が作る。手で直さない
+a moist place	湿った土地
+ample sunlight	たっぷりの日差し
+arable land	耕せる土地
+arable land,livestock,the bounty of the earth	耕せる土地,家畜,大地の恵み
+basking in the shade	日陰でくつろぐ
+basking in the sun,putting roots down in the ground,swaying in the wind	日なたぼっこをする,地面に根を下ろす,風に揺れる
+basking in the sun,reclining on warm rocks,croaking under the Beetle Moon	日なたぼっこをする,温かい岩の上で寝そべる,甲虫の月の下で鳴く
+basking in the sun,reclining on warm rocks,croaking under the Beetle Moon,swallowing insects	日なたぼっこをする,温かい岩の上で寝そべる,甲虫の月の下で鳴く,虫を飲み込む
+basking in the sun,reclining on warm rocks,hissing under the Beetle Moon	日なたぼっこをする,温かい岩の上で寝そべる,甲虫の月の下でシューシュー鳴く
+basking in the sun,reclining on warm rocks,hissing under the Beetle Moon,swallowing insects	日なたぼっこをする,温かい岩の上で寝そべる,甲虫の月の下でシューシュー鳴く,虫を飲み込む
+basking in the sun,swaying in the wind,putting roots down in the ground,being crawled over by insects	日なたぼっこをする,風に揺れる,地面に根を下ろす,虫に体を這い回られる
+bathing in our stews,making worm stews of our stews	うちのシチューで水浴びする,うちのシチューを虫のシチューにしてしまう
+bathing in our stews,undulating near our stews	うちのシチューで水浴びする,うちのシチューのそばでうねる
+berries and twigs	木の実と小枝
+bludgeoning things to death	ものを殴り殺す
+carbon dioxide,the sun,water,laying roots,drinking water from the soil,every hue of green	二酸化炭素,太陽,水,根を張ること,土から水を飲むこと,あらゆる色合いの緑
+chirping at peers,singing birdsong,nesting,basking in the sun	仲間にさえずる,鳥の歌を歌う,巣ごもりする,日なたぼっこをする
+chirping at us,basking in the sun,belting out birdsong	わたしたちにさえずる,日なたぼっこをする,鳥の歌を声高らかに歌う
+chirping by the light of the Beetle Moon,xenophagy,hexapoda,larvae,chitin,the protection of an exoskeleton	甲虫の月明かりの下でのさえずり,異種食,六脚類,幼虫,キチン質,外骨格の守り
+chrome baubles,shiny baubles	クロームの飾り物,光る飾り物
+communing with objects	物と心を通わせる
+crawling about,being inscrutable	そこらを這い回る,何を考えているのか分からない顔をする
+defenseless villages,hapless farmers,the homes of sedentary creatures	無防備な村,不運な農夫,定住する生き物の住みか
+droning for the hive,burrowing into the earth,rummaging through dung	巣のために羽音を立てる,土に潜る,糞をあさる
+emitting a monotone pulse	単調な信号を発する
+fastidiously nesting,multiplying in droves,laying eggs and clicking	きちょうめんに巣を整える,どんどん増える,卵を産んではカチカチ鳴らす
+finding weird artifacts	奇妙な遺物を見つける
+going about the tedious work of speaking to peers,hunting and gathering,wandering the salt dunes	仲間と話すという退屈な務めをこなす,狩りと採集をする,塩の砂丘をさまよう
+gorging on the flesh of beasts by starlight	星明かりの下で獣の肉をむさぼる
+graph theory	グラフ理論
+grazeland	放牧地
+having neither arms nor legs	腕も脚も持たないこと
+having neither arms nor legs nor a head	腕も脚も頭も持たないこと
+hibernating by our hearth	うちの炉端で冬眠する
+high branches	高い枝
+honey	蜂蜜
+hunting and gathering,raiding villages,howling at the Beetle Moon,picking the meat off bones	狩りと採集をする,村を襲う,甲虫の月に吠える,骨から肉をむしる
+incubating larvae	幼虫を温める
+insect larvae,warm rocks	虫の幼虫,温かい岩
+jiggling rhythmically,undulating,liquifying and congealing	調子よくぷるぷる揺れる,うねる,溶けては固まる
+judgemental silence	とがめるような沈黙
+keeping the lah tame	ラーを手なずけておく
+machine life	機械の生命
+matter,life	物質,命
+meat and bone,fresh meat,tracks	肉と骨,新鮮な肉,足跡
+moisture	湿り気
+necrotic biomass	壊死した生体組織
+nesting	巣づくり
+nesting grounds,hiving grounds	営巣地,巣を作る場所
+nestling in our brineweed,laying its eggs	うちのブラインウィードに身をうずめる,卵を産む
+organic matter	有機物
+otherness,pentalogies,quincunxes	異質さ,五部作,五点形
+peace and quiet	平穏と静けさ
+platonic solids,ooze,gelatin,fluid dynamics,the membrane	プラトンの立体,軟泥,ゼラチン,流体力学,膜
+plodding along,inside shells,napping in the shade	のろのろと歩く,殻にこもる,日陰で昼寝する
+pocket dimensions,the safety of enclosure	ポケット次元,囲いの中の安全
+pollen	花粉
+pools of liquid,free matter,gelatin	液体のたまり,遊離した物質,ゼラチン
+pools of water,rivers,lakes	水たまり,川,湖
+precious metals	貴金属
+precious metals,artifacts,chrome,jasper,cybernetics,the nectar of the Eaters	貴金属,遺物,クローム,碧玉,サイバネティクス,喰らう者の甘露
+quiet meadows,shady nooks	静かな草地,日陰の片隅
+ramming things with @their@ horns	角で物に体当たりする
+recompositing meaning from centuries of bit flips	何世紀ものビット反転から意味を組み直す
+reinforcing the walls of our homes	うちの家の壁を補強する
+resorbing matter,undulating,liquifying and congealing	物質を吸収し直す,うねる,溶けては固まる
+ripe corpses	熟れた死骸
+roaming around idly	あてもなくうろつく
+roaming around idly,scrounging for food,napping under the high salt sun	あてもなくうろつく,食べ物をあさる,高く昇った塩の太陽の下で昼寝する
+roaming the curvature	曲面をさまよう
+roaring at glowfish	光る魚に吠えかかる
+scuttling without purpose	目的もなく這い回る
+shade and vittle	日陰と食べ物
+sitting in a ruminative pose	物思いにふける格好で座る
+sitting open invitingly	誘うように口を開けて座る
+sleeping and chasing birds all through the day	一日じゅう眠っては鳥を追いかける
+sleeping in our bedrolls and sitting in our chairs,lounging around,reading books,peeling and eating musa	うちの寝袋で眠ってうちの椅子に座る,ごろごろする,本を読む,バショウの皮をむいて食べる
+sleeping in our bedrolls and sitting in our chairs,lounging around,reading books,peeling and eating musa,howling at the moon,picking the meat off discarded bones	うちの寝袋で眠ってうちの椅子に座る,ごろごろする,本を読む,バショウの皮をむいて食べる,月に吠える,捨てた骨から肉をむしる
+sleeping in our homes	うちの家で眠る
+sleeping in our homes,eating our food	うちの家で眠る,うちの食べ物を食べる
+sleeping inside its shell	殻の中で眠る
+sunken treasure	沈んだ宝
+swimming in circles,nibbling algae,laying eggs,nestling in brineweed	ぐるぐる泳ぎ回る,藻をかじる,卵を産む,ブラインウィードに身をうずめる
+tending to our fields	うちの畑の世話をする
+the Kasaphescence	カサフェセンス
+the act of procreating	子をなす営み
+the act of procreating,philosophy,alcohol,grains of the earth,stone fruit,artistry,poetry,warm meals,bread and wine,pottery,painting	子をなす営み,哲学,酒,大地の穀物,核果,芸術の技,詩,温かい食事,パンとワイン,陶芸,絵画
+the act of procreating,philosophy,the tilled land of others,howling at the Beetle Moon,snarling,picking the meat from bones,alcohol,grains of the earth,stone fruit,artistry,poetry,warm meals,bread and wine,pottery,painting	子をなす営み,哲学,他人の耕した土地,甲虫の月に吠えること,うなり声,骨から肉をむしること,酒,大地の穀物,核果,芸術の技,詩,温かい食事,パンとワイン,陶芸,絵画
+the act of procreating,shade from the salt sun,naps,abundant food	子をなす営み,塩の太陽をさえぎる日陰,昼寝,豊かな食べ物
+the art of pinching	はさむ技
+the art of speech and song,prattle,the gift of flight,worms,the salt-strewn air	言葉と歌の技,おしゃべり,空を飛ぶという天与の力,虫,塩の舞う空気
+the necessity of water,water,burrowing,the fin	水の大切さ,水,穴掘り,ひれ
+the sanctum of a hollow place,the carapace,vegetables,peace and quiet,the home	うつろな場所という聖域,甲羅,野菜,平穏と静けさ,わが家
+the serenity of safety	安全の安らぎ
+tunneling through the earth	土にトンネルを掘る
+undulating serenely	穏やかにうねる
+waiting for errant insects	迷い込む虫を待つ
+warm rocks	温かい岩
+warm rocks,the salt sun,insect larvae,warmth,burrows	温かい岩,塩の太陽,虫の幼虫,ぬくもり,巣穴
+warm rocks,the salt sun,insect larvae,warmth,ponds	温かい岩,塩の太陽,虫の幼虫,ぬくもり,池
+water,carbon dioxide,sunlight	水,二酸化炭素,日光
+weaving webs in our homes	うちの家に巣を張る

@@ -580,6 +580,8 @@ def build_data(example_path, out_path, qroots, report):
         return
     HAND.clear()
     name = os.path.basename(example_path).replace(".example.xml", "")
+    # 生き物ごとの断片（xtagTextFragments）の訳は gen_village_spice.py が作る。どの雛形にも出うるので常に読む
+    HAND.update(load_hand("TextFragments"))
     if name.startswith("DLC."):
         HAND.update(load_hand("DLC"))  # DLC の手訳はまとめて tools/data/DLC.tsv
     HAND.update(load_hand(name))

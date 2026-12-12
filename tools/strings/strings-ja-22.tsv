@@ -1,0 +1,17 @@
+# 文字列テーブルの手訳 22: 村まわり。村の会話・説明・ことわざ・うわさの中身は QudJPLang/historyspice.village.ja.json（gen_village_spice.py）の日本語の型が作り、ここではそれを呼ぶ側の型を訳す
+# 地形の断片は村の説明の文脈だけ（同じ ID をサルタンの地域の説明＝英語の文も使う）
+@VillageTerrain text fragment	=spice:history.regions.terrain.$terrain.over.!random=	=spice:jaVillage.terrainOver.$terrain.!random=
+=terrainFragment= and =terrainFragment2=	=terrainFragment=、=terrainFragment2=
+=spice:villages.description.!random|capitalize=.	=spice:villages.description.!random=。
+=spice:$element.!random|scanForAn|capitalize=.	=spice:$element.!random=。
+Stranger, why did you come to this village?	よそ者よ、なぜこの村に来たのだ？
+the mayor	村長
+those who would =spice:commonPhrases.harm.!random= =immigrant.basename|strip=	=immigrant.basename|strip=を=spice:jaVillage.harm.!random=者たち
+The villagers of =spice.entity:name= asked =immigrant.basename|strip= to =immigrant.makeThirdPerson#villageTask=	=spice.entity:name=の村人たちは、=immigrant.basename|strip=に=villageTask=と頼んだ
+=immigrant.basename|strip= settled down among the villagers	=immigrant.basename|strip=は村人たちのあいだに落ち着いた
+some =spice:commonPhrases.group.!random=	ある=spice:jaVillage.group.!random=
+=spice:commonPhrases.someone.!random=	=spice:jaVillage.someone.!random=
+You discover the abandoned village of =villageName=.	打ち捨てられた村、=villageName=を見つけた。
+You discover the village of =villageName=.	=villageName=の村を見つけた。
+You visited the village of =villageName=.	=villageName=の村を訪れた。
+sleeping in our homes	うちの家で眠る
