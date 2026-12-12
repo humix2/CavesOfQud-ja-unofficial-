@@ -34,8 +34,11 @@ JA = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uff01-\uff9f]")
 KEY_NAMES = ["Name", "ID", "Command", "Class", "Part", "Tags", "WillBuy", "WillSell",
              "MatchAny", "Inverse", "Level", "x", "y", "name", "Type"]
 IGNORE_ATTRS = {"Load", "Replace", "Lang", "Encoding", "LoadPriority"}
-# 生成しないファイル（照合が順番頼みで不安定なもの）
-SKIP_DATA = {"Naming.example.xml"}
+# 生成しないファイル
+#  - Naming: 照合が順番頼みで不安定
+#  - Relics: Name は画面に出ず、HistorySpice の品物の種類の語（英語のまま）を遺物の種類に
+#    当てはめる見出し。HistorySpice を訳さない限り英語のままでなければ一致しない
+SKIP_DATA = {"Naming.example.xml", "Relics.example.xml"}
 
 
 def has_ja(s):
