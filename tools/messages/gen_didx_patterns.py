@@ -47,7 +47,8 @@ def build(row, player, cons=None):
     if player:
         r = "^You " + verb_re(verb, True)
     else:
-        r = "^" + ART + "(.+?) " + verb_re(verb, False)
+        # 主語が You の文は「You …」版が受け持つ（arm など名詞にもなる動詞が「You rip a … arm out of …」を横取りしないように）
+        r = "^(?!You )" + ART + "(.+?) " + verb_re(verb, False)
         slots.append("S")
     if prep:
         r += " " + lit_re(prep, slots, "e", cons)

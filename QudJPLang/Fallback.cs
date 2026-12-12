@@ -824,7 +824,7 @@ namespace QudJPLang
 {
     // メッセージログの日本語化。
     // メッセージがログに追加される瞬間（MessageQueue.AddPlayerMessage）に1回だけ、正規表現のパターンで訳す。
-    // 表示のたびには何もしないので軽い。パターンは QudJP (MIT) の messages.ja.json と自作分（ui-messages.tsv）。
+    // 表示のたびには何もしないので軽い。パターンは自作分（tools/ui-messages*.tsv をまとめた Data/ui-messages.tsv）。
     [HasModSensitiveStaticCache]
     public static class MessageTranslation
     {

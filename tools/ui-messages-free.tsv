@@ -201,3 +201,57 @@
 ^The Bell of Rest tolls! The dead will be recalled in (\d+) rounds\.$	安らぎの鐘が鳴った！ 死者は{0}ラウンド後に呼び戻される。
 ^No faction found by that name\.$	その名前の勢力は見つからない。
 ^You must collect more junk! \(minimum: (\d+) lbs\.\)$	もっとがらくたを集める必要がある！（最低{0}ポンド）
+^A loud buzz is emitted\. The unauthorized glyph flashes on the display\.$	ブーッと大きな音が鳴り、表示に「許可なし」の紋様が点滅した。
+^You block with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)! \(\+(\d+) AV\)$	{0}で防いだ！（AV+{1}）
+^You are carrying too much to move!$	荷物が重すぎて動けない！
+^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but you find nothing\.$	{0}をあさったが、何も見つからなかった。
+^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), and find (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}をあさり、{1}を見つけた。
+^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}をあさった。
+^Somebody rifles through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	誰かが{0}をあさっている。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:rifle|rifles) through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}をあさった。
+^You rip (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) out of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but destroy (?:it|them|him|her|hir) in the process\.$	{1}から{0}を引き抜いたが、そのはずみで壊してしまった。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:rip|rips) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) out of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:destroy|destroys) (?:it|them|him|her|hir) in the process\.$	{0}は{2}から{1}を引き抜いたが、そのはずみで壊してしまった。
+^No valid targets for (.+?)\.$	{0}の対象が見つからない。
+^You have increased your (.+?) to (.+?)!$	{0}を{1}に上げた！
+^You swell with the inspiration to name an item\.$	アイテムに名前を付けたいという霊感がわき上がった。
+^You swell with the inspiration to name your (.+?)\. Do you wish to\?$	{0}に名前を付けたいという霊感がわき上がった。名前を付ける？
+^You toggle (.+?) on\.$	{0}をオンにした。
+^You toggle (.+?) off\.$	{0}をオフにした。
+^Your regenerative metabolism cures you of a malady\.$	再生する代謝が病を治した。
+^Your regenerative metabolism cures you of (.+?)\.$	再生する代謝が{0}を治した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) cures you of a malady\.$	{0}が病を治した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) cures you of (.+?)\.$	{0}が{1}を治した。
+^You slew (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and watched their psyche radiate into nothingness\.$	{0}を倒し、その精神が虚無へと放射されていくのを見届けた。
+^You slew (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and encoded their psyche's psionic bits on the holographic boundary of your own psyche\.$	{0}を倒し、その精神のサイオニック・ビットを自らの精神のホログラフィック境界に書き込んだ。
+^You slew (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を倒した。
+^You imbued (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with life\. Why\?$	{0}に命を吹き込んだ。なぜ？
+^You drank the raw entropy of the universe and your genome fluctuated in and out of coherence\.$	宇宙の生のエントロピーを飲み、ゲノムがまとまりを得ては失った。
+^You drank the raw entropy of the universe and your mind fluctuated in and out of coherence\.$	宇宙の生のエントロピーを飲み、精神がまとまりを得ては失った。
+^You woke from a long, convincing dream and returned to your life as the (.+?)\.$	長く真に迫った夢から目覚め、{0}としての人生に戻った。
+^You started calling (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) by the name '(.+?)'\.$	{0}を「{1}」と呼ぶことにした。
+^While dimensionally lost, you discovered a passageway to the pocket dimension Tzimtzlum and traveled there\.$	次元のはざまで迷ううちに、ポケット次元ツィムツルムへの通路を見つけ、そこへ渡った。
+^You named (.+?) '(.+?)'\.$	{0}を「{1}」と名付けた。
+^You started calling a location '(.+?)'\.$	ある場所を「{0}」と呼び始めた。
+^You stopped calling a location '(.+?)' and start calling it '(.+?)'\.$	ある場所を「{0}」と呼ぶのをやめ、「{1}」と呼び始めた。
+^You found a new home for a young people\.$	若い民のために新しい住まいを見つけた。
+^(.+?) provided you with insightful commentary on (.+?)\.$	{0}が{1}について鋭い解説をしてくれた。
+^You recovered the historic relic, (.+?)\.$	歴史的な遺物、{0}を取り戻した。
+^Your larva gestated and you gained the (.+?) mutation\.$	幼生が育ち、変異「{0}」を得た。
+^You contracted (.+?) on your (.+?), endearing (?:itself|himself|herself|themselves|themself|hirself|yourself) to fungi across Qud\.$	{1}に{0}を患い、クッドじゅうの菌類に好かれるようになった。
+^You convinced (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to join your cause\.$	{0}を説き伏せて仲間に加えた。
+^You had the feeling of being watched, and learned that there's a sight older than sight\.$	見られている感覚を覚え、視覚よりも古い視覚があることを知った。
+^You learned a cosmic truth, early among truths, about the locality of space and time as you knew them and an aether vaster than both\.$	数ある真理の中でも早くに知るべき宇宙の真理を知った。あなたの知る空間と時間の局所性と、その両方よりも広大なエーテルについての真理を。
+^You rebuked (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) into submission\.$	{0}を叱りつけて従わせた。
+^You became loved among (.+?) and were treated as one of their own\.$	{0}に愛され、仲間の一人として迎えられた。
+^You witnessed the rare formation of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}ができるという珍しい場面に立ち会った。
+^To the dismay of fungi everywhere, you cured the Pax Klanq infection on your (.+?)\.$	あらゆる菌類を落胆させつつ、{0}のパクス・クランクの感染を治した。
+^You ate (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を食べた。
+^Your genome destabilized and you gained the (.+?) mutation\.$	ゲノムが不安定になり、変異「{0}」を得た。
+^Your genome destabilized and you gained the (.+?) defect\.$	ゲノムが不安定になり、欠陥「{0}」を得た。
+^You crossed into Brightsheol\.$	ブライトシェオルへと渡った。
+^You crossed into the Thin World, rarefied, and stood before the gate to Brightsheol\.$	希薄となって薄き世界へと渡り、ブライトシェオルの門の前に立った。
+^You died and were entombed in the burial chamber of Resheph, the Last Sultan\.$	あなたは死に、最後のスルタン、レシェフの玄室に葬られた。
+^You were reconstituted in the material world with a stronger magnetic charge\.$	より強い磁気の電荷を帯びて、物質界に組み直された。
+^In sacred ritual you shared your (.+?) with (.+?)\.$	神聖な儀式で、{1}と{0}を分かち合った。
+^You journeyed to (.+?)\.$	{0}へ旅した。
+^On the (.+?) of (.+?), ((?![A-Z]).+)$	{1}の{0}、{2}

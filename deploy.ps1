@@ -79,7 +79,7 @@ New-Item -ItemType Directory -Force $work | Out-Null
 $locDest = Join-Path $dest 'Localization'
 New-Item -ItemType Directory -Force $locDest | Out-Null
 
-# UI 辞書・メッセージのパターン・数値入りの文の型（QudJP の辞書＋自作分）。
+# UI 辞書（QudJP の辞書＋自作分）・メッセージのパターン（自作のみ）・数値入りの文の型。
 # データ XML・文字列テーブルの生成に使い、実行時の取りこぼし対策（Fallback.cs）用に Data/ にも置く
 Invoke-Py 'UI辞書の生成' (Join-Path $tools 'build_lite_dict.py') $QudJPPath (Join-Path $work 'ui-dictionary.tsv')
 Invoke-Py 'メッセージのパターンの生成' (Join-Path $tools 'build_message_patterns.py') $QudJPPath (Join-Path $work 'ui-messages.tsv')
