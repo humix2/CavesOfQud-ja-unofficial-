@@ -1,14 +1,64 @@
 # 左右・上下などの付いた体の部位名（gen_bodypart_names.py で Bodies.xml から生成）
-Fore Feet	前足
-fore feet	前足
-Fore Legs	前脚
-fore legs	前脚
-Hind Feet	後足
-hind feet	後足
-Hind Legs	後脚
-hind legs	後脚
+Arm Stumps	腕の切り株
+arm stumps	腕の切り株
+Back	背中
+back	背中
+Bifurcations	分岐
+bifurcations	分岐
+Bottom	底部
+bottom	底部
+Bottom Rail	下の横木
+bottom rail	下の横木
+Breadth	幅
+breadth	幅
+Case	ケース
+case	ケース
+Chassis	車台
+chassis	車台
+Drawers	引き出し
+drawers	引き出し
+Feet	足
+feet	足
+Fine Roots	細根
+fine roots	細根
+Footbones	足の骨
+footbones	足の骨
+Forefeet	前足
+forefeet	前足
+Forelegs	前脚
+forelegs	前脚
+Foundation	土台
+foundation	土台
+Frame	枠
+frame	枠
+Front Legs	前脚
+front legs	前脚
+Hand Sections	手部
+hand sections	手部
+Handbones	手の骨
+handbones	手の骨
+Handles	取っ手
+handles	取っ手
+Hands	手
+hands	手
+Hindfeet	後足
+hindfeet	後足
+Hindlegs	後脚
+hindlegs	後脚
+Inner Lower Eye	下の内側の目
+inner lower eye	下の内側の目
+Inner Mideye	中の内側の目
+inner mideye	中の内側の目
+Inner Upper Eye	上の内側の目
+inner upper eye	上の内側の目
 Inside Knob	内側のつまみ
 inside knob	内側のつまみ
+Knobs	つまみ
+knobs	つまみ
+Lateral Hyphae	側方の菌糸
+lateral hyphae	側方の菌糸
+Leaves	葉
+leaves	葉
 Left Arm	左腕
 left arm	左腕
 Left Arm Section	左の腕部
@@ -37,10 +87,10 @@ Left Fine Root	左の細根
 left fine root	左の細根
 Left Foot	左足
 left foot	左足
-Left Fore Foot	左前足
-left fore foot	左前足
-Left Fore Leg	左前脚
-left fore leg	左前脚
+Left Forefoot	左前足
+left forefoot	左前足
+Left Foreleg	左前脚
+left foreleg	左前脚
 Left Frond	左の葉状体
 left frond	左の葉状体
 Left Hand	左手
@@ -53,10 +103,10 @@ Left Handle	左の取っ手
 left handle	左の取っ手
 Left Hardpoint	左のハードポイント
 left hardpoint	左のハードポイント
-Left Hind Foot	左後足
-left hind foot	左後足
-Left Hind Leg	左後脚
-left hind leg	左後脚
+Left Hindfoot	左後足
+left hindfoot	左後足
+Left Hindleg	左後脚
+left hindleg	左後脚
 Left Hypha	左の菌糸
 left hypha	左の菌糸
 Left Leaf	左の葉
@@ -67,14 +117,14 @@ Left Lobe	左の葉
 left lobe	左の葉
 Left Manipulator	左のマニピュレーター
 left manipulator	左のマニピュレーター
-Left Mid Foot	左中足
-left mid foot	左中足
-Left Mid Fore Leg	左中前脚
-left mid fore leg	左中前脚
-Left Mid Hind Leg	左中後脚
-left mid hind leg	左中後脚
-Left Mid Leg	左中脚
-left mid leg	左中脚
+Left Mid-Foreleg	左中前脚
+left mid-foreleg	左中前脚
+Left Mid-Hindleg	左中後脚
+left mid-hindleg	左中後脚
+Left Midfoot	左中足
+left midfoot	左中足
+Left Midleg	左中脚
+left midleg	左中脚
 Left Opening	左の開口部
 left opening	左の開口部
 Left Pincer	左のはさみ
@@ -115,12 +165,12 @@ Left Vane	左の羽根
 left vane	左の羽根
 Left Wheel	左の車輪
 left wheel	左の車輪
+Legs	脚
+legs	脚
 Lower Crystal Prism	下の水晶のプリズム
 lower crystal prism	下の水晶のプリズム
 Lower Hinge	下のちょうつがい
 lower hinge	下のちょうつがい
-Lower Inner Eye	下の内側の目
-lower inner eye	下の内側の目
 Lower Knot	下のこぶ
 lower knot	下のこぶ
 Lower Left Armature	左下の骨組み
@@ -131,8 +181,6 @@ Lower Left Manipulator	左下のマニピュレーター
 lower left manipulator	左下のマニピュレーター
 Lower Manipulators	下のマニピュレーター
 lower manipulators	下のマニピュレーター
-Lower Outer Eye	下の外側の目
-lower outer eye	下の外側の目
 Lower Pipe	下のパイプ
 lower pipe	下のパイプ
 Lower Right Armature	右下の骨組み
@@ -149,24 +197,48 @@ Lower Stud	下の鋲
 lower stud	下の鋲
 Lower Wheel	下の車輪
 lower wheel	下の車輪
-Mid Feet	中足
-mid feet	中足
-Mid Foot	中足
-mid foot	中足
-Mid Fore Legs	中前脚
-mid fore legs	中前脚
-Mid Hind Legs	中後脚
-mid hind legs	中後脚
-Mid Inner Eye	中の内側の目
-mid inner eye	中の内側の目
-Mid Legs	中脚
-mid legs	中脚
-Mid Outer Eye	中の外側の目
-mid outer eye	中の外側の目
-Mid Wheel	中の車輪
-mid wheel	中の車輪
+Manipulators	マニピュレーター
+manipulators	マニピュレーター
+Membrane	膜
+membrane	膜
+Mid-Forelegs	中前脚
+mid-forelegs	中前脚
+Mid-Hindlegs	中後脚
+mid-hindlegs	中後脚
+Midfeet	中足
+midfeet	中足
+Midfoot	中足
+midfoot	中足
+Midlegs	中脚
+midlegs	中脚
+Midwheel	中の車輪
+midwheel	中の車輪
+Molding	縁飾り
+molding	縁飾り
+Openings	開口部
+openings	開口部
+Outer Lower Eye	下の外側の目
+outer lower eye	下の外側の目
+Outer Mideye	中の外側の目
+outer mideye	中の外側の目
+Outer Upper Eye	上の外側の目
+outer upper eye	上の外側の目
 Outside Knob	外側のつまみ
 outside knob	外側のつまみ
+Pincers	はさみ
+pincers	はさみ
+Pinnules	小羽片
+pinnules	小羽片
+Pseudopods	仮足
+pseudopods	仮足
+Quincunces	五点形
+quincunces	五点形
+Rack	ラック
+rack	ラック
+Rails	横木
+rails	横木
+Rear Legs	後ろ脚
+rear legs	後ろ脚
 Right Arm	右腕
 right arm	右腕
 Right Arm Section	右の腕部
@@ -195,10 +267,10 @@ Right Fine Root	右の細根
 right fine root	右の細根
 Right Foot	右足
 right foot	右足
-Right Fore Foot	右前足
-right fore foot	右前足
-Right Fore Leg	右前脚
-right fore leg	右前脚
+Right Forefoot	右前足
+right forefoot	右前足
+Right Foreleg	右前脚
+right foreleg	右前脚
 Right Frond	右の葉状体
 right frond	右の葉状体
 Right Hand	右手
@@ -211,10 +283,10 @@ Right Handle	右の取っ手
 right handle	右の取っ手
 Right Hardpoint	右のハードポイント
 right hardpoint	右のハードポイント
-Right Hind Foot	右後足
-right hind foot	右後足
-Right Hind Leg	右後脚
-right hind leg	右後脚
+Right Hindfoot	右後足
+right hindfoot	右後足
+Right Hindleg	右後脚
+right hindleg	右後脚
 Right Hypha	右の菌糸
 right hypha	右の菌糸
 Right Leaf	右の葉
@@ -225,14 +297,14 @@ Right Lobe	右の葉
 right lobe	右の葉
 Right Manipulator	右のマニピュレーター
 right manipulator	右のマニピュレーター
-Right Mid Foot	右中足
-right mid foot	右中足
-Right Mid Fore Leg	右中前脚
-right mid fore leg	右中前脚
-Right Mid Hind Leg	右中後脚
-right mid hind leg	右中後脚
-Right Mid Leg	右中脚
-right mid leg	右中脚
+Right Mid-Foreleg	右中前脚
+right mid-foreleg	右中前脚
+Right Mid-Hindleg	右中後脚
+right mid-hindleg	右中後脚
+Right Midfoot	右中足
+right midfoot	右中足
+Right Midleg	右中脚
+right midleg	右中脚
 Right Opening	右の開口部
 right opening	右の開口部
 Right Pincer	右のはさみ
@@ -273,12 +345,32 @@ Right Vane	右の羽根
 right vane	右の羽根
 Right Wheel	右の車輪
 right wheel	右の車輪
+Robo-Hands	ロボハンド
+robo-hands	ロボハンド
+Rockers	ロッカー
+rockers	ロッカー
+Shelves	棚
+shelves	棚
+Small Cracks	小さなひび
+small cracks	小さなひび
+Support Struts	支え棒
+support struts	支え棒
+Tendrils	巻きひげ
+tendrils	巻きひげ
+Tentacles	触手
+tentacles	触手
+Tie Points	結び目
+tie points	結び目
+Trays	トレイ
+trays	トレイ
+Twigs	小枝
+twigs	小枝
+Undercarriage	下部構造
+undercarriage	下部構造
 Upper Crystal Prism	上の水晶のプリズム
 upper crystal prism	上の水晶のプリズム
 Upper Hinge	上のちょうつがい
 upper hinge	上のちょうつがい
-Upper Inner Eye	上の内側の目
-upper inner eye	上の内側の目
 Upper Knot	上のこぶ
 upper knot	上のこぶ
 Upper Left Armature	左上の骨組み
@@ -289,8 +381,6 @@ Upper Left Manipulator	左上のマニピュレーター
 upper left manipulator	左上のマニピュレーター
 Upper Manipulators	上のマニピュレーター
 upper manipulators	上のマニピュレーター
-Upper Outer Eye	上の外側の目
-upper outer eye	上の外側の目
 Upper Pipe	上のパイプ
 upper pipe	上のパイプ
 Upper Right Armature	右上の骨組み
@@ -307,3 +397,117 @@ Upper Stud	上の鋲
 upper stud	上の鋲
 Upper Wheel	上の車輪
 upper wheel	上の車輪
+Vanes	羽根
+vanes	羽根
+Worn about Chassis	車台装備
+worn about chassis	車台装備
+Worn across Breadth	幅装備
+worn across breadth	幅装備
+Worn as Case	ケース装備
+worn as case	ケース装備
+Worn on Arm Stumps	腕の切り株装備
+worn on arm stumps	腕の切り株装備
+Worn on Back	背中装備
+worn on back	背中装備
+Worn on Bifurcations	分岐装備
+worn on bifurcations	分岐装備
+Worn on Bottom	底部装備
+worn on bottom	底部装備
+Worn on Bottom Rail	下の横木装備
+worn on bottom rail	下の横木装備
+Worn on Drawers	引き出し装備
+worn on drawers	引き出し装備
+Worn on Feet	足装備
+worn on feet	足装備
+Worn on Fine Roots	細根装備
+worn on fine roots	細根装備
+Worn on Footbones	足の骨装備
+worn on footbones	足の骨装備
+Worn on Forefeet	前足装備
+worn on forefeet	前足装備
+Worn on Forelegs	前脚装備
+worn on forelegs	前脚装備
+Worn on Foundation	土台装備
+worn on foundation	土台装備
+Worn on Frame	枠装備
+worn on frame	枠装備
+Worn on Front Legs	前脚装備
+worn on front legs	前脚装備
+Worn on Hand Sections	手部装備
+worn on hand sections	手部装備
+Worn on Handbones	手の骨装備
+worn on handbones	手の骨装備
+Worn on Handles	取っ手装備
+worn on handles	取っ手装備
+Worn on Hands	手装備
+worn on hands	手装備
+Worn on Hindfeet	後足装備
+worn on hindfeet	後足装備
+Worn on Hindlegs	後脚装備
+worn on hindlegs	後脚装備
+Worn on Knobs	つまみ装備
+worn on knobs	つまみ装備
+Worn on Lateral Hyphae	側方の菌糸装備
+worn on lateral hyphae	側方の菌糸装備
+Worn on Leaves	葉装備
+worn on leaves	葉装備
+Worn on Legs	脚装備
+worn on legs	脚装備
+Worn on Lower Manipulators	下のマニピュレーター装備
+worn on lower manipulators	下のマニピュレーター装備
+Worn on Manipulators	マニピュレーター装備
+worn on manipulators	マニピュレーター装備
+Worn on Membrane	膜装備
+worn on membrane	膜装備
+Worn on Mid-Forelegs	中前脚装備
+worn on mid-forelegs	中前脚装備
+Worn on Mid-Hindlegs	中後脚装備
+worn on mid-hindlegs	中後脚装備
+Worn on Midfeet	中足装備
+worn on midfeet	中足装備
+Worn on Midlegs	中脚装備
+worn on midlegs	中脚装備
+Worn on Molding	縁飾り装備
+worn on molding	縁飾り装備
+Worn on Openings	開口部装備
+worn on openings	開口部装備
+Worn on Pincers	はさみ装備
+worn on pincers	はさみ装備
+Worn on Pinnules	小羽片装備
+worn on pinnules	小羽片装備
+Worn on Pseudopods	仮足装備
+worn on pseudopods	仮足装備
+Worn on Quincunces	五点形装備
+worn on quincunces	五点形装備
+Worn on Rack	ラック装備
+worn on rack	ラック装備
+Worn on Rails	横木装備
+worn on rails	横木装備
+Worn on Rear Legs	後ろ脚装備
+worn on rear legs	後ろ脚装備
+Worn on Robo-Hands	ロボハンド装備
+worn on robo-hands	ロボハンド装備
+Worn on Rockers	ロッカー装備
+worn on rockers	ロッカー装備
+Worn on Shelves	棚装備
+worn on shelves	棚装備
+Worn on Small Cracks	小さなひび装備
+worn on small cracks	小さなひび装備
+Worn on Support Struts	支え棒装備
+worn on support struts	支え棒装備
+Worn on Tendrils	巻きひげ装備
+worn on tendrils	巻きひげ装備
+Worn on Tentacles	触手装備
+worn on tentacles	触手装備
+Worn on Tie Points	結び目装備
+worn on tie points	結び目装備
+Worn on Trays	トレイ装備
+worn on trays	トレイ装備
+Worn on Twigs	小枝装備
+worn on twigs	小枝装備
+Worn on Undercarriage	下部構造装備
+worn on undercarriage	下部構造装備
+Worn on Upper Manipulators	上のマニピュレーター装備
+worn on upper manipulators	上のマニピュレーター装備
+Worn on Vanes	羽根装備
+worn on vanes	羽根装備

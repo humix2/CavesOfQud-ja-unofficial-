@@ -1,0 +1,739 @@
+{
+ "lang": "ja",
+ "spice": {
+  "cooking": {
+   "ate=": [
+    "食事をとった。"
+   ],
+   "cookTemplate=": [
+    "=ingredients.andList=を鍋に入れてかき混ぜた。",
+    "食事のため、見つかる物をかき集めた: =ingredients.andList=。\n\nそれを鍋に入れてかき混ぜた。",
+    "あたりを探って、こんな材料を見つけた: =ingredients.andList=。\n\nそれを鍋に入れてかき混ぜた。",
+    "材料をいくつか集めた: =ingredients.andList=。\n\nそれを鍋に入れてかき混ぜた。"
+   ],
+   "ingredient=": [
+    "=spice:cooking.pinchOf.!random==spice:cooking.terrain.$terrain.someIngredients.!random=",
+    "=spice:cooking.pinchOf.!random==spice:cooking.adjJa.!random==spice:cooking.terrain.$terrain.someIngredients.!random=",
+    "=spice:cooking.terrain.$terrain.aIngredients.!random=",
+    "=spice:cooking.adjJa.!random==spice:cooking.terrain.$terrain.aIngredients.!random=",
+    "=spice:cooking.pinchOf.!random==spice:cooking.terrain.$terrain.someIngredients.!random=",
+    "=spice:cooking.pinchOf.!random==spice:cooking.adjJa.!random==spice:cooking.terrain.$terrain.someIngredients.!random=",
+    "=spice:cooking.terrain.$terrain.aIngredients.!random=",
+    "=spice:cooking.adjJa.!random==spice:cooking.terrain.$terrain.aIngredients.!random=",
+    "=spice:cooking.pinchOf.!random==spice:cooking.terrain.General.someIngredients.!random=",
+    "=spice:cooking.pinchOf.!random==spice:cooking.adjJa.!random==spice:cooking.terrain.General.someIngredients.!random=",
+    "=spice:cooking.terrain.General.aIngredients.!random=",
+    "=spice:cooking.adjJa.!random==spice:cooking.terrain.General.aIngredients.!random="
+   ],
+   "pinchOf=": [
+    "ひとつまみの",
+    "少しの",
+    "少しの",
+    "ひと振りの",
+    "ほんの少しの",
+    "ぱらりとひと振りの",
+    "ひとなめ分の",
+    "1ドラムの"
+   ],
+   "adjJa=": [
+    "妙な",
+    "古びた",
+    "湿った",
+    "乾いた",
+    "干からびた",
+    "色あせた",
+    "小さな",
+    "黒ずんだ",
+    "ねばつく",
+    "ほのかに光る",
+    "粉っぽい",
+    "傷んだ",
+    "新鮮な",
+    "香ばしい",
+    "ざらついた",
+    "柔らかい",
+    "硬い",
+    "ひんやりした",
+    "生温かい",
+    "怪しげな",
+    "ありふれた",
+    "上等な",
+    "焦げた",
+    "苦い",
+    "甘い",
+    "しょっぱい",
+    "酸っぱい",
+    "つややかな"
+   ],
+   "terrain": {
+    "General": {
+     "someIngredients=": [
+      "=^:someEdible.!random=",
+      "=^:someEdible.!random=",
+      "=^:someInedible.!random="
+     ],
+     "someEdible=": [
+      "塩",
+      "骨",
+      "水",
+      "ミント",
+      "サフラン",
+      "ゴマ",
+      "ブルグル",
+      "カルダモン",
+      "アニス",
+      "ベリー",
+      "シナモン",
+      "クミン",
+      "フェヌグリーク",
+      "ウーイル",
+      "イーラブラ",
+      "パプリカ",
+      "バニラ"
+     ],
+     "someInedible=": [
+      "フォームクリートのかけら",
+      "錆",
+      "フルクリートのかけら",
+      "クロム",
+      "灰",
+      "ごみ",
+      "固まった=tonicName="
+     ],
+     "aIngredients=": [
+      "=^:aEdible.!random=",
+      "=^:aEdible.!random=",
+      "=^:aInedible.!random="
+     ],
+     "aEdible=": [
+      "チーズの塊",
+      "パンの耳",
+      "緑豆",
+      "大豆",
+      "ヒヨコ豆",
+      "ゴマの種",
+      "アニスの実",
+      "ベリー",
+      "アンズ",
+      "ウーイルの種",
+      "イーラブラの根"
+     ],
+     "aInedible=": [
+      "小石",
+      "ひびの入ったレンズ",
+      "割れたマイクロチップ",
+      "焼けたコンデンサー",
+      "腐食した回路基板",
+      "=bookName=から破り取ったページ",
+      "ひと吹きの=gasName="
+     ]
+    },
+    "Saltdunes": {
+     "someIngredients=": [
+      "塩",
+      "ブラインストーク",
+      "ドッグソーン",
+      "塩のクラーケンの幼生",
+      "ドロマドの毛",
+      "ドロマドのふけ",
+      "灰",
+      "イサカリの遊牧民の髪"
+     ],
+     "aIngredients=": [
+      "ドーングライダーの羽",
+      "ドーングライダーの卵",
+      "ドッグソーンの葉",
+      "イサカリの旗の糸",
+      "フラクタスのとげ",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Saltmarsh": {
+     "someIngredients=": [
+      "=^:someEdible.!random=",
+      "=^:someEdible.!random=",
+      "=^:someInedible.!random="
+     ],
+     "aIngredients=": [
+      "=^:aEdible.!random=",
+      "=^:aEdible.!random=",
+      "=^:aInedible.!random="
+     ],
+     "someEdible=": [
+      "塩水草",
+      "塩水",
+      "ウィッチウッド",
+      "塩",
+      "光る魚の頬肉",
+      "トンボの胸",
+      "ブラインストーク",
+      "ドッグソーン",
+      "ワニの肉",
+      "魚の肉"
+     ],
+     "someInedible=": [
+      "塩水草",
+      "塩水",
+      "ウィッチウッド",
+      "塩",
+      "光る魚の頬肉",
+      "トンボの胸",
+      "ブラインストーク",
+      "ドッグソーン",
+      "ワニの肉",
+      "魚の肉"
+     ],
+     "aEdible=": [
+      "光る葉",
+      "草の葉",
+      "透き通った羽",
+      "1ドラムの水",
+      "ドッグソーンの葉",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ],
+     "aInedible=": [
+      "光る葉",
+      "草の葉",
+      "透き通った羽",
+      "1ドラムの水",
+      "ドッグソーンの葉",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "DesertCanyon": {
+     "someIngredients=": [
+      "錆",
+      "吐き出された種",
+      "犬の毛",
+      "リクガメの甲羅の削りくず",
+      "エクイマックスの毛",
+      "ドッグソーン",
+      "頁岩"
+     ],
+     "aIngredients=": [
+      "頁岩のかけら",
+      "振られた恋人のとげ",
+      "イノシシの牙",
+      "カメレオンの角",
+      "ソルトホッパーの羽",
+      "光るカラスの羽",
+      "透き通った羽",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Hills": {
+     "someIngredients=": [
+      "頁岩",
+      "石灰岩",
+      "ほこり",
+      "粘土",
+      "砂利",
+      "エクイマックスの毛",
+      "泥",
+      "リクガメの甲羅",
+      "隠者のふけ",
+      "ヤギの毛"
+     ],
+     "aIngredients=": [
+      "草の葉",
+      "頁岩のかけら",
+      "カメレオンの角",
+      "小石",
+      "小石",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart=",
+      "スナップジョーの牙"
+     ]
+    },
+    "Flowerfields": {
+     "someIngredients=": [
+      "錆",
+      "吐き出された種",
+      "犬の毛",
+      "リクガメの甲羅の削りくず",
+      "エクイマックスの毛",
+      "ドッグソーン",
+      "頁岩",
+      "花びら",
+      "花"
+     ],
+     "aIngredients=": [
+      "花びら",
+      "振られた恋人のとげ",
+      "イノシシの牙",
+      "カメレオンの角",
+      "ソルトホッパーの羽",
+      "光るカラスの羽",
+      "透き通った羽",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Jungle": {
+     "someIngredients=": [
+      "錆",
+      "イノシシの毛",
+      "氷のカエルのつば",
+      "白い猿の毛",
+      "ヒルの血",
+      "ビートルバムのキチン",
+      "スカンクの毛",
+      "隠者のふけ",
+      "ナメクジのつば",
+      "甲虫のキチン"
+     ],
+     "aIngredients=": [
+      "透き通った羽",
+      "カメレオンの角",
+      "ヤギ人の角のかけら",
+      "スウォームシェイドの葉",
+      "スウォームシェイドの根",
+      "ジヴの葉",
+      "ジヴの根",
+      "シムスケールの葉",
+      "スターパームの葉",
+      "シムスケールの根",
+      "クイリピードの針",
+      "キノコの傘",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "DeepJungle": {
+     "someIngredients=": [
+      "錆",
+      "オーガ猿の毛",
+      "クリスティールの破片",
+      "花びら",
+      "濃い酸",
+      "紫の膜",
+      "つぶれた原初の実",
+      "ニンバスの樹皮",
+      "スターオーキッドの粉",
+      "押しのけられた空気",
+      "マッドルート"
+     ],
+     "aIngredients=": [
+      "ヒマワリの花びら",
+      "ナハシュの巻きひげ",
+      "ナハシュの根",
+      "ヤギ人の角のかけら",
+      "ニンバスの葉",
+      "プリズムのかけら",
+      "透き通った羽",
+      "ジヴの葉",
+      "ジヴの根",
+      "スターパームの葉",
+      "シムスケールの葉",
+      "シムスケールの根",
+      "フルクリートのれんが",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Ruins": {
+     "someIngredients=": [
+      "錆",
+      "くず",
+      "クロム",
+      "くず水晶",
+      "くず鉄",
+      "電子部品のくず",
+      "純合金",
+      "イノシシの毛",
+      "氷のカエルのつば",
+      "白い猿の毛",
+      "火薬",
+      "ヒルの血",
+      "ビートルバムのキチン",
+      "スカンクの毛",
+      "隠者のふけ",
+      "ナメクジのつば",
+      "甲虫のキチン"
+     ],
+     "aIngredients=": [
+      "焼いた触角",
+      "マスケット銃の銃口",
+      "ライフル砲塔のボルト",
+      "光減衰器",
+      "透き通った羽",
+      "カメレオンの角",
+      "ヤギ人の角のかけら",
+      "シムスケールの葉",
+      "シムスケールの根",
+      "クイリピードの針",
+      "キノコの傘",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "BaroqueRuins": {
+     "someIngredients=": [
+      "錆",
+      "くず",
+      "クロム",
+      "くず水晶",
+      "くず鉄",
+      "電子部品のくず",
+      "純合金",
+      "スヴァーディムのつば",
+      "オーガ猿の毛",
+      "火薬",
+      "隠者のふけ",
+      "ナメクジのつば",
+      "星界のふけ",
+      "紫の膜",
+      "つぶれた原初の実",
+      "ニンバスの樹皮",
+      "スターオーキッドの粉",
+      "押しのけられた空気",
+      "マッドルート",
+      "クリスティールの破片",
+      "冷却液",
+      "不凍液",
+      "ガラスの極細管",
+      "テトラキセノノガラス",
+      "サイオニックの残りかす",
+      "プラズマ",
+      "ナノ素材",
+      "光子物質",
+      "ベクトル化した小石"
+     ],
+     "aIngredients=": [
+      "光減衰器",
+      "ヒマワリの花びら",
+      "ナハシュの巻きひげ",
+      "ナハシュの根",
+      "ヤギ人の角のかけら",
+      "ニンバスの葉",
+      "プリズムのかけら",
+      "透き通った羽",
+      "ジヴの葉",
+      "ジヴの根",
+      "スターパームの葉",
+      "シムスケールの葉",
+      "シムスケールの根",
+      "フルクリートのれんが",
+      "磁石",
+      "マイクロコントローラー",
+      "真新しい回路",
+      "ベクトル化した化石",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "TheSpindle": {
+     "someIngredients=": [
+      "錆",
+      "くず",
+      "クロム",
+      "くず水晶",
+      "くず鉄",
+      "電子部品のくず",
+      "喰らう者のふけ",
+      "スピンドルのきらめき",
+      "灰",
+      "墓苔のかけら",
+      "骨の粉",
+      "石になった髪",
+      "副葬品",
+      "消化液のゼリー",
+      "大理石の粉",
+      "石棺の汁",
+      "骨の煮汁"
+     ],
+     "aIngredients=": [
+      "骨",
+      "頭蓋骨",
+      "髪の塊",
+      "大理石のかけら",
+      "スティルヴァインの葉",
+      "合成の翼",
+      "骨",
+      "焦げた骨",
+      "モパンゴのうろこ",
+      "回路基板",
+      "ゼラチンの立方体",
+      "爪",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Water": {
+     "someIngredients=": [
+      "ワニの肉",
+      "光る魚の頬肉",
+      "魚の肉",
+      "塩水",
+      "塩水草",
+      "マッドポールの頬肉"
+     ],
+     "aIngredients=": [
+      "スウォームシェイドの葉",
+      "スウォームシェイドの根",
+      "ジヴの葉",
+      "ジヴの根",
+      "スターパームの葉",
+      "シムスケールの葉",
+      "シムスケールの根",
+      "透き通った羽",
+      "光る葉",
+      "マッドポールの歯",
+      "トンボの胸",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Mountains": {
+     "someIngredients=": [
+      "頁岩",
+      "石灰岩",
+      "ほこり",
+      "粘土",
+      "砂利",
+      "犬の毛",
+      "ヤギの毛",
+      "泥"
+     ],
+     "aIngredients=": [
+      "頁岩のかけら",
+      "人食いの骨",
+      "小石",
+      "小石",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Fungal": {
+     "someIngredients=": [
+      "地衣類",
+      "カビ",
+      "菌",
+      "どろどろ",
+      "黒穂",
+      "錆",
+      "へどろ"
+     ],
+     "aIngredients=": [
+      "キノコの柄",
+      "毒キノコ",
+      "キノコの傘",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "BananaGrove": {
+     "someIngredients=": [
+      "クロム",
+      "錆",
+      "バショウ",
+      "喰らう者のふけ",
+      "スピンドルのきらめき",
+      "ヤギの毛",
+      "大理石の粉",
+      "植物のかけら",
+      "テナガザルの毛",
+      "アスフォデライトの花びら",
+      "くず",
+      "くず水晶",
+      "くず鉄",
+      "電子部品のくず",
+      "すり減った石"
+     ],
+     "aIngredients=": [
+      "バナナの葉",
+      "バナナの皮",
+      "草の葉",
+      "スピンドルから欠け落ちた塊",
+      "小石",
+      "透き通った羽",
+      "ヤシの葉",
+      "ダッカの根",
+      "ディアカリプタスの葉",
+      "テナガザルの目",
+      "壁画の削りくず",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "LakeHinnom": {
+     "someIngredients=": [
+      "藻",
+      "スヴァーディムの卵の殻",
+      "昆布",
+      "クリスティールの破片",
+      "パーチの頬肉",
+      "魚の肉",
+      "塩水",
+      "ウナギの毛",
+      "トンネル海綿",
+      "スヴァーディムのよだれ",
+      "藻の水"
+     ],
+     "aIngredients=": [
+      "プリズムパーチ",
+      "パーチのうろこ",
+      "白いエシュの羽",
+      "がらくたドル",
+      "がらくたドルのとげ",
+      "海綿",
+      "ふわふわの塊",
+      "サンゴの指",
+      "クリスティールの破片",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "PalladiumReef": {
+     "someIngredients=": [
+      "赤サンゴ",
+      "青サンゴ",
+      "金サンゴ",
+      "パラジウム",
+      "藻",
+      "スヴァーディムの卵の殻",
+      "くず水晶",
+      "くず鉄",
+      "電子部品のくず",
+      "昆布",
+      "クリスティールの破片",
+      "パーチの頬肉",
+      "魚の肉",
+      "塩水",
+      "ウナギの毛",
+      "トンネル海綿",
+      "スヴァーディムのよだれ",
+      "藻の水"
+     ],
+     "aIngredients=": [
+      "サンゴのポリプ",
+      "パラジウムの支柱",
+      "プリズムパーチ",
+      "パーチのうろこ",
+      "白いエシュの羽",
+      "がらくたドル",
+      "がらくたドルのとげ",
+      "海綿",
+      "ふわふわの塊",
+      "サンゴの指",
+      "クリスティールの破片",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "MoonStair": {
+     "someIngredients=": [
+      "ひんやりした雑音",
+      "結晶の蜜",
+      "薄めた雑音",
+      "心のリズム",
+      "キャンドル水晶",
+      "量子の綿毛",
+      "代数の塩",
+      "石英の粉",
+      "六角形",
+      "圧縮した思考の素",
+      "エントロピー菌",
+      "グリッチツリーの葉",
+      "ユニマックスの尾の毛",
+      "ドリームクラングレム",
+      "光子",
+      "思考形態",
+      "水晶の花"
+     ],
+     "aIngredients=": [
+      "水晶の花びら",
+      "心のリズムの小石",
+      "六角形",
+      "グリッチツリーの葉",
+      "正二十面体",
+      "光子",
+      "メタクリスタル",
+      "負の数",
+      "虚数",
+      "夢のミソサザイの羽",
+      "生命の樹チャヴァの葉",
+      "正多面体",
+      "星の殻の甲板",
+      "ノイズ草の葉",
+      "=creaturePossessive==creatureBodyPart=",
+      "=creaturePossessive==creatureBodyPart="
+     ]
+    },
+    "Brightsheol": {
+     "someIngredients=": [
+      "定めがたいクオリア",
+      "夢の粉",
+      "ほの暗い光",
+      "星界のかけら",
+      "星界のかけら",
+      "星界のかけら"
+     ],
+     "aIngredients=": [
+      "星界のかけら",
+      "星界のかけら",
+      "星界のかけら",
+      "抽象的な形",
+      "おぼろげな記憶",
+      "光子",
+      "ビット",
+      "バイト"
+     ]
+    },
+    "Tzimtzlum": {
+     "someIngredients=": [
+      "=spice:cooking.adjJa.!random=ハマグリ"
+     ],
+     "aIngredients=": [
+      "=spice:cooking.adjJa.!random=ハマグリ"
+     ]
+    },
+    "NorthSheva": {
+     "someIngredients=": [
+      "きらめく胞子",
+      "きらめく胞子",
+      "星くず",
+      "星の乗り物の風化した残骸",
+      "星の乗り物の風化した残骸",
+      "星界のかけら",
+      "観測液",
+      "森の塵",
+      "大いなる機械のほこり",
+      "紫外線",
+      "黒い頁岩のかけら",
+      "三角座のちり",
+      "暗黒物質",
+      "宇宙船の排気",
+      "砕けた地層",
+      "編んだクリスティールの紙",
+      "ラビリンサイトのかけら",
+      "香炉の煙",
+      "青方偏移したクロムの粉",
+      "スターオーキッドの粉"
+     ],
+     "aIngredients=": [
+      "星界のかけら",
+      "下層の削りくず",
+      "=spice:cooking.adjJa.!random=種",
+      "皿形の角笛のピン",
+      "太陽リボンのパネル",
+      "下層の角のピン",
+      "小さなカニ",
+      "ガラスのドームの破片",
+      "力場の継手",
+      "移動用の磁石",
+      "透視の角笛のピン",
+      "ホログラムの継手",
+      "黄道の紋",
+      "きらめく胞子",
+      "きらめく胞子"
+     ]
+    }
+   }
+  }
+ }
+}
