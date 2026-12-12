@@ -1,0 +1,309 @@
+# 左右・上下などの付いた体の部位名（gen_bodypart_names.py で Bodies.xml から生成）
+Fore Feet	前足
+fore feet	前足
+Fore Legs	前脚
+fore legs	前脚
+Hind Feet	後足
+hind feet	後足
+Hind Legs	後脚
+hind legs	後脚
+Inside Knob	内側のつまみ
+inside knob	内側のつまみ
+Left Arm	左腕
+left arm	左腕
+Left Arm Section	左の腕部
+left arm section	左の腕部
+Left Arm Stump	左の腕の切り株
+left arm stump	左の腕の切り株
+Left Armature	左の骨組み
+left armature	左の骨組み
+Left Armbone	左の腕骨
+left armbone	左の腕骨
+Left Bifurcation	左の分岐
+left bifurcation	左の分岐
+Left Bine	左のつる
+left bine	左のつる
+Left Branch	左の枝
+left branch	左の枝
+Left Drawer	左の引き出し
+left drawer	左の引き出し
+Left Ear	左耳
+left ear	左耳
+Left Fibrous Node	左の繊維の節
+left fibrous node	左の繊維の節
+Left Fin	左のひれ
+left fin	左のひれ
+Left Fine Root	左の細根
+left fine root	左の細根
+Left Foot	左足
+left foot	左足
+Left Fore Foot	左前足
+left fore foot	左前足
+Left Fore Leg	左前脚
+left fore leg	左前脚
+Left Frond	左の葉状体
+left frond	左の葉状体
+Left Hand	左手
+left hand	左手
+Left Hand Section	左の手部
+left hand section	左の手部
+Left Handbone	左の手の骨
+left handbone	左の手の骨
+Left Handle	左の取っ手
+left handle	左の取っ手
+Left Hardpoint	左のハードポイント
+left hardpoint	左のハードポイント
+Left Hind Foot	左後足
+left hind foot	左後足
+Left Hind Leg	左後脚
+left hind leg	左後脚
+Left Hypha	左の菌糸
+left hypha	左の菌糸
+Left Leaf	左の葉
+left leaf	左の葉
+Left Lip	左の縁
+left lip	左の縁
+Left Lobe	左の葉
+left lobe	左の葉
+Left Manipulator	左のマニピュレーター
+left manipulator	左のマニピュレーター
+Left Mid Foot	左中足
+left mid foot	左中足
+Left Mid Fore Leg	左中前脚
+left mid fore leg	左中前脚
+Left Mid Hind Leg	左中後脚
+left mid hind leg	左中後脚
+Left Mid Leg	左中脚
+left mid leg	左中脚
+Left Opening	左の開口部
+left opening	左の開口部
+Left Pincer	左のはさみ
+left pincer	左のはさみ
+Left Pinnule	左の小羽片
+left pinnule	左の小羽片
+Left Rail	左の横木
+left rail	左の横木
+Left Shelf	左の棚
+left shelf	左の棚
+Left Side	左の側面
+left side	左の側面
+Left Side Hypha	左の側方の菌糸
+left side hypha	左の側方の菌糸
+Left Side Rail	左の側面の横木
+left side rail	左の側面の横木
+Left Stalk	左の茎
+left stalk	左の茎
+Left Stem	左の茎
+left stem	左の茎
+Left Support Pole	左の支柱
+left support pole	左の支柱
+Left Support Strut	左の支え棒
+left support strut	左の支え棒
+Left Taproot	左の主根
+left taproot	左の主根
+Left Tendril	左の巻きひげ
+left tendril	左の巻きひげ
+Left Tie Point	左の結び目
+left tie point	左の結び目
+Left Tray	左のトレイ
+left tray	左のトレイ
+Left Tread	左の無限軌道
+left tread	左の無限軌道
+Left Twig	左の小枝
+left twig	左の小枝
+Left Vane	左の羽根
+left vane	左の羽根
+Left Wheel	左の車輪
+left wheel	左の車輪
+Lower Crystal Prism	下の水晶のプリズム
+lower crystal prism	下の水晶のプリズム
+Lower Hinge	下のちょうつがい
+lower hinge	下のちょうつがい
+Lower Inner Eye	下の内側の目
+lower inner eye	下の内側の目
+Lower Knot	下のこぶ
+lower knot	下のこぶ
+Lower Left Armature	左下の骨組み
+lower left armature	左下の骨組み
+Lower Left Hardpoint	左下のハードポイント
+lower left hardpoint	左下のハードポイント
+Lower Left Manipulator	左下のマニピュレーター
+lower left manipulator	左下のマニピュレーター
+Lower Manipulators	下のマニピュレーター
+lower manipulators	下のマニピュレーター
+Lower Outer Eye	下の外側の目
+lower outer eye	下の外側の目
+Lower Pipe	下のパイプ
+lower pipe	下のパイプ
+Lower Right Armature	右下の骨組み
+lower right armature	右下の骨組み
+Lower Right Hardpoint	右下のハードポイント
+lower right hardpoint	右下のハードポイント
+Lower Right Manipulator	右下のマニピュレーター
+lower right manipulator	右下のマニピュレーター
+Lower Shelf	下の棚
+lower shelf	下の棚
+Lower Small Crack	下の小さなひび
+lower small crack	下の小さなひび
+Lower Stud	下の鋲
+lower stud	下の鋲
+Lower Wheel	下の車輪
+lower wheel	下の車輪
+Mid Feet	中足
+mid feet	中足
+Mid Foot	中足
+mid foot	中足
+Mid Fore Legs	中前脚
+mid fore legs	中前脚
+Mid Hind Legs	中後脚
+mid hind legs	中後脚
+Mid Inner Eye	中の内側の目
+mid inner eye	中の内側の目
+Mid Legs	中脚
+mid legs	中脚
+Mid Outer Eye	中の外側の目
+mid outer eye	中の外側の目
+Mid Wheel	中の車輪
+mid wheel	中の車輪
+Outside Knob	外側のつまみ
+outside knob	外側のつまみ
+Right Arm	右腕
+right arm	右腕
+Right Arm Section	右の腕部
+right arm section	右の腕部
+Right Arm Stump	右の腕の切り株
+right arm stump	右の腕の切り株
+Right Armature	右の骨組み
+right armature	右の骨組み
+Right Armbone	右の腕骨
+right armbone	右の腕骨
+Right Bifurcation	右の分岐
+right bifurcation	右の分岐
+Right Bine	右のつる
+right bine	右のつる
+Right Branch	右の枝
+right branch	右の枝
+Right Drawer	右の引き出し
+right drawer	右の引き出し
+Right Ear	右耳
+right ear	右耳
+Right Fibrous Node	右の繊維の節
+right fibrous node	右の繊維の節
+Right Fin	右のひれ
+right fin	右のひれ
+Right Fine Root	右の細根
+right fine root	右の細根
+Right Foot	右足
+right foot	右足
+Right Fore Foot	右前足
+right fore foot	右前足
+Right Fore Leg	右前脚
+right fore leg	右前脚
+Right Frond	右の葉状体
+right frond	右の葉状体
+Right Hand	右手
+right hand	右手
+Right Hand Section	右の手部
+right hand section	右の手部
+Right Handbone	右の手の骨
+right handbone	右の手の骨
+Right Handle	右の取っ手
+right handle	右の取っ手
+Right Hardpoint	右のハードポイント
+right hardpoint	右のハードポイント
+Right Hind Foot	右後足
+right hind foot	右後足
+Right Hind Leg	右後脚
+right hind leg	右後脚
+Right Hypha	右の菌糸
+right hypha	右の菌糸
+Right Leaf	右の葉
+right leaf	右の葉
+Right Lip	右の縁
+right lip	右の縁
+Right Lobe	右の葉
+right lobe	右の葉
+Right Manipulator	右のマニピュレーター
+right manipulator	右のマニピュレーター
+Right Mid Foot	右中足
+right mid foot	右中足
+Right Mid Fore Leg	右中前脚
+right mid fore leg	右中前脚
+Right Mid Hind Leg	右中後脚
+right mid hind leg	右中後脚
+Right Mid Leg	右中脚
+right mid leg	右中脚
+Right Opening	右の開口部
+right opening	右の開口部
+Right Pincer	右のはさみ
+right pincer	右のはさみ
+Right Pinnule	右の小羽片
+right pinnule	右の小羽片
+Right Rail	右の横木
+right rail	右の横木
+Right Shelf	右の棚
+right shelf	右の棚
+Right Side	右の側面
+right side	右の側面
+Right Side Hypha	右の側方の菌糸
+right side hypha	右の側方の菌糸
+Right Side Rail	右の側面の横木
+right side rail	右の側面の横木
+Right Stalk	右の茎
+right stalk	右の茎
+Right Stem	右の茎
+right stem	右の茎
+Right Support Pole	右の支柱
+right support pole	右の支柱
+Right Support Strut	右の支え棒
+right support strut	右の支え棒
+Right Taproot	右の主根
+right taproot	右の主根
+Right Tendril	右の巻きひげ
+right tendril	右の巻きひげ
+Right Tie Point	右の結び目
+right tie point	右の結び目
+Right Tray	右のトレイ
+right tray	右のトレイ
+Right Tread	右の無限軌道
+right tread	右の無限軌道
+Right Twig	右の小枝
+right twig	右の小枝
+Right Vane	右の羽根
+right vane	右の羽根
+Right Wheel	右の車輪
+right wheel	右の車輪
+Upper Crystal Prism	上の水晶のプリズム
+upper crystal prism	上の水晶のプリズム
+Upper Hinge	上のちょうつがい
+upper hinge	上のちょうつがい
+Upper Inner Eye	上の内側の目
+upper inner eye	上の内側の目
+Upper Knot	上のこぶ
+upper knot	上のこぶ
+Upper Left Armature	左上の骨組み
+upper left armature	左上の骨組み
+Upper Left Hardpoint	左上のハードポイント
+upper left hardpoint	左上のハードポイント
+Upper Left Manipulator	左上のマニピュレーター
+upper left manipulator	左上のマニピュレーター
+Upper Manipulators	上のマニピュレーター
+upper manipulators	上のマニピュレーター
+Upper Outer Eye	上の外側の目
+upper outer eye	上の外側の目
+Upper Pipe	上のパイプ
+upper pipe	上のパイプ
+Upper Right Armature	右上の骨組み
+upper right armature	右上の骨組み
+Upper Right Hardpoint	右上のハードポイント
+upper right hardpoint	右上のハードポイント
+Upper Right Manipulator	右上のマニピュレーター
+upper right manipulator	右上のマニピュレーター
+Upper Shelf	上の棚
+upper shelf	上の棚
+Upper Small Crack	上の小さなひび
+upper small crack	上の小さなひび
+Upper Stud	上の鋲
+upper stud	上の鋲
+Upper Wheel	上の車輪
+upper wheel	上の車輪
