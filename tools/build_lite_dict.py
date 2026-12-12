@@ -4,6 +4,7 @@ QudJP Lite 用の UI 辞書（英語 → 日本語の完全一致表）を作る
 材料:
   - QudJP (MIT) の Localization/Dictionaries/**/*.json の "entries"（完全一致の訳のみ。正規表現の patterns は使わない）
   - tools/overrides/*.xml の自作訳のうち、=変数= を含まない固定の文
+  - tools/ui-dict-*.tsv（QudJP の UI 辞書に頼っていた文字列の自作訳）
 出力: TSV（1行 = 英語<TAB>日本語。改行は \\n、タブは \\t で表す）
 
 使い方: python -I tools/build_lite_dict.py <QudJPフォルダ> <出力ファイル>
@@ -51,6 +52,13 @@ def main():
             k, v = s.get("ID"), s.text or ""
             if k and not VAR.search(k) and not VAR.search(v) and usable(k, v):
                 d.setdefault(k, v)
+    # QudJP の UI 辞書に頼っていた文字列の自作訳: tools/ui-dict-*.tsv（英語<TAB>訳）
+    for f in sorted(glob.glob(os.path.join(HERE, "ui-dict-*.tsv"))):
+        for line in open(f, encoding="utf-8"):
+            line = line.rstrip("\n")
+            if line and not line.startswith("#") and "\t" in line:
+                k, v = line.split("\t", 1)
+                d.setdefault(k.replace("\\n", "\n"), v.replace("\\n", "\n"))
     own = len(d)
     for f in sorted(glob.glob(os.path.join(qudjp, "Localization", "Dictionaries", "**", "*.json"), recursive=True)):
         try:
