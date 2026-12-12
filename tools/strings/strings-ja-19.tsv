@@ -1,0 +1,1352 @@
+# 文字列テーブルの手訳 19: QudJP の UI 辞書に頼っていた文字列（チュートリアル・メニュー・状態異常・技能・改造・ベイ・ラーの手がかりなど）
+Loading Colors.xml	Colors.xml を読み込み中
+That code is invalid.	そのコードは無効です。
+Your new pet is ready to love.	新しいペットがあなたの愛情を待っています。
+You should view the tooltip before equipping the axe.	斧を装備する前に、ツールチップを見てみましょう。
+Huh, you somehow destroyed the battle axe. Let's move on.	おや、どういうわけかバトルアックスを壊してしまいましたね。先に進みましょう。
+The battle axe has better penetration and deals more damage than your dagger.	バトルアックスは短剣より貫通力が高く、与えるダメージも大きいです。
+Keep moving forward.	そのまま進みましょう。
+Hold on, we want to show you the tooltip compare feature.	ちょっと待って。ツールチップの比較機能を見てもらいたいのです。
+Equip the battle axe.	バトルアックスを装備しましょう。
+A battle axe. Get it.	バトルアックスです。拾いましょう。
+Mouse over the battle axe and hover or press {{W|Alt}} to view the tooltip.	バトルアックスにマウスを重ねたままにするか、{{W|Alt}} を押してツールチップを表示しましょう。
+Equip the battle axe since it's better than your dagger.	短剣より優れているので、バトルアックスを装備しましょう。
+The bear is dead! Looks like it dropped something, too.\n\nBut first, let's use this opportunity to heal.	熊を倒しました！ 何か落としたようです。\n\nでもその前に、この機会に傷を治しておきましょう。
+It's a chem cell. It can be used later to power other artifacts you find.	化学電池です。あとで、見つけたほかの遺物を動かす電源に使えます。
+The bear is dead! Looks like it dropped something, too.	熊を倒しました！ 何か落としたようです。
+What's that???	あれは何でしょう？？？
+This is an artifact beyond simple understanding. Try examining it.	簡単には理解できない遺物です。調べてみましょう。
+The whole game world is a series of contiguous maps. Our passage continues off screen. Let's follow it. Walk north.	ゲームの世界は、ひと続きにつながった地図でできています。通路は画面の外へ続いています。たどってみましょう。北へ歩いてください。
+Let's move on. Keep exploring.	先へ進みましょう。探索を続けてください。
+Choose Mehmet.	メフメットを選びましょう。
+You have a few options now. You can roll with it and continue in this world where Mehmet's been revenge-slain. The early game will be a bit harder, but the main quest is not impacted.\n\nYou can start over and play the tutorial again, for the "normal" ending, which you were about to reach.\n\nOr, since you were near the end anyway, you can start a new game and begin your journey proper!	ここからはいくつかの道があります。このまま流れに任せ、メフメットが復讐で殺されたこの世界で続けることもできます。序盤は少し難しくなりますが、メインクエストには影響しません。\n\nもう一度チュートリアルを最初からやり直して、もうすぐたどり着くはずだった「普通の」結末を迎えることもできます。\n\nあるいは、どうせ終わり近くまで来ていたのですから、新しいゲームを始めて、本当の旅に出るのもいいでしょう！
+Whatever you choose, good luck, and feel free to return here for a refresher.\n\nLive and drink.	どれを選んでも、幸運を。忘れたことがあれば、いつでもここに戻ってきてください。\n\n生きて飲め。
+Quetzal! That's all for the tutorial, friend.\n\nWe just scratched the very tip of the surface. Quests, secrets, leveling up, physics, reputation, limbs... we leave that for you to discover.	ケツァール！ チュートリアルはここまでです、友よ。\n\nまだほんの表面をなでただけです。クエスト、秘密、レベルアップ、物理現象、評判、手足……それはあなた自身で見つけてください。
+You're ready to continue the journey on your own, but don't hesitate to play the tutorial again if you need a refresher.	ここから先は自分の力で旅を続けられます。でも、忘れたことがあれば、遠慮なくチュートリアルをもう一度遊んでください。
+Live and drink.	生きて飲め。
+Joppa is a village. Everything you learned in the cave applies here too. Villages are like caves with very high roofs.	ジョッパは村です。洞窟で学んだことは、ここでもすべて通用します。村は、天井がとても高い洞窟のようなものです。
+Finally, a staircase. Walk over to it.	ついに階段です。そこまで歩いていきましょう。
+Keep exploring.	探索を続けましょう。
+You'll be able to explore the world freely after the tutorial.\n\nFor now, let's visit Joppa.	チュートリアルが終われば、世界を自由に探索できます。\n\n今はジョッパを訪ねましょう。
+Wait for the bear to take a step towards you.	熊がこちらに一歩近づくのを待ちましょう。
+Make sure the bear is in the path of your freezing ray.	熊が凍結光線の通り道にいることを確かめましょう。
+What's that??? Some sort of creature. Take a closer look at it.	あれは何でしょう？？？ 何かの生き物です。近くでよく見てみましょう。
+It's quite dangerous to fight this bear in melee combat! Try backing away and using Freezing Ray.	この熊と近接戦闘で戦うのはかなり危険です！ 後ろに下がって、凍結光線を使ってみましょう。
+Let's take a look at the bear before we continue.	先に進む前に、熊を見てみましょう。
+Keep moving down the passage...	通路を進み続けましょう……
+Oh! Another creature. Let's look at it more closely.\n\nWhen you come across something new, it's always a good idea to inspect it.	おっと！ また生き物です。もっとよく見てみましょう。\n\n新しいものに出くわしたら、まず調べてみるのがいいでしょう。
+It's a bear.	熊です。
+The bear is wounded, but it's tough. This'll be a harder fight.	熊は傷を負っていますが、手ごわい相手です。今度の戦いは厳しくなりそうです。
+Inspect the bear.	熊を調べましょう。
+Look view lets you look around and investigate your surroundings.\n\nMove the cursor to the bear.	注視モードでは、周りを見回して調べることができます。\n\nカーソルを熊に合わせてください。
+Bump attack the bear.	熊に体当たり攻撃をしましょう。
+You missed, then the bear attacked and missed.\n\nAttack again.	あなたの攻撃は外れ、熊も攻撃してきましたが外れました。\n\nもう一度攻撃しましょう。
+This time you hit, but you failed to penetrate the bear's armor.\n\nThen, the bear hit you and DID penetrate your armor. You took 4 damage.	今度は当たりましたが、熊の装甲を貫けませんでした。\n\nそれから熊があなたを攻撃し、こちらの装甲は貫かれました。4ダメージを受けました。
+Sprinting doubles your movespeed but ends if you make an attack. Let's sprint back down the corridor to put some distance between us and the bear.	疾走すると移動速度が2倍になりますが、攻撃すると終わります。通路を疾走で引き返して、熊との距離をとりましょう。
+Before you move on, you should loot the corpse of the snapjaw.	先に進む前に、スナップジョーの死体をあさっておきましょう。
+Take a look at the snapjaw before we continue.	先に進む前に、スナップジョーを見てみましょう。
+Huh, you somehow destroyed the leather armor. Let's move on.	おや、どういうわけか革の鎧を壊してしまいましたね。先に進みましょう。
+Let's explore further into the cave.	洞窟の奥へ進みましょう。
+Let's explore further into the cave.\n\nWalk down the passage.	洞窟の奥へ進みましょう。\n\n通路を歩いていってください。
+Looking at a creature shows its description and some other important details. Every object in the world can be looked at.	生き物を見ると、その説明とほかの大事な情報が表示されます。世界のあらゆる物は見ることができます。
+The snapjaw is hostile! Let's get ready for a fight.	スナップジョーは敵対しています！ 戦いの準備をしましょう。
+Inspect the snapjaw.	スナップジョーを調べましょう。
+Here we have a description of the creature, along with some details about them.	ここには、その生き物の説明と、いくつかの詳しい情報が出ています。
+Look view lets you look around and investigate your surroundings.\n\nMove the cursor to the snapjaw.	注視モードでは、周りを見回して調べることができます。\n\nカーソルをスナップジョーに合わせてください。
+All actions are turn-based, meaning you take a turn, then other creatures take a turn. For the most part, creatures won't act until you do.\n\nIf you ever get panicked, just slow down and consider your next move. There's no rush.	行動はすべてターン制です。あなたが1ターン行動すると、ほかの生き物が1ターン行動します。たいていの場合、あなたが行動するまで生き物は動きません。\n\n慌てたときは、落ち着いて次の一手を考えましょう。急ぐ必要はありません。
+You can attack a hostile creature by moving into its square. This is called {{W|bump attacking}}.	敵対する生き物のマスに移動すると、攻撃できます。これを{{W|体当たり攻撃}}と呼びます。
+Take a step toward the snapjaw.	スナップジョーに向かって一歩進みましょう。
+Let's equip it.	装備してみましょう。
+It's leather armor. This time, get it instead of equipping it.	革の鎧です。今度は装備せずに拾いましょう。
+This is your equipment and inventory screen. Equipped items on the left, and inventory on the right.	ここは装備と持ち物の画面です。左が装備中のもの、右が持ち物です。
+You can also equip items by dragging them from your inventory to their equipment slot.\n\nBy the way, you have several other tabs in your character sheet. Feel free to explore them later.	持ち物から装備欄へドラッグして装備することもできます。\n\nちなみに、キャラクターシートにはほかにもいくつかタブがあります。あとで自由に見てみてください。
+There's something else over here.	こっちにも何かあります。
+Whoever this was, they had some books. All books can be read in game.\n\nBooks with {{Y|white}} titles are generated and usually contain nonsense, but the nonsense can occasionally be useful.\n\nBooks with {{W|gold}} titles are more valuable: they are handwritten by in-world beings and contain interesting takes on the world.	ここにいたのが誰であれ、本を持っていたようです。本はすべてゲームの中で読めます。\n\n{{Y|白い}}題名の本は自動で作られたもので、たいていは意味のない文ですが、その無意味な文がときどき役に立つこともあります。\n\n{{W|金色の}}題名の本はもっと価値があります。この世界の住人が手で書いたもので、世界についての面白い見方が書かれています。
+Get the books.	本を拾いましょう。
+This water is valuable too. Take it all.	この水も貴重です。全部持っていきましょう。
+Welcome to the Caves of Qud tutorial. We'll just be scratching the surface here, learning enough of the basics to help you get your footing.\n\nIn Caves of Qud, you play as a mutated human or true kin.\n\nFor the tutorial, we're picking mutated human.	Caves of Qud のチュートリアルへようこそ。ここではほんの表面をなでるだけですが、足場を固めるのに必要な基本を学びます。\n\nCaves of Qud では、変異人類かトゥルーキンとして遊びます。\n\nチュートリアルでは変異人類を選びます。
+Character creation is a deep and sometimes long process. We included some preset builds to help you get started. After the tutorial, you can try another build, or make a character from scratch. (The recommended way! Once you get your footing.) \n\nFor now, pick the marsh taur.	キャラクター作成は奥が深く、ときには時間のかかる作業です。始めやすいように、いくつか出来合いの組み合わせを用意しました。チュートリアルのあとは、ほかの組み合わせを試すことも、一からキャラクターを作ることもできます（慣れてきたら、こちらがおすすめです！）。\n\n今は沼のタウルを選びましょう。
+Here is a summary of your attributes and mutations, which grant your character unique abilities.	これは能力値と突然変異のまとめです。突然変異は、キャラクターに独自の能力を与えます。
+You can name your character or choose Next for a random name.	キャラクターに名前を付けるか、「次へ」を選ぶとランダムな名前になります。
+Tastes good.	おいしい。
+But first, you just became hungry. You need to eat.	でもその前に、お腹が空いてきました。何か食べる必要があります。
+Let's make camp. How about next to that beetle over there.	野営しましょう。あそこの甲虫の隣はどうでしょう。
+Use the campfire.	たき火を使いましょう。
+Make camp.	野営しましょう。
+Let's not be rude. Talk to the beetle.	失礼のないようにしましょう。甲虫に話しかけてください。
+Complete the trade.	取引を済ませましょう。
+The trade is uneven, so we'll have to pony up some money.\n\nIn the salt-stippled ecosystem of Qud, {{B|fresh water}} is currency. You need to drink it, too, so don't spend it all.	取引がつり合っていないので、こちらがお金を出す必要があります。\n\n塩の点在する Qud の生態系では、{{B|真水}}が通貨です。飲み水でもあるので、使い切らないように。
+Before you move on, you should equip yourself from the nearby chest.	先に進む前に、近くの箱から装備を整えておきましょう。
+This is the main gameplay stage. At the top of the screen are your attributes, HP, and XP.\n\nOn the right are action buttons, minimap, and the message log.\n\nAt the bottom is your ability hotbar.	これがゲームの主な画面です。画面の上には能力値、HP、XP があります。\n\n右側には行動のボタン、ミニマップ、メッセージログがあります。\n\n下はアビリティのホットバーです。
+Let's explore this cave we've found ourselves in.	たどり着いたこの洞窟を探索しましょう。
+Huh, you destroyed the tutorial chest we were going to teach you how to use.\n\nGo ahead and pick of the torch and dagger from the floor.	おや、使い方を教えるはずだったチュートリアルの箱を壊してしまいましたね。\n\n床に落ちている松明と短剣を拾ってください。
+A torch. When it's nighttime or when you're underground, you need a torch equipped to see. Select it.	松明です。夜や地下では、ものを見るために松明を装備する必要があります。選んでください。
+Equip the dagger too.	短剣も装備しましょう。
+We're not quite ready to leave yet.	まだ出発する準備ができていません。
+Mouse input is disabled but you clicked on the screen several times. Would you like to enable mouse input?	マウス入力は無効になっていますが、画面が何度かクリックされました。マウス入力を有効にしますか？
+none	なし
+By Class	分類順
+Activate Selected Ability	選んだアビリティを使う
+You have no activated abilities.	使えるアビリティはありません。
+Details will be revealed once unlocked.	解除されると詳細が表示されます。
+Accept	決定
+Cancel	キャンセル
+Next Page	次のページ
+Close Book	本を閉じる
+You annulled the plagues of the Gyre.\n\nThen you freed the Spindle for another's ascent and crossed into Brightsheol	あなたは渦動の疫病を無効にした。\n\nそれからスピンドルをほかの者の昇天のために明け渡し、ブライトシェオルへと渡った
+You freed the Spindle for another's ascent and crossed into Brightsheol.	あなたはスピンドルをほかの者の昇天のために明け渡し、ブライトシェオルへと渡った。
+You annulled the plagues of the Gyre.\n\nThen you destroyed Resheph to save the burgeoning world but marooned yourself at the North Sheva.	あなたは渦動の疫病を無効にした。\n\nそれから芽吹きゆく世界を救うためにレシェフを滅ぼしたが、北シェヴァに取り残された。
+You destroyed Resheph to save the burgeoning world but marooned yourself at the North Sheva.	あなたは芽吹きゆく世界を救うためにレシェフを滅ぼしたが、北シェヴァに取り残された。
+You annulled the plagues of the Gyre.\n\nThen you entered into a covenant with Resheph to help prepare Qud for the Coven's return.	あなたは渦動の疫病を無効にした。\n\nそれからレシェフと契約を交わし、盟約の帰還に備えて Qud を整える手助けをすることにした。
+You entered into a covenant with Resheph to help prepare Qud for the Coven's return.	あなたはレシェフと契約を交わし、盟約の帰還に備えて Qud を整える手助けをすることにした。
+You annulled the plagues of the Gyre.\n\nThen you destroyed Resheph and returned to Qud to help garden the burgeoning world.	あなたは渦動の疫病を無効にした。\n\nそれからレシェフを滅ぼし、芽吹きゆく世界の庭づくりを手伝うため Qud へ帰った。
+You destroyed Resheph and returned to Qud to help garden the burgeoning world.	あなたはレシェフを滅ぼし、芽吹きゆく世界の庭づくりを手伝うため Qud へ帰った。
+You annulled the plagues of the Gyre.\n\nThen you returned to Qud to help garden the burgeoning world.	あなたは渦動の疫病を無効にした。\n\nそれから芽吹きゆく世界の庭づくりを手伝うため Qud へ帰った。
+You rebuked Resheph and returned to Qud to help garden the burgeoning world.	あなたはレシェフをはねつけ、芽吹きゆく世界の庭づくりを手伝うため Qud へ帰った。
+You annulled the plagues of the Gyre.\n\nThen you reversed course and acceded to Resheph's plan to purge the world of higher life, in preparation for the Coven's return.	あなたは渦動の疫病を無効にした。\n\nそれから一転して、盟約の帰還に備えて世界から高等な生命を一掃するというレシェフの計画に従った。
+You acceded to Resheph's plan to purge the world of higher life in preparation for the Coven's return.	あなたは、盟約の帰還に備えて世界から高等な生命を一掃するというレシェフの計画に従った。
+You annulled the plagues of the Gyre.\n\nThen you destroyed Resheph and launched yourself into the dusted cosmos to ply the stars with Barathrum.	あなたは渦動の疫病を無効にした。\n\nそれからレシェフを滅ぼし、バラサラムとともに星々を巡るため、塵に満ちた宇宙へ旅立った。
+You destroyed Resheph and launched yourself into the dusted cosmos to ply the stars with Barathrum.	あなたはレシェフを滅ぼし、バラサラムとともに星々を巡るため、塵に満ちた宇宙へ旅立った。
+You annulled the plagues of the Gyre.\n\nThen you destroyed Resheph and launched yourself into the dusted cosmos to ply the stars.	あなたは渦動の疫病を無効にした。\n\nそれからレシェフを滅ぼし、星々を巡るため、塵に満ちた宇宙へ旅立った。
+You destroyed Resheph and launched yourself into the dusted cosmos to ply the stars.	あなたはレシェフを滅ぼし、星々を巡るため、塵に満ちた宇宙へ旅立った。
+You annulled the plagues of the Gyre.\n\nThen you launched yourself into the dusted cosmos to ply the stars with Barathrum.	あなたは渦動の疫病を無効にした。\n\nそれからバラサラムとともに星々を巡るため、塵に満ちた宇宙へ旅立った。
+You launched yourself into the dusted cosmos to ply the stars with Barathrum.	あなたはバラサラムとともに星々を巡るため、塵に満ちた宇宙へ旅立った。
+You annulled the plagues of the Gyre.\n\nThen you launched yourself into the dusted cosmos to ply the stars.	あなたは渦動の疫病を無効にした。\n\nそれから星々を巡るため、塵に満ちた宇宙へ旅立った。
+You launched yourself into the dusted cosmos to ply the stars.	あなたは星々を巡るため、塵に満ちた宇宙へ旅立った。
+Save Tombstone File	墓碑ファイルを保存
+Achievements	実績
+Ended Runs	終わった冒険
+Daily (friends)	デイリー（フレンド）
+Previous Day	前の日
+Next Day	次の日
+{{W|ACHIEVEMENTS}}	{{W|実績}}
+{{W|ENDED RUNS}}	{{W|終わった冒険}}
+Fetching leaderboard	ランキングを取得中
+Empty leaderboard	ランキングは空です
+{{c|None}}	{{c|なし}}
+{{R|press key...}}	{{R|キーを押してください……}}
+{{K|None}}	{{K|なし}}
+Would you like to save your changes?	変更を保存しますか？
+Remove Keybind	キー割り当てを外す
+Restore Defaults	初期設定に戻す
+Keyboard && Mouse	キーボードとマウス
+Gamepad	ゲームパッド
+Select Controller	コントローラーを選ぶ
+{{C|Configuring Controller:}} {{c|Keyboard && Mouse}}	{{C|設定中のコントローラー:}} {{c|キーボードとマウス}}
+<no controller detected>	<コントローラーが見つかりません>
+New Game	新しいゲーム
+Continue	続きから
+Records	記録
+Options	設定
+Redeem Code	コードを入力
+Modding Toolkit	MOD 制作ツール
+Credits	クレジット
+Help	ヘルプ
+Are you sure you want to quit?	本当に終了しますか？
+Toggle Option	項目を切り替える
+Change Value	値を変える
+Save	保存
+Take All	すべて取る
+Autoget	自動で拾う
+Store an Item	アイテムをしまう
+Game Deleted!	ゲームを削除しました！
+Attributes	能力値
+Attributes && Powers	能力値と力
+Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.	{{W|計算力（CP）}}は、計算力を使う一部のアイテムやサイバネティクスの効果を強めます。基本の計算力は 0 です。
+Show Effects	効果を表示
+ATTRIBUTES	能力値
+Reputation	評判
+Sort by	並べ替え
+Sort Options	並べ替えの設定
+Highest Reputation	評判の高い順
+Lowest Reputation	評判の低い順
+Alphabetical	名前順
+Eq	装備
+Equipment	装備
+Toggle Cybernetics	サイバネティクスの表示を切り替える
+Display Options	表示の設定
+Set Primary Limb	主に使う手足を決める
+Show Tooltip	ツールチップを表示
+Quick Drop	すぐ捨てる
+Quick Eat	すぐ食べる
+Quick Drink	すぐ飲む
+Quick Apply	すぐ使う
+Journal	日誌
+ No entries found.	 項目がありません。
+Add	追加
+Rename	名前を変える
+Log	ログ
+You have no active quests.	進行中のクエストはありません。
+Quests	クエスト
+Skills	技能
+{{K|[none]}}	{{K|[なし]}}
+{{K|You don't have any schematics.}}	{{K|設計図を持っていない。}}
+<no applicable items>	<使えるアイテムがありません>
+Tinkering	ティンカリング
+Offer	差し出す
+Add One	1つ足す
+Remove One	1つ減らす
+Toggle All	すべて切り替える
+Vendor Actions	商人の行動
+ABILITIES	アビリティ
+{{W|[v]}} {{y|Disable all}}	{{W|[v]}} {{y|すべて無効にする}}
+{{W|[v]}} {{y|Enable all}}	{{W|[v]}} {{y|すべて有効にする}}
+{{y|Disable all}}	{{y|すべて無効にする}}
+{{y|Enable all}}	{{y|すべて有効にする}}
+{{W|[space]}} {{y|Enable mod}}	{{W|[space]}} {{y|MOD を有効にする}}
+{{W|[space]}} {{y|View dependencies}}	{{W|[space]}} {{y|必要な MOD を見る}}
+{{W|[space]}} {{y|Disable mod}}	{{W|[space]}} {{y|MOD を無効にする}}
+{{W|[space]}} {{y|Recompile mod}}	{{W|[space]}} {{y|MOD をコンパイルし直す}}
+{{W|Unapproved Scripting}}	{{W|承認されていないスクリプト}}
+Your mod configuration has changed, do you want to apply your changes and restart the game?	MOD の構成が変わりました。変更を適用してゲームを再起動しますか？
+{{green|ENABLED}}	{{green|有効}}
+{{black|DISABLED}}	{{black|無効}}
+{{red|FAILED}}	{{red|失敗}}
+{{W|# UPDATE AVAILABLE}}	{{W|# 更新あり}}
+{{W|[C]}} {{y|Copy}}	{{W|[C]}} {{y|コピー}}
+{{W|[L]}} {{y|Look}}	{{W|[L]}} {{y|見る}}
+{{W|[y]}} {{y|Yes}}	{{W|[y]}} {{y|はい}}
+{{W|[n]}} {{y|No}}	{{W|[n]}} {{y|いいえ}}
+{{y|Accept}}	{{y|決定}}
+{{y|Submit}}	{{y|送信}}
+<unknown>	<不明>
+surface	地表
+all sorts of gossip	あらゆる噂話
+all sultans	すべてのスルタン
+technology	技術
+books	本
+Resheph's healer Rebekah	レシェフの治療師レベッカ
+sultan tomb inscriptions	スルタンの墓碑銘
+everything	あらゆること
+gossip that's about them	彼ら自身についての噂話
+Oboroqoru's lair	オボロクルの巣穴
+You cannot find a path to your destination.	目的地までの道が見つからない。
+There doesn't seem to be anywhere else to explore.	ほかに探索できる場所はなさそうだ。
+There is only darkness from an unusual source left to explore.	あとは、得体の知れないものがもたらす闇の中しか探索する場所が残っていない。
+There doesn't seem to be anywhere else to explore from here.	ここからは、ほかに探索できる場所はなさそうだ。
+You can't figure out how to safely reach the stairs from here.	ここから安全に階段までたどり着く方法が分からない。
+You cannot see your target.	目標が見えない。
+Wait 1 Turn	1ターン待つ
+Wait N Turns	Nターン待つ
+Wait 20 Turns	20ターン待つ
+Wait 100 Turns	100ターン待つ
+Wait Until Healed	回復するまで待つ
+Wait Until Party Healed	仲間が回復するまで待つ
+Wait Until Morning	朝まで待つ
+Select Wait Style	待ち方を選ぶ
+Select Move Style	移動のしかたを選ぶ
+Quit Without Saving	セーブせずに終了
+Abandon Character	キャラクターを捨てる
+QUIT	終了
+Game saved!	セーブしました！
+How many turns would you like to wait?	何ターン待ちますか？
+If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?\n\nType 'ABANDON' to confirm.	セーブせずに終了すると、保存していない進行はすべて失われます。本当に終了して、進行を失いますか？\n\n確定するには「ABANDON」と入力してください。
+Quick save the game?	クイックセーブしますか？
+Load your last quick save?	最後のクイックセーブを読み込みますか？
+Game loaded!	ロードしました！
+You do not have a missile weapon equipped!	射撃武器を装備していない！
+You don't have a target.	目標がいない。
+You cannot autoattack while you are confused.	混乱しているあいだは自動攻撃できない。
+You don't see any hostiles nearby.	近くに敵は見当たらない。
+You may not {{Y|w}}alk into a hostile creature!	敵対する生き物に{{Y|歩い}}て入ることはできない！
+You have no companions.	仲間がいない。
+None of your companions are nearby.	近くに仲間がいない。
+You abandoned all hope.	あなたはすべての望みを捨てた。
+The most advanced artifact in your possession was =artifact.a.name:asIfKnown:noConfusion=.	あなたが持っていたいちばん高度な遺物は、=artifact.a.name:asIfKnown:noConfusion=だった。
+You have no existing saved games.	セーブデータがありません。
+Are you sure you want to delete this saved game?	このセーブデータを本当に削除しますか？
+You must make a selection before advancing.	先に進む前に選んでください。
+{{r|Error!}}	{{r|エラー！}}
+{{W|Warning!}}	{{W|警告！}}
+Randomize Selection	ランダムに選ぶ
+Reset Selection	選択を元に戻す
+Add a new build code	新しいビルドコードを追加
+Paste build code:	ビルドコードを貼り付け:
+That code appears to be invalid.	そのコードは無効のようです。
+Name this build:	このビルドの名前:
+Delete Build	ビルドを削除
+Rename Build	ビルドの名前を変える
+Build Library	ビルドライブラリ
+Summary	まとめ
+Re-Randomize Selections	選択をランダムに選び直す
+Export Code to Clipboard	コードをクリップボードに書き出す
+Save Build To Library	ビルドをビルドライブラリに保存
+Build code copied to clipboard.	ビルドコードをクリップボードにコピーしました。
+There is no valid last character to use.	使える前回のキャラクターがありません。
+Select Character Option	キャラクターの種類を選ぶ
+Select Starting Location	開始地点を選ぶ
+<from gender>	<性別に合わせる>
+<random>	<ランダム>
+<none>	<なし>
+<create new>	<新しく作る>
+Pronoun Set: 	代名詞:
+Enter name:	名前を入力:
+Choose Gender	性別を選ぶ
+Select Base Gender	元にする性別を選ぶ
+Choose Pronoun Set	代名詞を選ぶ
+Select Base Set	元にする代名詞を選ぶ
+Choose Pet	ペットを選ぶ
+Customize	カスタマイズ
+Cybernetics	サイバネティクス
+It's you.	あなたです。
+Initializing protocols...	プロトコルを初期化中……
+Hardening math...	数学を固め中……
+Planting world seeds...	世界の種をまき中……
+Generating topography...	地形を生成中……
+Resolving faction relationships...	勢力どうしの関係を決め中……
+Adding player to world...	プレイヤーを世界に置き中……
+Starting game!	ゲーム開始！
+Choose Game Mode	ゲームモードを選ぶ
+Choose Genotype	遺伝型を選ぶ
+You have unspent mutation points.	使っていない突然変異ポイントがあります。
+You have spent too many mutation points.	突然変異ポイントを使いすぎています。
+Mutations	突然変異
+Choose Variant	種類を選ぶ
+Pregens	プリセット
+You embark for the caves of Qud.	あなたは Qud の洞窟へと旅立つ。
+choose subtype	サブタイプを選ぶ
+Loading game	ゲームを読み込み中
+There was a fatal exception attempting to save your game. Caves of Qud attempted to recover your prior save. You probably want to close the game and reload your most recent save. It'd be helpful to send the save and logs to support@freeholdgames.com	ゲームのセーブ中に致命的な例外が発生しました。Caves of Qud は以前のセーブの復元を試みました。ゲームを閉じて、いちばん新しいセーブを読み込み直したほうがよいでしょう。セーブデータとログを support@freeholdgames.com に送っていただけると助かります。
+Loading Naming.xml	Naming.xml を読み込み中
+acting	行動
+north	北
+south	南
+east	東
+west	西
+northeast	北東
+here	ここ
+somewhere	どこか
+below	下
+above	上
+The roaming keter of Chavvah, Tree of Life	生命の樹、さまようケテル「チャヴァ」
+Chavvah roams out of feeling range. You are no longer attuned.	チャヴァは感じ取れる範囲の外へさまよい去った。もう同調していない。
+You died.	あなたは死んだ。
+View final messages	最後のメッセージを見る
+Reload from checkpoint	チェックポイントから読み込み直す
+Retire character	キャラクターを引退させる
+Quit to main menu	メインメニューに戻る
+Checkpointing enabled	チェックポイントを有効にしました
+You feel a sense of holiness here.	ここには神聖な気配を感じる。
+You cannot do that here.	ここではそれはできない。
+{{c|You sense the animus of a vast mind. They are near.}}	{{c|巨大な精神の敵意を感じる。彼らが近くにいる。}}
+{{c|You sense the animus of a vast mind. Someone is near.}}	{{c|巨大な精神の敵意を感じる。誰かが近くにいる。}}
+Some dimensional interlopers attempt to enter this region of spacetime, but the ambient normality field keeps them at bay.	異次元の侵入者たちが時空のこの領域に入り込もうとしたが、周囲の正常性の場に阻まれた。
+Your hear a swelling thpthp sound.	ふくらんでいくような「プスプス」という音が聞こえる。
+The sky begins to darken.	空が暗くなり始めた。
+The thpthp sound wanes.	「プスプス」という音が弱まっていく。
+The sky begins to brighten.	空が明るくなり始めた。
+Wilderness Lore: Random	荒野の知恵：ランダム
+Navigate	移動
+Select	選ぶ
+Quit	終了
+Filter	絞り込み
+Search	検索
+Collapse	たたむ
+Expand	広げる
+Collapse All	すべてたたむ
+Expand All	すべて広げる
+Toggle Visibility	表示を切り替える
+Close Menu	メニューを閉じる
+Toggle Sort	並べ替えを切り替える
+Delete	削除
+Move Up	上へ移す
+Move Down	下へ移す
+Bind Key	キーを割り当てる
+trade	取引
+Trade could not be completed, =subject.the.name|strip= couldn't drop object: =object.name=	取引を完了できなかった。=subject.the.name|strip=は次の物を手放せなかった: =object.name=
+You already understand this item.	このアイテムのことはもう分かっている。
+Trade complete!	取引が成立した！
+Nothing to trade.	取引するものがない。
+That item has no cell or rechargeable capacitor in it.	そのアイテムには電池も充電できるコンデンサーも入っていない。
+That item cannot be recharged this way.	そのアイテムはこの方法では充電できない。
+{{K|<search>}}	{{K|<検索>}}
+Enter search text	検索する言葉を入力
+{{W|Select an item to store}}	{{W|しまうアイテムを選んでください}}
+{{W|Select an item}}	{{W|アイテムを選んでください}}
+You may only select a visible square!	見えているマスしか選べない！
+You may only select an explored square!	探索済みのマスしか選べない！
+skill	技能
+power	力
+You do not have the skill associated with that power. Would you like to purchase the required skill?	その力に必要な技能を持っていない。必要な技能を習得しますか？
+[ Creating World ]	[ 世界を作成中 ]
+Screen	画面
+Unset	未設定
+Choose color	色を選ぶ
+Factions	勢力
+-or-	-または-
+You can't tinker with hostiles nearby!	近くに敵がいるあいだは細工できない！
+You cannot use the ingredient!	その材料は使えない！
+Loading Compat.xml	Compat.xml を読み込み中
+None	なし
+Baetyls	ベテル
+Merchants	商人
+Miscellaneous	その他
+Natural Features	自然の地形
+Oddities	奇妙なもの
+Settlements	集落
+You cannot do that from here.	ここからはそれはできない。
+Qud was once called Salum.	Qud はかつてサルムと呼ばれていた。
+The shomer Rainwater claims that Brightsheol is the dream of a seraph who lives atop the Spindle.	ショーメルのレインウォーターによれば、ブライトシェオルはスピンドルの頂に住むセラフの見る夢だという。
+Under the Beetle Moon, folks settled here to gather goods of passage for Ape Saad Oboroqoru, and so Kyakukya was founded.	甲虫の月のもと、猿のサアド・オボロクルに捧げる通行の品を集めるため人々がここに住みつき、こうしてキャクキャが築かれた。
+In 979, Nuntu, the legendary albino ape, grew tired of bludgeoning things to death and journeyed to a root-strangled place on the River Svy. There he came upon Kyakukya and its inhabitants. The villagers of Kyakukya asked Nuntu to employ his magisterial skills and lead the village.	979年、伝説の白い猿ヌントゥは、ものを殴り殺すことに飽き、スヴィ川のほとりの、根が絡みつく場所へと旅をした。そこでヌントゥはキャクキャとその住人たちに出会った。キャクキャの村人たちはヌントゥに、その威厳ある手腕で村を率いてほしいと頼んだ。
+Centuries after the height of the Gyre, the svardym Goek, Mak, and Geeub met the galgal Many Eyes while languishing inside of a reef sponge. Together they founded the Yd Freehold to live out the rest of their lives.	渦動の最盛期から何世紀もあと、スヴァーディムのゴエク、マク、ギーウブは、礁の海綿の中でくすぶっていたとき、ガルガルのメニー・アイズと出会った。彼らはともにイド自由領を築き、残りの生涯をそこで過ごすことにした。
+In 901, the villagers of the Yd Freehold and its founders abolished all forms of hierarchy from their settlement. The two pillars of civic life in the Freehold thus became anarchy and authenticity.	901年、イド自由領の村人たちと創設者たちは、集落からあらゆる形の上下関係をなくした。こうして自由領の暮らしの二本柱は、無政府と本来の自分であることになった。
+Artifacts	遺物
+Gossip	噂話
+Historic Sites	史跡
+Kith and Kin	血縁と仲間
+Lairs	巣穴
+Ruins with Becoming Nooks	変容の小部屋のある遺跡
+Ruins	遺跡
+friend to fungi	菌類の友
+domesticated	家畜化された
+web-toed	水かきのある
+slimy-finned	ぬめるひれの
+slime-spitting	粘液を吐く
+kindlethumbed	火口指の
+firethumbed	火の指の
+Choose a reward	報酬を選ぶ
+There exists a pocket dimension known as {{O|Tzimtzlum}}.	{{O|ツィムツルム}}と呼ばれる小さな次元がある。
+Jump	跳躍
+mutation	突然変異
+You are welcome in their holy places.	あなたは彼らの聖地で歓迎される。
+You aren't welcome in their holy places.	あなたは彼らの聖地では歓迎されない。
+They're also interested in hearing gossip that's about them.	彼らはまた、自分たちについての噂話にも関心がある。
+Loading Factions.xml	Factions.xml を読み込み中
+Loading Bodies.xml	Bodies.xml を読み込み中
+You can't switch primary limbs in combat.	戦闘中は主に使う手足を切り替えられない。
+This body part cannot be set as your primary.	この体の部位は主に使う手足にできない。
+Loading SparkingBaetyls.xml	SparkingBaetyls.xml を読み込み中
+{{c|mechanical}}	{{c|機械の}}
+Nivvun Ut	ニヴン・ウト
+Iyur Ut	イユル・ウト
+Simmun Ut	シムン・ウト
+Tuum Ut	トゥーム・ウト
+Ubu Ut	ウブ・ウト
+Uulu Ut	ウール・ウト
+Ut yara Ux	ウト・ヤラ・ウクス
+Tishru i Ux	ティシュル・イ・ウクス
+Tishru ii Ux	ティシュル・イイ・ウクス
+Kisu Ux	キス・ウクス
+Tebet Ux	テベト・ウクス
+Shwut Ux	シュウト・ウクス
+Uru Ux	ウル・ウクス
+Beetle Moon Zenith	甲虫の月の南中
+Waning Beetle Moon	欠けゆく甲虫の月
+The Shallows	浅瀬の刻
+Harvest Dawn	収穫の夜明け
+Waxing Salt Sun	昇りゆく塩の太陽
+High Salt Sun	天頂の塩の太陽
+Waning Salt Sun	傾きゆく塩の太陽
+Hindsun	残照
+Jeweled Dusk	宝石の夕暮れ
+Zero Hour	零時
+exploring	探索
+waiting	待機
+digging	掘削
+gathering	採集
+resting	休息
+attacking	攻撃
+moving	移動
+Impossible	不可能
+Very Tough	とても手ごわい
+Tough	手ごわい
+Average	互角
+Easy	易しい
+Trivial	取るに足らない
+You cannot reach =object.the.name:withTitles=!	=object.the.name:withTitles=に届かない！
+You have no hands to beat at the flames with!	炎をはたいて消す手がない！
+You have no hands to beat at the flames with, and cannot roll on the ground because you are flying!	炎をはたいて消す手がなく、飛んでいるので地面を転がることもできない！
+You have no hands to beat at the flames with, and cannot roll on the ground because you are phased out!	炎をはたいて消す手がなく、位相がずれているので地面を転がることもできない！
+You have no hands to beat at the flames with. Do you want to roll on the ground to try to put them out?	炎をはたいて消す手がない。地面を転がって火を消そうとしますか？
+solid	固体
+gas	気体
+plasma	プラズマ
+Nothing happens.	何も起こらない。
+Hook and Drag	引っかけ引きずり
+Shield Slam	盾の体当たり
+Swipe	薙ぎ払い
+Loading Conversations.xml	Conversations.xml を読み込み中
+You touched the chiming rock and attuned to Chavvah, the Tree of Life.	鳴り響く岩に触れ、生命の樹チャヴァと同調した。
+You have no artifacts to give.	渡せる遺物を持っていない。
+Choose an artifact to give.	渡す遺物を選んでください。
+You can't give that object.	それは渡せない。
+You do not have any unshared secrets about the life of Resheph.	レシェフの生涯について、まだ明かしていない秘密を持っていない。
+Choose secrets about the life of Resheph to share.	明かすレシェフの生涯についての秘密を選んでください。
+{{g|adjusted}}	{{g|調整済み}}
+{{Y|astral friction}}	{{Y|星幽の摩擦}}
+The astral friction diffuses.	星幽の摩擦が消えていった。
+{{r|anticoagulated}}	{{r|抗凝固}}
+You are asleep.	眠っている。
+{{c|sleep mode}}	{{c|スリープモード}}
+{{g|hyper-responsive}}	{{g|過敏反応}}
+The hurdles that separate the will and the way begin to collapse.	意志と行動を隔てていた壁が崩れはじめた。
+{{r|sluggish}}	{{r|鈍重}}
+You start to feel sluggish.	体が重く感じはじめた。
+{{K|stony}}	{{K|石化}}
+You feel stiff as a stone.	石のようにこわばった感じがする。
+{{m|beguiled}}	{{m|魅了}}
+berserk	狂戦士化
+{{blaze|blaze}} tonic	{{blaze|ブレイズ}}トニック
+Your stomach swells with a burning sensation.	胃が焼けるような感覚でふくれあがった。
+You start to cool off.	体の熱が引きはじめた。
+Your mutant physiology reacts adversely to the tonic. You erupt into flames!	あなたの変異した体質がトニックに悪く反応した。体が炎に包まれた！
+The tonics you ingested react adversely to each other. You erupt into flames!	飲んだトニックどうしが悪く反応した。体が炎に包まれた！
+{{K|blind}}	{{K|盲目}}
+{{B|acute blinking tic}}	{{B|急性まばたきチック}}
+{{B|blinking}}	{{B|まばたき}}
+You lurch suddenly!	不意に体がぐらりと跳んだ！
+{{G|boosted immunity}}	{{G|免疫強化}}
+Your mind begins to morph but the physiology of your brain restricts it.	精神が変容しはじめたが、脳の構造がそれを押しとどめた。
+You shake the water from your addled brain, but someone else's thoughts have already taken root.	混乱した頭から水を振り払ったが、誰か別の者の思考がすでに根を下ろしていた。
+{{r|broken}}	{{r|故障}}
+{{r|budding}}	{{r|出芽}}
+{{R|burning}}	{{R|炎上}}
+You cannot do that while burrowed.	潜っているあいだはそれができない。
+{{w|burrowed}}	{{w|潜行}}
+Stop Burrowing	潜るのをやめる
+You cannot travel long distances while burrowed.	潜っているあいだは遠くへ旅できない。
+{{coated in plasma|coated in plasma}}	{{coated in plasma|プラズマまみれ}}
+{{Y|sizzling}}	{{Y|じゅうじゅう}}
++10-15 Acid Resistance	酸耐性+10～15
++4 Agility	敏捷+4
+Nothing happened.	何も起こらなかった。
+25% chance to gain +1 Strength, Agility, Toughness, Intelligence, Willpower, and Ego permanently.	25%の確率で、筋力・敏捷・頑健・知力・意志力・自我が永続的に+1される。
+You rejoiced in a drop of nectar.	あなたは一滴の甘露に歓喜した。
+You eat the meal. It's tastier than usual.	食事をとった。いつもよりおいしい。
+{{W|well fed}}	{{W|満腹}}
+{{w|metabolized effect}}	{{w|代謝された効果}}
++10% to natural healing rate	自然回復の速さ+10%
++10-15 Cold Resistance	冷気耐性+10～15
+{{R|CRITICAL GRAVITATIONAL COLLAPSE}}	{{R|重力の臨界崩壊}}
++1 AV permanently. Small chance of gravitational collapse.	AV が永続的に+1。まれに重力崩壊を起こす。
+You became denser.	あなたはより高密度になった。
+As long as your body isn't your own, you gain +40-70 Quickness.	体が自分のものでないあいだ、クイックネス+40～70。
++10-15 Electric Resist	電撃耐性+10～15
++50-75 Electric Resist	電撃耐性+50～75
+Immune to fear.	恐怖を受けない。
++10-15 Heat Resistance	熱耐性+10～15
+Immune to fungal spores.	菌の胞子を受けない。
++300 reputation with fungi	菌類からの評判+300
+75% chance that itchy skin doesn't develop into a fungal infection	75%の確率で、かゆい皮膚が菌の感染症に進まない
++10-15% max HP	最大 HP+10～15%
++4 Ego	自我+4
+Immune to disease onset.	病気を発症しない。
++3 to saves vs. disease	病気へのセーヴ+3
+Can't be phased.	位相をずらされない。
+Your phase remains stable.	位相は安定したままだ。
+Phase effects last twice as long.	位相の効果が2倍長く続く。
++100 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta	花・根・多肉植物・木・つる植物・フィタ・コンソーシアムからの評判+100
++200 reputation with flowers, roots, succulents, trees, vines, and the Consortium of Phyta	花・根・多肉植物・木・つる植物・フィタ・コンソーシアムからの評判+200
+{{W|metabolizing}}	{{W|代謝中}}
+No effect.	効果なし。
++4-5 Quickness	クイックネス+4～5
++8-12 to saves vs. bleeding	出血へのセーヴ+8～12
++10-15% to natural healing rate	自然回復の速さ+10～15%
++100% to natural healing rate	自然回復の速さ+100%
+You bounce.	跳ねた。
+You feel an uncomfortable pressure across the length of your body.	体の端から端まで、不快な圧迫感がある。
+Feelers rip through your scalp and shudder with curiosity.	触角が頭皮を突き破り、好奇心に震えた。
+Your arms shrink into your torso.	腕が胴体の中へ縮んでいった。
+A bilge hose painted with mucus undulates out of your lower body. It spews the amniotic broth of its birth from its sputtering mouth.	粘液にまみれた汚水ホースが、下半身からうねり出てきた。ぶつぶつ言う口から、生まれたときの羊水のスープを吐き出している。
+You ate the Cloaca Surprise.	あなたはクロアカ・サプライズを食べた。
+Your limbs suddenly feel perversely round and bumpy before they shrink back into your body.	手足が急に、妙に丸くでこぼこした感じになり、それから体の中へ縮んで戻っていった。
+An abrading force cuts the surfaces of your torso until you feel polished and perfectly smooth.	削り磨く力が胴体の表面を刻み、あなたはつやつやと完全になめらかになった。
+A quartet of prisms shatter out of you and grow. Each quinfurcates at the tip into five finger prisms.	4本のプリズムがあなたの体から砕けるように飛び出して伸びた。それぞれの先端が5つに分かれ、5本の指のプリズムになった。
+You gained the mutation {{C|Crystallinity}}!	突然変異{{C|結晶性}}を得た！
+You ate some Crystal Delight and became a crystalline being.	あなたはクリスタル・デライトを食べて、結晶の存在になった。
++4 Strength	筋力+4
+Mmmm.	んんー。
+Guaranteed to be tasty if eaten while hungry.	空腹のときに食べれば、おいしいことうけあい。
++4 Willpower	意志力+4
+{{Y|tomb-tethered}}	{{Y|墓につながれた}}
+{{W|crackling}}	{{W|パチパチ}}
+{{W|dashing}}	{{W|疾走}}
+{{C|dazed}}	{{C|朦朧}}
+{{w|itchy skin}}	{{w|かゆい皮膚}}
+You have no infectable body parts.	感染しうる体の部位がない。
+Your skin itches.	皮膚がかゆい。
+{{r|sore throat}}	{{r|喉の痛み}}
+You feel a bit better.	少し気分がよくなった。
+Your throat feels sore.	喉が痛む。
+You feel better.	気分がよくなった。
+glotrot	グロットロット
+You have contracted glotrot! Your tongue begins to bleed as the muscle rots away.	グロットロットにかかった！ 筋肉が腐り落ちていくにつれ、舌から血が出はじめた。
+You contracted glotrot.	あなたはグロットロットにかかった。
+{{glotrot|glotrot}}	{{glotrot|グロットロット}}
+You tear open the tender muscle fibers of your tongue.	舌のやわらかな筋繊維が裂けた。
+You are cured of glotrot. Your tongue regrows.	グロットロットが治った。舌がまた生えてきた。
+You were cured of glotrot and your tongue regrew.	あなたはグロットロットが治り、舌がまた生えてきた。
+Your tongue regrows.	舌がまた生えてきた。
+Your tongue regrew.	あなたの舌はまた生えてきた。
+Your tongue begins to bleed as the muscle rots away.	筋肉が腐り落ちていくにつれ、舌から血が出はじめた。
+Your tongue has rotted away.	舌が腐り落ちた。
+Your tongue rotted away.	あなたの舌は腐り落ちた。
+Do you want to stop travelling?	旅をやめますか？
+It tastes even worse than you had imagined -- like a dead turtle boiled in phlegm.	想像していたよりもひどい味だ――痰で煮込んだ死んだ亀のような。
+stiff legs	脚のこわばり
+ironshank	アイアンシャンク
+You have contracted Ironshank! You feel the cartilage stretch as your leg bones grind together at the joints.	アイアンシャンクにかかった！ 脚の骨が関節ですれ合い、軟骨が引き伸ばされるのを感じる。
+You contracted ironshank.	あなたはアイアンシャンクにかかった。
+{{ironshank|ironshank}}	{{ironshank|アイアンシャンク}}
+The pain in your joints subsides.	関節の痛みが治まった。
+You are cured of ironshank.	アイアンシャンクが治った。
+You were cured of ironshank and your leg bones softened.	あなたはアイアンシャンクが治り、脚の骨がやわらかくなった。
+Your legs bones are nearly fused at the joints.	脚の骨が関節でほとんど癒着している。
+You feel the cartilage stretch as your leg bones grind together at the joints.	脚の骨が関節ですれ合い、軟骨が引き伸ばされるのを感じる。
+blurry vision	かすみ目
+Your vision blurs.	視界がかすむ。
+Your vision clears up.	視界がはっきりした。
+monochrome	モノクローム
+You have contracted monochrome! Color starts to seep out of the world.	モノクロームにかかった！ 世界から色が染み出しはじめた。
+You contracted monochrome.	あなたはモノクロームにかかった。
+Color starts to seep into the world.	世界に色が染み込みはじめた。
+You are cured of monochrome.	モノクロームが治った。
+You were cured of monochrome and your vision returned to color.	あなたはモノクロームが治り、視界に色が戻った。
+{{K|disguised}}	{{K|変装}}
+{{r|disoriented}}	{{r|方向感覚の喪失}}
+distracted by a decoy	おとりに気を取られている
+dominated	支配されている
+End Domination	支配を終える
+{{B|projecting consciousness}}	{{B|意識を投射中}}
+{{G|ecstatic}}	{{G|恍惚}}
+{{B|pulsed}}	{{B|電磁パルス}}
+emboldened	勇気づけられている
+Empty the Clips	弾倉を空に
+emptying the clips	弾倉を空にしている
+You begin itching for a trigger.	引き金を引きたくてうずうずしてきた。
+{{K|exhaustion}}	{{K|疲労困憊}}
+You are too exhausted to act!	疲れ果てていて動けない！
+You are too exhausted to do that.	疲れ果てていて、それはできない。
+{{R|wilted}}	{{R|しおれ}}
+{{R|famished}}	{{R|飢餓}}
+You have wilted! You'll move and regenerate slower until you eat or bask in the sunlight again.	しおれてしまった！ 何か食べるか、また日光を浴びるまで、移動も回復も遅くなる。
+You are famished! You'll act more slowly until you eat again.	飢えている！ また何か食べるまで、行動が遅くなる。
+{{r|flagging}}	{{r|へばっている}}
+flying	飛行中
+{{B|flying}}	{{B|飛行中}}
+{{freezing|freezing}}	{{freezing|凍えている}}
+{{freezing|frozen}}	{{freezing|凍結}}
+{{O|shimmering}}	{{O|ゆらめき}}
+healing	回復中
+greased	油まみれ
+Your healing is interrupted!	回復が中断された！
+hooked	引っかけられている
+The poison begins to abate, but you still feel nauseous.	毒は引きはじめたが、まだ吐き気がする。
+{{g|illness}}	{{g|病気}}
+{{g|ill}}	{{g|病気}}
+You no longer feel ill.	もう具合は悪くない。
+immobilized	動けない
+incommunicado	音信不通
+{{C|interdicted}}	{{C|阻止}}
+{{r|callow}}	{{r|未熟}}
+{{lovesickness|lovesick}}	{{lovesickness|恋わずらい}}
+Though your affection for =object.a.name= endowed you with a certain wisdom, you no longer feel the tug on your heartstrings.	=object.a.name=への想いはあなたにある種の知恵を授けたが、もう心の琴線を引かれることはない。
+{{g|phased}}	{{g|位相ずれ}}
+{{Y|astrally tethered}}	{{Y|星幽につながれた}}
+{{y|astrally burdened}}	{{y|星幽の重荷}}
+Has trouble distorting spacetime in the local region.	このあたりでは時空をゆがめにくい。
+Cannot distort spacetime in the local region.	このあたりでは時空をゆがめられない。
+You try to push through the normality lattice, but it snaps back into place.	正常性の格子を押し破ろうとしたが、格子はぴしゃりと元に戻った。
+{{C|rebuked}}	{{C|叱責}}
+sprinting	疾走中
+{{G|You wake up peacefully.}}	{{G|安らかに目覚めた。}}
+You woke from a peaceful dream.	あなたは安らかな夢から目覚めた。
+You woke from a fitful dream.	あなたは寝苦しい夢から目覚めた。
+You lose {{rules|1}} point of Willpower permanently.	意志力が永続的に{{rules|1}}下がる。
+You are transported!	転送された！
+You are frozen solid!	凍りついて動けない！
+Oh, you died. That's okay. It's a very common occurance in the world of Qud.\n\nBecause the tutorial drops you off in Classic mode with permadeath, your character is wiped when you die.\n\nThe good news is: you get to make a whole new character! Now with a little more knowledge than you had before.	おっと、死んでしまいましたね。大丈夫です。Qud の世界ではごくありふれたことです。\n\nチュートリアルは、死ぬと終わりのクラシックモードで始まるので、死ぬとキャラクターは消えてしまいます。\n\nいい知らせもあります。まったく新しいキャラクターを作れるのです！ しかも、前より少し知識を増やした状態で。
+Next time, if you want a more forgiving mode of play, try Roleplay, which lets you checkpoint at settlements.\n\nOr try Wander mode, where most creatures are neutral to you and you gain experience via discovery instead of killing.\n\nOr keep playing Classic if the challenge appeals to you and you'd like to explore a breadth of character types.	次は、もっと寛容な遊び方がよければ、集落でチェックポイントを作れるロールプレイを試してみてください。\n\nあるいは、ほとんどの生き物が中立で、倒すかわりに発見で経験を得る放浪モードもあります。\n\n手ごたえが好みで、いろいろな種類のキャラクターを試したいなら、クラシックを続けるのもいいでしょう。
+Whatever you choose next, feel free to return to the tutorial if you need a refresher.\n\nLive and drink, friend!	次に何を選んでも、忘れたことがあれば、いつでもチュートリアルに戻ってきてください。\n\n生きて飲め、友よ！
+armor	鎧
+shield	盾
+object	物体
+item	アイテム
+Loading Mods.xml	Mods.xml を読み込み中
+I AM SATED, MORTAL. BEGONE.	我は満ちたり、定命の者よ。去れ。
+A "SATED" baetyl	「満ちたりた」ベテル
+{{W|a crumpled sheet of paper}}	{{W|くしゃくしゃの紙}}
+all four limbs of mine do long to run	この四肢がみな駆けたいと焦がれる
+weary mind cannot conceive of fun	疲れた心が楽しみを思い描けない
+I can feel my walls are closing in	四方の壁が迫ってくるのを感じる
+Hindriarch says all I do is sin	ヒンドリアークが私のすることはみな罪だと言う
+evil thoughts accost my blackened soul	邪な思いが黒ずんだ魂に襲いかかる
+splitting head feels much more like a hole	割れそうな頭がまるで穴のように思える
+spitting anger boils up in my blood	煮えたぎる怒りが血の中で沸き立つ
+hardened heart despises all of Qud	かたくなな心が Qud のすべてを憎む
+my mind does all grievances rehash	心があらゆる不満を蒸し返す
+Hindriarch treats kendren like they're trash	ヒンドリアークがケンドレンをごみのように扱う
+this cruel world does bring me sad and low	この残酷な世界が私を悲しく沈ませる
+there's a line I clearly cannot tow	どうしても従えない一線がある
+your sparring axeblade parts the air	あなたの稽古の斧刃が空を裂く
+you run your fingers through your hair	あなたが指で髪をかき上げる
+you look at me with those sweet eyes	あなたがその甘い目で私を見る
+you're close enough to tantalize	あなたが心をくすぐるほど近くにいる
+you stand, resplendent and refined	あなたが輝くように気高く立つ
+I think perhaps you could be mine	あなたは私のものになるかもしれないと思う
+your armor glints under the sun	あなたの鎧が日差しにきらめく
+our hearts both beat in time as one	ふたりの心臓がひとつになって脈打つ
+you take my hand, yours rough but warm	あなたがごつごつした、でも温かい手で私の手を取る
+my eyes, unbidden, trace your form	私の目が思わずあなたの姿をなぞる
+my heart ascends the spindle's height	私の心はスピンドルの高みへと昇る
+I know that everything's all right	すべてうまくいくと分かる
+a happy smile comes to my face	うれしい笑みが顔に浮かぶ
+I think that I might find my place	私の居場所が見つかる気がする
+I feel the gentle warmth of love	愛のやさしいぬくもりを感じる
+I hope that we could be enough	ふたりでいれば足りると願う
+I feel a tingle on my skin	肌がぞくりとうずく
+my heart scarce knows where to begin	心は何から始めればいいのかも分からない
+my breath comes, like my heart, too quick	息が、胸の鼓動と同じく速くなる
+I see you and become lovesick	あなたを見て恋わずらいになる
+tended fields of lah	ラーの畑の手入れ
+felling trees by saw	のこぎりでの木こり
+eating in a yurt	ユルトでの食事
+farming 'til we hurt	体を痛めるまでの畑仕事
+stripping watervine	ウォーターヴァインの皮むき
+claiming to be fine	平気なふり
+putting safety first	安全第一
+planning for the worst	最悪への備え
+gath'ring morning dew	朝露集め
+fearing what is new	新しいものへの恐れ
+ease us when we hurt	痛むときに慰め
+to the past revert	昔に戻り
+treat us like their own	わが子のように扱い
+melt their hearts of stone	石の心を溶かし
+let me be myself	私を私のままでいさせ
+look out for our health	私たちの体を気づかい
+see that life needs love	生きるには愛が要ると認め
+ever be enough	満ち足り
+offer me your hand	手を差しのべ
+ever understand	分かり
+However can I tell my aching heart	痛むこの心にどう告げればいいのだろう
+that our remaining years will be apart?	残りの年月をふたり離れて過ごすと？
+Although I may succumb to nature's fang,	自然の牙に倒れることになろうとも、
+my heart needs more than one square parasang.	私の心には1平方パラサングでは足りない。
+But I must leave you if you won't concede	けれど、あなたが認めないなら、私は去るしかない
+that death will find me should I stay unfreed.	ここに縛られたままなら、死が私を見つけると。
+Now knowing I must go and you must stay	私は行かねばならず、あなたは残らねばならないと知った今
+it makes my tender heartstrings start to fray.	私のやさしい心の琴線はほつれはじめる。
+To know I cannot stay, and you can't leave	私は残れず、あなたは去れないと知って
+I'm left with no recourse except to grieve.	残されたのは、ただ嘆くことだけ。
+When =a1=	=a1=とき
+and =b1=	そして=b1=とき
+When =a2=	=a2=とき
+and =b2=	そして=b2=とき
+But then =c1=	けれど=c1=
+and so =d1=	だから=d1=
+So as =c2=	そして=c2=
+That's when =d2=	そのとき=d2=
+What need have we for =e1=	=e1=など何になろう
+Our parents will not =f1=	親たちは=f1=はしない
+What do we gain from =e2=	=e2=で何が得られよう
+Our village shall not =f2=	村は=f2=はしない
+You are in no shape to start a conversation.	会話を始められる状態ではない。
+You hear a muffled grunting coming from inside the block of ice.	氷の塊の中から、くぐもったうめき声が聞こえる。
+Abilities	アビリティ
+Maneuvers	戦技
+Mental Mutations	精神の突然変異
+Physical Mutations	身体の突然変異
+Stances	構え
+Tonics	トニック
+You cannot do that on the world map.	ワールドマップではそれはできない。
+animated	動く
+=occupant.name's= burrow	=occupant.name=の巣穴
+You miss!	外れた！
+Your health is too weak to do that.	体力が弱りすぎていて、それはできない。
+You violated the covenant of the water ritual and killed your bonded kith. You are cursed.\n\n	あなたは水の儀式の契りを破り、絆を結んだ仲間を殺した。あなたは呪われた。\n\n
+Tumescent	水ぶくれ
+Quenched	潤っている
+Thirsty	喉が渇いた
+Parched	からから
+Dehydrated	脱水
+Sated	満腹
+Hungry	空腹
+Anomaly Fumigator	異常燻蒸器
+[{{W|Implant}}] -	[{{W|インプラント}}] -
+Neutral	中立
+You stumble upon some flattened remains.	ぺしゃんこになった亡骸に行き当たった。
+You stumbled upon some flattened remains.	あなたはぺしゃんこになった亡骸に行き当たった。
+You can't exit here.	ここからは出られない。
+{{painted|painted}}	{{painted|描かれた}}
+{{engraved|engraved}}	{{engraved|彫られた}}
+You are teleported to an exit.	出口へ転送された。
+Choose a desecration liquid	冒涜に使う液体を選ぶ
+You're lost! Regain your bearings by exploring your surroundings.	道に迷った！ 周りを探索して方角を取り戻そう。
+You feel sick.	気分が悪い。
+{{K|unpowered}}	{{K|電力なし}}
+There's nothing you can interact with.	触れられるものが何もない。
+There's nothing to take.	取れるものが何もない。
+That is not owned by you. Are you sure you want to take it?	それはあなたの持ち物ではない。本当に取りますか？
+How many do you want to drop?	いくつ捨てますか？
+Blow Aji Conch	アジの法螺貝を吹く
+There's nothing viable to animate here.	ここには命を吹き込めるものがない。
+Choose an object to animate.	命を吹き込む物を選んでください。
+You can't animate an object that already has a brain.	すでに脳を持つ物には命を吹き込めない。
+The protective force of the cherubim prevents you from opening the ark.	ケルビムの守りの力に阻まれ、箱舟を開けられない。
+The ark was broken.	箱舟は壊れていた。
+The North Sheva superstrate evanesces, and the latches that prevent descent unlock.	北シェヴァの上層が消え失せ、降下を阻んでいた留め金が外れた。
+Robber chimes ring through the vault, and you hear the grating of stone on stone as the other imperial reliquaries slide into the unreachable recesses of the Tomb.	盗人除けの鐘が保管庫じゅうに鳴り響き、ほかの皇帝の聖遺物箱が石と石のこすれる音を立てて、墓所の手の届かない奥へと滑り込んでいった。
+The protective force of the cherubim prevents =subject.the.name= from taking anything from the reliquary.	ケルビムの守りの力に阻まれ、=subject.the.name=は聖遺物箱から何も取り出せない。
+What do you want to draw?	何を描きますか？
+What color do you want to draw with?	何色で描きますか？
+Color	色
+You're not talented enough to draw that.	それを描けるほどの腕はない。
+You draw a pretty picture.	きれいな絵を描いた。
+The picture stretches into the 3rd dimension and becomes real.	絵が3次元へと伸び広がり、本物になった。
+From across the psychic sea, you feel the glare of unseen eyes. Someone is disappointed in you.	精神の海の向こうから、見えない目ににらまれているのを感じる。誰かがあなたに失望している。
+You already know that recipe!	そのレシピはもう知っている！
+Medium	中
+Low	低
+You can't engrave with hostiles nearby.	近くに敵がいるあいだは彫り込めない。
+Choose a body part to engrave.	彫り込む体の部位を選んでください。
+Describe your engraving. For example: "a tiny snail".	彫り込む絵を説明してください。例: 「小さなカタツムリ」
+[chapter unspecified]	[章の指定なし]
+Choose a faction's chapter to insert your good deed.	善行を書き入れる勢力の章を選んでください。
+{{fiery|flaming}}	{{fiery|炎をまとった}}
+The {{B|force bubble}} snaps off.	{{B|力場の泡}}がぱちんと消えた。
+The infected crust of skin on =subject.the.name's:withTitles= =part.ordinalName= loosens and breaks away.	=subject.the.name:withTitles=の=part.ordinalName=にあった、感染した皮膚のかさぶたがゆるみ、はがれ落ちた。
+To the dismay of fungi everywhere, you cured the =object.name|strip= infection on your =part.ordinalName=.	あらゆる菌類を落胆させたことに、あなたは=part.ordinalName=の=object.name|strip=の感染を治した。
+Puff Spores	胞子を吹き出す
+Obliterate all nearby members of what faction?	近くにいる、どの勢力の者をすべて消し去りますか？
+{{graffitied|graffitied}}	{{graffitied|落書きされた}}
+There is nothing left to harvest.	もう収穫できるものがない。
+{{icy|icy}}	{{icy|氷の}}
+You have no bodily tether to recoil.	引き戻す先の、体のつなぎ紐がない。
+You are stuck in a remote pocket dimension and cannot recoil out.	遠く離れたポケット次元に閉じ込められていて、引き戻しで抜け出せない。
+You activate the recoiler.	リコイラーを起動した。
+dim	薄暗い
+Thah gifted you a miraculous sculpture for helping the slynth.	スリンスを助けたお礼に、タハが不思議な彫刻を贈ってくれた。
+Quicken Mind	精神加速
+You are quickened with creative energy! The =cooldowns.pluralize:cooldown= on =cooldowns.andList= =cooldowns.pluralize:is:are= refreshed.	創造の力で頭が冴えわたった！ =cooldowns.andList=の再使用待ちが解消した。
+copper	銅
+silver	銀
+gold	金
+agate	瑪瑙
+jasper	碧玉
+amethyst	紫水晶
+sapphire	サファイア
+emerald	エメラルド
+peridot	ペリドット
+{{Y|reflectively shielded}}	{{Y|反射シールド中}}
+You're too confused to do that.	混乱していて、それはできない。
+You can't repair that.	それは修理できない。
+You can't repair with hostile creatures nearby.	敵対する生き物が近くにいるあいだは修理できない。
+Power Skate	パワースケート
+Rocket Jump	ロケットジャンプ
+The metal satchel opens, folds itself inside out, and transforms into a contraption studded with pinions and drills. It starts to burrow into the ground.	金属のかばんが開き、裏返しに折りたたまれて、歯車とドリルを突き出した仕掛けに姿を変えた。それは地面を掘り進みはじめた。
+Activate Flume-Flier	フルーム・フライヤーを起動
+Activate Stopsvalinn	ストップスヴァリンを起動
+Choose a body part to tattoo.	入れ墨を彫る体の部位を選んでください。
+Describe your tattoo. For example: "a tiny snail".	入れ墨の絵を説明してください。例: 「小さなカタツムリ」
+Choose a primary color.	主な色を選んでください。
+Choose a secondary color.	二つめの色を選んでください。
+You can't teleport with hostiles nearby!	近くに敵がいるあいだはテレポートできない！
+You can't dominate someone you are already dominating.	すでに支配している相手は支配できない。
+You can't do that.	それはできない。
+Set target temperature.	目標の温度を設定してください。
+{{R|Fraudulent}} {{W|ONEness}} is taught by {{O|evil}} {{G|educators}}! Nothing happens!	{{O|邪悪な}}{{G|教師}}が説く{{W|一体性}}は{{R|まやかし}}だ！ 何も起こらない！
+lit	火のついた
+Your torch burns out!	松明が燃え尽きた！
+liquid-covered	液体まみれの
+stained	染みのついた
+=volume.liquid.stain.name#primary=-and-=volume.liquid.stain.name#secondary=-stained	=volume.liquid.stain.name#primary=と=volume.liquid.stain.name#secondary=の染みのついた
+Water Containers	水の容器
+deep	深い
+[empty, sealed]	[空、封印]
+[empty]	[空]
+[sealed]	[封印]
+[auto-collecting]	[自動で集める]
+Light scatters off the surface of the wide and yawning pool and gets lost in its depths.	広く口を開けた水たまりの水面で光が散り、深みへと消えていく。
+Liquid pools into a cistern of air and ground.	液体が、空気と地面でできた水槽にたまっている。
+Liquid dots the ground in shallow pools.	液体が浅い水たまりとなって地面に点々と広がっている。
+You are unable to drink that.	それは飲めない。
+You are unable to drink liquids.	液体を飲めない。
+Are you sure you want to drink that?	本当にそれを飲みますか？
+It's fizzy.	しゅわしゅわする。
+It's empty, there's nothing left to drink!	空っぽだ。飲めるものが残っていない！
+You have no containers to pour from.	注ぎ出せる容器を持っていない。
+[Select a container to fill from]	[注ぎ出す容器を選ぶ]
+mess	汚れ
+Pour	注ぐ
+Bandage whom?	誰に包帯を巻きますか？
+This weapon deals =damageroll= =elementaltype|lower= damage on hit.	この武器は命中時に=damageroll=の=elementaltype|lower=ダメージを与える。
+This weapon deals =damageroll= =elementaltype|lower= damage on hit =chance=% of the time.	この武器は=chance=%の確率で、命中時に=damageroll=の=elementaltype|lower=ダメージを与える。
+Choose a style	持ち方を選んでください
+{{Y|airfoil}}	{{Y|翼型}}
+When powered, discharges a clockwork beetle friend on hit. Drains cell power quickly.	電源が入っていると、命中時にぜんまい仕掛けの甲虫の仲間を放つ。電池の電力を急速に消費する。
+{{biomech|biomech}}	{{biomech|生体機械}}
+Whenever you're about to take avoidable damage, there's =chance.a.number=% chance you blink away instead.	避けられるダメージを受けそうになるたび、=chance.a.number=%の確率で、かわりに瞬間移動して逃れる。
+cleats	スパイク
+co-processor	コプロセッサー
+counterweighted	釣り合いおもり付き
+Counterweighted: Adds a bonus to hit.	釣り合いおもり付き: 命中にボーナスを加える。
+{{biomech|cybrid}}	{{biomech|サイブリッド}}
+{{K|desecrated}}	{{K|冒涜された}}
+You aren't familiar enough with any creatures to make a disguise.	変装を作れるほどよく知っている生き物がいない。
+Choose a disguise to make.	作る変装を選んでください。
+You are already wearing a disguise.	すでに変装している。
+{{displacer|displacer}}	{{displacer|転位}}
+You are suddenly elsewhere!	突然、別の場所にいた！
+drum-loaded	ドラム弾倉
+{{electrical|electrified}}	{{electrical|帯電}}
+{{extradimensional|extradimensional}}	{{extradimensional|異次元}}
+Pick item	アイテムを選ぶ
+{{feathered|feathered}}	{{feathered|羽根飾り}}
+Fitted with filters: This item protects against breathing in dangerous gases.	フィルター付き: このアイテムは危険なガスを吸い込むのを防ぐ。
+{{m|gesticulating}}	{{m|身ぶり}}
+gigantic	巨大な
+glass	ガラス
+Electromagnetic shielding: This item is immune to electromagnetic pulses and magnetic pull.	電磁シールド: このアイテムは電磁パルスと磁力による引き寄せを受けない。
+homing	追尾
+{{c|high-capacity}}	{{c|大容量}}
+High-capacity: This item has increased charge capacity.	大容量: このアイテムは充電できる量が増えている。
+[{{illuminated|illuminated}}]	[{{illuminated|彩飾}}]
+{{Y|induction}}	{{Y|誘導}}
+{{c|jacked}}	{{c|ジャック付き}}
+jewel-encrusted	宝石ちりばめ
+Jewel-Encrusted: This item is much more valuable than usual and grants the wearer =amount.signed= reputation with water barons.	宝石ちりばめ: このアイテムは普通よりはるかに価値が高く、身につけると水男爵たちからの評判が=amount.signed=になる。
+{{lacquered|lacquered}}	{{lacquered|漆塗り}}
+{{lanterned|lanterned}}	{{lanterned|ランタン付き}}
+ [empty]	 [空]
+magnetized	磁化
+{{Y|masterwork}}	{{Y|名品}}
+{{Y|mercurial}}	{{Y|マーキュリアル}}
+{{c|metered}}	{{c|計量器付き}}
+{{m|morphogenetic}}	{{m|形態形成}}
+Morphogenetic: When powered and used to perform a successful, damaging hit, this weapon attempts to daze all other creatures of the same species as your target on the local map. Compute power on the local lattice increases the strength of this effect.	形態形成: 電源が入った状態でダメージを与える攻撃を当てると、この武器はこの地図にいる、目標と同じ種のほかのすべての生き物を朦朧とさせようとする。周囲の格子の計算力が高いほど、効果が強まる。
+{{K|nanon}}	{{K|ナノン}}
+{{r|nav}}	{{r|ナビ}}
+{{K|nulling}}	{{K|無効化}}
+{{overloaded|overloaded}}	{{overloaded|過負荷}}
+padded	詰め物入り
+{{K|phase-conjugate}}	{{K|位相共役}}
+Phase-conjugate: This explosive shifts phase immediately before detonating.	位相共役: この爆発物は爆発する直前に位相をずらす。
+{{phase-harmonic|phase-harmonic}}	{{phase-harmonic|位相調和}}
+Phase-Harmonic: This weapon can affect both in-phase and out-of-phase objects.	位相調和: この武器は、位相が合っている物にもずれている物にも作用する。
+piping	パイピング
+{{polarized|polarized}}	{{polarized|偏光}}
+{{psionic|psionic}}	{{psionic|サイオニック}}
+Quantum reverb: When fired, this weapon creates a hologram of its wielder who continues to fire along the same path.	量子残響: 発射すると、この武器は使い手のホログラムを作り出し、ホログラムは同じ道筋に沿って撃ち続ける。
+{{C|radio-powered}}	{{C|無線給電}}
+Radio-powered: This item can be recharged via broadcast power.	無線給電: このアイテムは送信された電力で充電できる。
+{{B|recycling}}	{{B|リサイクル}}
+{{refractive|refractive}}	{{refractive|屈折}}
+reinforced	補強
+{{scaled|scaled}}	{{scaled|うろこ飾り}}
+scoped	スコープ付き
+{{Y|serra{{R|t}}ed}}	{{Y|鋸{{R|刃}}}}
+sharp	鋭利
+{{G|six-fingered}}	{{G|六本指}}
+Six-Fingered: +1 Agility	六本指: 敏捷+1
+slender	細身
+{{snail-encrusted|snail-encrusted}}	{{snail-encrusted|カタツムリまみれ}}
+Snail-Encrusted: This item is crawling with tiny snails and grants the wearer reputation with mollusks.	カタツムリまみれ: このアイテムには小さなカタツムリがはい回っていて、身につけると軟体動物からの評判が上がる。
+Snail-Encrusted: This item is crawling with tiny snails and grants the wearer =amount.signed= reputation with mollusks.	カタツムリまみれ: このアイテムには小さなカタツムリがはい回っていて、身につけると軟体動物からの評判が=amount.signed=になる。
+{{spiked|spiked}}	{{spiked|とげ付き}}
+spring-loaded	ばね仕掛け
+Spring-loaded: This item grants bonus move speed.	ばね仕掛け: このアイテムは移動速度にボーナスを与える。
+sturdy	頑丈
+Fitted with suspensors: When powered, this item is weightless.	サスペンサー付き: 電源が入っていると、このアイテムは重さがなくなる。
+a gemstone	宝石
+two-faced	二つの顔
+visored	バイザー付き
+willowy	しなやか
+{{c|wired}}	{{c|配線}}
+{{Y|wooly}}	{{Y|毛織り}}
+Your chance to block with shields is increased by 25%.	盾で防ぐ確率が25%上がる。
+You feel like you forgot something important.	何か大事なことを忘れた気がする。
+This place feels vaguely familiar.	この場所には、なんとなく見覚えがある。
+Soaked	ずぶぬれ
+Wet	ぬれている
+Moist	しっとり
+Dry	乾いている
+Desiccated	干からびている
+You feel your bones fracture.	骨が折れるのを感じた。
+Ugh, you feel sick.	うっ、気分が悪い。
+{{c|You sense a sinister presence nearby.}}	{{c|近くに邪悪な気配を感じる。}}
+It's evil you.	邪悪なあなたです。
+Your head is too sensitive to wear that.	頭が過敏で、それはかぶれない。
+Your focus slips, causing you to dent spacetime in the local region.	集中が途切れ、このあたりの時空をへこませてしまった。
+Beguile Creature	生き物を魅惑する
+Burgeoning	繁茂
+Clairvoyance	千里眼
+Confusion	混乱
+Chill	冷却
+Disintegration	分解
+Dominate Creature	生き物を支配する
+{{r|Your mind is stranded here.}}	{{r|あなたの精神はここに取り残された。}}
+Your mind was stranded inside =subject.refname:withIndefiniteArticle:withTitles|strip=.	あなたの精神は=subject.refname:withIndefiniteArticle:withTitles|strip=の中に取り残された。
+Kindle	着火
+Ley Shift	レイの移動
+Syphon Vim	活力吸収
+No one is there for you to syphon vim from.	活力を吸い取れる相手がそこにいない。
+Lase	レーザー照射
+The darkness absorbs the laser beam.	闇がレーザー光線を吸い込んだ。
+Ambient Light	周囲の光
+You feel a small ripple in space and time.	空間と時間にかすかなさざ波を感じる。
+Too far! The aggregate mind is stretched to gossamers, and even the closest mind is too far away.	遠すぎる！ 集合精神はくもの糸のように引き伸ばされ、いちばん近い精神さえ遠すぎる。
+{{G|You innervate your mind at someone's expense.}}	{{G|誰かを犠牲にして、自分の精神を奮い立たせた。}}
+Tap the Mass Mind	集合精神を利用する
+Your focus returns to the present.	意識が現在に戻った。
+Your precognition is about to run out. Would you like to return to the start of your vision?	予知がもうすぐ尽きる。見えた未来の始まりに戻りますか？
+You are already within a precognitive vision.	すでに予知の中にいる。
+You peer into the future.	未来をのぞき込んだ。
+You sense a subtle psychic disturbance.	かすかな精神の乱れを感じた。
+You cannot access someone else's precognitive vision.	他人の予知には入り込めない。
+You sense your imminent demise. Would you like to return to the start of your vision?	差し迫った死を感じる。見えた未来の始まりに戻りますか？
+Precognition - Start vision	予知 - 未来視を始める
+Precognition - End vision	予知 - 未来視を終える
+Do you want to continue despite being unable to use Psychometry?	サイコメトリーを使えないが、それでも続けますか？
+Psychometry	サイコメトリー
+Toast	あぶる
+Space-Time Vortex	時空の渦
+locked in psychic battle	精神の戦いに囚われている
+Your concentration slips and the channel dissipates.	集中が途切れ、つながりが消えた。
+Your sense of self is pulled apart by what feels like a billion years of geologic pressure.	何十億年分もの地質の圧力のようなものに、自我が引き裂かれた。
+Your head explodes!	頭が破裂した！
+Are you sure you want to sunder your own mind?	本当に自分の精神を破壊しますか？
+You cannot sufficiently grasp the mind there to sunder it.	そこにいる精神を、破壊できるほどしっかりとつかめない。
+There's no target with a mind there.	そこには精神を持つ目標がいない。
+That target is already locked in psychic battle!	その目標はすでに精神の戦いに囚われている！
+Telepathy	テレパシー
+Teleport	テレポート
+You are shunted to another location!	別の場所へ押し出された！
+You teleport!	テレポートした！
+Temporal Fugue	時間遁走
+Spit Acid	酸を吐く
+Breathe Confusion Gas	混乱ガスを吐く
+Breathe Corrosive Gas	腐食性ガスを吐く
+Breathe Fire	炎を吐く
+Breathe Ice	氷を吐く
+Breathe Normality Gas	正常性ガスを吐く
+Breathe Poison Gas	毒ガスを吐く
+Breathe Sleep Gas	睡眠ガスを吐く
+Breathe Stun Gas	スタンガスを吐く
+You are already burrowed.	すでに潜っている。
+Burrow	潜る
+Scintillate	明滅
+You can't scintillate again so soon.	そんなにすぐまた明滅することはできない。
+You're not under enough stress to scintillate.	明滅するほどの重圧を受けていない。
+You feel uneasy.	落ち着かない気分だ。
+Fear Aura	恐怖のオーラ
+Infiltrate	潜入
+Magnetic Pulse	磁気パルス
+Spin Webs	糸を張る
+You don't have a tongue!	舌がない！
+There are no creatures in range.	届く範囲に生き物がいない。
+Tongue	舌
+Waveform Dash	波形ダッシュ
+Your adrenaline subsides.	アドレナリンが引いていった。
+Release Adrenaline	アドレナリンを放出
+{{R|adrenaline flowing}}	{{R|アドレナリン放出中}}
+You can't excavate with hostiles nearby.	近くに敵がいるあいだは掘れない。
+You can't excavate the sky!	空は掘れない！
+carapace	甲殻
+Discharge	放電
+Power Devices	機器に給電
+Emit Pulse	パルスを放つ
+Knit Frosty Webs	霜の網を編む
+Puff	ぷっと吹く
+Release Sleep Gas	睡眠ガスを放つ
+Release Corrosive Gas	腐食性ガスを放つ
+Release Plasma	プラズマを放つ
+Release Poison Gas	毒ガスを放つ
+Release Defoliant	枯葉剤を放つ
+Release Fungicide	殺菌剤を放つ
+Release Confusion Gas	混乱ガスを放つ
+Release Normality Gas	正常性ガスを放つ
+Release Glitter Dust	きらめく粉を放つ
+You do that with ease.	難なくやってのけた。
+Spit Liquid	液体を吐く
+metamorphed	変身中
+That creature is of too high a level to duplicate!	その生き物はレベルが高すぎて複製できない！
+Take Root	根を張る
+Phase	位相移動
+Bask	日光浴
+{{G|You were decapitated, but a new head regrew immediately!}}	{{G|首をはねられたが、すぐに新しい頭が生えてきた！}}
+Spit Slime	粘液を吐く
+Sting	刺す
+There is no one there you can sting.	そこには刺せる相手がいない。
+There is no one there to sting.	そこには刺す相手がいない。
+poisonous	毒のある
+confusing	混乱させる
+paralyzing	麻痺させる
+You can only teleport to a place you have seen before!	テレポートできるのは、前に見たことのある場所だけだ！
+You may only teleport into an empty square!	テレポートできるのは、何もないマスだけだ！
+Notes added.	メモを追加した。
+Notes removed.	メモを消した。
+No notes found.	メモがない。
+{{auroral|auroral}}	{{auroral|オーロラの}}
+Ammo	弾薬
+Applicators	塗布薬
+Armor	鎧
+Books	本
+Clothes	衣服
+Corpses	死体
+Creatures	生き物
+Crystal	結晶
+Cybernetic Implants	サイバネティック・インプラント
+Data Disks	データディスク
+Energy Cells	エネルギーセル
+Food	食べ物
+Fungus	菌類
+Grenades	手榴弾
+Light Sources	光源
+Meds	薬
+Melee Weapons	近接武器
+Missile Weapons	射撃武器
+Natural Armor	天然の鎧
+Natural Missile Weapon	天然の射撃武器
+Natural Weapons	天然の武器
+Plants	植物
+Projectiles	弾
+Quest Items	クエストアイテム
+Scrap	くず
+Shields	盾
+Thrown Weapons	投擲武器
+Tools	道具
+Trade Goods	交易品
+Trinkets	小物
+Unknown	不明
+disassemble cell	電池を分解する
+Death has no meaning here.	ここでは死に意味はない。
+That was awful!	ひどいもんだった！
+Your friends may lease the Spindle, as we agreed.	約束どおり、あなたの友人たちはスピンドルを借り受けてよい。
+The pact is struck. The Barathrumites may lease control of the Spindle, and all the attending factions owe a debt to Asphodel.	盟約は結ばれた。バラサラム派はスピンドルの管理を借り受けてよく、出席したすべての勢力はアスフォデルに借りができた。
+The pact is struck. The Barathrumites may lease control of the Spindle, and the chosen factions owe a debt to Asphodel.	盟約は結ばれた。バラサラム派はスピンドルの管理を借り受けてよく、選ばれた勢力はアスフォデルに借りができた。
+The pact is struck. The Barathrumites may lease control the Spindle.	盟約は結ばれた。バラサラム派はスピンドルの管理を借り受けてよい。
+You ponder how best to sow chaos with your words.	言葉でどう混乱の種をまくのがいちばんか、思いを巡らせた。
+Asphodel yells, '{{R|You ruined the First Council of Omonporch, you barbaric lout!}}'	アスフォデルが叫んだ。「{{R|オモンポーチの第一回評議会を台なしにしおって、この野蛮な無作法者め！}}」
+You don't have enough allied factions. Come back when you're favored by {{C|4}} or more factions.	味方の勢力が足りない。{{C|4}}つ以上の勢力に好かれてから、また来なさい。
+Shields only grant their AV when you successfully block an attack.	盾の AV は、攻撃を防いだときにだけ効く。
+Axe (cleaves armor on critical hit)	斧（会心の一撃で装甲を裂く）
+Decapitate	斬首
+Dismember	四肢切断
+There's nothing there you can dismember.	そこには切断できるものがない。
+There's nothing there to dismember.	そこには切断するものがない。
+You aren't hungry. Instead, you relax by the warmth of the fire.	お腹は空いていない。かわりに、火のぬくもりでくつろいだ。
+You don't have the Cooking and Gathering skill.	料理と採集の技能を持っていない。
+You don't have anything to preserve.	保存するものを持っていない。
+Choose exotic foods to preserve.	保存する珍しい食べ物を選んでください。
+Choose ingredients to cook with.	料理に使う材料を選んでください。
+You let inspiration guide you toward a mouthwatering dish.	ひらめきに身を任せ、よだれの出そうな料理を目指した。
+Yes	はい
+No	いいえ
+You don't know any recipes.	レシピを知らない。
+Choose a recipe	レシピを選んでください
+Cook	料理する
+Are you sure you want to forget this recipe?	本当にこのレシピを忘れますか？
+You can't cook with hostile creatures nearby.	敵対する生き物が近くにいるあいだは料理できない。
+unknown	不明
+You staunch your wounds, though some are too deep to treat.	傷の血を止めたが、深すぎて手当てできないものもある。
+You staunch your wounds.	傷の血を止めた。
+You are not bleeding.	出血していない。
+Neither you nor any of your nearby companions are bleeding.	あなたも、近くの仲間も、誰も出血していない。
+The poison affecting you is too strong to be cured by your nostrums.	あなたを冒している毒は強すぎて、手持ちの薬では治せない。
+The poison affecting you and your companions is too strong to be cured by your nostrums.	あなたと仲間を冒している毒は強すぎて、手持ちの薬では治せない。
+You are not poisoned.	毒に冒されていない。
+Neither you nor any of your nearby companions are poisoned.	あなたも、近くの仲間も、誰も毒に冒されていない。
+You are not ill.	病気ではない。
+Neither you nor any of your nearby companions are ill.	あなたも、近くの仲間も、誰も病気ではない。
+You are not suffering from the onset of a disease.	病気の兆しは出ていない。
+Neither you nor any of your nearby companions are suffering from the onset of a disease.	あなたも、近くの仲間も、誰も病気の兆しは出ていない。
+Butcher Corpses	死体を解体する
+{{M|inspired}}	{{M|ひらめき}}
+Harvest Plants	植物を収穫する
+Catapult	投げ飛ばす
+You are frenzied by the howl!	遠吠えで逆上した！
+Howl	遠吠え
+There is nothing for you to submerge in here.	ここには潜れるものがない。
+=pool.Does:are= too shallow for you to submerge in.	=pool.T=は浅すぎて潜れない。
+You cannot do that right now.	今はそれはできない。
+Submerge	潜水
+You must have a cudgel equipped in your primary hand to conk.	脳天打ちをするには、利き手に棍棒を装備している必要がある。
+Conk	脳天打ち
+There's nothing there you can conk.	そこには脳天打ちできるものがない。
+Cudgel (dazes on critical hit)	棍棒（会心の一撃で朦朧とさせる）
+Slam what?	何を叩きつける？
+Slam	叩きつけ
+demolishing	粉砕中
+You must have a cudgel equipped in your primary hand to demolish things.	物を粉砕するには、利き手に棍棒を装備している必要がある。
+Demolish	粉砕
+Dig to where?	どこへ掘る？
+Sweep	掃射
+Multiweapon Expertise	多武器の熟達
+Multiweapon Mastery	多武器の極意
+Flurry	乱撃
+Berate whom?	誰を罵倒する？
+=subject.Does:attempt= to shame =object.the.name= with =subject.possessive= words, but =object.it.does:are= already shamed.	=subject.T=は言葉で=object.the.name=を辱めようとしたが、=object.the.name=はすでに辱められている。
+Berate	罵倒
+=subject.Does:assume= an intimidating posture.	=subject.T=は威嚇の構えをとった。
+Intimidate	威嚇
+Menacing Stare	威圧の眼差し
+=subject.Does:stare:withTitles= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly.	=subject.T=は=targets.andList:withTitles:definiteArticles:reflexive=を威圧するようににらみつけた。
+Proselytize	勧誘
+Who would you like to proselytize?	誰を勧誘しますか？
+Rebuke Robot	ロボットを叱責
+You cannot rebuke without a tongue.	舌がなければ叱責できない。
+There is nothing there to rebuke.	そこには叱責する相手がいない。
+Your argument does not compute.	あなたの言い分は演算できない。
+Amputate whose limb?	誰の肢を切除する？
+Amputate which limb?	どの肢を切除する？
+Amputate Limb	肢の切除
+Akimbo	二丁拳銃
+Mark Target	標的を定める
+You lose sight of your mark.	標的を見失った。
+Your tracking of your mark has been disrupted.	標的の追跡が妨げられた。
+You do not have a bow or rifle equipped!	弓もライフルも装備していない！
+\nDV penalty and no jumping removed due to Hurdle skill.	\n障害越えの技能のおかげで、DV のペナルティとジャンプ不可がなくなる。
+You muster your will and shake off some of your confusion.	意志を奮い起こし、混乱をいくらか振り払った。
+You muster your will and shake off your confusion.	意志を奮い起こし、混乱を振り払った。
+You are already meditating.	すでに瞑想している。
+Meditate	瞑想
+Shield Wall	盾の壁
+{{C|hobbled}}	{{C|足を傷めた}}
+You must have a short blade equipped in your primary hand to hobble.	足払い斬りをするには、利き手に短剣を装備している必要がある。
+Hobble	足払い斬り
+There's nothing there to hobble.	そこには足払い斬りをする相手がいない。
+Rejoinder	切り返し
+Shank	刺し込み
+There's nothing there you can shank.	そこには刺し込める相手がいない。
+There's nothing there to shank.	そこには刺し込む相手がいない。
+You must have a short blade equipped to shank.	刺し込みをするには短剣を装備している必要がある。
+Short Blades (causes bleeding on critical hit)	短剣（会心の一撃で出血させる）
+Single Weapon Fighting	単一武器戦闘
+cudgel	棍棒
+axe	斧
+pistol	拳銃
+bow and rifle	弓とライフル
+heavy weapon	重火器
+{{R|impaled}}	{{R|串刺し}}
+Make Camp	野営
+ruins	遺跡
+desert canyons	砂漠の峡谷
+salt marsh	塩沼
+jungle	ジャングル
+Charge	突撃
+Juke	すり抜け
+Juke where?	どこへすり抜ける？
+Sprint	疾走
+That isn't an energy cell and does not have a rechargeable capacitor.	それはエネルギーセルではなく、充電できるコンデンサーも入っていない。
+You have no items that require charging.	充電が必要なアイテムを持っていない。
+Select an item to charge.	充電するアイテムを選んでください。
+Recharge	充電
+Rifle through Trash	ごみをあさる
+You fall down a deep shaft!	深い縦穴に落ちた！
+You fall downward!	下へ落ちた！
+<more...>	<続き……>
+Bey Lah	ベイ・ラー
+It's negative you.	負のあなたです。
+That is not owned by you. Are you sure you want to open it?	それはあなたの持ち物ではない。本当に開けますか？
+You maintain your balance and kick the eel away.	体勢を保ち、ウナギを蹴り飛ばした。
+You maintain your balance and shake the eel off.	体勢を保ち、ウナギを振り払った。
+You discovered the Hydropon.	あなたはハイドロポンを見つけた。
+Hydropon	ハイドロポン
+Choose artifacts to throw down the well.	井戸に投げ込む遺物を選んでください。
+ruined mural slate	壊れた壁画の石板
+blank mural slate	何も描かれていない壁画の石板
+The security door unlocks with a loud clank and swings open.	保安扉が大きなガチャンという音とともに解錠され、開いた。
+The security door swings closed and locks with a loud clank.	保安扉が閉まり、大きなガチャンという音とともに施錠された。
+Nothing seems to happen when you hit the switch.	スイッチを押しても何も起こらないようだ。
+The chrome platform begins to hum as it ascends into the darkness.	クロームの台がうなりを上げはじめ、闇の中へと昇っていく。
+The chrome platform begins to hum as it descends into the darkness.	クロームの台がうなりを上げはじめ、闇の中へと降りていく。
+You hear a loud click from across the room.	部屋の向こうから大きなカチッという音が聞こえた。
+You hear a distant click.	遠くでカチッという音が聞こえた。
+You are sucked through the surface of the sphere!	球の表面へと吸い込まれた！
+You lose your way beneath a dense canopy of spores.	胞子の厚い天蓋の下で道に迷った。
+The spaceship's launch sequence has already begun.	宇宙船の発射手順はすでに始まっている。
+The spaceship is already traversing the void.	宇宙船はすでに虚空を渡っている。
+The spaceship can't launch from here.	宇宙船はここからは発射できない。
+Exodus launch sequence initiated!	エクソダスの発射手順を開始した！
+Exodus launch in 10...	エクソダス発射まで10……
+The moors rattle and a marble brick crumbles as a starship takes off.	荒れ地が揺れ、大理石のれんがが崩れ落ちて、星船が飛び立った。
+There is no starship to enter. The docking bay is empty.	乗り込める星船がない。発着場は空っぽだ。
+Exit pilot seat	操縦席を降りる
+Access diodes flash in the affirmative.	アクセスダイオードが承認の光を点滅させた。
+Loading Relics.xml	Relics.xml を読み込み中
+You may not learn this skill until you have =skill.name=.	=skill.name=を習得するまで、この技能は覚えられない。
+disassembling	分解
+Interrupted!	中断した！
+Finished disassembling.	分解し終えた。
+Pick a Blueprint:	設計図を選んでください:
+Loading PopulationTables.xml	PopulationTables.xml を読み込み中
+body	体
+Previous Page	前のページ
+Chavvah	チャヴァ
+{{C|Your golem is ready for use.}}	{{C|ゴーレムを使う準備ができた。}}
+Build	作る
+no effect	効果なし
+{{K|| Ingredients |}}	{{K|| 材料 |}}
+burrowing	穴を掘る
+I found a bloody patch of fur near the village paths, a sign of recent violence.	村の道の近くで、血のついた毛皮の切れ端を見つけた。最近、暴力沙汰があったしるしだ。
+I discovered a patch of watervine stained red with blood, a sign of recent violence.	血で赤く染まったウォーターヴァインを見つけた。最近、暴力沙汰があったしるしだ。
+I found a weapon haft, broken from use, on the paths, a sign of recent violence.	道で、使い込まれて折れた武器の柄を見つけた。最近、暴力沙汰があったしるしだ。
+Someone left a sealed merchant's waterskin on the paths, a sign of recent trade.	誰かが道に、封をした商人の水袋を置いていった。最近、取引があったしるしだ。
+Someone dropped a copper nugget on the paths, a sign of recent trade.	誰かが道に銅の塊を落としていった。最近、取引があったしるしだ。
+I discovered a footprint from a great saltback on the paths, a sign of recent trade.	道で、大ソルトバックの足跡を見つけた。最近、取引があったしるしだ。
+I found a detached tongue on the ground, rotted with infection: a sign of recent illness.	地面で、感染して腐った、ちぎれた舌を見つけた。最近、病があったしるしだ。
+I found the discarded husks of the curative yuckwheat plant, a sign of recent illness.	薬草ヤックウィートの捨てられた殻を見つけた。最近、病があったしるしだ。
+I found a few scraps from some kind of leatherworking project, a sign of recent craft.	何かの革細工の切れ端をいくつか見つけた。最近、細工があったしるしだ。
+Someone discarded a worn but still functional leather bracer on the paths, a sign of recent craft.	誰かが道に、使い古されてはいるがまだ使える革の腕当てを捨てていった。最近、細工があったしるしだ。
+I found a small leatherworking hammer on the paths, a sign of recent craft.	道で、革細工用の小さな金づちを見つけた。最近、細工があったしるしだ。
+One villager was frightened by sounds of fighting at night, indicating recent violence.	ある村人が、夜に争う物音を聞いておびえていた。最近、暴力沙汰があったことを示している。
+One of Bey Lah's scouts heard a fight in the watervine paddies, indicating recent violence.	ベイ・ラーの斥候のひとりが、ウォーターヴァインの水田で争う音を聞いた。最近、暴力沙汰があったことを示している。
+Faundren saw a merchant from outside the village sneaking around, indicating recent trade.	ファウンドレンが、村の外から来た商人がこそこそ歩き回っているのを見た。最近、取引があったことを示している。
+The faundren heard the voice of a hindren and a kendren discussing goods late at night, indicating recent trade.	ファウンドレンが、夜遅くにヒンドレンとケンドレンが品物について話す声を聞いた。最近、取引があったことを示している。
+The villagers are on edge due to rumors of sore throats in the village, indicating recent illness.	村で喉の痛みがはやっているという噂で、村人たちはぴりぴりしている。最近、病があったことを示している。
+The faundren are complaining about the smell of yuckwheat tea, indicating recent illness.	ファウンドレンがヤックウィート茶のにおいに文句を言っている。最近、病があったことを示している。
+The scouts report that someone has taken leather from the village stores, indicating recent craft.	斥候たちの話では、誰かが村の蔵から革を持ち出したという。最近、細工があったことを示している。
+The scouts heard someone doing work with tools late at night, indicating recent craft.	斥候たちが、夜遅くに誰かが道具を使って作業をする音を聞いた。最近、細工があったことを示している。
+I found an empty injector near the Hindriarch's bedroll. Why doesn't anyone know she was sick?	ヒンドリアークの寝床の近くで、空の注射器を見つけた。彼女が病気だったことを、なぜ誰も知らないのだろう？
+I found a bloody arrow on the paths of Bey Lah. Its fletching resembles the ones in Hindriarch Keh's quiver.	ベイ・ラーの道で、血のついた矢を見つけた。矢羽根は、ヒンドリアーク・ケーの矢筒にある矢のものに似ている。
+Apparently, the Hindriarch isolated herself to work on a mystery project, possibly to hide Kindrish.	どうやら、ヒンドリアークは謎の作業に取り組むため閉じこもっていたらしい。キンドリッシュを隠すためかもしれない。
+Rumor has it that the village is flush with water, perhaps because Keh made a big trade.	噂では、村は水が潤沢にあるらしい。ケーが大きな取引をしたからかもしれない。
+The faundren claim that Eskhind left the village sporting a poorly-made leather bracer, possibly to conceal Kindrish.	ファウンドレンによれば、エスキンドは出来の悪い革の腕当てをつけて村を出ていったという。キンドリッシュを隠すためかもしれない。
+The faundren tell me that Eskhind's sister had a period of complete silence; she may have been ill.	ファウンドレンの話では、エスキンドの姉妹がしばらくまったく口をきかなかった時期があるという。病気だったのかもしれない。
+I found the village stores of Bey Lah untouched; Eskhind must have traded something for her basics.	ベイ・ラーの村の蔵は手つかずだった。エスキンドは何かと引き換えに、暮らしに要るものを手に入れたに違いない。
+Eskhind is showing signs of a leg injury. Perhaps she was in a fight. 	エスキンドは脚をけがしているそぶりを見せている。争いに巻き込まれたのかもしれない。
+Eskhind appears to be favoring a leg, though she has concealed any injury. 	エスキンドは傷を隠してはいるが、片脚をかばっているように見える。
+The faundren tell me that Kesehind went quiet for a few weeks, only to become louder than ever again.	ファウンドレンの話では、ケセヒンドは何週間か黙り込んでいたが、そのあとまた前にも増してうるさくなったという。
+Rumor has it that Kesehind has always worn hand-me-down armor, but he was recently seen with a brand new set.	噂では、ケセヒンドはずっとお下がりの鎧を着ていたのに、最近まっさらな一式を着ているところを見られたという。
+I found a worn-out bracer abandoned near Kesehind's bedroll.	ケセヒンドの寝床の近くに、使い古された腕当てが捨てられているのを見つけた。
+Kesehind tried to clean blood off his armor, but missed a spot. 	ケセヒンドは鎧から血を拭き取ろうとしたが、一か所拭き残している。
+Carmine streaks on Kesehind's armor suggest that he tried and failed to wipe away spilled blood. 	ケセヒンドの鎧に残る深紅の筋は、こぼれた血を拭き取ろうとして失敗したことを示している。
+The Bey Lah scouts have had trouble with violent kendren. What if one slipped by?	ベイ・ラーの斥候たちは、乱暴なケンドレンに手を焼いてきた。もしそのひとりが忍び込んでいたら？
+The scouts have seen kendren treasure hunters about. That type will take anything not nailed down.	斥候たちは、このあたりでケンドレンの宝探しを見かけている。あの手の連中は、釘で打ちつけていないものは何でも持っていく。
+Theft by kendren is very common during an outbreak of disease like the one the villagers describe.	村人たちが話すような病がはやっているときには、ケンドレンによる盗みがよく起こる。
+I found a set of foreign leatherworking tools on the village paths. A kendren crafter has been here.	村の道で、よそものの革細工の道具一式を見つけた。ケンドレンの職人がここに来ていたのだ。
+Loading BuildingTiles.txt	BuildingTiles.txt を読み込み中
+You restored functionality to one of the four strange entities in the Tomb.	あなたは、墓所にいる4体の奇妙な存在のひとつを再び動けるようにした。
+putrid	腐った
+Live and drink, =pronouns.formalAddressTerm=.	生きて飲め、=pronouns.formalAddressTerm=。
+Welcome, =player.species=. What do you desire?	ようこそ、=player.species=。何がほしい？
+Come. Browse my wares, =player.formalAddressTerm=.	さあ、品物を見ていってくれ、=player.formalAddressTerm=。
+I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートと蜂蜜をとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。
+I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートと蜂蜜をとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。~トニックをお探しかい、=player.formalAddressTerm=？ 今水を払うか、あとで血を払うか、好きなほうを選びな。~プリックリーブーンとヤックウィート、取引するよ。~へりくだりのパイが目当てなら、心を狩る連中を連れてきてないだろうね。~トニックは足りてるかい？
+Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?	機械の修理か鑑定が要るかい、=player.formalAddressTerm=？ それとも、あんた自身が細工師なら、うちの設計図を見ていくかい？
+Live and drink, tinker.	生きて飲め、細工師よ。
+Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.	月と太陽。知恵と意志。~この季節、大地が実りを与えてくれますように。~平安を、=player.formalAddressTerm=。
+*does not react*	*反応しない*
+I know a lot about the town!	この町のことならよく知ってるよ！
+Tzimtzlum	ツィムツルム
+You feel some ambient astral friction here.	このあたりには星幽の摩擦を感じる。
+The whole compound rumbles around you.	敷地全体があなたの周りでごうごうと鳴りだした。
+The walls creak, loose objects skid about, and dust is stirred up in iridescent clouds.	壁がきしみ、置かれた物がずり動き、ほこりが玉虫色の雲となって舞い上がった。
+Generating lairs...	巣穴を生成中……
+Building forts...	砦を建設中……
+Generating village history...	村の歴史を生成中……
+Generating deep history...	遠い歴史を生成中……
+Generating historical sites...	史跡を生成中……
+Generating rivers...	川を生成中……
+Generating canyons...	峡谷を生成中……
+The wind changes direction.	風向きが変わった。
+The wind becomes still.	風がやんだ。
+Thawing zone...	ゾーンを解凍中……
+Freezing zone...	ゾーンを凍結中……
+Building zone...	ゾーンを構築中……
+This zone isn't building properly. Do you want to force it to stop and build immediately?	このゾーンはうまく構築できていない。止めて、すぐに構築しますか？
+Starts with random junk and artifacts	ランダムながらくたと遺物を持って始まる
+Starts with a {{B|recycling suit}}	{{B|再循環スーツ}}を持って始まる
+Begins with a number of random artifacts and scrap	ランダムな遺物とくずをいくつか持って始まる
+Allowed entrance to many settlements for purposes of trade	多くの集落に交易のため入ることを許されている
