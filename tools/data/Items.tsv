@@ -296,7 +296,6 @@ A rifled prism refracts and refocuses light to tunnel things toward its wielder.
 Artisanally carved wood castles a sextet of parallel conductors and a sliding photon armature. The grain is scorched black on the rifle's stock.	職人が彫った木が、平行に並ぶ六本の導体と、滑る光子の電機子を囲っている。銃床の木目は黒く焦げている。
 {{W|long photon}}	{{W|長い光子}}
 {{spaser|spaser}} rifle	{{spaser|スペーサー}}ライフル
-Hue-vapored crysteel cocoons the gold/water mechanism that pinches light from wavelength to waveshort. Plasmon slag bubbles on the crest of the barrel like superheated sludge-life.	色の霧をまとったクリスティールが、光を長い波から短い波へと締めつける金と水の仕掛けを包んでいる。銃身の背では、プラズモンの滓が、熱せられすぎた泥の生き物のように泡立っている。
 {{G|plasmon}}	{{G|プラズモン}}
 phase cannon	位相砲
 Astragals demarcate the phasic slits along the frustum's length. Noise is sucked out of time in expectancy of cross-plane fusion.	円錐台の胴に沿って並ぶ位相の切れ込みを、玉縁が区切っている。次元を越えた融合を待つあいだ、雑音が時間から吸い出されていく。
@@ -312,7 +311,6 @@ Magnets on the string nocks hum and a slender curve of metal hums back. The air 
 {{W|energy bolt}}	{{W|エネルギー弾}}
 {{turbow|turbow}}	{{turbow|ターボウ}}
 Servos click on the wheeling groves and a miniature air turbine exaggerates the pull of the bowstring.	回る溝の上でサーボがかちりと鳴り、小さな空気タービンが弦の引きを強める。
-This weapon increases the base penetration of its ammo by 4. This weapon increases the damage die of its ammo by 4. This weapon increases the damage bonus of its ammo by 1.	この武器は、矢弾の基本貫通値を4上げる。矢弾のダメージダイスを4上げる。矢弾のダメージボーナスを1上げる。
 wooden arrow	木の矢
 A narrow shaft fletched with bird feather is capped by a wooden head.	鳥の羽根を付けた細い矢柄の先に、木の矢じりが付いている。
 {{w|wooden arrow}}	{{w|木の矢}}
@@ -416,7 +414,6 @@ combat shotgun	戦闘用散弾銃
 Nutwood stock parts were unscrewed in favor of starless metal. A greased pump slides shot to the chamber with minimal friction.	クルミ材の銃床の部品は外され、星のない夜のような金属に替えられている。油を差した先台が、ほとんど引っかかりなく弾を薬室へ送る。
 Ruin of House Isner	イズナー家の破滅
 The craftsmanship of this pistol worked in brass and chrome is breathtaking: grips of kingswood call the palm to an airless wrap, the hammer is contoured to the thumb by the microinch, and the sight draws the eye down the barrel like the slipping of silk. It's engraved all around with withered ivy, and the muzzle is kissed in blood.	真鍮とクロムで作られたこの拳銃の職人技には息をのむ。キングスウッドの握りは手のひらに隙間なく吸いつき、撃鉄は髪の毛一本の細かさで親指の形に削られ、照準は絹がすべるように目を銃身の先へと導く。全体に枯れたツタが彫り込まれ、銃口には血の口づけの跡がある。
-+1 Ego Critical hits scored with this weapon get an extra +4 bonus to penetration rolls. When this weapons fires a shot with its last round of ammo, the shot has perfect aim and is guaranteed to score a critical hit.	自我+1。この武器でのクリティカルヒットは、貫通ロールにさらに+4のボーナスを得る。弾倉の最後の1発を撃つとき、その弾は狙いが完璧で、必ずクリティカルヒットになる。
 You recovered the masterwork pistol and legendary ode to vengeance, the =this.refname=.	名品の拳銃にして復讐の伝説の頌歌、=this.refname=を取り戻した。
 The gunslinger-sultan =name= slew each of the seven lords of House Isner with a masterwork revolver and supped over their piled corpses.	早撃ちのスルタン=name=は、名品のリボルバーでイズナー家の七人の当主をひとりずつ撃ち殺し、積み上げた屍の上で食事をした。
 Deep in the wilds near =landmark.nearest=, =name= stumbled upon a clan of water barons performing a secret ritual. Because of their treacherous eyes, =name= slew each of the seven lords with a masterwork revolver and supped over their piled corpses.	=landmark.nearest=の近くの荒野の奥で、=name=は秘密の儀式を行う水の豪族の一門に出くわした。その裏切りの目つきゆえに、=name=は名品のリボルバーで七人の当主をひとりずつ撃ち殺し、積み上げた屍の上で食事をした。
@@ -503,11 +500,8 @@ A metal shoal of waffled hexagons is clamped by a chrome lever. It's etched with
 {{m|stasis}} grenade mk III	{{m|停滞}}手榴弾 mk III
 A thick metal jacket encases the explosive and is clamped to a quick-release lever. It's etched with stop symbology.	爆薬を厚い金属の外殻が包み、すばやく外れるレバーで押さえてある。停止を表す記号が彫られている。
 {{resonance|resonance}} grenade mk I	{{resonance|共振}}手榴弾 mk I
-A cast iron bulb is clamped by a lever with a pull ring. It purrs with a distinctive crackle. {{C|2d100+20 damage to structural objects.}} {{C|2d10+4 damage to non-structural objects.}}	鋳鉄の球を、引き輪の付いたレバーが押さえている。独特のぱちぱちという音を立てて震えている。{{C|構造物に2d100+20のダメージ。}}{{C|構造物でない物に2d10+4のダメージ。}}
 {{resonance|resonance}} grenade mk II	{{resonance|共振}}手榴弾 mk II
-A metal shoal of waffled hexagons is clamped by a chrome lever. It purrs with a distinctive crackle. {{C|4d100+20 damage to structural objects.}} {{C|4d10+8 damage to non-structural objects.}}	格子状の六角形が群れをなす金属の弾を、クロムのレバーが押さえている。独特のぱちぱちという音を立てて震えている。{{C|構造物に4d100+20のダメージ。}}{{C|構造物でない物に4d10+8のダメージ。}}
 {{resonance|resonance}} grenade mk III	{{resonance|共振}}手榴弾 mk III
-A thick metal jacket encases the explosive and is clamped to a quick-release lever. It purrs with a distinctive crackle. {{C|6d100+20 damage to structural objects.}} {{C|6d10+12 damage to non-structural objects.}}	爆薬を厚い金属の外殻が包み、すばやく外れるレバーで押さえてある。独特のぱちぱちという音を立てて震えている。{{C|構造物に6d100+20のダメージ。}}{{C|構造物でない物に6d10+12のダメージ。}}
 {{plasma|plasma}} grenade mk I	{{plasma|プラズマ}}手榴弾 mk I
 A cast iron bulb is clamped by a lever with a pull ring. It sizzles and swells inside.	鋳鉄の球を、引き輪の付いたレバーが押さえている。中でじゅうじゅうと音を立ててふくらんでいる。
 {{plasma|plasma}} grenade mk II	{{plasma|プラズマ}}手榴弾 mk II
@@ -790,7 +784,6 @@ A crinkle-sheet of papery metal pokes at the angle of repose.	紙のような金
 psychodyne helmet	サイコダイン兜
 Tetraxenonoglass blueshifts light hitting the outer shell. On the inner side, electromagnets excite a lining of star mollusk tissue to create the perfect psychic accoustics.	外殻に当たる光を、テトラキセノンガラスが青い側へずらす。内側では電磁石が星貝の組織の裏地を励起し、完璧な霊の音響を作り出す。
 {{issachari|Issachari}} {{r-R-W sequence|sun}} veil	{{issachari|イッサカリ}}の{{r-R-W sequence|日除け}}ヴェール
-Cloth in the sunbanning hue of salt sight is folded snug to the fit of head and neck.	塩の目に映る、日を締め出す色の布を、頭と首にぴったり合うよう折りたたんだもの。
 smiling {{sun|sun}} mask	笑う{{sun|太陽}}の仮面
 The sun beams on soapstone with cheeks made high and proud of ochre and teeth. The shadow of a noon canopy bespeaks a treeline thicker with leaflife than any on the plateau or at all north of Moghra'yi.	滑石の上で太陽がほほえむ。黄土と歯で作った頬は高く誇らしげだ。真昼の木陰の影は、高原にもモグライの北のどこにもないほど葉の生い茂った森を物語っている。
 frowning {{moon|moon}} mask	しかめた{{moon|月}}の仮面
@@ -820,10 +813,8 @@ The hoops sport rhombic facets that reflect light at wavelengths between plum an
 Silver was melted and cast to a perfect sphere in isomorphic veneration of the Kasaphescence.	カサフェセンスを同じ形で崇めるため、銀を溶かして完全な球に鋳たもの。
 {{telemetric|telemetric}} {{C|visor}}	{{telemetric|遠隔計測}}{{C|バイザー}}
 The glass lune is showered in information across the electromagnetic channels.	ガラスの弧に、電磁の経路を通って情報が降り注いでいる。
-Visual Instrument and Sensory Augmentation (G Edition) Data is painted back and forth between the glass lunes of visor and wristlet. Whereas the outer trim shines gold on F Edition, on this model it fades to grey.	視覚計器・感覚拡張装置（G版）。バイザーと腕輪のガラスの弧のあいだを、データが行き来して描かれる。F版では外枠が金色に輝くが、この型では灰色にくすんでいる。
 {{K|night-sight}} interpolators	{{K|夜目}}補間器
 Ring-molds on the laminated metal frame collect ambient sensory data and use it to augment the viewing frustum.	積層金属の枠の輪の型が、まわりの感覚の情報を集めて、見える範囲を広げる。
-Grants night vision. You can see two spaces beyond the first occluding object in your line of sight.	暗視を得る。視線をさえぎる最初の物の、2マス先まで見える。
 {{dreamy|dream rondure}}	{{dreamy|夢の球}}
 Quickened dreamstuff swells to tidal forces and electrifies the membrane of the rondure. It gives off smoke in marble.	息づいた夢の素が潮の力までふくらみ、球の膜を帯電させる。大理石模様の煙を立てている。
 dazzle cheek	幻惑の頬当て
@@ -848,7 +839,6 @@ It's a shifting minichart of lifesign voltages picked up in the heat and sound s
 {{structural|structural}} {{Y-y-y-K-K-y-y-Y sequence|scanning}} bracelet	{{structural|構造}}{{Y-y-y-K-K-y-y-Y sequence|走査}}の腕輪
 On the wrist mount, echo-shaped models in three dimensions expose the structural irregularities of simple inanimate objects nearby.	手首の台の上で、反響でできた立体の模型が、近くの単純な無生物の構造のゆがみをあらわにする。
 {{hologram|hologram}} bracelet	{{hologram|ホログラム}}の腕輪
-A bangle clasp features a bright cobalt button. "You think this is the real =name=? It is."	腕輪の留め具に、明るいコバルト色のボタンが付いている。「これが本物の=name=だと思う？　そのとおり」
 force bracelet	力場の腕輪
 A small hexagonal switch sits across an unadorned wristcuff of chrome.	飾りのないクロムの腕輪に、小さな六角形のスイッチが付いている。
 wrist calc	手首計算機
@@ -902,7 +892,6 @@ Your weapons' percentage-based effects are 3X as likely to occur, including the 
 {{zetachrome|zetachrome}} gloves	{{zetachrome|ゼータクローム}}の手袋
 {{psymeridian|leyline puppeteers}}	{{psymeridian|レイラインの人形遣い}}
 Channel grooves are cut into the gloves' static-dried palms in the impossible patterns of leyline geometry. The fingers articulate at intersecting radials and spin the latent into being.	静電気で乾いた手袋の手のひらに、レイラインの幾何学のありえない模様で溝が刻まれている。指は交わる放射線のところで曲がり、潜んでいるものを紡いで形にする。
-Requires 1 dram of neutron flux to function. Very tiny chance each round neutron flux is consumed. +10 psychic glimmer	動かすには中性子束が1ドラム要る。ラウンドごとにごくわずかな確率で中性子束を消費する。霊的な輝き+10
 leather moccasins	革のモカシン
 Boar leather vamps are scuffed with little fissures sparking in wind-rasped quartz.	イノシシ革の甲がすり減り、風にこすられた石英のように光る小さなひびが入っている。
 sandals	サンダル
@@ -956,7 +945,6 @@ A shining jewel, container for gigantic melancholies and gigantic mirths alike, 
 A torso-length lens haloed in refraction waves is suspended in mid air.	屈折の波の光輪をまとった、胴ほどの長さのレンズが宙に浮かんでいる。
 symbiotic {{W-y-y-y sequence|firefly}}	共生{{W-y-y-y sequence|ホタル}}
 A mote of gentle light darts about in the patterns of life.	やさしい光の粒が、生き物らしい動きで飛び回っている。
-Emits light in radius 4. Extinguished permanently when unequipped.	半径4を照らす。装備を外すと永久に消える。
 {{W|luminous}} {{W-Y-y-K sequence|mote}}	{{W|光る}}{{W-Y-y-K sequence|粒}}
 Color swirls around a mote of glow dust.	光る塵の粒のまわりで、色が渦巻いている。
 floating {{Y|glowsphere}}	浮かぶ{{Y|光球}}
@@ -973,7 +961,6 @@ A black particle defies the light-drenched world and charts a helical orbit.	黒
 =subject.T= =verb:swallow= =object.t=!	=subject.T=が=object.t=を呑み込んだ！
 =subject.T= =verb:stumble= into =object.t=!	=subject.T=はよろめいて=object.t=に入り込んだ！
 circle of light	光の輪
-+1 to all mutation levels +6 to cybernetics license tier	すべての突然変異のレベル+1。サイバネティクスのライセンス段階+6
 circle of light in the chord of {{agolgot|Agolgot}}	{{agolgot|アゴルゴット}}の和音の光の輪
 Minarets of raw bile hue, blackrot, and poison jade wheel about a zeropoint and blur in iridescence to a rainbow of malady.	生の胆汁の色、黒腐れ、毒の翡翠の尖塔が、零点のまわりを回り、玉虫色ににじんで病の虹になる。
 circle of light in the chord of {{bethsaida|Bethsaida}}	{{bethsaida|ベツサイダ}}の和音の光の輪
@@ -1006,7 +993,6 @@ tread guard	無限軌道の覆い
 Metal frames are mounted on treads to protect against wheel-cramming detritus.	車輪に詰まるがらくたを防ぐため、無限軌道に金属の枠が取り付けてある。
 {{R-r-K-y-Y sequence|Stopsvalinn}}	{{R-r-K-y-Y sequence|ストップスヴァリン}}
 A layer cake of wide-age rust grants dimension to the ancient and flat-faced astagon. Its front is painted with the coat of arms of an archaic house -- white runic script on a field of crimson.	長い年月の錆が層になって重なり、平たい面の古いアスタゴンに厚みを与えている。表には古い家の紋章――深紅の地に白いルーン文字――が描かれている。
-+1 Ego You may activate this item to conjure a force field in front of you. Robots will often be unable to advance toward you while the force field is active.	自我+1。このアイテムを起動すると、目の前に力場を呼び出せる。力場があるあいだ、ロボットはたいていこちらへ進めない。
 You recovered the lost aegis of House Yish, =this.refname=.	イシュ家の失われたアイギス、=this.refname=を取り戻した。
 Recall how =name= wrested the legendary aegis =this.refname= from the paws of a lowly snapjaw and averred descendency from the Saads of Yish!	思い起こせ、=name=が卑しいスナップジョーの手から伝説のアイギス=this.refname=をもぎ取り、イシュのサード家の末裔だと宣言したことを！
 At the Battle of =landmark.nearest|title=, =name= fought to subjugate snapjaws. =player.Subjective= wielded a buckler with such =spice:commonPhrases.finesse.!random= that it became forever known as =this.refname=.	=landmark.nearest|title=の戦いで、=name=はスナップジョーを従えるために戦った。その小盾の扱いはあまりに=spice:commonPhrases.finesse.!random=で、小盾は以後永遠に=this.refname=と呼ばれるようになった。
@@ -1022,7 +1008,6 @@ A girdle of ribboned muscle squeezes the wrist and wets it with a burning grease
 You take half damage from poison.	毒から受けるダメージが半分になる。
 {{R-r-w-W-Y-y sequence|Flume-Flier}} of the {{b-B-C-c sequence|Sky-Bear}}	{{b-B-C-c sequence|天の熊}}の{{R-r-w-W-Y-y sequence|噴流飛行具}}
 Two turrets of sun-conducting chrome cap cylinders of burning gas, which straddle a metal trellis of spades girding some sort of guild mark. A 6-helix of fume, signature of the star engine this flier is wrought through, twirls toward the sky.	陽光を導くクロムの二つの小塔が、燃えるガスの筒にかぶさっている。筒は、何かのギルドの印を囲むすき形の金属の格子をまたいでいる。この飛行具を作り上げた星の機関の署名である、六重らせんの煙が、空へ向かって渦を巻く。
-You may activate this item to start dashing. While dashing, whenever you move in a direction, you dash up to 20 spaces toward the nearest enemy or obstacle and perform an attack. For every three spaces you dash, you get +2 to hit and +2 to penetration rolls.	このアイテムを起動すると突進を始められる。突進中は、ある方向へ動くたびに、いちばん近い敵か障害物へ最大20マス突進して攻撃する。突進した3マスごとに、命中+2、貫通ロール+2を得る。
 The Sky-Bear flies anew! From the clutches of the frozen past, you recovered =this.refname=.	天の熊はふたたび飛ぶ！　凍てついた過去の手から、=this.refname=を取り戻した。
 The hot, wet breath of the underearth defossilized the Sky-Bear and apprised us of this truth: =name= is Saad Amus, Saad Amus is =name=.	地下の熱く湿った息が天の熊を化石からよみがえらせ、我らにこの真実を告げた――=name=はサード・アムスであり、サード・アムスは=name=である。
 Throughout all of =month=, =name= =spice:commonPhrases.ravaged.!random= the province of Bethesda Susa on =player.possessive= jetpack, =spice:elements.entity@elements[random].ravaging.!random= of =mostHatedFaction.t= and =secondMostHatedFaction.t=. =player.Subjective= became known as the Bethesda =spice:commonPhrases.scourge.!random|capitalize=.	=month=のあいだずっと、=name=はジェットパックでベテスダ・スーサの地方を=spice:commonPhrases.ravaged.!random=、=mostHatedFaction.t=と=secondMostHatedFaction.t=を=spice:elements.entity@elements[random].ravaging.!random=。=name=はベテスダの=spice:commonPhrases.scourge.!random|capitalize=として知られるようになった。
@@ -1034,7 +1019,6 @@ scrap cape	がらくたのケープ
 From deep as stratum 29, this cape was knit from trash; a thousand years of history now draped across the ass.	第29層ほどの深みから掘り出したごみで編んだケープ。千年の歴史が、いまや尻にかかっている。
 n-pointed asterisk	n芒星
 A cross-section of trash reef has been whittled to the shape of a star. Chiliads of life-things, rocks, and ersatz matter ribbon its arms: a mosaic of polyps, a bouquet of kelp, burned glass, minted chrome, nebula shell, iris milk, and stray photonic fuzz peeled from a decaying hologram.	ごみの礁の断面を削って星の形にしたもの。千年紀にわたる生き物、岩、まがいものの物質が腕に帯をなしている。ポリプのモザイク、昆布の花束、焼けたガラス、鋳造したクロム、星雲の殻、虹彩の乳、そして朽ちかけたホログラムからはがれた、はぐれた光子のもや。
-This item doesn't need to be equipped for its effects to be active.	このアイテムは、装備しなくても効果がある。
 A starless, triangular prism of black glass holds still.	星のない、黒いガラスの三角柱が、じっと動かずにいる。
 You clutched the black glass of the =this.refname= in your hands.	=this.refname=の黒いガラスを両手に握りしめた。
 Amaranthine =name=! Cower before the god-sultan who is wrought of =player.possessive= own dreamstuff, who bears the black glass!	不滅の=name=！　自らの夢の素から作られ、黒いガラスを携える神なるスルタンの前にひれ伏せ！
@@ -1073,7 +1057,6 @@ A bowed lune is cracked from where it was smashed off the gallium lathe. The she
 Though it is approximately the size and heft of a human infant, this shiny black device's shape is more akin to a fetus torn early from the womb. Its surface is slick and warm, with a pale pulse breathing somewhere underneath its pitch-black skin. At the end of its tail is an orifice studded with hooked teeth, eternally questing for an anchor point that it never finds.	人間の赤ん坊ほどの大きさと重さだが、このつややかな黒い装置の形は、早くに子宮から引きはがされた胎児に近い。表面はぬめって温かく、真っ黒な皮膚の下のどこかで淡い脈が息づいている。尾の先には鉤状の歯の並んだ穴があり、決して見つからない取りつき先を永遠に探している。
 {{otherpearl|Otherpearl}}	{{otherpearl|異界の真珠}}
 All-color nacre is hardened into an ontologically perfect shape; the mathematics of spheres are mere approximations. Inside, ribboned patterns of aether are frozen in stasis and cohere as a moonlit vista, a scene somehow tethered to the spacetime point whence you observed it. The meaning of this pairing is unknown and unknowable.	あらゆる色の真珠層が、存在論的に完全な形に固まっている。球の数学など、その近似にすぎない。中ではエーテルの帯状の模様が静止して凍りつき、月明かりの景色にまとまっている。その景色は、なぜかあなたがそれを見た時空の一点につなぎとめられている。この組み合わせの意味は分からず、分かりようもない。
-+40 psychic glimmer Objects you find are five times more likely to come from other dimensions.	霊的な輝き+40。見つける物が、ほかの次元から来たものである確率が5倍になる。
 You clutched =this.refname= and dressed yourself in the mirror of realities.	=this.refname=を握りしめ、現実の鏡を身にまとった。
 O! Our hearts turned to stellar remnants when =name= recited an elegy for the unknown girlchild Eudoxia!	ああ！　=name=が名も知れぬ少女エウドキシアへの哀歌を詠んだとき、我らの心は星の燃えかすとなった！
 In the month =month= of =year=, a corrupt administrator was appointed minister of a gleaming city with streets of gold and glass. =spice:pronouns.subject.!random|capitalize= outlawed the practice of composing elegies, and =name= was forced to flee.	=year=年の=month=の月、金とガラスの通りのある輝く都に、腐敗した役人が大臣として任じられた。その者は哀歌を作ることを禁じ、=name=は逃げざるをえなかった。
@@ -1190,3 +1173,609 @@ Tissue was mineralized while it grew and then snapped off the tree of living thi
 Far too gooey for your taste.	べたべたしすぎていて口に合わない。
 ashes	灰
 Matter was crushed, burned, and granulated into a soft powder.	物質がつぶされ、焼かれ、粒にされて、やわらかな粉になっている。
+Hue-vapored crysteel cocoons the gold/water mechanism that pinches light from wavelength to waveshort.  Plasmon slag bubbles on the crest of the barrel like superheated sludge-life.	色の霧をまとったクリスティールが、光を長い波から短い波へと締めつける金と水の仕掛けを包んでいる。銃身の背では、プラズモンの滓が、熱せられすぎた泥の生き物のように泡立っている。
+This weapon increases the base penetration of its ammo by 4.\nThis weapon increases the damage die of its ammo by 4.\nThis weapon increases the damage bonus of its ammo by 1.	この武器は、矢弾の基本貫通値を4上げる。\nこの武器は、矢弾のダメージダイスを4上げる。\nこの武器は、矢弾のダメージボーナスを1上げる。
++1 Ego\nCritical hits scored with this weapon get an extra +4 bonus to penetration rolls.\nWhen this weapons fires a shot with its last round of ammo, the shot has perfect aim and is guaranteed to score a critical hit.	自我+1\nこの武器でのクリティカルヒットは、貫通ロールにさらに+4のボーナスを得る。\n弾倉の最後の1発を撃つとき、その弾は狙いが完璧で、必ずクリティカルヒットになる。
+Cloth in the sunbanning hue of salt sight is folded snug to the fit of head and neck.\n	塩の目に映る、日を締め出す色の布を、頭と首にぴったり合うよう折りたたんだもの。\n
+Visual Instrument and Sensory Augmentation (G Edition)\n\nData is painted back and forth between the glass lunes of visor and wristlet. Whereas the outer trim shines gold on F Edition, on this model it fades to grey.	視覚計器・感覚拡張装置（G版）\n\nバイザーと腕輪のガラスの弧のあいだを、データが行き来して描かれる。F版では外枠が金色に輝くが、この型では灰色にくすんでいる。
+Grants night vision.\nYou can see two spaces beyond the first occluding object in your line of sight.	暗視を得る。\n視線をさえぎる最初の物の、2マス先まで見える。
+A bangle clasp features a bright cobalt button.\n"You think this is the real =name=? It is."	腕輪の留め具に、明るいコバルト色のボタンが付いている。\n「これが本物の=name=だと思う？　そのとおり」
+Requires 1 dram of neutron flux to function.\nVery tiny chance each round neutron flux is consumed.\n+10 psychic glimmer	動かすには中性子束が1ドラム要る。\nラウンドごとにごくわずかな確率で中性子束を消費する。\n霊的な輝き+10
+Emits light in radius 4.\nExtinguished permanently when unequipped.	半径4を照らす。\n装備を外すと永久に消える。
++1 to all mutation levels\n+6 to cybernetics license tier	すべての突然変異のレベル+1\nサイバネティクスのライセンス段階+6
++1 Ego\nYou may activate this item to conjure a force field in front of you. Robots will often be unable to advance toward you while the force field is active.	自我+1\nこのアイテムを起動すると、目の前に力場を呼び出せる。力場があるあいだ、ロボットはたいていこちらへ進めない。
+You may activate this item to start dashing.\n While dashing, whenever you move in a direction, you dash up to 20 spaces toward the nearest enemy or obstacle and perform an attack.\n For every three spaces you dash, you get +2 to hit and +2 to penetration rolls.	このアイテムを起動すると突進を始められる。\n突進中は、ある方向へ動くたびに、いちばん近い敵か障害物へ最大20マス突進して攻撃する。\n突進した3マスごとに、命中+2、貫通ロール+2を得る。
+This item doesn't need to be equipped for its effects to be active.\n	このアイテムは、装備しなくても効果がある。\n
++40 psychic glimmer\nObjects you find are five times more likely to come from other dimensions.	霊的な輝き+40\n見つける物が、ほかの次元から来たものである確率が5倍になる。
+A cast iron bulb is clamped by a lever with a pull ring. It purrs with a distinctive crackle.\n\n          {{C|2d100+20 damage to structural objects.}}\n          {{C|2d10+4 damage to non-structural objects.}}	鋳鉄の球を、引き輪の付いたレバーが押さえている。独特のぱちぱちという音を立てて震えている。\n\n{{C|構造物に2d100+20のダメージ。}}\n{{C|構造物でない物に2d10+4のダメージ。}}
+A metal shoal of waffled hexagons is clamped by a chrome lever. It purrs with a distinctive crackle.\n\n          {{C|4d100+20 damage to structural objects.}}\n          {{C|4d10+8 damage to non-structural objects.}}	格子状の六角形が群れをなす金属の弾を、クロムのレバーが押さえている。独特のぱちぱちという音を立てて震えている。\n\n{{C|構造物に4d100+20のダメージ。}}\n{{C|構造物でない物に4d10+8のダメージ。}}
+A thick metal jacket encases the explosive and is clamped to a quick-release lever. It purrs with a distinctive crackle.\n\n          {{C|6d100+20 damage to structural objects.}}\n          {{C|6d10+12 damage to non-structural objects.}}	爆薬を厚い金属の外殻が包み、すばやく外れるレバーで押さえてある。独特のぱちぱちという音を立てて震えている。\n\n{{C|構造物に6d100+20のダメージ。}}\n{{C|構造物でない物に6d10+12のダメージ。}}
+Stinger (Poisoning Venom)	毒針（中毒毒）
+Stinger (Paralyzing Venom)	毒針（麻痺毒）
+Stinger (Confusing Venom)	毒針（混乱毒）
+{{Y|bones}}	{{Y|骨}}
+Tissue was mineralized while it grew and then snapped off the tree of living things to become an artifact of life.	組織は育ちながら鉱物になり、やがて生き物の系統樹から折れて、命の遺物になった。
+{{Y|human remains}}	{{Y|人の亡きがら}}
+It tastes soggy and morose.	湿っぽくて陰気な味がする。
+Poking out of a pool of coral resin are the unbleached bones of a human adult. Its remains have seeded a grove of otherworldly shrooms.	サンゴの樹脂のたまりから、白くさらされていない大人の人間の骨が突き出している。その亡きがらから、この世のものならぬキノコの林が生えている。
+Poking out of a copse of brinestalk are the unbleached bones of a human adult.	塩茎の茂みから、白くさらされていない大人の人間の骨が突き出している。
+{{Y|ancient bones}}	{{Y|古い骨}}
+The delicate bone wafers crumble.	薄く繊細な骨がぼろぼろと崩れる。
+flattened remains	ぺしゃんこの亡きがら
+The meat pancake is tender.	肉のパンケーキはやわらかい。
+These appear to be the flattened remains of some vainglorious humanoid.	どこかのうぬぼれた人型の者の、ぺしゃんこになった亡きがらのようだ。
+{{Y|cybernetic implant}}	{{Y|サイバネティクスの埋め込み部品}}
+A minuscule graphene array that processes optical data against a repository of organic lifeforms.	目で得た情報を、有機生命体の記録と照らし合わせて処理する、極小のグラフェンの回路。
+{{Y|optical bioscanner}}	{{Y|光学生体スキャナー}}
+You gain access to the precise hit point, armor, and dodge values of biological creatures.	生物のクリーチャーの正確なHP・防御値・回避値が分かるようになる。
+A minuscule graphene array that processes optical data against a repository of robotic lifeforms and artifacts.	目で得た情報を、機械の生命体と遺物の記録と照らし合わせて処理する、極小のグラフェンの回路。
+{{Y|optical technoscanner}}	{{Y|光学技術スキャナー}}
+You gain access to the precise hit point, armor, and dodge values of robotic creatures and you automatically identify artifacts.	機械のクリーチャーの正確なHP・防御値・回避値が分かるようになり、遺物を自動で鑑定する。
+The emitted frequencies of your tiniest bits are synchronized with the standardized band for force emission.	体のいちばん小さな部分が発する周波数が、力場の放出の標準の帯域にそろえられる。
+{{Y|force modulator}}	{{Y|力場変調器}}
+You can walk through forcefields.	力場を通り抜けられる。
+Carnal instructions dictate the reformation of the face's bone structure and plump tissue mass into a soft and angelic countenance. Through such thaumaturgy, the people of hoary Ibul, cradled in the breast of a collapsed ice shelf, wander its lamplighted streets in rosy-cheeked disinterest.	肉体への命令が、顔の骨組みとふっくらした組織を、やわらかな天使のような顔立ちへと作り変える。崩れた氷棚の胸に抱かれた古びたイブルの人々は、こうした奇跡の技によって、ばら色の頬で無関心に、灯りのともる街路をさまよう。
+{{Y|cherubic visage}}	{{Y|天使の顔立ち}}
++1 Ego	自我+1
+Small distortions in the electromagnetic field caused by machine folk are visible to this sensor.	機械の民が電磁場に起こす小さなゆがみを、このセンサーは見ることができる。
+{{Y|electromagnetic sensor}}	{{Y|電磁センサー}}
+You detect nearby robots without having to see them.	近くのロボットを、見なくても感知できる。
+Geosocial location data is painted across the glass lune and is underlaid with representations of the living loam that has shifted over earth to take its place.	ガラスの弧の上に、土地と人の位置の情報が描かれ、その下に、大地を覆って取って代わった生きた土の姿が重ねられている。
+{{Y|navigation system}}	{{Y|ナビゲーション装置}}
+{{Y|tibular hydrojets}}	{{Y|脛骨水流噴射器}}
+Planate chutes conduct the myoelectric force and push the body through water.	平たい樋が筋電の力を伝え、体を水の中で押し進める。
++200 move speed while swimming	泳いでいるあいだ移動速度+200
+A fractal lattice of dermal applique conducts the inner glow to the outer world.	皮膚に貼ったフラクタルの格子が、内なる輝きを外の世界へ導く。
+{{Y|skin glitter}}	{{Y|肌のきらめき}}
++8% chance to refract light-based attacks	光の攻撃を屈折させる確率+8%
+Encoded on this chip are the neural patterns of a particular skill.	このチップには、ある技能の神経の型が書き込まれている。
+{{Y|skillsoft}}	{{Y|スキルソフト}}
+You gain a skill whose cost is between 0 and 50 SP.	コストが0～50SPの技能をひとつ得る。
+Pillowy fiberglass scales tense around a supporting axis. Once installed, they'll unwind and inflate under the skin.	ふかふかしたガラス繊維の鱗が、支えの軸のまわりで張りつめている。取り付けると、皮膚の下でほどけてふくらむ。
+{{Y|dermal insulation}}	{{Y|皮膚断熱材}}
+Nerve-packed retina scatters incoming radiation and bends light so the irises turn jade.	神経の詰まった網膜が入ってくる放射を散らし、光を曲げるので、虹彩が翡翠色になる。
+{{Y|night vision}}	{{Y|暗視}}
+You gain the ability to see in the dark.	暗闇でも見えるようになる。
+Banded ropes of hydrogel are bundled into one.	ハイドロゲルの縄を何本も帯で束ねてひとつにしたもの。
+{{Y|hyper-elastic ankle tendons}}	{{Y|超弾性の足首の腱}}
++6 movespeed	移動速度+6
+Nerve bundles so arranged to stimulate muscles in the arm along a parabolic slide rule.	放物線の計算尺に沿って腕の筋肉を刺激するよう並べた神経の束。
+{{Y|parabolic muscular subroutine}}	{{Y|放物線筋肉サブルーチン}}
+The diaphanous dermis throws the circulatory, muscular, and nervous networks into silhouetted relief.	透けた真皮が、血管と筋肉と神経の網を影絵のように浮かび上がらせる。
+{{Y|translucent skin}}	{{Y|半透明の皮膚}}
++2 DV	DV+2
+Chrome clasps fasten arm joints to emulate the stillness of unlife.	クロムの留め具が腕の関節を固定し、命なきものの静けさをまねる。
+{{Y|stabilizer arm locks}}	{{Y|腕の安定固定具}}
+For the purpose of determining your accuracy with ranged attacks, your agility is treated as if it were 6 points higher.	射撃の命中を決めるとき、敏捷が6高いものとして扱う。
+Neuronically charged tissue sheaths transmit the will faster than what cell biology had achieved.	神経の電荷を帯びた組織の鞘が、細胞の生物学ではなしえなかった速さで意志を伝える。
+{{Y|rapid release finger flexors}}	{{Y|速射の指の屈筋}}
+You fire pistols 25% faster.	拳銃を25%速く撃つ。
+Blue carbide merely dents where weak collagen would be smashed to bits.	弱いコラーゲンなら粉々に砕けるところを、青いカーバイドはへこむだけで済む。
+{{Y|carbide hand bones}}	{{Y|カーバイドの手骨}}
+Your fists deal 2d3 damage.	こぶしのダメージが2d3になる。
+{{K|carbide fist}}	{{K|カーバイドのこぶし}}
+Skeletal hand of cobalt blue metal remains suspended in temporary lifelessness.	コバルトブルーの金属の骨の手が、仮の死の中で止まったままになっている。
+The quartet of knee joint extensors gain the assistance of a synthetic fifth.	膝の関節を伸ばす四つの筋に、作り物の五つ目が加わる。
+{{Y|pentaceps}}	{{Y|五頭筋}}
+Your Charge range is increased by 4 spaces.	「突撃」の距離が4マス伸びる。
+Between the multipronged sticktool and cipherbox, one can interface with all available robotic ports.	何本も先の分かれた差し込み具と暗号箱があれば、どんなロボットの差し込み口ともつながれる。
+{{Y|communications interlock}}	{{Y|通信連動器}}
+You rebuke robots as if you were 5 levels higher.	ロボットを叱りつけるとき、レベルが5高いものとして扱う。
+Nanoscopic stents inflate the gossamer brain-threads that restrict the conduction of the will.	ナノの大きさのステントが、意志の伝わりを妨げる蜘蛛の糸のような脳の糸をふくらませる。
+{{Y|inflatable axons}}	{{Y|膨張する軸索}}
+The metabolic rhythms of the Holy City's denizens are synchronized to their diurnal rituals: during the day, repose in prayer beneath the shade of a fluted ziggurat; during the night, prowl the toxic arboreta for sacrifices.	聖なる都の住人の代謝のリズムは、一日の儀式に合わせてある。昼は溝のあるジッグラトの陰で祈りながら休み、夜は毒の樹木園をうろついて生贄を探す。
+{{Y|nocturnal apex}}	{{Y|夜の頂点}}
+Near the Fuming God Sea, where seawater crashes into sunrock and erupts into mephitic vapor, a labyrinth of volcanic grottos form a dimensionless space where the utility of sight wanes. For the children of the deep, new senses wax in its stead.	煙る神の海の近く、海水が日の岩に打ち寄せて有毒な蒸気となって噴き上がるところでは、火山の洞穴の迷宮が大きさのない空間をなし、目はほとんど役に立たない。深みの子らには、代わりに新しい感覚が育つ。
+{{Y|air current microsensor}}	{{Y|気流微小センサー}}
+Staircases and other up/down map transitions are always revealed to you.	階段など、上下の階へ移る場所がいつも分かる。
+Compressed gas drives piston rods into musculature powdered with graphite dust and sends the jumper soaring.	圧縮ガスが、黒鉛の粉をまぶした筋肉にピストン棒を打ち込み、跳ぶ者を高く舞い上がらせる。
+{{Y|pneumatic pistons}}	{{Y|空気圧ピストン}}
+Your Jump range is increased by 4 spaces.	「跳躍」の距離が4マス伸びる。
+Carbide plates are molded to skull shape and alloyed with foam that inflates on impact.	カーバイドの板を頭蓋骨の形に成形し、ぶつかるとふくらむ発泡体と合わせたもの。
+{{Y|reactive cranial plating}}	{{Y|反応式頭蓋装甲}}
+You cannot be dazed or stunned by kinetic effects.	物理的な衝撃で朦朧にも気絶にもならない。
+Inverted tops balance the microstructure of a control unit housed in a bionic disk. Inside, the phases of reality are overlayed and projected outward.	逆さのこまが、生体の円盤に収めた制御装置の微細な構造の釣り合いをとっている。中では、現実の位相が重ねられて外へ投影される。
+{{Y|phase harmonic modulator}}	{{Y|位相調和変調器}}
+You can interact with both in-phase and out-of-phase objects and creatures.	位相の合った物やクリーチャーにも、位相のずれた物やクリーチャーにも触れられる。
+Heat-activated gel is stored in a bionic capsule and dispensed through subcutaneous rubber hoses.	熱で働くゲルが生体のカプセルに蓄えられ、皮膚の下のゴムのホースから出る。
+{{Y|fire suppression system}}	{{Y|消火装置}}
+Automatically discharges flame-retardant gel every turn you're on fire.	燃えているあいだ毎ターン、自動で難燃性のゲルを出す。
+Spikes tipped with crysteel are sutured to the skeleton and shoot through the skin and ground when tensed.	先にクリスティールの付いたとげが骨格に縫い付けてあり、力を込めると皮膚と地面を突き抜けて飛び出す。
+{{Y|anchor spikes}}	{{Y|錨のとげ}}
+You cannot be forced to move by physical means.	物理的な手段で無理に動かされない。
++16% chance to refract light-based attacks	光の攻撃を屈折させる確率+16%
+You gain a skill whose cost is between 51 and 150 SP.	コストが51～150SPの技能をひとつ得る。
+Encoded on this chip are the schematics for a whole class of low-tier artifacts.	このチップには、下位の遺物の一系統まるごとの設計図が書き込まれている。
+{{Y|Schemasoft}}	{{Y|スキーマソフト}}
+You gain access to every schematic for a single class of artifacts.	遺物の一系統の設計図をすべて得る。
+Carbon fiber shoots out of two electrodermal contact pads.	二つの皮膚電気の接触板から、炭素繊維が飛び出している。
+{{Y|grounding shunts}}	{{Y|接地分流器}}
++50 electric resistance	電撃耐性+50
+Interlinked plates of wafery carbide tessellate into a subcutaneous sheet.	薄いカーバイドの板が互いにつながって敷き詰められ、皮膚の下の一枚の膜になっている。
+{{Y|dermal plating}}	{{Y|皮膚装甲}}
++1 AV	AV+1
+The new flesh is as ghost film, cloaking none of the machinery of life.	新しい肉は幽霊の膜のようで、命の仕組みを何ひとつ隠さない。
+{{Y|transparent skin}}	{{Y|透明な皮膚}}
++3 DV	DV+3
+A whole new pair of hands fabricated from graphene and neutrafoam. Their pylons await engagement.	グラフェンとニュートラフォームで作った、まったく新しい両手。接続の支柱が取り付けを待っている。
+{{Y|bionic hands}}	{{Y|生体工学の手}}
++2 Agility	敏捷+2
+A whole new arm fabricated from graphene and neutrafoam. Its pylon awaits engagement.	グラフェンとニュートラフォームで作った、まったく新しい腕。接続の支柱が取り付けを待っている。
+{{Y|bionic arm}}	{{Y|生体工学の腕}}
++2 Strength	筋力+2
+Neutrafoam ropes are banded and bundled into a fluted column.	ニュートラフォームの縄を帯で束ねて、溝のある柱にしたもの。
+{{Y|ultra-elastic ankle tendons}}	{{Y|極弾性の足首の腱}}
++10 movespeed	移動速度+10
+Instructions dictate the reformation of the face into a countenance that arouses latent desires in its onlookers.	命令が、見る者の秘めた欲望をかき立てる顔立ちへと顔を作り変える。
+{{Y|beautiful visage}}	{{Y|美しい顔立ち}}
++2 Ego	自我+2
+The microscopic cartridge synthesizes dopamine at a rapid rate and floods the neural pathways in motivational bliss.	微小なカートリッジがドーパミンを次々と作り出し、神経の道をやる気の至福で満たす。
+{{Y|dopamine synth}}	{{Y|ドーパミン合成器}}
++2 Willpower	意志力+2
+An apparatus-in-chromium that pumps blood in smooth waves rather than the frantic beating of carcass-grown muscle tissue.	肉から育った筋肉の慌ただしい鼓動ではなく、なめらかな波で血を送り出すクロムの装置。
+{{Y|bionic heart}}	{{Y|生体工学の心臓}}
++2 Toughness	頑健+2
+For ages they dreamed, 'the hands must grow'. In the soft luster of a laboratory, the dream was realized.	長いあいだ彼らは夢見た――「手は大きくならねばならぬ」。研究所のやわらかな光沢の中で、その夢はかなった。
+{{Y|giant hands}}	{{Y|巨大な手}}
+You can wield two-handed weapons in one hand.	両手持ちの武器を片手で振るえる。
+Stents and pneumatic applicators are hardwired to an intelligent control unit that dictates the injection of protean dyes into the veins.	ステントと空気圧の注入器が、変幻する薬液の静脈への注入を指図する賢い制御装置に直結している。
+{{Y|medassist module}}	{{Y|医療補助モジュール}}
+Ionic dust dissolved from palladium facilitates the transfer of computing current.	パラジウムから溶け出したイオンの粉が、計算の電流の受け渡しを助ける。
+{{Y|palladium electrodeposits}}	{{Y|パラジウムの電着層}}
+Fluted keys for every wavelength along every spectrum permit entrance through every portal.	あらゆるスペクトルのあらゆる波長に合う溝付きの鍵で、どんな入口も通れる。
+{{Y|security interlock}}	{{Y|保安連動器}}
+You can unlock any door.	どんな扉の鍵でも開けられる。
+Three catheters imprint the skin from underneath.	三本のカテーテルが、皮膚の下から跡を浮かせている。
+{{Y|intravenous port}}	{{Y|静脈ポート}}
+The effects of tonics last twice as long.	強壮剤の効果が2倍長く続く。
+Pillowy neutrofoam scales tense around a supporting axis. Once installed, they'll unwind and inflate under the skin.	ふかふかしたニュートロフォームの鱗が、支えの軸のまわりで張りつめている。取り付けると、皮膚の下でほどけてふくらむ。
+{{Y|high-grade dermal insulation}}	{{Y|高級皮膚断熱材}}
+The flux inside this milliscopic cask can fold space on just a large enough scale to shunt a human chassis nearby.	このごく小さな樽の中の流束は、人ひとりの体を近くへ移せるくらいの大きさで空間を折りたためる。
+{{Y|matter recompositer}}	{{Y|物質再構成器}}
+Meticulously detailed modeling software and instructions for facial reformation allow the host to assume the visage of choice, forever obsoleting masks.	こまやかな造形ソフトと顔の作り変えの命令で、持ち主は好きな顔立ちになれる。仮面はもう永遠に用済みだ。
+{{Y|custom visage}}	{{Y|好みの顔立ち}}
++300 reputation with a faction you choose at installation time	取り付けるときに選んだ勢力との評判+300
+Carbide mounting rods scaffold a gyroscopic shelf designed for extra baggage.	カーバイドの取り付け棒が、余分な荷物のためのジャイロ式の棚を支えている。
+{{Y|equipment rack}}	{{Y|装備架}}
+You gain an additional Back equipment slot.	背中の装備欄がひとつ増える。
+Digestive bile and alkaline churn in glass chambers, while synthetic tissue sieves out bio-toxins.	ガラスの室の中で消化の胆汁とアルカリが渦巻き、作り物の組織が生体の毒を漉し取る。
+{{Y|bionic liver}}	{{Y|生体工学の肝臓}}
+You are immune to poison and disease.	毒と病気にかからない。
+Paracausal circuitry excites the structure of spacetime into a normotropic particulate.	因果の外の回路が時空の構造を励起し、正常へ向かう粒子にする。
+{{Y|anomaly fumigator}}	{{Y|異常燻蒸器}}
+You emit clouds of normality gas every turn.	毎ターン、正常化ガスの雲を出す。
+You gain a skill whose cost is greater than 151 SP.	コストが151SPを超える技能をひとつ得る。
+Encoded on this chip are the schematics for a whole class of mid-tier artifacts.	このチップには、中位の遺物の一系統まるごとの設計図が書き込まれている。
+Black fullerite merely dents where weak collagen would be smashed to bits.	弱いコラーゲンなら粉々に砕けるところを、黒いフラーレンはへこむだけで済む。
+{{Y|fullerite hand bones}}	{{Y|フラーレンの手骨}}
+Your fists deal 2d4+1 damage.	こぶしのダメージが2d4+1になる。
+{{K|fullerite fist}}	{{K|フラーレンのこぶし}}
+Skeletal hand of jet black metal remains suspended in temporary lifelessness.	漆黒の金属の骨の手が、仮の死の中で止まったままになっている。
+Triangular treads swathe the teeth of giant gears that turn to locomote. Their human has escaped the confines of bipedal motion.	三角形の無限軌道が、回って進む巨大な歯車の歯を包んでいる。その人間は、二本足で歩くという枠から逃れた。
+{{Y|motorized treads}}	{{Y|動力付き無限軌道}}
+A contoured, plasteel body-plate absorbs impact shock and disintegrates into the bloodstream.	体の形に合わせたプラスチールの板が衝撃を吸収し、ばらばらになって血流に溶ける。
+{{Y|reactive trauma plate}}	{{Y|反応式外傷板}}
+Neutralizes one damage source that would cause a lethal amount of damage or deal at least 50% of your max HP. This implant is destroyed in the process.	死ぬほどのダメージか、最大HPの50%以上のダメージを与える攻撃をひとつ打ち消す。そのときこの埋め込み部品は壊れる。
+The back-mounted gun rack of polished chrome has two slots for pistols to sit over each shoulder or for a single rifle to sit over the shoulder of choice.	磨かれたクロムの背中の銃架には差し込み口が二つあり、拳銃を左右の肩の上に一挺ずつ、またはライフル一挺を好きなほうの肩の上に載せられる。
+{{Y|gun rack}}	{{Y|銃架}}
+A geospatial core is fitted with a bionic tether.	地理空間の核に、生体の綱が付けてある。
+{{Y|onboard recoiler}}	{{Y|内蔵リコイラー}}
+You can imprint this implant with a location (cooldown 100) and recoil back to it (cooldown 50).	この埋め込み部品に場所を刻み（クールダウン100）、そこへ跳ね戻れる（クールダウン50）。
+Laminated metal is bound as concentric spheres, softening magnetic eddies and powering near-field orbits.	積層金属を同心の球に重ねたもので、磁気の渦をやわらげ、すぐ近くの軌道を回す力になる。
+{{Y|magnetic core}}	{{Y|磁気コア}}
+You gain an additional Floating Nearby equipment slot.	「近くに浮遊」の装備欄がひとつ増える。
+A small lune of tetraxenonoglass is curved at Q radius to account for interdimensional parallax.	テトラキセノンガラスの小さな弧が、次元をまたぐ視差に合わせてQ半径で曲げてある。
+{{Y|phase-adaptive scope}}	{{Y|位相適応照準器}}
+When you fire a missile weapon or throw something, your projectile shifts phase to pass through obstacles and reach your target.	射撃武器を撃つか物を投げると、飛ぶ物の位相がずれて、障害物を通り抜けて目標に届く。
+Encoded on this chip are the schematics for a whole class of high-tier artifacts.	このチップには、上位の遺物の一系統まるごとの設計図が書き込まれている。
+A magnetically-shielded headstock holds space in kinetic suspension while a force spindle spins and sharpens it to a point.	磁気で守られた主軸台が空間を運動の宙吊りに保ち、そのあいだに力場の紡錘が回って、それを鋭く尖らせる。
+{{Y|precision force lathe}}	{{Y|精密力場旋盤}}
+{{C|force}} knife	{{C|力場}}のナイフ
+A length of raw space was kineticized and sharpened to a point.	むき出しの空間の切れ端に運動を与え、鋭く尖らせたもの。
+A plastifer arm forks from the scapula and copies instructions issued from nerve to muscle in its grown twin.	プラスチファーの腕が肩甲骨から枝分かれし、生まれつきの片割れの腕で神経から筋肉へ出される命令を写し取る。
+{{Y|grafted mirror arm}}	{{Y|移植した鏡の腕}}
+A dozen armatures and manipulators splay out from a metal brace that fuses to the metacarpals.	中手骨に融合した金属の支えから、十いくつもの腕木と操作具が広がっている。
+{{Y|micromanipulator array}}	{{Y|微細操作具の列}}
+Picophase transceiver arrays assemble an exquisitely detailed model of one's surroundings.	ピコ位相の送受信器の列が、まわりのものを細部まで精巧に写した模型を組み立てる。
+{{Y|penetrating radar}}	{{Y|透過レーダー}}
+You gain total visibility in a radius of 10 spaces around you, blocked only by force fields and spacetime anomalies.	まわり半径10マスがすべて見えるようになる。さえぎるのは力場と時空の異常だけだ。
+A microturbine skims hemopower off the circulation of blood and the chemical reactions therein.	小さなタービンが、血のめぐりとその中の化学反応から血の力をすくい取る。
+{{Y|biodynamic power plant}}	{{Y|生体動力の発電機}}
+Provides a continuous 5000 units of charge per turn to equipped items that can access onboard power systems, such as items with the Jacked mod.	「ジャック付き」の改造のある物など、体内の電源を使える装備品に、毎ターン5000単位の電荷を送り続ける。
+Crystals involute along angles of stillness.	水晶が静止の角度に沿って内側へ巻き込んでいる。
+{{Y|stasis projector}}	{{Y|停滞投射器}}
+Emulsion slicks on the cheek and laser light evokes pareidolic warmth.	頬に乳剤が光り、レーザーの光が、顔のないものに顔を見るときのような温もりを呼び起こす。
+{{Y|holographic visage}}	{{Y|ホログラムの顔立ち}}
+A minuscule graphene array that processes optical data against the final ontological and phenomenological ledger.	目で得た情報を、存在論と現象学の最終の台帳と照らし合わせて処理する、極小のグラフェンの回路。
+{{Y|optical multiscanner}}	{{Y|光学万能スキャナー}}
+Around a central processor, neural grafts attach to the brain lobes responsible for the feeling of social warmth.	中央の処理装置のまわりで、神経の移植片が、人とのつながりの温かさを感じる脳の葉に取り付く。
+{{Y|social coprocessor}}	{{Y|社交コプロセッサー}}
+Shaved crystal faces are matrixed and angled to pipe stillness across a graph of live vertices.	削った水晶の面が格子状に並び、生きた頂点のグラフに静止を送るよう角度がつけてある。
+{{Y|stasis entangler}}	{{Y|停滞もつれ器}}
+Dappled crysteel merely dents where weak collagen would be smashed to bits.	弱いコラーゲンなら粉々に砕けるところを、まだらのクリスティールはへこむだけで済む。
+{{Y|crysteel hand bones}}	{{Y|クリスティールの手骨}}
+Your fists deal 3d4 damage.	こぶしのダメージが3d4になる。
+{{G|crysteel fist}}	{{G|クリスティールのこぶし}}
+Skeletal hand of dappled emerald metal remains suspended in temporary lifelessness.	まだらのエメラルド色の金属の骨の手が、仮の死の中で止まったままになっている。
+The flux inside this milliscopic cask can fold space on just a large enough scale to shunt a human chassis nearby. Nonlinear circuitry calculates all possible outcomes and discards those that land the host outside the target area.	このごく小さな樽の中の流束は、人ひとりの体を近くへ移せるくらいの大きさで空間を折りたためる。非線形の回路がありうる結果をすべて計算し、持ち主が目標の範囲の外に出てしまうものを捨てる。
+{{Y|high-fidelity matter recompositer}}	{{Y|高精度物質再構成器}}
+Encoded on this chip are the neural patterns of a particular skill tree.	このチップには、ある技能の系統の神経の型が書き込まれている。
+You gain access to a whole skill tree.	技能の系統をまるごと得る。
+{{Y|cathedra}}	{{Y|司教座}}
+{{Y|cathedra with sapphire tracery}}	{{Y|サファイアの透かし模様の司教座}}
+Reticulated around the quatrefoil of an elephantine splat are the filed glyphs of sightlessness, messages from the fellowed mysterion across the Gulf. Wings and banisters are ordered in the perfect dimensions of some type of strange hierarchy.	巨大な背板の四つ葉模様のまわりに、盲目の文字が網目状にやすりで刻まれている。湾の向こうの、仲間となった秘儀からの言葉だ。袖と手すりは、何か奇妙な位階の完璧な寸法に従って並んでいる。
+{{Y|cathedra with ruby tracery}}	{{Y|ルビーの透かし模様の司教座}}
+Wavecrests of slag interrupt the plane geometry of the gigantic seat, scars of index to the moment when the mystai rolled the ruby boulder it was carved from out of the hoggish earth. The splats and claw feet are burned and disarranged; the ritual of transformation never ends.	鉱滓の波頭が、巨大な座の平らな幾何学を断ち切っている。秘儀の信徒たちが、この座を彫り出したルビーの大岩を欲深い大地から転がし出したときを示す傷跡だ。背板と鉤爪の脚は焼けて乱れている。変容の儀式は終わらない。
+{{Y|cathedra with white opal tracery}}	{{Y|白オパールの透かし模様の司教座}}
+Chiliads of glitz are stuck to the naked folk carved in relief of the aureate seat. They people that gilded hill, their bodies conjugate to each other in every way geometry allows, spilling out from the crest and down the scroll arms that once upheld the quivering limbs of a high priest to lust.	金色の座に浮き彫りにされた裸の人々に、千年紀ぶんのきらびやかさがこびりついている。彼らはその金の丘に住み、幾何学が許すあらゆるかたちで体を互いに結び合わせ、頂からあふれ出て、かつて情欲の大司祭の震える手足を支えた渦巻きのひじ掛けを流れ落ちている。
+{{Y|cathedra with black opal tracery}}	{{Y|黒オパールの透かし模様の司教座}}
+Across the whole of its wide splat and planar armrests, hairlines partition the chair and its vibrant stones into clusters of galaxies. Their fractal patterns at microscale put them beyond the skillwork of now-fossilized carpenters; they must be the scars of leylines.	幅広い背板と平らなひじ掛け一面に細い線が走り、椅子と鮮やかな石を銀河の群れに区切っている。微細な大きさのフラクタル模様は、今では化石となった大工たちの技の及ぶところではない。レイラインの傷跡に違いない。
+{{C|cybernetics credit wedge}}	{{C|サイバネティクスのクレジット楔}}
+A tiny wedge of plastic.	プラスチックの小さなくさび。
+Crisp pages of goatskin vellum are bound into a codex.	ぱりっとしたヤギ皮の羊皮紙を綴じて冊子にしたもの。
+cookbook	料理本
+book	本
+{{W|sheaf of bloodstained goatskin parchment}}	{{W|血に染まったヤギ皮の羊皮紙の束}}
+Sheets of flayed and stretched goatskin are bound together with sap and scrawled on with kid blood.	剥いで伸ばしたヤギ皮を樹液で綴じ合わせ、子ヤギの血でなぐり書きしたもの。
+{{W|Corpus Choliys}}	{{W|コルプス・コリース}}
+{{W|torn sheet of graph paper}}	{{W|破れた方眼紙}}
+A sheet of loose leaf is divided by coordinate lines in cyan. It seems to have been torn from a binder.	一枚のルーズリーフが、水色の座標の線で区切られている。バインダーから破り取られたようだ。
+{{Y|crumpled sheet of paper}}	{{Y|しわくちゃの紙}}
+Paper made of brinestalk pulp is covered in a shaky ink scrawl. It looks like it's been crumpled and uncrumpled many times.	塩茎のパルプで作った紙に、震えるインクのなぐり書きがびっしりある。何度も丸めては広げたように見える。
+{{W|Heirlooms of Qud}}	{{W|クードの家宝}}
+{{W|sheaf of tattered parchment}}	{{W|ぼろぼろの羊皮紙の束}}
+{{W|scroll bound by a strand of kelp}}	{{W|昆布でくくった巻物}}
+Several sheets of tattered, age-stained parchment are bound together by a strand of kelp from a distant reef.	年月に染まったぼろぼろの羊皮紙が何枚か、遠い礁から来た昆布でくくられている。
+{{W|On the Origins and Nature of the Dark Calculus}}	{{W|暗黒算法の起源と本性について}}
+{{W|The Canticles Chromaic, Verses XVII-XXIV}}	{{W|クロマイク頌歌 第17～24節}}
+{{W|The Mimic and the Madpole}}	{{W|ミミックとマッドポール}}
+{{W|On Humanoid Mimicry of Animals and Plants}}	{{W|人型の者による動植物の擬態について}}
+{{W|From Entropy to Hierarchy}}	{{W|エントロピーから位階へ}}
+{{W|Disquisition on the Malady of the Mimic}}	{{W|ミミックの病についての論考}}
+{{W|Crime and Punishment}}	{{W|罪と罰}}
+{{W|Aphorisms about Birds}}	{{W|鳥についての箴言}}
+{{W|Blood and Fear: On the Life Cycle of Lah}}	{{W|血と恐れ――ラーの生活環について}}
+{{W|The Artless Beauty}}	{{W|飾らぬ美}}
+{{W|Fauns of the Meadow}}	{{W|草原のファウン}}
+{{W|The Murmurs' Prayer}}	{{W|ささやきの祈り}}
+{{W|In Maqqom Yd}}	{{W|マッコム・イドにて}}
+{{W|Council at Gamma Rock}}	{{W|ガンマ岩の会議}}
+{{W|Modulo Moon Stair and the Tree of Life}}	{{W|月の階段の剰余と生命の樹}}
+{{W|OPERATING MANUAL FOR LARGE CREATURE}}	{{W|大型生物 取扱説明書}}
+data disk	データディスク
+Beneath the metal shutter, a crystalline disk is grooved with microscopic pits that encode data.	金属のシャッターの下に、データを記す微細なくぼみが刻まれた水晶の円盤がある。
+{{c|chem cell}}	{{c|化学電池}}
+Inside the small cask, liquid salt transfers ions to the cathode and produces spark.	小さな樽の中で、溶けた塩がイオンを陰極へ渡し、火花を生む。
+{{w|fidget}} {{c|cell}}	{{w|手遊び}}{{c|電池}}
+Spinning the stannic cuboid about any of its axes of rotation generates a pinch of resistance. A wrist strap and gyroscopic frame enable the cell to absorb and store its wearer's kinetic energy.	スズの直方体をどの回転軸で回しても、少し手ごたえがある。手首ひもとジャイロの枠のおかげで、この電池は身につけた者の運動のエネルギーを吸い取ってためられる。
+{{W|solar}} {{c|cell}}	{{W|太陽}}{{c|電池}}
+The photovoltaic cube bakes with the warm of the High Salt Sun and stores it as quickened juice.	光起電の立方体が、高い塩の太陽の温もりで焼けて、それを活きた電気としてためる。
+{{m|nuclear}} {{c|cell}}	{{m|原子力}}{{c|電池}}
+Million-year-old earth rock decays inside the battery box, where the pinged out gamma particles are routed through a junction diode and stored for explosive power use.	電池の箱の中で百万年前の大地の岩が崩壊し、はじき出されたガンマ粒子が接合ダイオードを通って、爆発的な電力用にためられる。
+{{K|antimatter}} {{c|cell}}	{{K|反物質}}{{c|電池}}
+An ursteel casket pens in the magnetic field that holds positrons in suspension. When a current is formed, the paired particles annihilate and send the full force of universal rupture through a channel and to a device.	原鋼の小箱が、陽電子を宙に浮かせる磁場を閉じ込めている。電流ができると対になった粒子が消滅し、宇宙の破裂の力をそのまま導管を通して装置へ送る。
+{{G|lead-acid}} {{c|cell}}	{{G|鉛酸}}{{c|電池}}
+Inside the insulated cask of the battery, the electromotive apparatus cracks the energy out of acid and converts it to electrical charge.	電池の絶縁された樽の中で、起電の装置が酸からエネルギーを割り出し、電荷に変える。
+{{K|combustion}} {{c|cell}}	{{K|燃焼}}{{c|電池}}
+Inside the insulated cask of the battery, the electromotive apparatus cracks the energy out of oil and converts it to electrical charge.	電池の絶縁された樽の中で、起電の装置が油からエネルギーを割り出し、電荷に変える。
+{{R|thermoelectric}} {{c|cell}}	{{R|熱電}}{{c|電池}}
+Inside the insulated cask of the battery, the electromotive apparatus cracks the energy out of lava and converts it to electrical charge.	電池の絶縁された樽の中で、起電の装置が溶岩からエネルギーを割り出し、電荷に変える。
+{{r|biodynamic}} {{c|cell}}	{{r|生体動力}}{{c|電池}}
+Inside the insulated cask of the battery, the electromotive apparatus cracks the energy out of blood and converts it to electrical charge.	電池の絶縁された樽の中で、起電の装置が血からエネルギーを割り出し、電荷に変える。
+torch	たいまつ
+Your chance of becoming lost in ruins is reduced by 30%.\nYour chance of becoming lost in other terrain is reduced by 10%.\nThese effects do not stack with the bonuses of a compass bracelet.	遺跡で道に迷う確率が30%下がる。\nほかの地形で道に迷う確率が10%下がる。\nこの効果は方位磁針の腕輪のボーナスと重ならない。
++6 heat resistance\n+6 cold resistance\n+6 electrical resistance\n+6 acid resistance	熱耐性+6\n冷気耐性+6\n電撃耐性+6\n酸耐性+6
+Your throw range is increased by 2.\nWhen you throw something at a target inside your throw range, your throwing accuracy is 100%.	投げられる距離が2伸びる。\n投げられる距離の中の目標に物を投げると、命中率が100%になる。
+Activated. Cooldown 100.\nYou gain +40 quickness for 10 rounds, then you become sluggish for 10 rounds (-10 quickness).	発動型。クールダウン100。\n10ラウンドのあいだクイックネス+40を得て、そのあと10ラウンド鈍くなる（クイックネス-10）。
++10% to natural healing rate during the day.\nOnce per night, you can Prowl, gaining +6 agility and +10 movespeed for 100 rounds.	昼のあいだ自然回復の速さ+10%。\n夜に一度「徘徊」でき、100ラウンドのあいだ敏捷+6、移動速度+10を得る。
+Reduces the action cost of applying injectors by 80%.\nCan be loaded with up to 8 injectors, which the medassist module AI will automatically apply when appropriate (at its own discretion) for no action cost.	注射器を使う行動コストが80%減る。\n注射器を8本まで装填でき、医療補助モジュールのAIが、ふさわしいときに（自分の判断で）行動コストなしで自動で使う。
+Provides 20 units of compute power on the local lattice.\n+2 Intelligence if implanted in a head.	周囲の格子に計算力を20単位提供する。\n頭に埋め込むと知力+2。
++9 heat resistance\n+9 cold resistance\n+9 electrical resistance\n+9 acid resistance	熱耐性+9\n冷気耐性+9\n電撃耐性+9\n酸耐性+9
+Activated. Cooldown 100.\nYou teleport to a random, explored space on the map.	発動型。クールダウン100。\nマップの探索済みのランダムな場所へテレポートする。
++150 movespeed\n+4 to saves vs. forced movement, knockdown, and being restrained\nYou cannot wear shoes.\nThis implant can't be uninstalled.	移動速度+150\n強制移動・転倒・拘束へのセーヴ+4\n靴をはけない。\nこの埋め込み部品は外せない。
+You gain an additional left and right missile weapon slot.\nYou cannot wear equipment on your back.	左右の射撃武器の欄がひとつずつ増える。\n背中に装備できなくなる。
+You fabricate force knives in unoccupied hand or thrown weapon slots.\nIf you throw a force knife, another one immediately materializes in your thrown weapon slot.\nForce knives deal 1d8 damage, have penetration value equal to their target's armor value, and have +6 throwing range.\nForce knives disappear after losing contact with you or becoming unequipped.\nIf you have a force modulator implant installed, force knives can be thrown through forcefields.\n	空いている手と投擲武器の欄に力場のナイフを作り出す。\n力場のナイフを投げると、すぐに投擲武器の欄に次のナイフが現れる。\n力場のナイフのダメージは1d8、貫通値は目標の防御値と同じで、投げられる距離+6。\n力場のナイフは、体から離れるか装備から外れると消える。\n力場変調器を埋め込んでいれば、力場のナイフを力場越しに投げられる。\n
+You gain an extra thrown weapon slot.\nWhen you perform a throw, you throw from all your thrown weapon slots at once.	投擲武器の欄がひとつ増える。\n投げるときは、すべての投擲武器の欄から一度に投げる。
+You can tinker and repair in combat at the action cost of one turn.\nReduces the action cost of other tinker skills by 40%.\nGrants a bonus to identifying artifacts as if your Intelligence score were increased by 8.\n+10% chance to recover bits from disassembling artifacts.	戦闘中でも1ターンの行動コストで細工と修理ができる。\nほかの細工の技能の行動コストが40%減る。\n遺物の鑑定に、知力が8上がったのと同じボーナスを得る。\n遺物を分解してビットを取り出す確率+10%。
+Activated. Cooldown 100.\nCreates up to 6 contiguous squares of stasis field that last for about 5 rounds.	発動型。クールダウン100。\nつながった最大6マスに、5ラウンドほど続く停滞の場を作る。
++200 reputation with a faction you choose when you install this implant\nYou can activate this implant to change the chosen faction.	この埋め込み部品を取り付けるときに選んだ勢力との評判+200\n起動すると、選んだ勢力を変えられる。
+You gain access to the precise hit point, armor, and dodge values of robotic creatures, biological creatures, and structures.\nYou automatically identify artifacts.\nStaircases and other up/down map transitions are always revealed to you.	機械のクリーチャー、生物のクリーチャー、構造物の正確なHP・防御値・回避値が分かるようになる。\n遺物を自動で鑑定する。\n階段など、上下の階へ移る場所がいつも分かる。
+Whenever you perform the water ritual with a new creature, you gain an extra 25 reputation. If you install this implant after you treat with a creature for the first time, you gain 25 reputation the next time you treat with them.\nReputation costs in the water ritual are reduced by 20%.\nYou may Proselytize one additional creature.\nCompute power on the local lattice increases this implant's effectiveness.	初めてのクリーチャーと水の儀式をするたびに、評判をさらに25得る。初めて取引したあとでこの埋め込み部品を取り付けた場合は、次にその相手と取引したときに評判を25得る。\n水の儀式で使う評判が20%減る。\n「布教」できるクリーチャーがひとり増える。\n周囲の格子の計算力で、この埋め込み部品の効き目が上がる。
+Activated. Cooldown 200.\nYou choose one creature in line of sight. All other creatures are put into stasis fields for 15 rounds.	発動型。クールダウン200。\n見えているクリーチャーをひとり選ぶ。ほかのクリーチャーはすべて15ラウンドのあいだ停滞の場に閉じ込められる。
+Activated. Cooldown 50.\nYou teleport to any explored space on the map.	発動型。クールダウン50。\nマップの探索済みの好きな場所へテレポートする。
++100 move speed\n+50 hitpoints\n+100 carry capacity\n+3 Ego\nYou gain the ability to fly.\n\nActivated. Cooldown 100.\nYou invoke a concussive force in the surrounding area, throwing enemies back and stunning them.\n\nYou cannot wear equipment on your back.\nThis implant can't be uninstalled.	移動速度+100\nHP+50\n運べる重さ+100\n自我+3\n空を飛べるようになる。\n\n発動型。クールダウン100。\nまわりに衝撃の力を呼び起こし、敵を吹き飛ばして気絶させる。\n\n背中に装備できなくなる。\nこの埋め込み部品は外せない。
++100 move speed\n+50 hitpoints\n+100 carry capacity\n+3 Ego\nYou gain the ability to fly.\n\nActivated. Cooldown 100.\nYou generate a pyrokinesis field around your person.\n\nYou cannot wear equipment on your back.\nThis implant can't be uninstalled.	移動速度+100\nHP+50\n運べる重さ+100\n自我+3\n空を飛べるようになる。\n\n発動型。クールダウン100。\n自分のまわりに発火能力の場を生み出す。\n\n背中に装備できなくなる。\nこの埋め込み部品は外せない。
++100 move speed\n+50 hitpoints\n+100 carry capacity\n+3 Ego\nYou gain the ability to fly.\n\nActivated. Cooldown 100.\nYou release a burst of glitter dust around yourself.\n\nYou cannot wear equipment on your back.\nThis implant can't be uninstalled.	移動速度+100\nHP+50\n運べる重さ+100\n自我+3\n空を飛べるようになる。\n\n発動型。クールダウン100。\n自分のまわりにきらめく粉をまき散らす。\n\n背中に装備できなくなる。\nこの埋め込み部品は外せない。
++100 move speed\n+50 hitpoints\n+100 carry capacity\n+3 Ego\nYou gain the ability to fly.\n\nActivated. Cooldown 100.\nYou sunder spacetime, teleporting to a random location in Qud.\n\nYou cannot wear equipment on your back.\nThis implant can't be uninstalled.	移動速度+100\nHP+50\n運べる重さ+100\n自我+3\n空を飛べるようになる。\n\n発動型。クールダウン100。\n時空を引き裂き、クードのランダムな場所へテレポートする。\n\n背中に装備できなくなる。\nこの埋め込み部品は外せない。
+You feel unusually amorous for about half a day, during which time you'll fall in love with the first thing you look at.\nIf you inject someone else, they'll fall in love with you and follow you around for 3000-3600 rounds. There's a 1% failure rate for every level higher they are than you.	半日ほどのあいだ妙に恋しい気分になり、そのあいだに最初に目にしたものに恋をする。\nほかの者に注射すると、その者はあなたに恋をして、3000～3600ラウンドのあいだついて回る。相手のレベルがあなたより1高いごとに、1%の確率で失敗する。
+Duration: 41-50 rounds\n+100 heat resistance\nYou cannot be frozen.\nHeat damage you deal is increased by 25%.\n-50 cold resistance\n+10 Quickness\nYour temperature cannot be increased by external heat sources.\nYou must move around to avoid combusting and losing the effects of this tonic.	効果時間: 41～50ラウンド\n熱耐性+100\n凍らない。\n与える熱のダメージが25%増える。\n冷気耐性-50\nクイックネス+10\n外からの熱で体温が上がらない。\n動き回らないと発火して、この強壮剤の効果が切れる。
+Duration: 41-50 rounds\n+100 heat resistance\nYou cannot be frozen.\nHeat damage you deal is increased by 25%.\n-50 cold resistance\n+20 Quickness\nYour temperature cannot be increased by external heat sources.\nYou must move around to avoid combusting and losing the effects of this tonic.	効果時間: 41～50ラウンド\n熱耐性+100\n凍らない。\n与える熱のダメージが25%増える。\n冷気耐性-50\nクイックネス+20\n外からの熱で体温が上がらない。\n動き回らないと発火して、この強壮剤の効果が切れる。
+Duration: 41-50 rounds\n+6 Strength\n+2 temporary hit points per level\n-25 move speed\nYou cannot feel pain.\nYou are immune to fear.\nYou suffer 1% of your maximum hit points in damage each round (this damage cannot reduce you to below one hit point)	効果時間: 41～50ラウンド\n筋力+6\nレベルごとに一時的なHP+2\n移動速度-25\n痛みを感じない。\n恐怖にかからない。\n毎ラウンド、最大HPの1%のダメージを受ける（このダメージでHPが1を下回ることはない）
+Duration: 41-50 rounds\n+9 Strength\n+3 temporary hit points per level\n-25 move speed\nYou cannot feel pain.\nYou are immune to fear.\nYou suffer 1% of your maximum hit points in damage each round (this damage cannot reduce you to below one hit point)	効果時間: 41～50ラウンド\n筋力+9\nレベルごとに一時的なHP+3\n移動速度-25\n痛みを感じない。\n恐怖にかからない。\n毎ラウンド、最大HPの1%のダメージを受ける（このダメージでHPが1を下回ることはない）
+Duration: 5 rounds\nYou recover 0.6 hit points per level (minimum 3) each round.	効果時間: 5ラウンド\n毎ラウンド、レベルごとに0.6（最低3）のHPを回復する。
+Duration: 5 rounds\nYou recover 0.9 hit points per level (minimum 5) each round.	効果時間: 5ラウンド\n毎ラウンド、レベルごとに0.9（最低5）のHPを回復する。
+Duration: 1001-1200 rounds\nYour movement speed is increased by 25% at night and underground but reduced by 20% in the daylight.\n+3 Agility at night and underground -3 Agility in the daylight\nYou can see in the dark (radius 8).\nYou grow burrowing claws.\nYou suffer double damage from light-based attacks.	効果時間: 1001～1200ラウンド\n夜と地下では移動速度が25%上がるが、日中は20%下がる。\n夜と地下では敏捷+3、日中は敏捷-3\n暗闇でも見える（半径8）。\n掘削爪が生える。\n光の攻撃から受けるダメージが2倍になる。
+Duration: 1001-1200 rounds\nYour movement speed is increased by 40% at night and underground but reduced by 20% in the daylight.\n+4 Agility at night and underground -3 Agility in the daylight\nYou can see in the dark (radius 8).\nYou suffer double damage from light-based attacks.	効果時間: 1001～1200ラウンド\n夜と地下では移動速度が40%上がるが、日中は20%下がる。\n夜と地下では敏捷+4、日中は敏捷-3\n暗闇でも見える（半径8）。\n光の攻撃から受けるダメージが2倍になる。
+Duration: 18-22 rounds\nYou are immune to confusing attacks.\nYour activated mental mutations cool down twice as quickly.	効果時間: 18～22ラウンド\n混乱させる攻撃にかからない。\n発動型の精神の突然変異のクールダウンが2倍速く進む。
+Duration: 18-22 rounds\nYou are immune to confusing attacks.\nYou peer into your near future (you may revert to the point in time at which you first used this drug at the end of its duration).	効果時間: 18～22ラウンド\n混乱させる攻撃にかからない。\nすぐ先の未来をのぞき見る（効果が切れるとき、この薬を初めて使った時点に戻ることを選べる）。
+Duration: 41-50 rounds\n+8 DV\nThere is a 25% chance per round that you phase out of the spatial dimension for 1-3 rounds.	効果時間: 41～50ラウンド\nDV+8\n毎ラウンド25%の確率で、1～3ラウンドのあいだ空間の次元から位相がずれる。
+Duration: 41-50 rounds\n+8 DV\nYou gain the ability to phase out of the spatial dimension for 7-9 rounds.	効果時間: 41～50ラウンド\nDV+8\n7～9ラウンドのあいだ、空間の次元から位相をずらせるようになる。
+Duration: 10 rounds\nYou recover 0.6 hit points per level (minimum 3) each round.\nAt the end of the tenth round, you are purged of all short-term, biological debuffs and you regrow up to one severed appendage.	効果時間: 10ラウンド\n毎ラウンド、レベルごとに0.6（最低3）のHPを回復する。\n10ラウンド目の終わりに、短期の生物的な不利な効果がすべて消え、切り落とされた手足をひとつまで生やし直す。
+Duration: 10 rounds\nYou recover 0.9 hit points per level (minimum 5) each round.\nAt the end of the tenth round, you are purged of all short-term, biological debuffs and you regrow up to one severed appendage.	効果時間: 10ラウンド\n毎ラウンド、レベルごとに0.9（最低5）のHPを回復する。\n10ラウンド目の終わりに、短期の生物的な不利な効果がすべて消え、切り落とされた手足をひとつまで生やし直す。
+Duration: 41-50 rounds\n+100 electric resistance\n+25 cold resistance\n-1 AV\n+5 to saves vs. being restrained.\n-5 to saves vs. bleeding.\nYou only suffer half damage from bludgeoning attacks.\nYou only suffer half damage from falling.\nYou cannot be grabbed.	効果時間: 41～50ラウンド\n電撃耐性+100\n冷気耐性+25\nAV-1\n拘束へのセーヴ+5\n出血へのセーヴ-5\n殴打の攻撃から受けるダメージが半分になる。\n落下で受けるダメージが半分になる。\nつかまれない。
+Duration: 41-50 rounds\n+100 electric resistance\n+50 cold resistance\n-1 AV\n+5 to saves vs. being restrained.\n-5 to saves vs. bleeding.\nYou only suffer 25% damage from bludgeoning attacks.\nYou only suffer 25% damage from falling.\nYou cannot be grabbed.\nThese effects stack if multiple rubbergums are ingested.	効果時間: 41～50ラウンド\n電撃耐性+100\n冷気耐性+50\nAV-1\n拘束へのセーヴ+5\n出血へのセーヴ-5\n殴打の攻撃から受けるダメージが25%になる。\n落下で受けるダメージが25%になる。\nつかまれない。\nゴムガムを何度も摂ると、この効果は重なる。
+Pieces of the old and aching world have been shaved off their timepoint and crushed to the vicinity of the present. A few bits of recognition remain:  lens of glass, serif of ink, acid-ate lug, and ribbon of wire.	古く痛む世界のかけらが、それぞれの時点から削り取られ、現在のあたりへ押しつぶされている。見覚えのあるものがいくつか残っている――ガラスのレンズ、インクのセリフ、酸に食われた突起、そして針金の帯。
+{{love|love}} injector	{{love|恋}}の注射器
+{{blaze|blaze}} injector	{{blaze|ブレイズ}}注射器
+{{G|hulk}} {{w|honey}} injector	{{G|ハルク}}{{w|ハニー}}注射器
+{{Y|salve}} injector	{{Y|軟膏}}注射器
+{{skulk|skulk}} injector	{{skulk|スカルク}}注射器
+{{sphynx|sphynx}} {{Y|salt}} injector	{{sphynx|スフィンクス}}{{Y|ソルト}}注射器
+{{shade|shade oil}} injector	{{shade|シェードオイル}}注射器
+{{ubernostrum|ubernostrum}} injector	{{ubernostrum|ユーバーノストラム}}注射器
+{{rubbergum|rubbergum}} injector	{{rubbergum|ゴムガム}}注射器
+{{eater|Eaters'}} {{nectar|nectar}} injector	{{eater|喰らう者}}の{{nectar|蜜}}注射器
+You gain either a permanent +1 bonus to a random attribute or one mutation point.	ランダムな能力値ひとつに永続的な+1を得るか、突然変異ポイントを1得る。
+You gain one attribute point.	能力値ポイントを1得る。
+A length of brinestalk is wrapped in oil-sodden cloth.	塩茎の一本に、油をしみ込ませた布が巻いてある。
+{{Y|glowsphere}}	{{Y|光球}}
+A phosphorescent opal-like fits in the palm of a hand and glows with the light of auroras absorbed chiliads ago.	手のひらに収まる、燐光を放つオパールのようなもので、千年紀も前に吸い込んだオーロラの光で輝いている。
+bandage	包帯
+It's worm silk gauze spooled about a wood rod and suited to staunch bleeding.	虫の絹のガーゼを木の棒に巻いたもので、血止めに向いている。
+{{K|empty}} injector	{{K|空の}}注射器
+A glass tube and hype needle deliver a tonic directly to the bloodstream. This one is empty.	ガラスの管と皮下注射の針で、強壮剤をじかに血流へ送る。これは空だ。
+{{W|witchwood bark}}	{{W|ウィッチウッドの樹皮}}
+A warm tingling washes over you.	温かいうずきが体を包む。
+Lichen sticks in the winding grooves of woodshed, shimmering and smelling of spice.	はがれた木のうねる溝に地衣がこびりつき、ちらちら光って香辛料のにおいがする。
+Heals and confuses when eaten.	食べると傷が治り、混乱する。
+A piece of scrap was shed or peeled off a machine fossil.	機械の化石から落ちたか、はがれたかしたがらくたのかけら。
+bent metal sheet	曲がった金属板
+cracked lens	ひびの入ったレンズ
+fractured microchip	割れたマイクロチップ
+burnt capacitor	焼けたコンデンサー
+corroded circuit board	腐食した回路基板
+failed energy relay	故障したエネルギー中継器
+fried processing core	焼き切れた処理コア
+cracked robotics housing	ひびの入ったロボットの外殻
+broken microcontroller array	壊れたマイコンの列
+partial monomatter assembly	単物質の組立品の一部
+detuned antimatter microreactor	調子の狂った反物質の小型炉
+dysfunctional AI master unit	機能しないAI親機
+metamorphic core	変成コア
+blunt scalpel	なまくらのメス
+shattered magnifying glass	粉々の虫眼鏡
+bent surgical stent	曲がった手術用ステント
+fried implant core	焼き切れた埋め込みコア
+twisted metamuscle	ねじれたメタ筋肉
+worn replacement valve	すり減った交換用の弁
+destroyed cybernetics controller	壊れたサイバネティクス制御器
+fractured crysbone	割れた結晶骨
+powdered nanohulls	粉になったナノ外殻
+depleted stem-generator	使い切った幹細胞生成器
+detuned cortical regenerator	調子の狂った皮質再生器
+faulty cellular detelomerator	欠陥のある細胞脱テロメア器
+low-quality replacement head	質の悪い交換用の頭
+A glass tube and hype needle deliver a tonic directly to the bloodstream.	ガラスの管と皮下注射の針で、強壮剤をじかに血流へ送る。
+{{c|[Tool]}}	{{c|[道具]}}
+{{c|basic toolkit}}	{{c|基本の道具箱}}
+An array of tinkering utensils clang against tin: tweezers, a tiny hammer, pliers, inverted pliers, glass marbles, and three wrenches.	細工の道具がブリキに当たってがちゃがちゃ鳴る。ピンセット、小さなハンマー、ペンチ、逆ペンチ、ガラス玉、レンチ三本。
+This item increases the chance of recovering additional bits when you disassemble an artifact.	遺物を分解したとき、ビットを余分に取り出せる確率が上がる。
+{{C|advanced toolkit}}	{{C|上級の道具箱}}
+An array of tinkering utensils clang against carbide: voltmeter, polyjack, soldering knife, ion shield, circuitboard, and three spare vacuum tubes.	細工の道具がカーバイドに当たってがちゃがちゃ鳴る。電圧計、多口ジャック、はんだナイフ、イオンの盾、回路基板、予備の真空管三本。
+When powered, this item greatly increases the chance of identifying artifacts and recovering additional bits when you disassemble artifacts. When unpowered, it functions as a basic toolkit, mildly increasing the chance of recovering additional bits.	電力があるとき、遺物を鑑定する確率と、遺物を分解したときにビットを余分に取り出せる確率が大きく上がる。電力がないときは基本の道具箱として働き、ビットを余分に取り出せる確率が少し上がる。
+{{c|pickaxe}}	{{c|つるはし}}
+Its head is a shard of grinded metal, pointed on one end and flat on the other. Dust is stuck in its hairline nicks and shines across the opalescent spectrum of rock possibility.	頭は研いだ金属のかけらで、片方が尖り、もう片方が平たい。細い刃こぼれに粉がこびりつき、岩がとりうるあらゆるオパール色にわたって光っている。
+nanopneumatic jackhammer	ナノ空気圧削岩機
+A pneumatic tube is driven under a ratchet and through a giant drill head. Crenulated air pockets allow for vibrative absorption to create a cascade of pressure, while stabilizing backstraps protect the wielder's contact points from unsafe joggling.	空気圧の管がラチェットの下を通って巨大なドリルの頭へ通じている。ぎざぎざの空気の袋が振動を吸い取って圧力を連ねて生み、背中の安定ベルトが、持ち手の体の当たるところを危ない揺れから守る。
+hoversled	ホバーそり
+A toboggan repels above the ground and gently rocks on an ethereal wave. It's encircled by a corona of wafting dust.	トボガンが地面から浮き上がり、霊妙な波に乗ってやさしく揺れている。まわりには、漂う塵の光冠がある。
+portable wall	持ち運べる壁
+Tiny glyphs are inscribed on each exterior face of the handheld box. Though contrarians still puzzle over their meaning, most of Qud's prominent linguist cults have converged on a single interpretation: 'For When Both Nature and Architects Have Failed You'. One brass pull ring separates you from the promise of those words.	手に持てる箱の外側の面のひとつひとつに、小さな文字が刻まれている。へそ曲がりたちはいまだにその意味に首をひねっているが、クードの名だたる言語学者の教団の多くは、ひとつの解釈に落ち着いた――「自然にも建築家にも見放されたときに」。真鍮の引き輪ひとつで、その言葉の約束がかなう。
+spiral borer	らせん掘削機
+A slotted back satchel heavy with core metal weighs the shoulders down. Stenciled on the side is a pictograph of a drill pointing down into the earth.	芯の金属で重い、溝のある背負い袋が肩にずしりとのしかかる。横には、地面へ向かうドリルの絵文字が型抜きで描かれている。
+{{b-B-C-c-y-Y sequence|tattoo}} gun	{{b-B-C-c-y-Y sequence|入れ墨}}銃
+Ink is jetted into and under the skin canvas by a needle and rotary motor.	針と回転モーターで、皮膚の画布の中と下へインクを打ち込む。
+Templar phylactery	聖堂騎士の聖句箱
+An wood-carved jewel box opens to a photographic plate and light beamer. Slit in the crystal around the edge is a verse chosen from the rhombic torah.	木彫りの宝石箱を開けると、写真の乾板と光の投射器がある。縁のまわりの水晶には、ひし形の律法から選んだ一節が刻み込まれている。
+{{nanoneuro|nano-neuro}} {{Y|animator}}	{{nanoneuro|ナノ神経}}{{Y|生命付与器}}
+Spurred on by their aspiration for a fully autonomous, climate-controlled banana grove, Research and Development at Hegemonic Fruit devised the neuro animator, which knits a nervous system into the inorganic material of inanimate objects. Originally, full sentience was their product differentiator, but within months cheaper alternates like Spray-a-Brain came to dominate the market.	完全自律で気候も管理されたバナナ園を夢見て、ヘゲモニック・フルーツ社の研究開発部は、命のない物の無機物に神経系を編み込む神経生命付与器を考え出した。当初は完全な知性が売りだったが、数か月のうちに「スプレー・ア・ブレイン」のような安い代用品が市場を独占した。
+{{Y|droid scrambler}}	{{Y|ドロイド撹乱器}}
+A transmitter discoid beeps out staccato noise to create interference across short-range frequency bands.	円盤形の送信機がぶつ切りの雑音を発して、近距離の周波数帯に混信を起こす。
+{{Y|recoiler}}	{{Y|リコイラー}}
+A cassette is cut with hexagonal grooves and steeped in the right amount of magnetic charge to spool a spacetime tether (and generate its characteristic hot gum smell). On top, a recessed button snaps the potential and initiates the recoil.	カセットに六角形の溝が刻まれ、時空の綱を巻き取る（そして独特の熱いゴムのにおいを出す）のにちょうどいい磁気の電荷に浸してある。上のくぼんだボタンを押すと、蓄えた力がはじけて跳ね戻りが始まる。
+Joppa recoiler	ジョッパのリコイラー
+{{c|Grit Gate}} recoiler	{{c|グリット・ゲート}}のリコイラー
+{{g|Golgotha}} recoiler	{{g|ゴルゴタ}}のリコイラー
+{{R|Kyakukya}} recoiler	{{R|キャクキャ}}のリコイラー
+{{Y|Six Day Stilt}} recoiler	{{Y|シックスデイ・スティルト}}のリコイラー
+{{C|Bethesda Susa}} recoiler	{{C|ベテスダ・スーサ}}のリコイラー
+{{W|Ezra}} recoiler	{{W|エズラ}}のリコイラー
+{{W|Yd Freehold}} recoiler	{{W|イド自由領}}のリコイラー
+random-point recoiler	ランダム地点のリコイラー
+programmable recoiler	プログラム式リコイラー
+reprogrammable recoiler	再プログラム式リコイラー
+spray bottle	霧吹き
+Some tinker concocted a siphon tube and pressurized nozzle to spray liquid they didn't want to pour.	注ぎたくない液体を吹きかけるため、どこかの細工師がサイフォン管と加圧ノズルをこしらえたもの。
+Fix-It spray foam	フィックス・イット補修フォーム
+An aerosol can blown full of foaminating caulk.	泡立つ充填剤をぱんぱんに詰めたスプレー缶。
+desalination pellet	脱塩錠
+A chalky white cap of rice lattice sucks the salt from liquid volumes. The letter 'H' is etched on its face.	米の格子でできたチョークのように白い粒で、液体から塩を吸い取る。表に「H」の字が刻まれている。
+{{metamorphic|metamorphic polygel}}	{{metamorphic|変成ポリゲル}}
+Pink slime kneads the inner wall of a glass bottle and starts to take the shape of what's on the other side.	桃色のぬめりがガラス瓶の内壁をこね回し、向こう側にあるものの形になり始めている。
+Spray{{r|-}}a{{r|-}}Brain	スプレー{{r|・}}ア{{r|・}}ブレイン
+"SPRAY-A-BRAIN: If these walls could talk..."	「スプレー・ア・ブレイン：壁に口があったなら……」
+high-powered magnet	強力磁石
+Iron fragments mottle its cankered surfaces.	むしばまれた表面に、鉄のかけらがまだらに付いている。
+item	アイテム
+{{w|bronze ingot}}	{{w|青銅の延べ棒}}
+A weighty and tapered block was molded from the two-tone soup of liquid copper and tin.	溶けた銅とスズの二色のスープから型取りした、ずっしりとした先細りの塊。
+grave goods	副葬品
+To ritualize the passage to Brightsheol or another thin place, several ornaments were interred: coin, manikin, locket, and pipe.	ブライトシェオルか、どこか別の薄い場所への旅立ちを儀式にするため、いくつかの品が一緒に埋められた。硬貨、人形、ロケット、パイプ。
+{{w|copper nugget}}	{{w|銅の塊}}
+A clump of brassy metal was tumbled free of its host rock.	真鍮色の金属の塊が、母岩から転がり出たもの。
+{{silvery|silver nugget}}	{{silvery|銀の塊}}
+A clump of metal shines in the starbright hue.	金属の塊が、星のように明るい色に輝いている。
+{{W|gold nugget}}	{{W|金の塊}}
+A clump of metal shines in the jeweler's hue of bright sunslag.	金属の塊が、明るい太陽の滓のような、宝石職人の好む色に輝いている。
+rough gemstone	原石
+rough {{K|agate}} gemstone	{{K|瑪瑙}}の原石
+The shadows of tiny nebulae are crushed into the contours of a small stone.	小さな星雲の影が、小石の形に押し込められている。
+rough {{W|topaz}} gemstone	{{W|トパーズ}}の原石
+A thousand sunrays are refracted through the prism of a small stone.	千の日の光が、小石のプリズムを通って屈折している。
+rough {{R|jasper}} gemstone	{{R|碧玉}}の原石
+The black bellows of the earth are etched into red polish.	大地の黒いふいごが、赤いつやに刻まれている。
+rough {{M|amethyst}} gemstone	{{M|アメジスト}}の原石
+It spent millions of years tucked into the folds of earthly sediment. Then it was cracked from its cocoon, a brilliant butterfly.	何百万年も大地の堆積のひだに包まれていた。それから繭を割って出てきた、まばゆい蝶だ。
+rough {{B|sapphire}} gemstone	{{B|サファイア}}の原石
+Oceans reflecting the skies of a thousand fractal worlds are tucked into a geometric volume.	千のフラクタルの世界の空を映す海が、幾何学の形の中に収められている。
+rough {{G|emerald}} gemstone	{{G|エメラルド}}の原石
+Impurities in the stone mother verdant things, the pattern of life repeated on a smaller scale.	石の中の不純物が緑のものを育んでいる。命の模様が、小さな大きさで繰り返されている。
+rough {{peridot|peridot}} gemstone	{{peridot|ペリドット}}の原石
+It hurled through the void impacted in a black rock and slammed, shining and free, on our world.	黒い岩に閉じ込められて虚空を飛び、輝きながら自由になって、この世界に激突した。
+smooth gemstone	磨いた宝石
+smooth {{K|agate}} gemstone	磨いた{{K|瑪瑙}}
+The shadows of tiny nebulae are crushed into the contours of a small stone. All its rough edges have been polished to shine.	小さな星雲の影が、小石の形に押し込められている。ざらざらした角はすべて磨かれて輝いている。
+smooth {{W|topaz}} gemstone	磨いた{{W|トパーズ}}
+A thousand sunrays are refracted through the prism of a small stone. All its rough edges have been polished to shine.	千の日の光が、小石のプリズムを通って屈折している。ざらざらした角はすべて磨かれて輝いている。
+smooth {{R|jasper}} gemstone	磨いた{{R|碧玉}}
+The black bellows of the earth are etched into a red egg. All its rough edges have been polished to shine.	大地の黒いふいごが、赤い卵に刻まれている。ざらざらした角はすべて磨かれて輝いている。
+smooth {{M|amethyst}} gemstone	磨いた{{M|アメジスト}}
+It spent millions of years tucked into the folds of earthly sediment. Then it was cracked from its cocoon, a brilliant butterfly. All its rough edges have been polished to shine.	何百万年も大地の堆積のひだに包まれていた。それから繭を割って出てきた、まばゆい蝶だ。ざらざらした角はすべて磨かれて輝いている。
+smooth {{B|sapphire}} gemstone	磨いた{{B|サファイア}}
+Oceans reflecting the skies of a thousand fractal worlds are tucked into a geometric volume. All its rough edges have been polished to shine.	千のフラクタルの世界の空を映す海が、幾何学の形の中に収められている。ざらざらした角はすべて磨かれて輝いている。
+smooth {{G|emerald}} gemstone	磨いた{{G|エメラルド}}
+Impurities in the stone mother verdant things, the pattern of life repeated on a smaller scale. It's rough edges have been polished to shine.	石の中の不純物が緑のものを育んでいる。命の模様が、小さな大きさで繰り返されている。ざらざらした角は磨かれて輝いている。
+smooth {{peridot|peridot}} gemstone	磨いた{{peridot|ペリドット}}
+It hurled through the void impacted in a black rock and slammed, shining and free, on our world. All its rough edges have been polished to shine.	黒い岩に閉じ込められて虚空を飛び、輝きながら自由になって、この世界に激突した。ざらざらした角はすべて磨かれて輝いている。
+{{c|trinket}}	{{c|小物}}
+{{w|box of {{R-W-G-B-M-C-Y sequence|crayons}}}}	{{w|{{R-W-G-B-M-C-Y sequence|クレヨン}}の箱}}
+Wax from the hives of Odrum is mixed in dye and moulded to the shape of styli. Together in the box they sample the iridescence of the world and offer the tools to expand it.	オドラムの巣の蝋を染料と混ぜ、筆の形に型取りしたもの。箱の中でそろって世界の玉虫色を写し取り、それを広げる道具を差し出している。
+salt mill	塩ひき
+Carved and stained olive wood houses the steel teeth that grind irregularities from cooking salt.	彫って染めたオリーブ材の中に、料理用の塩のでこぼこをひきつぶす鋼の歯が収まっている。
+gyre iron	渦巻きごて
+A hot metal clamp compels burning hair to the wheeling curves of the gyre.	熱い金属の挟みが、焦げる髪を渦の巻く曲線へと無理やり曲げる。
+bubble level	水準器
+A toral pane of crystal bisects the straight edge and puts a greasy bubble in center view.	輪の形の水晶の窓が定規のまっすぐな縁を二分し、油っぽい泡を真ん中に見せている。
+{{c|metal folding chair}}	{{c|金属の折りたたみ椅子}}
+Tubes of known purpose splay at welded joints and support a plank for sitting.	用途の分かっている管が溶接した継ぎ目で広がり、座るための板を支えている。
+Fronds are splayed out in a waxy imitation of life. It looks hard and greasy up close, but as you back away its edges burn into softness and it performs the tree function.	葉が、蝋のような命のまねごとで広がっている。近くで見ると硬くて脂っぽいが、離れていくと輪郭がやわらかく溶けて、木の役目を果たす。
+plastic tree	プラスチックの木
+small sphere of negative weight	負の重さの小さな球
+A sphere of some black pyritic metal succumbs to the negative pressures of gravity and tries to fall upward.	何かの黒い黄鉄鉱のような金属の球が、重力の負の圧力に屈して、上へ落ちようとしている。
+{{K|timecube}}	{{K|時間立方体}}
+A cube with a mere four corners. Facet pictographs for sun-up, mid-day, sun-down, and mid-night insist on a new division of days. It's carved with fanciful depictions of broken clocks.	角がたった四つしかない立方体。面の、日の出・真昼・日の入り・真夜中の絵文字が、一日の新しい分け方を言い張っている。壊れた時計の空想的な絵が彫られている。
+waterskin	水袋
+A goat's bladder is knotted at the bottom and suspended by a strap of intestine.	ヤギの膀胱の底を結び、腸のひもで吊るしたもの。
+oilskin	油袋
+camel bladder	ラクダの膀胱
+A large camel bladder is knotted at the bottom and suspended with a strap of intestine.	大きなラクダの膀胱の底を結び、腸のひもで吊るしたもの。
+When worn, liquid in this item doesn't count toward your encumbrance.	身につけているあいだ、この中の液体の重さは荷物の重さに数えない。
+canteen	水筒
+A jug of aluminum has been sheathed in an olive green cloth for waterkeeping.	アルミの水差しを、水を保つためにオリーブ色の布で包んだもの。
+phial	小瓶
+A short channel of glass for keeping precious liquids glints when turned.	貴重な液体を入れておく短いガラスの管で、回すときらりと光る。
+A phial of glass.	ガラスの小瓶。
+storage tank	貯蔵タンク
+Chrome was molded into a canister and fastened with a brass mounting bracket.	クロムを缶の形にし、真鍮の取り付け金具で留めたもの。
+gourd	ひょうたん
+Collagen was molded into a liquid vessel.	コラーゲンを型にはめて、液体の器にしたもの。
+entropy cyst	エントロピー嚢胞
+A quivering bleb of static lengthens its dimensions excitably like an anxious life-thing.	震える静電気の泡が、落ち着かない生き物のように興奮して大きさを伸ばしている。
+magnetic bottle	磁気の瓶
+Magnetic glass spike-warps the placid ferrofluids contained within.	磁気を帯びたガラスが、中の穏やかな磁性流体をとげとげにゆがめている。
+When powered, this container can have neutron flux safely poured into it from any source, and neutron flux may be safely poured from this container into other suitable containers.	電力があるとき、この容器にはどこからでも中性子束を安全に注げ、この容器からほかの合う容器へも中性子束を安全に注げる。
+Schrodinger page from the {{K|Annals of Qud}}	{{K|クード年代記}}のシュレーディンガーの頁
+Nary a scholar knows who composes the Annals of Qud or when the chronicling began. But the Quantivists devised a way to entangle their own pages with the offical ledger, allowing them to insert themselves into the histories in a favorable light. A few such pages remain.	クード年代記を誰が書いているのか、いつ記録が始まったのか、知る学者はひとりもいない。だが量子派は、自分たちの頁を公式の台帳ともつれさせる方法を考え出し、自分たちを都合よく歴史に書き込めるようにした。そうした頁がいくつか残っている。
+infection	感染
+{{C|glowcrust}}	{{C|光る殻}}
+Rime-dotted nodules crust over the infected skin, where an algid mist clings. The fungus colony has terraformed the epidermis into what looks like a miniature range of ice-capped peaks.	霜の点々と付いたこぶが感染した皮膚を覆い、そこに冷たい霧がまとわりついている。菌の群れが表皮を作り変え、氷をかぶった峰の小さな山並みのようにしている。
+{{G|fickle gill}}	{{G|移り気なひだ}}
+Tiny spore-motes flutter down from the fleshy gills that twitch on the striated skin. Trapped inside are another thousand spores waiting to be jostled free.	筋の入った皮膚の上でぴくぴく動く肉のひだから、小さな胞子の粒がひらひらと落ちてくる。中にはさらに千の胞子が閉じ込められ、揺すられて飛び出すのを待っている。
+{{R|mumbl}}{{M|e m}}{{R|outh}}	{{R|もご}}{{M|もご}}{{R|口}}
+Dozens of tiny mouths tessellate the infected skin, their moist lips pursing in asynchronicity and panting out prattle. Every so often, the cacophony harmonizes into sensible speech.	何十もの小さな口が感染した皮膚を埋め尽くし、湿った唇がばらばらにすぼまって、たわごとをあえぎ出している。ときおり、その騒音がそろって意味の通る言葉になる。
+{{Y|waxflab}}	{{Y|蝋だるみ}}
+A wax-weeping fungus has encased the appendage in a lucent cast. Body heat melts the innermost layer, and a thick, waxy milk sloshes against its hardened prison.	蝋をしたたらせる菌が、手足を透きとおった型に閉じ込めている。体温でいちばん内側の層が溶け、どろりとした蝋の乳が、固まった牢の中でちゃぷちゃぷと揺れている。
+{{O|Klanq}}	{{O|クランク}}
+Tapered lobes of cross-dimensional fungus flesh tap a center growth to the sequence of the prime numbers. Inside, sporelife readies for puffing.	次元をまたぐ菌の肉の先細りの葉が、素数の並びに合わせて中央のふくらみをたたいている。中では胞子の命が、噴き出す支度をしている。
+A coded rectangle of paper metal can be slid through lock mechanisms to open some types of doors.	符号を記した紙のような金属の長方形で、錠の仕掛けに通すと、ある種の扉を開けられる。
+{{r|laborer security card}}	{{r|労働者のセキュリティカード}}
+{{W|maintenance security card}}	{{W|保守係のセキュリティカード}}
+{{G|emergency-services security card}}	{{G|救急隊のセキュリティカード}}
+{{B|law-enforcement security card}}	{{B|警察のセキュリティカード}}
+{{M|military security card}}	{{M|軍のセキュリティカード}}
+{{w|bronze}} key	{{w|青銅}}の鍵
+A warded stave of burnished bronze waits to unturn the right lock.	磨いた青銅の、刻みのある鍵の軸が、合う錠を開けるときを待っている。
+{{silvery|silver}} key	{{silvery|銀}}の鍵
+A warded stave of bright silver waits to unturn the right lock.	輝く銀の、刻みのある鍵の軸が、合う錠を開けるときを待っている。
+{{W|gold}} key	{{W|金}}の鍵
+A warded stave of burning gold copper waits to unturn the right lock.	燃えるような金色の銅の、刻みのある鍵の軸が、合う錠を開けるときを待っている。
+{{c|chrome}} key	{{c|クロム}}の鍵
+A warded stave of polished chrome waits to unturn the right lock.	磨いたクロムの、刻みのある鍵の軸が、合う錠を開けるときを待っている。
+{{c|chrome}} security card	{{c|クロム}}のセキュリティカード
+{{m|crystal}} key	{{m|水晶}}の鍵
+Toothed imperfections in the crystal are the biting cuts of a secret key.	水晶の歯のようなきずが、秘密の鍵の刻み目になっている。
+hurdy-gurdy	ハーディ・ガーディ
+The torsion of an external crank drags a rosin-slathered wheel against a metal cable, whose protestations emerge from the wooden case in a low, melodic groan.	外のクランクをひねると、松やにを塗った輪が金属の弦をこすり、その抗議が木の胴から低く、調べのあるうめきとなって出てくる。
+{{G|farmer's token}}	{{G|農夫の印}}
+The ancient bronze coin has a square cut from its center. Time has furnished it with a seafoam patina.	古い青銅の硬貨で、真ん中が四角く切り抜かれている。時が海の泡色の緑青をまとわせている。
+{{W|merchant's token}}	{{W|商人の印}}
+A silver shekel was stamped with the vine-swathed scales of the bazaar.	銀のシェケルに、蔓の巻きついた市場の天秤が刻印されている。
+{{Y|minstrel's token}}	{{Y|吟遊詩人の印}}
+An old and platinum shekel has been incised with an image of the Very Old Bird.	古いプラチナのシェケルに、とても古い鳥の姿が刻まれている。
+{{Y|Barathrumite token}}	{{Y|バラサラム派の印}}
+A paper steel disc has been stamped with the profile of Barathrum the Old.	紙のような鋼の円盤に、老バラサラムの横顔が刻印されている。
+{{r|wire strand}}	{{r|ワイヤー}}
+A cord extruded from metal ore conducts current when laid together.	金属の鉱石から押し出したひもで、つなげて並べると電気を通す。
+trash	ごみ
+wax nodule	蝋のこぶ
+It's a volume of waxstuff, secreted by plants and cooled into a block.	植物が分泌し、冷えて塊になった蝋だ。
+bouquet of flowers	花束
+Hued and life-wet beauty was gathered in twine to make a point. Now dead stems and petals desperately grasp each other.	色とりどりで命に濡れた美しさを、思いを伝えるためにひもで束ねた。今では枯れた茎と花びらが、必死にしがみつき合っている。
+Savory, but not particularly satisfying.	味はいいが、あまり腹はふくれない。
+flowers	花
+They're petal-shaded arks of nectarous secrets.	花びらに陰った、蜜の秘密を載せた箱舟だ。
+crystal flowers	水晶の花
+A candle quartz blossom spreads light across the color spectrum and concentrates it in pails of petals.	キャンドル水晶の花が光をあらゆる色に広げ、花びらの桶に集めている。
+{{Y|stamped data disk}}	{{Y|刻印入りのデータディスク}}
+{{Y|scratched data disk}}	{{Y|傷のついたデータディスク}}
+{{Y|stamped data disk}} [with {{m|Q Girl's}} instructions encoded]	{{Y|刻印入りのデータディスク}}［{{m|Qガール}}の指示入り］
+{{Y|blueprints for {{m|Q Girl's}} climber design}}	{{Y|{{m|Qガール}}の登攀機の設計図}}
+{{Y|stamped data disk}} [with {{C|signal}} encoded]	{{Y|刻印入りのデータディスク}}［{{C|信号}}入り］
+scrapped waydroid	解体されたウェイドロイド
+Here lies the metallic husk of a defunct waydroid. It's been stripped of its valuables: copper wire, LED lights, and chrome bearings. It beeps and whirs no longer.	動かなくなったウェイドロイドの金属の抜け殻が転がっている。銅線、LEDの灯り、クロムの軸受けといった値打ちのある部品ははぎ取られている。もうぴーとも、うーんとも鳴らない。
+{{c|dormant waydroid}}	{{c|休眠中のウェイドロイド}}
+Here lies a waydroid in unknowing slumber. Might a willing tinker give it life again?	何も知らずにまどろむウェイドロイドが横たわっている。その気のある細工師なら、もう一度命を与えられるだろうか？
+patch of fur	毛皮の切れ端
+This patch of furry skin is painted with dried blood.	毛の生えた皮の切れ端に、乾いた血が塗りつけられている。
+patch of watervine	ウォーターヴァインの切れ端
+There's dried blood in the salted furrows of this patch of watervine.	ウォーターヴァインの切れ端の塩をふいた溝に、乾いた血が付いている。
+splintered haft	ささくれた柄
+These shards of splintered wood once formed the haft of a weapon, which must have been broken in combat.	この裂けた木のかけらは、かつて武器の柄だった。戦いで折れたに違いない。
+bulging waterskin	はちきれそうな水袋
+This waterskin is filled to the brim and sealed with wax, as if from a merchant's stores.	この水袋は口までいっぱいに満たされ、商人の蔵から出したもののように蝋で封がしてある。
+scratched copper nugget	傷のある銅の塊
+Copper was crushed into a nugget and picked from its natural deposit. It's bisected by a scratch.	天然の鉱床から拾った、押しつぶされて塊になった銅。ひと筋の傷で二つに分かれている。
+gargantuan footprint	巨大な足跡
+Only a great saltback could leave a print the size of a hot spring.	温泉ほどもある足跡を残せるのは、大きなソルトバックだけだ。
+severed tongue	切り取られた舌
+This rot-black lump of stringy flesh could have been someone's diseased tongue.	腐って黒い、筋ばった肉の塊。誰かの病んだ舌だったのかもしれない。
+yuckwheat chaff	ヤックウィートのもみ殻
+The chaff of the yuckwheat stem tastes even worse than the stem itself, and it has no medicinal value, so it's no wonder someone threw it away.	ヤックウィートの茎のもみ殻は茎そのものよりさらにまずく、薬にもならない。誰かが捨てたのも無理はない。
+putrescence	腐敗物
+Upset guts were turned outward and exposed to rot in the stale air.	乱れたはらわたが外へ裏返され、よどんだ空気の中で腐るにまかされている。
+leather scraps	革の切れ端
+Leather scraps were cut from a wider swath for some unknown leatherworking project.	何に使うのか分からない革細工のために、大きな革から切り取った端切れ。
+ripped leather bracer	破れた革の腕当て
+The leather bracer frays where it was ripped open.	革の腕当ての、引き裂かれたところがほつれている。
+leatherworking hammer	革細工のハンマー
+This crude hammer is the kind used to strike rivet sets and punches when leatherworking.	革細工で鋲打ち具や穴あけ具をたたくのに使う、粗末なハンマー。
+used injector	使用済みの注射器
+Gooey analeptic residue still coats the glass tube.	ガラスの管に、べたべたした気付け薬の残りがまだこびりついている。
+arrow	矢
+Dried blood paints the tip and shaft of the wooden arrow, but its colorful fletching remains pristine.	木の矢の先と柄は乾いた血で染まっているが、色鮮やかな矢羽根はきれいなままだ。
+village stores	村の貯蔵品
+Tally marks on the bottom of the chest's lid account for its contents: dried lah petals, vinewafers, and waterskins.	箱のふたの裏の数取りの印が中身を記している。干したラーの花びら、ヴァインウェハー、水袋。
+worn leather bracer	使い込んだ革の腕当て
+This leather bracer is striated with streaks of dried body-salt, the marks of heavy use.	この革の腕当てには、乾いた汗の塩が筋になって付いている。よく使われたしるしだ。
+leatherworking tools	革細工の道具
+Gouge, spoon, punch, chisel, blade, and shear. These tools were made by a masterful crafter for the art of leatherworking.	丸のみ、へら、穴あけ、たがね、刃、はさみ。革細工の技のため、名人の職人が作った道具だ。
