@@ -1,0 +1,5 @@
+# 文字列テーブルの手訳 21: レベルアップの能力値・ポイントの増減（変数だけの文なので自動では拾われない）、階層の表示
+=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =stat=	=stat=が{{rules|=value=}}=positive.if:増えた:減った=
+=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =attribute=	=attribute=が{{rules|=value=}}=positive.if:上がった:下がった=
+=level.things:stratum= =underground.if:deep:high=	=underground.if:地下:上空==level=層
+=name=, =level.things:stratum= =underground.if:deep:high=	=name=、=underground.if:地下:上空==level=層

@@ -209,9 +209,19 @@ FactionInterest (should never be used except mods, and river is untranslated)	lo
 FactionInterest (should never be used except mods, and river is untranslated)	locations in the River =@river|capitalize='s duskwaters
 FactionInterest (should never be used except mods, and tagList is untranslated)	the locations of other =@tagList.join: |pluralize=
 FactionInterest (should never be used except mods, and tagList is untranslated)	the locations of =@tagList.join: |pluralize=
+Chargen Locomotion Info MoveSpeed	=glyph:ChargenBullet= Base move speed =moveSpeed=
 Stat Debug Penetration Summary	Penning Bonus: =bonus= Max: =maxbonus= Used: =used= Target: =target= (Penned =pens.things:time=)
 Stat RollSave SavingThrowDebug	=who= rolled =naturalroll= =roll|wrap:modified to = on =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= with difficulty =basediff= =moddiff|wrap:modified to =
 Stat MakeSave SavingThrowDebug	=who= =success.if:made:failed= =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = on =reallynatural.if:natural= =naturalroll= =roll|wrap:modified to = with difficulty =basediff= =moddiff|wrap:modified to = =godmode.if:(godmode)=
+XRLUITradeUI RepairTooComplex	=subject.ifPluralOrStack:These items are:This item is= too complex for =trader.the.name= to repair.
+XRLUITradeUI TooPoorToRepair	You need {{C|=cost=}} =cost.pluralize:dram= of fresh water to repair =object.ifPluralOrStack:those:that=.
+XRLUITradeUI RepairCost	You may repair =object.ifPluralOrStack:those:that= for {{C|=cost=}} =cost.pluralize:dram= of fresh water.
+XRLUITradeUI NotBroken	=subject.ifPluralOrStack:Those items aren't:That item isn't= broken!
+XRLUITradeUI PoorTrader	=trader.Does:don't|strip= have =give= =give.pluralize:dram= of fresh water to even up the trade! Do you want to complete the trade anyway?
+XRLUITradeUI TooPoor For Recharge	You need {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water to charge =object.ifPluralOrStack:one of those:that=.
+XRLUITradeUI Recharge Cost	You may recharge =object.ifPluralOrStack:one of those:that= for {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water.
+XRLUITradeUI Fully Charged	=subject.Does:are|strip= fully charged!
+BuyRandomMutation Gain Mutation	=subject.Does:gain= =mutation.name=!
 DynamicQuestConversationHelper reward choice dialog	=spice:quests.thanks.!random|capitalize=. Our village owes you a debt. For now, please choose a reward from our stockpile as payment for your service.
 DynamicQuestConversationHelper village zero main quest dialog	=spice:quests.thanks.!random|capitalize=. You've proven =player.reflexive= a friend to our village. Take this recoiler and return whenever your throat is dry.
 FindASiteDynamicQuestTemplate Completion muralText	Through the use of =player.their= divinely =spice:elements.$element.adjectives.!random= eyes, =player.name= discovered the lost location of =sitename=.
@@ -229,6 +239,10 @@ hostile perception verb	perceive
 Faction Heirloom Name	=spice:elements.$element.adjectives.!random= =spice:itemTypes.$type.!random= of =namedRuin=
 Faction Heirloom Article	the
 BodyPart Cybernetics Install Gospel	While wandering around =player.terrain.t=, =name= stumbled upon a clan of machine folk. Because of =player.name's|strip= =spice:elements.$element.quality.!random=, they accepted =player.objective= into their fold and helped =player.objective= Become by installing =cybernetic.a.name|strip=.
+KithAndKin Thief Name - conversations =thiefName=	a kendren
+KithAndKin Thief Name - conversations =thiefName=	Eskhind
+KithAndKin Thief Name - conversations =thiefName=	Kesehind
+KithAndKin Thief Name - conversations =thiefName=	Keh
 Beguiled Effect Journal Accomplishment Gospel	=spice:elements.$domain.weddingConditions.!random|capitalize=, =player.name= cemented =player.possessiveAdjective= friendship with =beguiled.the.faction:base= by marrying =beguiled.a.name=.
 CookingDomainDensity_UnitPermanentAV Accomplishment	Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.
 CookingDomainSpecial_UnitSlogTransform gospelText	Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.
@@ -236,8 +250,10 @@ CookingDomainSpecial_UnitCrystalTransform muralText	=spice:instancesOf.inYear.!r
 Glotrot Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted glotrot. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
 Ironshank Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted ironshank. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
 Monochrome Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted monochrome. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
+Hooked Effect Break Free Message	=subject.Does:break= free from =object.the.name:withTitles=!
 Lovesick Effect Gospel Text	=spice:elements.$element.weddingConditions.!random|capitalize=, =name= cemented =player.their= friendship with =player.the.faction:base= by marrying =object.a.name=.
 Lovesick Effect Cured Gospel Text	=spice:elements.$element.weddingConditions.!random|capitalize=, =name= cemented =player.their= friendship with =player.the.faction:base= by annulling =player.their= marriage to =object.a.name=.
+RealityStabilized ShortCircuitDevice, other user	=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.
 WakingDream peaceful muralText	=spice:commonPhrases.blessed.!random|capitalize= =name= dreamed of a thousand years of peace, and the people of Qud =spice:history.gospels.Celebration.LateSultanate.!random= in =spice:commonPhrases.celebration.!random=.
 WakingDream fitful muralText	=spice:commonPhrases.blessed.!random|capitalize= =name= dreamed of a thousand years of woe, and the people of Qud =spice:history.gospels.Celebration.LateSultanate.!random= in =spice:commonPhrases.woe.!random=.
 CellTeleport default arriveVerb	appear
@@ -247,9 +263,12 @@ TeleportTo default arriveVerb	appear
 GameObject ConfirmUseImportant DefaultVerb	use
 RandomAltarBaetyl Bestowal Item Name (namedRuin)	the =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random= of =ruins.text=
 Body Limb Dismember Mural	While fighting a battle to protect the practice of =spice:elements.$element.practices.!random=, =name= valorously had =player.possessive= =limb.ordinalName= dismembered.
+Joppa Zealot Yell	=subject.Does:yell:withTitles=, {{W|'=message='}}
 treasure grass grabbed	grabbed
 treasure grass by	by
 FabricateFromSelf Default FabricateVerb	fabricate
+FabricateFromSelf Ability DisplayName	Fabricate =sample.name:asIfKnown|pluralize=
+FabricateFromSelf MessageLog	=subject.Does#fabricateVerb= =number.a.or.cardinal.names#object= from =source=.
 GivesRep DeathCurse Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender before tragically realizing =spice:pronouns.subject.!random= was =player.possessiveAdjective= water-sib.
 GivesRep Death Mural Text	In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.
 GivesRep Death Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender =spice:elements.$domain.murdermethods.!random=.
@@ -335,12 +354,17 @@ ModTerrifyingVisage Techscanning NameForStatus	TerrifyingVisage
 ModVisor Techscanning NameForStatus	Visor
 ModWired Techscanning NameForStatus	Wiring
 ModImprovedBlock Techscanning NameForStatus	ImprovedBlock
+Confusion Resist MessageLog	=subject.Does:resist:withTitles= being confused.
 SensePsychic hostile perception verb	sense
 HeightenedHearing hostile perception verb	hear
 HeightenedSmell hostile perception verb	smell
 shock damage message (TODO)	from %t electrical discharge!
 RefractLight default verb	refract
 Campfire CookFromIngredients Inspired Recipe GospelText	At a remote tavern near =landmark.nearest=, =player.name= met with a group of kippers and, divinely inspired by =spice:elements.$domain.practices.!random=, invented the dish called =recipe.name=.
+Proselytize Fail no tongue, telepathy failed	Without a tongue, you cannot proselytize =object.the.name=, as you cannot make telepathic contact with =object.them=.
+Proselytize Fail no tongue	Without a tongue, you cannot proselytize =object.the.name=.
+Proselytize Fail Frozen	Frozen solid, you cannot proselytize =object.the.name=.
+Spear Primary Missing	You must have a spear equipped in your primary hand to use that ability.
 BeyLahSurface Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered Bey Lah, once thought lost to the sands of time.
 BeyLah Surface Gospel	=spice:commonPhrases.allThroughout.!random|capitalize= =year=, =name= =spice:commonPhrases.ravaged.!random= the flower fields and brought turmoil to the troubled village of Bey Lah. =player.They= became known as the Hindren =spice:commonPhrases.scourge.!random|capitalize=.
 HydroponSurface Discovery Mural Text	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the Hydropon.
@@ -355,7 +379,6 @@ SultanRegionSurface Gospel	Acting against the enfranchisement of =faction.format
 TempleDedication Plaque Inscription Text	This temple was built in 638,01qy by the Exhaustiers' Guild, who detached from their egregore =spice:egregorePrefix.!random|title= =spice:nouns.!random|title= in the =spice:nouns.!random|title= Era
 VillageRegionSurface Mural	In the month of =month= of =year=, =name= founded the village of =villageName= to =spice:history.gospels.HumblePractice.LateSultanate.!random=.
 VillageRegionSurface Gospel	Acting against the prohibition on the practice of =spice:elements.$domain.practices.!random=, =name= led an army to the gates of =villageName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.
-TrashOracle AppendEffect	Chance to reveal secrets via Trash Divining =bonus.sign:decreased by::increased by= =bonus.absOrEmpty|wrap::%= =conflict.sign:but::and= =magnitude.sign:decreased by::increased by= =magnitude.absOrEmpty|wrap::x=
 Vehicle NameForStatus	PrimeMover
 VehicleIntercom NameForStatus	Intercom
 RelicGenerator Name By Region	=spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =spice.entity:newName|title=
@@ -369,9 +392,6 @@ Settlements starapple farm name 15%	=spice:commonPhrases.secluded.!random|Articl
 Settlements farm name random article prefix	the 
 Settlements Generate Farm Name TitleFinal chance	the =suffix|title= of =article|spaceAfter==prefix=
 keybind	{{W|Alt}}
-ModGigantic Description Replacer - Value	=optionalIt==subject.verb:are|when#useIs= much more valuable
-ModGigantic Description Replacer - Weight	=optionalIt==subject.verb:are|when#useIs= much heavier than usual
-ModGigantic Description Replacer - Cudgel	=optionalIt==subject.verb:are|when#useIs= twice as effective when you Slam with =subject.them=
 =intoWalls#totalWalls= replacer	into =totalWalls.a.or.cardinal.things:wall:walls|color#color=
 VillageBase getAVillageCanvas canvas description	A leather wrought from the peeled and tanned =primaryAnimal.fragment:Skin:skin= of =primaryAnimal.refname:VillageCanvas:withIndefiniteArticle|strip= was hung in a fashion inspired by =spice:nouns.!random=.
 VillageBase getAVillageWall planks description	=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and rope.

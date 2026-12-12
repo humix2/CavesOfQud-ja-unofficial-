@@ -45,6 +45,11 @@ def has_ja(s):
     return bool(s) and bool(JA.search(s))
 
 
+def hand_ok(english, s):
+    """手訳は英字だけでも、原文と違えば採る（"Hit Points" → "HP"、"+2 DV" → "DV+2" など）"""
+    return has_ja(s) or (bool(s) and s != english)
+
+
 # 引数（: や | の後ろ）は空白を含むことがある（=reflected.if:via reflected damage=）
 VAR = re.compile(r"=[A-Za-z_][^=\s:|]*(?:[:|][^=\n]*)?=")
 REJECTED = []  # 変数が壊れていて採用しなかった訳
@@ -473,6 +478,11 @@ def convert_element(ex, q, stats, owner=None):
         if is_tr(v):
             stats[1] += 1
             qv = HAND.get(strip_mark(v))
+            if hand_ok(strip_mark(v), qv) and vars_ok(strip_mark(v), qv, f"{ex.tag} {k}"):
+                out.set(k, qv)
+                stats[0] += 1
+                has = True
+                continue
             if not has_ja(qv):
                 qv = fix_qudjp(q.get(k)) if q is not None else None
             if not has_ja(qv):
@@ -502,7 +512,7 @@ def convert_element(ex, q, stats, owner=None):
         english = strip_mark(ex.text) + "".join(ET.tostring(c, encoding="unicode") for c in ex)
         done = False
         hv = HAND.get(english) or HAND_NORM.get(norm_mixed(english))
-        if has_ja(hv) and vars_ok(english, hv, ex.tag):
+        if hand_ok(english, hv) and vars_ok(english, hv, ex.tag):
             frag = ET.fromstring("<x>" + hv + "</x>")
             out.text = frag.text
             for c in frag:

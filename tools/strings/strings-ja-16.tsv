@@ -78,8 +78,8 @@ I =verb.pastTense= =item.the.basename|strip=.	=item.the.basename|strip=を=verb.
 =subject.Does:infiltrate= =object.the.name=!	=subject.T=は=object.the.name=に侵入した！
 the =head.name=	=head.name=
 DEBUG: Do you really want to die?	DEBUG: 本当に死にますか？
-RETIRE	引退
-END GAME	ゲームを終える
+RETIRE	RETIRE
+END GAME	END GAME
 Seed Spitter: =mode=	種吐き: =mode=
 Seed Spitter: spray	種吐き: 散布
 =subject.Does:set= =subject.its= seed spitter to =mode=.	=subject.T=は種吐きを=mode=に切り替えた。

@@ -23,8 +23,8 @@ Grab Target	つかむ相手
 =subject.T= =verb:take= hold of =object.t= too.	=subject.T=は=object.t=もつかんだ。
 =subject.T= =verb:part= in half and =object.t= passes through harmlessly.	=subject.T=は二つに分かれ、=object.t=は何事もなく通り抜けた。
 Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= attacked =name=, =object.its= water-sib, and =name= was forced to slay =object.them=. Deep in grief, =name= wept for one year.	冒涜にも、裏切り者=object.refname:withIndefiniteArticle:withTitles=は水の兄弟たる=name=に襲いかかり、=name=はやむなくそれを討った。深い悲しみに沈み、=name=は一年のあいだ泣き暮らした。
-=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute	各能力値 {{rules|=value=}}
-=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:rank= of =mutation=	=mutation=のランク {{rules|=value=}}
+=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute	各能力値が{{rules|=value=}}=positive.if:上がった:下がった=
+=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:rank= of =mutation=	=mutation=のランクが{{rules|=value=}}=positive.if:上がった:下がった=
 Famished	飢餓
 Swarm Alpha: As long as =subject.thisCreature= =subject.verb:are= adjacent to =subject.its= target, =subject.it.does:grant= =bonus= to the swarm bonuses of each other swarmer who is adjacent to =subject.its= target.	群れの頭: 標的に隣接している間、同じ標的に隣接する他の群れる者それぞれの群れのボーナスに =bonus= を加える。
 Swarmer: =subject.ThisCreature= =subject.verb:receive= +1 to hit in melee and +1 to penetration rolls for each other hostile swarmer beyond the first who is in another square adjacent to =subject.its= target. (currently =bonus.signed=)	群れる者: 標的に隣接する別のマスにいる敵対的な群れる者が、1体目を超えて1体増えるごとに、近接の命中と貫通の判定に +1。（現在 =bonus.signed=）

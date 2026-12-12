@@ -32,6 +32,8 @@ def main():
         if val is None:
             val = el.text or ""
         id_roots = {root(v) for v in VAR_RE.findall(sid)}
+        # =subject.ternaryVerb#positive:gain:lose= の positive も引数（ゲームが SetArgument で渡す）
+        id_roots |= {m for v in VAR_RE.findall(sid) for m in re.findall(r"#(\w+)", v)}
         unknown = sorted({v for v in VAR_RE.findall(val) if root(v) not in id_roots})
         if unknown:
             print("UNKNOWN_VAR\t%s\t%s\t%s\t%s" % (ctx, sid, val, " ".join(unknown)))

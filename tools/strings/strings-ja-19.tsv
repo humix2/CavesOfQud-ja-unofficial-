@@ -237,7 +237,8 @@ Select Wait Style	待ち方を選ぶ
 Select Move Style	移動のしかたを選ぶ
 Quit Without Saving	セーブせずに終了
 Abandon Character	キャラクターを捨てる
-QUIT	終了
+QUIT	QUIT
+OPEN ARK	OPEN ARK
 Game saved!	セーブしました！
 How many turns would you like to wait?	何ターン待ちますか？
 If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?\n\nType 'ABANDON' to confirm.	セーブせずに終了すると、保存していない進行はすべて失われます。本当に終了して、進行を失いますか？\n\n確定するには「ABANDON」と入力してください。

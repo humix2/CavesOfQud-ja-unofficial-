@@ -1,4 +1,7 @@
 # 場所	英語	QudJP の訳
+Conversation Neelahind.KithAndKinExclusion	I'm afraid that well is poisoned due to your false accusation: =thiefName= isn't the culprit.	残念だが、その水脈はもう毒された。=thief.name= が犯人ではないと判明している。
+Conversation Neelahind.KithAndKinAccusation.Text	Oh. Yes, this does indicate that some kind of =motiveInfluence= transpired, and =thiefName= was trying to hide it.\n\nSo what you're saying is....	ふむ。=motive.influence= が起きていて、=thief.name= がそれを隠していた、ということか。\n\nつまり君の言いたいことは……
+Conversation Neelahind.KithAndKinAccusation.KithAndKinFinaleChoice.Text	That's right. By concealing =allInfluence=, it was =thiefName= who stole Kindrish!	そうだ。=all.influence= を隠していたのは =thief.name= だ。キンドリシュを盗んだのもあの者だ！
 quest Hagiograph	In the month of =month= of =year=, =name= walked below the chrome arches, beat back the throng of girshlings, and healed the wilting crops.	＝month＝月＝year＝年、＝name＝はクロームのアーチの下を歩き、ギルシュリングの群れを蹴散らし、萎れた作物を癒やした。
 quest Gospel	At the bloody Battle of Red Rock, =name= fought the combined girshling and baboon forces to liberate the villagers of Joppa. In =player.t's= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.	血塗れのレッドロックの戦いで、＝name＝はギルシュリングとバブーンの連合軍と戦い、ジョッパの村人を解放した。＝player.t＝に敬意を表し、彼らは <spice.history.gospels.Celebration.LateSultanate.!random>。
 quest Hagiograph	O grace! =name= recovered a shard of black glass from a teeming jungle and returned it to the mechanical goat whose circuitry it powers.	恵みあれ！ ＝name＝は鬱蒼たるジャングルで黒いガラスの欠片を回収し、それで動く機械の山羊に返した。

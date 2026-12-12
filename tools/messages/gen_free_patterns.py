@@ -355,6 +355,26 @@ PATTERNS = [
      "より強い磁気の電荷を帯びて、物質界に組み直された。"),
     (r"In sacred ritual you shared your (.+?) with (.+?)\.", "神聖な儀式で、{1}と{0}を分かち合った。"),
     (r"You journeyed to (.+?)\.", "{0}へ旅した。"),
+    # レベルアップ: 種族特性のランク上昇（Mutations.cs。本文は行ごとに訳される）
+    (r"Your species traits become more pronounced!", "種族の特性がいっそう際立った！"),
+    (r"Species trait rank advancement", "種族特性のランク上昇"),
+    (r"(.+?)(?:'s|') rank remains at \{\{C\|<N>\}\}\.", "{0}のランクは{{C|{1}}}のまま。"),
+    (r"(.+?)(?:'s|') rank increases from \{\{C\|<N>\}\} to \{\{C\|<N>\}\}\.",
+     "{0}のランクが{{C|{1}}}から{{C|{2}}}に上がった。"),
+    (r"Choose a species trait to advance by an additional rank:", "さらに1ランク上げる種族特性を選んでください:"),
+    (r"(.+?)\{\{G\| \+ grow a new body part\}\}", "{0}{{G| + 新しい体の部位が生える}}"),
+    (r"You have advanced (.+?) by one additional rank to rank \{\{C\|<N>\}\}!",
+     "{0}をさらに1ランク上げ、ランク{{C|{1}}}になった！"),
+    # 急速変異
+    (r"Your genome enters an excited state! Would you like to spend \{\{rules\|4\}\} mutation points to buy a mutation before rapidly mutating\?",
+     "ゲノムが励起状態に入った！ 急速変異の前に、変異ポイントを{{rules|4}}使って変異を1つ得ますか？"),
+    (r"Choose a physical mutation to rapidly advance\.", "急速に上げる身体の変異を選んでください。"),
+    (r"You have rapidly advanced (.+?) by (?:.+?) ranks to rank \{\{C\|<N>\}\}!",
+     "{0}を急速に上げ、ランク{{C|{1}}}になった！"),
+    (r"You have no physical mutations to rapidly advance!", "急速に上げられる身体の変異が無い！"),
+    (r"You gain \{\{C\|<N>\}\} skill points!", "スキルポイントを{{C|{0}}}得た！"),
+    # 料理（HistorySpice の cooking.cookTemplate。材料の名前は HistorySpice の英語のまま）
+    (r"You gather whatever you can find for your meal: (.+?)\.", "食事のため、見つかる物をかき集めた: {0}。"),
     # 死んだときの記録（"On the <日> of <月>, " + 死因の文）
     # 死因は先頭を小文字にされる。大文字で始まる英文（訳し残しの別の文）は拾わない
     (r"On the (.+?) of (.+?), ((?![A-Z]).+)", "{1}の{0}、{2}"),
