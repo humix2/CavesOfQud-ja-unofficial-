@@ -196,3 +196,14 @@ left taproot	左の主根
 right taproot	右の主根
 left fine root	左の細根
 right fine root	右の細根
+# メッセージのパターンで捕捉される語（出血の語・再帰代名詞）
+bleeding	出血
+leaking	液漏れ
+fluxing	流出
+itself	自分
+himself	自分
+herself	自分
+themselves	自分たち
+themself	自分
+hirself	自分
+yourself	自分

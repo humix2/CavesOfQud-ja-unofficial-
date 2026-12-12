@@ -1,0 +1,203 @@
+# 文字列をつないで作る生の英文メッセージの自作パターン（gen_free_patterns.py で生成）
+^Unlocked Achievement: (.+?)$	実績解除: {0}
+^All Achievements Already Unlocked$	すべての実績は解除済み
+^Set Terse messages$	メッセージを簡潔な表示にした
+^Set Verbose messages$	メッセージを詳しい表示にした
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) starts to glitch\.$	{0}がグリッチし始めた。
+^The liquid mixture inside (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) starts to glitch\.$	{0}の中の混合液がグリッチし始めた。
+^You must wait \{\{C\|(\d+) turns?\}\} to use that ability again\.$	そのアビリティを再び使うには{{C|{0}ターン}}待つ必要がある。
+^You must wait \{\{C\|(.+?)\}\} to use that ability again\.$	そのアビリティを再び使うには{{C|{0}}}待つ必要がある。
+^You must wait \{\{C\|(\d+) turns?\}\} before you can enable ambient light\.$	周囲の光を灯せるようになるまで{{C|{0}ターン}}待つ必要がある。
+^You must wait \{\{C\|(.+?)\}\} before you can enable ambient light\.$	周囲の光を灯せるようになるまで{{C|{0}}}待つ必要がある。
+^You suddenly feel ready to use (.+?) again\.$	ふと、{0}をまた使えそうな気がした。
+^\{\{rules\|All your mental cooldowns are refreshed\.\}\}$	{{rules|精神系の能力の再使用待ちがすべて解消した。}}
+^A flash of insight overcomes you!$	ひらめきが走った！
+^You gain (\d+) mutation points?!$	突然変異ポイントを{0}得た！
+^Spear skills unlocked\.$	槍の技能が解放された。
+^Alarms blare across the enclave\.$	集落じゅうに警報が鳴り響いた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:are|is) no longer your follower\.$	{0}はもうあなたの従者ではない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:are|is) now your follower\.$	{0}はあなたの従者になった。
+^You drop (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) down (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を{1}に落とした。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:drop|drops) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) down (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}を{2}に落とした。
+^You are fleeing from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}から逃げている！
+^You begin flying!$	飛び始めた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:begin|begins) flying\.$	{0}は飛び始めた。
+^You begin using an additional flight capability\.$	もうひとつの飛行能力を使い始めた。
+^You return to the ground\.$	地上に降りた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:return|returns) to the ground\.$	{0}は地上に降りた。
+^You cease using one of your flight capabilities\.$	飛行能力のひとつを使うのをやめた。
+^You fall to the ground!$	地面に落ちた！
+^One of your flight capabilities fails\.$	飛行能力のひとつが働かなくなった。
+^One of your wounds stops (.+?)\.$	傷のひとつの{0}が止まった。
+^One of (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') wounds stops (.+?)\.$	{0}の傷のひとつの{1}が止まった。
+^You are crippled for (\d+) turns?!$	{0}ターンのあいだ体が不自由になった！
+^Your feverish feeling eases up a bit\.$	熱っぽさが少し和らいだ。
+^Your feverish feeling is getting worse\.$	熱っぽさがひどくなってきた。
+^You feel feverish\.$	熱っぽい。
+^You feel less feverish\.$	熱っぽさが和らいだ。
+^You are \{\{C\|paralyzed\}\}\.$	{{C|麻痺}}した。
+^You feel increasingly unstable\.$	ますます不安定になってきた。
+^You start to feel unstable\.$	不安定になってきた。
+^You start to prowl\.$	忍び歩きを始めた。
+^You stop meditating and feel refreshed\.$	瞑想を終え、すっきりした。
+^You stop meditating\.$	瞑想をやめた。
+^You sense a subtle psychic disturbance\.$	かすかな精神の乱れを感じた。
+^Your body flushes with adrenaline!$	体じゅうにアドレナリンがあふれた！
+^Your adrenaline level returns to normal!$	アドレナリンの量が元に戻った！
+^You are healed for (\d+) by the cold\.$	冷気で{0}回復した。
+^You heal for (\d+) hit points?\.$	HPが{0}回復した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:heal|heals) for (\d+) hit points?\.$	{0}はHPが{1}回復した。
+^Your noses? (?:begin|begins) (.+?) more heavily\.$	鼻からの{0}がひどくなった。
+^Your noses? (?:begin|begins) (.+?)\.$	鼻から{0}が始まった。
+^Your noses? (?:stop|stops) (.+?) quite so heavily\.$	鼻からの{0}が少し治まった。
+^Your noses? (?:stop|stops) (.+?)\.$	鼻からの{0}が止まった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') noses? (?:begin|begins) (.+?) more heavily\.$	{0}の鼻からの{1}がひどくなった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') noses? (?:begin|begins) (.+?)\.$	{0}の鼻から{1}が始まった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') noses? (?:stop|stops) (.+?) quite so heavily\.$	{0}の鼻からの{1}が少し治まった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') noses? (?:stop|stops) (.+?)\.$	{0}の鼻からの{1}が止まった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:resist|resists) your life drain!$	{0}はあなたの生命吸収に抵抗した！
+^You resist (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') life drain!$	{0}の生命吸収に抵抗した！
+^Your glow dims until it's extinguished\.$	あなたの光は薄れていき、消えた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') glow dims until it's extinguished\.$	{0}の光は薄れていき、消えた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:were|was) cracked\.$	{0}にひびが入った。
+^Your molecular cannon goes offline\.$	分子砲が停止した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') molecular cannon goes offline\.$	{0}の分子砲が停止した。
+^Your attack bounces harmlessly off of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	あなたの攻撃は{0}に弾かれ、傷を与えられなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') attack bounces harmlessly off of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の攻撃は{1}に弾かれ、傷を与えられなかった。
+^Your laser beam doesn't penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor\.$	あなたのレーザー光線は{0}の装甲を貫けなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') laser beam doesn't penetrate your armor\.$	{0}のレーザー光線はあなたの装甲を貫けなかった。
+^Your mental attack does not affect (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	あなたの精神攻撃は{0}には効かない。
+^Your attack does not affect (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	あなたの攻撃は{0}には効かない。
+^You fail to deal damage with your attack! \[(.+?)\]$	攻撃でダメージを与えられなかった！ [{0}]
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to deal damage with (?:its|his|her|their|hir|your) attack! \[(.+?)\]$	{0}は攻撃でダメージを与えられなかった！ [{1}]
+^You don't penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\. \{\{y\|\[(.+?)\]\}\}$	{1}で{0}の装甲を貫けなかった。 {{y|[{2}]}}
+^You don't penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor\. \{\{y\|\[(.+?)\]\}\}$	{0}の装甲を貫けなかった。 {{y|[{1}]}}
+^You don't penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor\.$	{0}の装甲を貫けなかった。
+^You don't penetrate (?:itself|himself|herself|themselves|themself|hirself|yourself) armor\.$	自分の装甲を貫けなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:don't|doesn't) penetrate your armor with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)! \[(.+?)\]$	{0}は{1}であなたの装甲を貫けなかった！ [{2}]
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:don't|doesn't) penetrate your armor! \[(.+?)\]$	{0}はあなたの装甲を貫けなかった！ [{1}]
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:don't|doesn't) penetrate your armor\.$	{0}はあなたの装甲を貫けなかった。
+^You fail to penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{1}で{0}の装甲を貫けなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to penetrate your armor with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}は{1}であなたの装甲を貫けなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}は{2}で{1}の装甲を貫けなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor and (?:are|is) destroyed\.$	{0}は{1}の装甲を貫けずに壊れた。
+^You cannot reach (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に届かない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) cannot reach (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}に届かない。
+^Your attack passes through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	あなたの攻撃は{0}をすり抜けた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') attack passes through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}の攻撃は{1}をすり抜けた！
+^Your attack passes harmlessly through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	あなたの攻撃は{0}を何事もなくすり抜けた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') attack passes harmlessly through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の攻撃は{1}を何事もなくすり抜けた。
+^(?:[Tt]he )?(.+?)(?:'s|') pincers pass through you harmlessly\.$	{0}のはさみはあなたを何事もなくすり抜けた。
+^You avoid (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') pincers\.$	{0}のはさみをかわした。
+^You stagger (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with your shield block!$	盾で受け止め、{0}をよろめかせた！
+^You are staggered by (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') block!$	{0}に受け止められ、よろめいた！
+^Your shot goes wild!$	あなたの射撃は大きく外れた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') shot goes wild!$	{0}の射撃は大きく外れた！
+^Your suppressive fire locks (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in place\.$	あなたの制圧射撃で{0}はその場に釘付けになった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') suppressive fire locks (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in place\.$	{0}の制圧射撃で{1}はその場に釘付けになった。
+^Your flattening fire drops (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to the ground!$	あなたのなぎ倒し射撃で{0}は地面に倒れた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') flattening fire drops (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to the ground!$	{0}のなぎ倒し射撃で{1}は地面に倒れた！
+^You hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in a vital area\.$	{0}の急所に命中した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:hit|hits) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in a vital area\.$	{0}は{1}の急所に命中させた。
+^You critically hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) for (\d+) damage!$	{2}で{0}に会心の一撃、{3}ダメージを与えた！ (x{1})
+^You hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) for (\d+) damage!$	{2}で{0}に{3}ダメージを与えた！ (x{1})
+^You critically hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{2}で{0}に会心の一撃を与えた！ (x{1})
+^You hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{2}で{0}に命中した！ (x{1})
+^You critically hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}で{0}に会心の一撃を与えた。
+^You hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) for (\d+) damage!$	{1}で{0}に{3}ダメージを与えた！ (x{2})
+^You hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}で{0}に命中した。
+^Something hits (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) for (\d+) damage!$	何かが{2}で{0}に{3}ダメージを与えた！ (x{1})
+^Something hits (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	何かが{1}で{0}に命中した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically (?:hit|hits) you \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) for (\d+) damage!$	{0}は{2}であなたに会心の一撃、{3}ダメージを与えた！ (x{1})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:hit|hits) you \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) for (\d+) damage!$	{0}は{2}であなたに{3}ダメージを与えた！ (x{1})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:hit|hits) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) for (\d+) damage!$	{0}は{1}であなたに{3}ダメージを与えた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:hit|hits) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) for (\d+) damage!$	{0}は{2}で{1}に{4}ダメージを与えた！ (x{3})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically (?:hit|hits) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) for (\d+) damage!$	{0}は{3}で{1}に会心の一撃、{4}ダメージを与えた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:hit|hits) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) for (\d+) damage!$	{0}は{3}で{1}に{4}ダメージを与えた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically (?:hit|hits) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}は{3}で{1}に会心の一撃を与えた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:hit|hits) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}は{3}で{1}に命中させた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically (?:hit|hits) you with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}であなたに会心の一撃を与えた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:hit|hits) you with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}であなたに命中させた。
+^(?:[Aa]n? |[Ss]ome )?(.+?) grows out of your (.+?)!$	あなたの{1}から{0}が生えてきた！
+^(?:[Aa]n? |[Ss]ome )?(.+?) grows out of (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') (.+?)!$	{1}の{2}から{0}が生えてきた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) burns into bright slag\.$	{0}は燃えて、まばゆい鉱滓になった。
+^(.+?) starts to flicker\.$	{0}が揺らめき始めた。
+^(.+?) implodes\.$	{0}は内側へ崩れ落ちた。
+^(.+?) is smeared into stone by the rasp of time\.$	{0}は時のやすりにこすられ、石と化した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:crumble|crumbles) into beetles\.$	{0}は崩れて甲虫になった。
+^(.+?) is vacuumed to another place and time\. The void that remains is filled with three important objects from one of your side lives\.$	{0}は別の時と場所へ吸い出された。残された空隙は、あなたの別の人生のひとつに由来する3つの大切な品で満たされた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:atomize|atomizes) and (?:recombine|recombines) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は原子に分解され、{1}へと組み直された。
+^(.+?)(?:'s|') consciousness dissipates\.$	{0}の意識は霧散した。
+^(.+?)(?:'s|') consciousness dissipates into (.+?)\.$	{0}の意識は霧散し、{1}になった。
+^(.+?) liquifies into several pools of ?(.+?)\&y\.$	{0}は液化し、{1}&yの水たまりがいくつもできた。
+^(.+?) is folded a trillion times by the pressure of the nether, causing the local region of spacetime to lose contiguity\.$	{0}は冥界の圧力で一兆回も折り畳まれ、あたりの時空は連続性を失った。
+^(.+?) is vectorized into a line of force\.$	{0}はベクトル化され、力の線になった。
+^(.+?) is vectorized into a line of normality\.$	{0}はベクトル化され、正常性の線になった。
+^(.+?) is vectorized into a line of plants\.$	{0}はベクトル化され、植物の列になった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:collapse|collapses) under the pressure of normality and (?:implode|implodes)\.$	{0}は正常性の圧力に押しつぶされ、内側へ崩れ落ちた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:start|starts) to gleam with an \{\{K\|unearthly light\}\}\.$	{0}は{{K|この世ならぬ光}}を帯びて輝き始めた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:stop|stops) gleaming\.$	{0}の輝きが消えた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') astral tether snaps and (?:its|his|her|their|hir|your) binal specter substantiates as (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の星幽のつなぎ紐が切れ、その対の亡霊が{1}として実体化した。
+^In a glissade of light, your visage morphs into an image pleasing to (.+?)\.$	光が滑るように流れ、あなたの顔は{0}の好む姿へと変わった。
+^In a glissade of light, (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') visage morphs into an image pleasing to (.+?)\.$	光が滑るように流れ、{0}の顔は{1}の好む姿へと変わった。
+^The protuberance on your back shrinks\.$	背中のこぶが縮んだ。
+^The protuberance on (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') back shrinks\.$	{0}の背中のこぶが縮んだ。
+^A grotesque protuberance swells from your back as you begin to bud!$	あなたは出芽を始め、背中からグロテスクなこぶが膨れ上がった！
+^A grotesque protuberance swells from (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') back as \w+ (?:begin|begins) to bud!$	{0}は出芽を始め、背中からグロテスクなこぶが膨れ上がった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:inject|injects) you with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}はあなたに{1}を注射した。
+^The injection fails\.$	注射は失敗した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:look|looks) you over and (?:metabolize|metabolizes) the love tonic with no effect\.$	{0}はあなたをじろじろ眺めたが、惚れ薬は代謝されてしまい効かなかった。
+^(.+?) appear all around\.$	あたり一面に{0}が現れた。
+^Several (.+?) appear nearby\.$	近くに{0}が何体か現れた。
+^You try to get yourself into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but fail\.$	{0}の中に入り込もうとしたが、うまくいかなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to get (?:itself|himself|herself|themselves|themself|hirself|yourself) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)\.$	{0}は{1}の中に入り込もうとしたが、うまくいかなかった。
+^You try to extricate yourself from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but fail!$	{0}から抜け出そうとしたが、うまくいかなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to extricate (?:itself|himself|herself|themselves|themself|hirself|yourself) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)!$	{0}は{1}から抜け出そうとしたが、うまくいかなかった！
+^You extricate yourself from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}から抜け出した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:extricate|extricates) (?:itself|himself|herself|themselves|themself|hirself|yourself) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}から抜け出した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to engulf you, but (?:fail|fails)\.$	{0}はあなたを包み込もうとしたが、うまくいかなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to engulf (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)\.$	{0}は{1}を包み込もうとしたが、うまくいかなかった。
+^Suddenly (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:start|starts) flailing around and battering you!$	突然、{0}が暴れ回り、あなたを打ちすえ始めた！
+^Suddenly (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:start|starts) flailing around and battering (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	突然、{0}が暴れ回り、{1}を打ちすえ始めた！
+^Two tubular sections of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) flail around and batter you!$	{0}の2本の管状の部位が暴れ回り、あなたを打ちすえた！
+^Two tubular sections of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) flail around and batter (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}の2本の管状の部位が暴れ回り、{1}を打ちすえた！
+^Your (.+?) discharges (\d+) drams? of (.+?) all over you\.$	{0}が{2}を{1}ドラム、あなたの全身にぶちまけた。
+^(\d+) drams? of (.+?) discharges all over you\.$	{1}が{0}ドラム、あなたの全身にぶちまけられた。
+^(\d+) drams? of (.+?) discharges all over (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}が{0}ドラム、{2}の全身にぶちまけられた。
+^You step on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and vibrate through spacetime\.$	{0}を踏み、振動しながら時空を抜けた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:step|steps) on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and (?:vibrate|vibrates) through spacetime\.$	{0}は{1}を踏み、振動しながら時空を抜けた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:are|is) lost in the goop!$	{0}はねばねばの中に消えた！
+^You hear a shloop and then a hitch\. Nothing happens\.$	シュルッという音に続いて、何かが引っかかる音がした。何も起こらない。
+^You hear a shloop and the world around you shifts\.$	シュルッという音がして、周りの世界がずれた。
+^(\d+) turns? remains? until your guard is down\.$	構えが解けるまであと{0}ターン。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') lunge is interrupted\.$	{0}の突進は阻まれた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') lunge passes through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の突進は{1}をすり抜けた。
+^You must be in a long blade stance to use that ability\.$	その技を使うには長剣の構えをとっている必要がある。
+^You aggressively swipe your blade in the air\.$	刃を空中で荒々しく振るった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) aggressively (?:swipe|swipes) (?:its|his|her|their|hir|your) blade in the air\.$	{0}は刃を空中で荒々しく振るった。
+^You swipe your blade in the air, pushing your enemies backward\.$	刃を空中で振るい、敵を押し返した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:swipe|swipes) (?:its|his|her|their|hir|your) blade in the air, pushing (?:its|his|her|their|hir|your) foes backward\.$	{0}は刃を空中で振るい、敵を押し返した。
+^\{\{G\|En garde!\}\}$	{{G|いざ、勝負！}}
+^You executed that step correctly! \[(.+?)\]$	今のステップは正しく踏めた！ [{0}]
+^You executed that step incorrectly! \[(.+?)\]$	今のステップを踏み違えた！ [{0}]
+^The zealot mumbles inaudibly, encased in ice\.$	狂信者は氷に閉じ込められ、聞き取れない声でぶつぶつ言っている。
+^The (.+?) catalyzes (.+?) into (.+?)\.$	{0}が{1}を{2}に変えた。
+^The membrane of the egg sac snots apart\.$	卵嚢の膜がぬるりと裂けた。
+^The svardym eggs hatch\.$	スヴァーディムの卵が孵った。
+^The svardym egg hatches\.$	スヴァーディムの卵が孵った。
+^The Tabula Rasae adapt to (.+?) damage\.$	タブラ・ラサたちは{0}ダメージに適応した。
+^You disarm (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を解除した。
+^You make some progress disarming (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の解除が少し進んだ。
+^You receive tinkering bits <\{\{\|(.+?)\}\}>$	細工用のビットを受け取った <{{|{0}}}>
+^You cannot go that way\.$	そちらへは進めない。
+^You are stopped short by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に阻まれて止まった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) cannot be moved\.$	{0}は動かせない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:are|is) stuck\.$	{0}は動けない。
+^You can't budge (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}はびくともしない。
+^Are you sure you want to move into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\? Move (.+?) again to confirm\.$	本当に{0}に入る？ もう一度{1}へ移動すると決定。
+^Are you sure you want to drop down a level\? Move (.+?) again to confirm\.$	本当に下の階層へ降りる？ もう一度{0}へ移動すると決定。
+^You've been recalled to a resting place\.$	安息の場所へ呼び戻された。
+^You were not recalled as you're already in a resting place\.$	すでに安息の場所にいるため、呼び戻されなかった。
+^The Bell of Rest tolls! The dead will be recalled in (\d+) rounds\.$	安らぎの鐘が鳴った！ 死者は{0}ラウンド後に呼び戻される。
+^No faction found by that name\.$	その名前の勢力は見つからない。
+^You must collect more junk! \(minimum: (\d+) lbs\.\)$	もっとがらくたを集める必要がある！（最低{0}ポンド）

@@ -1,0 +1,173 @@
+D1	DidX	feel		-		-	a bit glitchy		XRL.Liquids.Parts\BaseGlitchPart.cs:319
+D2	XDidYToZ	give		O		-	a treat		XRL.World.AI.GoalHandlers\GiveATreatToPartyLeader.cs:41
+D3	DidX	chirp		-		-			XRL.World.AI.GoalHandlers\Kill.cs:384
+D4	DidXToY	place		O		-			XRL.World.AI.GoalHandlers\LayMineGoal.cs:75;XRL.World.AI.GoalHandlers\PlaceTurretGoal.cs:58
+D5	DidX	begin		-		-	{e} from another wound	!	XRL.World.Effects\Bleeding.cs:321
+D6	DidX	begin		-		-	{e}	!	XRL.World.Effects\Bleeding.cs:325
+D7	DidX	stop		-		-	{e}		XRL.World.Effects\Bleeding.cs:337
+D8	DidX	look		-		-	less stricken		XRL.World.Effects\CardiacArrest.cs:118
+D9	DidX	go		-		-	into another cardiac arrest	!	XRL.World.Effects\CardiacArrest.cs:93
+D10	DidX	go		-		-	into cardiac arrest	!	XRL.World.Effects\CardiacArrest.cs:98
+D11	DidX	are		-		-	no longer crippled	!	XRL.World.Effects\Cripple.cs:105
+D12	DidX	become		-		-	confused	!	XRL.World.Effects\FuriouslyConfused.cs:76
+D13	DidX	begin		-		-	healing		XRL.World.Effects\GeometricHeal.cs:103
+D14	DidX	realize		-		-	one of your wounds is an illusion		XRL.World.Effects\HolographicBleeding.cs:72
+D15	DidX	realize		-		-	your wound is an illusion		XRL.World.Effects\HolographicBleeding.cs:76
+D16	DidX	realize		-		-	one of your wounds is an illusion, and the pain from it suddenly stops		XRL.World.Effects\HolographicBleeding.cs:81
+D17	DidX	realize		-		-	your wound is an illusion, and the pain suddenly stops		XRL.World.Effects\HolographicBleeding.cs:85
+D18	DidX	stop		-		-	acting like {e} {e} so much		XRL.World.Effects\HolographicBleeding.cs:90
+D19	DidX	stop		-		-	acting like {e} {e}		XRL.World.Effects\HolographicBleeding.cs:94
+D20	DidX	are		-		-	held in place by {e}	!	XRL.World.Effects\LatchedOnto.cs:151
+D21	DidX	break		-		-	free from {e}	!	XRL.World.Effects\LatchedOnto.cs:99
+D22	XDidYToZ	bond	with	O		-		.	XRL.World.Effects\LifeDrain.cs:120
+D23	XDidYToZ	begin	to drain life essence from	O		-		!	XRL.World.Effects\LifeDrain.cs:122
+D24	XDidYToZ	release		O		-	from {e} life drain		XRL.World.Effects\LifeDrain.cs:167
+D25	DidX	start		-		-	to glow		XRL.World.Effects\Luminous.cs:44
+D26	DidX	begin		-		-	meditating		XRL.World.Effects\Meditating.cs:61
+D27	DidX	are		-		-	paralyzed	!	XRL.World.Effects\Paralyzed.cs:95
+D28	DidX	are		-		-	no longer poisoned	!	XRL.World.Effects\PhasePoisoned.cs:180;XRL.World.Effects\PoisonGasPoison.cs:103;XRL.World.Effects\Poisoned.cs:170
+D29	DidX	have		-		-	been poisoned	!	XRL.World.Effects\PhasePoisoned.cs:88;XRL.World.Effects\Poisoned.cs:83;XRL.World.Effects\StingerPoisoned.cs:28
+D30	DidXToY	lie	down on	O		-			XRL.World.Effects\Prone.cs:184
+D31	DidX	lie		-		-	down		XRL.World.Effects\Prone.cs:188
+D32	DidX	are		-		-	knocked prone	!	XRL.World.Effects\Prone.cs:193
+D33	DidXToY	rise	from	O		-			XRL.World.Effects\Prone.cs:298
+D34	DidXToY	stand	up from	O		-			XRL.World.Effects\Prone.cs:302
+D35	DidX	stand		-		-	up		XRL.World.Effects\Prone.cs:307;XRL.World.Effects\Sitting.cs:251
+D36	XDidYToZ	convince		O		-	to join {e}	!	XRL.World.Effects\Proselytized.cs:101
+D37	XDidYToZ	dismiss		O		-	from {e} service		XRL.World.Effects\Proselytized.cs:75
+D38	XDidY	reappear		-		-			XRL.World.Effects\ResummonGloaming.cs:53
+D39	DidX	are		-		-	reduced to dust	!	XRL.World.Effects\Rusted.cs:61
+D40	DidX	rust		-		-			XRL.World.Effects\Rusted.cs:72
+D41	DidX	start		-		-	scintillating in {{rainbow|prismatic hues}}	!	XRL.World.Effects\Scintillating.cs:75
+D42	DidX	stop		-		-	scintillating		XRL.World.Effects\Scintillating.cs:83
+D43	DidX	begin		-		-	to flicker in and out of corporeality		XRL.World.Effects\ShadeOil_Tonic.cs:74
+D44	DidX	assume		-		-	full corporeal form again		XRL.World.Effects\ShadeOil_Tonic.cs:85
+D45	DidXToY	raise		O		-	in wall formation	!	XRL.World.Effects\ShieldWall.cs:66
+D46	DidX	raise		-		-	{e} shield in wall formation	!	XRL.World.Effects\ShieldWall.cs:70
+D47	DidX	shake		-		-	the spores off		XRL.World.Effects\SporeCloudPoison.cs:109
+D48	DidX	are		-		-	{e}	!	XRL.World.Effects\Stuck.cs:413
+D49	DidX	break		-		-	free	!	XRL.World.Effects\Stuck.cs:464
+D50	DidX	remain		-		-	stunned	!	XRL.World.Effects\Stun.cs:135
+D51	DidX	are		-		-	stunned	!	XRL.World.Effects\Stun.cs:87;XRL.World.Effects\StunGasStun.cs:128
+D52	DidX	are		-		-	forced to the surface		XRL.World.Effects\Submerged.cs:177
+D53	DidX	submerge		-		-			XRL.World.Effects\Submerged.cs:54
+D54	DidXToY	emerge	from	O		-			XRL.World.Effects\Submerged.cs:71
+D55	DidX	are		-		-	suppressed	!	XRL.World.Effects\Suppressed.cs:61
+D56	DidX	are		-		-	overwhelmed with terror	!	XRL.World.Effects\Terrified.cs:114
+D57	XDidY	resist		-		-	becoming afraid		XRL.World.Effects\Terrified.cs:242
+D58	DidX	enter		-		-	a trance	!	XRL.World.Effects\Trance.cs:49
+D59	XDidY	breathe		-		-	a cone of {e}	!	XRL.World.Parts.Mutation\BreatherBase.cs:238
+D60	DidX	tighten		-		-	{e} carapace		XRL.World.Parts.Mutation\Carapace.cs:216
+D61	DidX	spin		-		-	up {e} molecular cannon	!	XRL.World.Parts.Mutation\Decarbonizer.cs:178
+D62	DidX	fire		-		-	{e} molecular cannon	!	XRL.World.Parts.Mutation\Decarbonizer.cs:487
+D63	DidX	spit		-		-	a stream of digestive acid		XRL.World.Parts.Mutation\DigestiveJuices.cs:107
+D64	XDidYToZ	{e}		O		-	!		XRL.World.Parts.Mutation\IDelayedLineMutation.cs:151
+D65	DidXToY	focus		O		-			XRL.World.Parts.Mutation\IDelayedLineMutation.cs:345
+D66	DidXToY	take		O		-	{e}		XRL.World.Parts.Mutation\IrisdualBeam.cs:479
+D67	XDidYToZ	refract		O		-		!	XRL.World.Parts.Mutation\IrisdualBeam.cs:558
+D68	DidX	start		-		-	to shine over the full spectrum	!	XRL.World.Parts.Mutation\IrisdualBeam.cs:617
+D69	DidX	charge		-		-		!	XRL.World.Parts.Mutation\MultiHorns.cs:171;XRL.World.Parts\RunOver.cs:213
+D70	DidXToY	are	stopped in {e} tracks by	O		-		!	XRL.World.Parts.Mutation\MultiHorns.cs:189;XRL.World.Parts.Mutation\MultiHorns.cs:214;XRL.World.Parts.Mutation\MultiHorns.cs:225;XRL.World.Parts.Mutation\MultiHorns.cs:244;XRL.World.Parts\RunOver.cs:228;XRL.World.Parts\RunOver.cs:264
+D71	XDidY	are		-		-	shoved by {e} charge!		XRL.World.Parts.Mutation\MultiHorns.cs:304
+D72	DidX	stomp		-		-	with bestial fury	!	XRL.World.Parts.Mutation\MultiHorns.cs:411
+D73	DidX	spew		-		-	a pool of stinking liquid	!	XRL.World.Parts.Mutation\SlogGlands.cs:192
+D74	DidX	erupt		-		-	into flames	!	XRL.World.Parts.Mutation\SpontaneousCombustion.cs:27
+D75	XDidY	work		-		-	{e} into a blood frenzy	!	XRL.World.Parts.Skill\Axe_Berserk.cs:113
+D76	XDidYToZ	{e}	at	O		-		!	XRL.World.Parts.Skill\Tactics_DeathFromAbove.cs:221
+D77	DidXToY	deploy		O		-			XRL.World.Parts.Skill\Tinkering_DeployTurret.cs:103
+D78	DidXToY	{e}		O		-			XRL.World.Parts.Skill\Tinkering_LayMine.cs:228
+D79	DidX	drop		-		-	something		XRL.World.Parts.Skill\Tinkering_LayMine.cs:232
+D80	XDidYToZ	accidentally	destroy	O		-		!	XRL.World.Parts.Skill\Tinkering_Repair.cs:311
+D81	DidX	are		-		-	back on the ambient broadcast power grid		XRL.World.Parts\AmbientPowerReceiver.cs:57
+D82	DidX	are		-		-	leaving the ambient broadcast power grid and transitioning to backup power		XRL.World.Parts\AmbientPowerReceiver.cs:71
+D83	WDidXToYWithZ	try	to use	O	on	O	, but {e}{e}	!	XRL.World.Parts\AutomatedExternalDefibrillator.cs:184
+D84	WDidXToYWithZ	use		O	on	O			XRL.World.Parts\AutomatedExternalDefibrillator.cs:188
+D85	DidX	{e}		-		-	thinking out loud		XRL.World.Parts\Brain.cs:2070
+D86	DidX	explode		-		-		!	XRL.World.Parts\Capacitor.cs:344;XRL.World.Parts\ElementalJelly.cs:263;XRL.World.Parts\ElementalJelly.cs:352;XRL.World.Parts\FusionReactor.cs:130;XRL.World.Parts\NeutronFluxContainment.cs:203;XRL.World.Parts\Panhumor.cs:186;XRL.World.Parts\Panhumor.cs:275
+D87	XDidYToZ	sit	down on	O		-			XRL.World.Parts\Chair.cs:432
+D88	XDidY	stand		-		-	up		XRL.World.Parts\Chair.cs:462
+D89	XDidYToZ	resupply		O		-	with {e}		XRL.World.Parts\Cloneling.cs:108
+D90	XDidYToZ	produce	a clone of	O		-	in a flurry of {{C|flashing chrome}} and {{cloning|spurting liquid}}		XRL.World.Parts\Cloneling.cs:308
+D91	DidX	swoop		-		-	down to attack		XRL.World.Parts\Combat.cs:1772
+D92	DidXToY	prick		O		-	with {e} neuronal thorns		XRL.World.Parts\CooldownOnStep.cs:74
+D93	DidXToY	filch		O		-		!	XRL.World.Parts\CryptFerretBehavior.cs:144
+D94	DidX	sleep		-		-			XRL.World.Parts\CryptSitterBehavior.cs:102
+D95	DidX	stir		-		-			XRL.World.Parts\CryptSitterBehavior.cs:94
+D96	XDidY	shear		-		-	the fiber of spacetime and burrow to another place	!	XRL.World.Parts\CyberneticsCathedraBlackOpal.cs:26
+D97	XDidY	start		-		-	streaming ribbons of {{glittering|glitter}}	!	XRL.World.Parts\CyberneticsCathedraWhiteOpal.cs:36
+D98	XDidY	teleport		-		-			XRL.World.Parts\CyberneticsHighFidelityMatterRecompositer.cs:240;XRL.World.Parts\CyberneticsMatterRecompositer.cs:124
+D99	XDidYToZ	shimmer	into existence in	O		-	{e}		XRL.World.Parts\CyberneticsPrecisionForceLathe.cs:150
+D100	XDidYToZ	shimmer	into existence in	O		-	grasp		XRL.World.Parts\CyberneticsPrecisionForceLathe.cs:90
+D101	XDidY	appear		-		-			XRL.World.Parts\CyberneticsStasisEntangler.cs:202
+D102	XDidY	project		-		-	a stasis field		XRL.World.Parts\CyberneticsStasisProjector.cs:256;XRL.World.Parts\CyberneticsStasisProjector.cs:260
+D103	DidX	start		-		-	crackling		XRL.World.Parts\DisperseEMP.cs:55
+D104	DidXToY	drop		O		-			XRL.World.Parts\DropOnDamage.cs:107
+D105	XDidYToZ	enter		O		-			XRL.World.Parts\Enclosing.cs:801
+D106	XDidYToZ	are	engulfed by	O		-			XRL.World.Parts\Engulfing.cs:535
+D107	DidXToY	refract		O		-	into {e} additional {e}		XRL.World.Parts\EngulfingClones.cs:82
+D108	DidXToY	try	to refract	O		-	but fails to push through the normality lattice in the local region of spacetime		XRL.World.Parts\EngulfingClones.cs:86
+D109	DidXToY	melt	through the floor and{e} with	O		-			XRL.World.Parts\EngulfingDescends.cs:52
+D110	DidXToY	hand		O		-	off		XRL.World.Parts\EngulfingHandOff.cs:98
+D111	XDidYToZ	emerge	from	O		-			XRL.World.Parts\ExtradimensionalHunterSummoner.cs:105
+D112	DidX	open		-		-	wide, and the nacre inside {e} shell glimmers with unseen light		XRL.World.Parts\ExtradimensionalHunterSummoner.cs:113
+D113	DidX	are		-		-	promoted to the {e} of {e}		XRL.World.Parts\FactionRank.cs:94
+D114	DidX	collapse		-		-	under the pressure of normality		XRL.World.Parts\ForcefieldMaterial.cs:40
+D115	XDidY	have		-		-	restocked {e} inventory	!	XRL.World.Parts\GenericInventoryRestocker.cs:246
+D116	DidXToY	teleport		O		-	to {e} lair	!	XRL.World.Parts\GreaterVoider.cs:81
+D117	WDidXToYWithZ	{e}		O	{e}	O			XRL.World.Parts\Harvestable.cs:336
+D118	DidXToY	{e}	to warm	O		-		!	XRL.World.Parts\HeatSelfOnFreeze.cs:38
+D119	DidX	are		-		-	revealed	!	XRL.World.Parts\Hidden.cs:215
+D120	DidX	disappear		-		-			XRL.World.Parts\Hidden.cs:233;XRL.World.Parts\Temporary.cs:250
+D121	DidX	strike		-		-		!	XRL.World.Parts\HolographicIvory.cs:130
+D122	DidXToYWithZ	pour	fresh water from	O	over	O			XRL.World.Parts\Hydration.cs:151
+D123	DidXToY	take	a sip of fresh water from	O		-			XRL.World.Parts\Hydration.cs:157
+D124	WDidXToYWithZ	put		O	{e}	O	{e}		XRL.World.Parts\Inventory.cs:1613
+D125	XDidYToZ	are	impaled by	O		-			XRL.World.Parts\Ironshroom.cs:23
+D126	DidX	cool		-		-	into a block of shale		XRL.World.Parts\LavaSludge.cs:38;XRL.World.Parts\LavaSludge.cs:68
+D127	DidX	dim		-		-			XRL.World.Parts\LightDimmer.cs:41
+D128	DidX	brighten		-		-			XRL.World.Parts\LightDimmer.cs:47
+D129	XDidY	clean		-		-	{e}		XRL.World.Parts\LiquidVolume.cs:3901
+D130	DidX	switch		-		-	to {e} stance		XRL.World.Parts\LongBladesCore.cs:274
+D131	DidXToY	lunge	at	O		-			XRL.World.Parts\LongBladesCore.cs:470;XRL.World.Parts\LongBladesCore.cs:581
+D132	DidXToY	lunge	away from	O		-			XRL.World.Parts\LongBladesCore.cs:524
+D133	DidXToY	swipe		O		-	{e}		XRL.World.Parts\LongBladesCore.cs:720
+D134	DidXToY	emit		O		-		!	XRL.World.Parts\MissileWeapon.cs:2653
+D135	DidX	emit		-		-	{e}	!	XRL.World.Parts\MissileWeapon.cs:2672;XRL.World.Parts\MissileWeapon.cs:2683
+D136	XDidYToZ	attempt	to flinch away, but	O		-	is too wide	!	XRL.World.Parts\MissileWeapon.cs:3457
+D137	XDidYToZ	attempt	to flinch out of the way of	O		-	, but it's too wide	!	XRL.World.Parts\MissileWeapon.cs:3462
+D138	XDidYToZ	flinch	away as	O		-	{e} past {e}	!	XRL.World.Parts\MissileWeapon.cs:3485
+D139	XDidYToZ	{e}	past {e}	O		-		!	XRL.World.Parts\MissileWeapon.cs:3489
+D140	XDidYToZ	flinch	out of the way of	O		-	{e}	!	XRL.World.Parts\MissileWeapon.cs:3497
+D141	XDidYToZ	{e}	past	O		-	{e}	!	XRL.World.Parts\MissileWeapon.cs:3501
+D142	XDidY	gain		-		-	the mutation {e}	!	XRL.World.Parts\Mutations.cs:1602
+D143	DidXToY	absorb	a chord of	O		-	light		XRL.World.Parts\NephalProperties.cs:322
+D144	XDidYToZ	stand		O		-	up		XRL.World.Parts\NoStandUp.cs:44
+D145	XDidYToZ	try	to stand	O		-	up, but cannot		XRL.World.Parts\NoStandUp.cs:50
+D146	DidXToY	teach		O		-	{e}	!	XRL.World.Parts\PetEbenshabat.cs:36
+D147	XDidY	yell		-		-	{e} {e} about {e}		XRL.World.Parts\PetFrondzie.cs:48
+D148	XDidY	are		-		-	enraged by the mockery	!	XRL.World.Parts\PetFrondzie.cs:53
+D149	XDidYToZ	pet		O		-			XRL.World.Parts\Pettable.cs:127
+D150	XDidY	open		-		-			XRL.World.Parts\ReshephsCrypt.cs:50
+D151	DidX	come		-		-	to a complete stop		XRL.World.Parts\Robot.cs:194
+D152	DidXToY	pick	up	O		-			XRL.World.Parts\Rummager.cs:51
+D153	DidXToY	run	over	O		-			XRL.World.Parts\RunOver.cs:245
+D154	DidX	stare		-		-			XRL.World.Parts\RunOver.cs:82
+D155	XDidY	gain		-		-	all the skills	!	XRL.World.Parts\Skills.cs:336
+D156	XDidY	gain		-		-	the skill {e}	!	XRL.World.Parts\Skills.cs:355
+D157	DidX	start		-		-	reacting with the {e}		XRL.World.Parts\SoupSludge.cs:362
+D158	XDidYToZ	{e}	through	O		-	{e}	!	XRL.World.Parts\SpaceTimeVortex.cs:544
+D159	DidXToY	consume		O		-			XRL.World.Parts\Sweeper.cs:23
+D160	DidX	release		-		-	{e}	!	XRL.World.Parts\TemperatureVenting.cs:58
+D161	XDidYToZ	arm		O		-			XRL.World.Parts\Tinkering_Mine.cs:556
+D162	XDidYToZ	disarm		O		-			XRL.World.Parts\Tinkering_Mine.cs:728
+D163	WDidXToYWithZ	{e}		O	to	O			XRL.World.Parts\Tonic.cs:282
+D164	XDidY	accidentally prick		-		-	{e} with {e}		XRL.World.Parts\Tonic.cs:298
+D165	XDidYToZ	read		O		-			XRL.World.Parts\TrainingBook.cs:99
+D166	XDidYToZ	detach	from	O		-		!	XRL.World.Parts\TrollKing.cs:126
+D167	DidXToY	are		O		-	{e}		XRL.World.Parts\VehicleRecall.cs:166
+D168	DidX	gain		-		-	{e}		XRL.World.Units\GameObjectBaetylUnit.cs:67
+D169	XDidY	overheat		-		-		!	XRL.World\ChargeUsedEvent.cs:95
+D170	DidX	{e}		-		-		!	XRL.World\GameObject.cs:15992
+D171	DidX	die		-		-		!	XRL.World\GameObject.cs:16004
+D172	DidX	are		-		-	destroyed	!	XRL.World\GameObject.cs:16008
+D173	DidXToY	hit		O		-		!	XRL.World\GameObject.cs:16437
