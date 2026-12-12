@@ -1,0 +1,5 @@
+=optionalIt==subject.verb:are|when#useIs= much more valuable	価値がずっと高い
+=optionalIt==subject.verb:are|when#useIs= much heavier than usual	ふつうよりずっと重い
+=optionalIt==subject.verb:are|when#useIs= twice as effective when you Slam with =subject.them=	叩きつけに使うと効果が2倍
+Cult of the Coiled Lamb	とぐろの仔羊教団
+Chance to reveal secrets via Trash Divining =bonus.sign:decreased by::increased by= =bonus.absOrEmpty|wrap::%= =conflict.sign:but::and= =magnitude.sign:decreased by::increased by= =magnitude.absOrEmpty|wrap::x=	ごみ占いで秘密が明かされる確率 =bonus.absOrEmpty|wrap::%==bonus.sign:減少::増加==conflict.sign:、ただし::、=効果の大きさ =magnitude.absOrEmpty|wrap::x==magnitude.sign:減少::増加=
