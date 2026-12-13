@@ -373,6 +373,8 @@ PATTERNS = [
      "{0}を急速に上げ、ランク{{C|{1}}}になった！"),
     (r"You have no physical mutations to rapidly advance!", "急速に上げられる身体の変異が無い！"),
     (r"You gain \{\{C\|<N>\}\} skill points!", "スキルポイントを{{C|{0}}}得た！"),
+    # 飛んでいた者が落ちる（Flight.cs: Object.Does("fall") + " to the ground."）
+    (r"(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fall|falls) to the ground\.", "{0}は地面に落ちた。"),
     # 料理（HistorySpice の cooking.cookTemplate。材料の名前は HistorySpice の英語のまま）
     (r"You gather whatever you can find for your meal: (.+?)\.", "食事のため、見つかる物をかき集めた: {0}。"),
     # 死んだときの記録（"On the <日> of <月>, " + 死因の文）

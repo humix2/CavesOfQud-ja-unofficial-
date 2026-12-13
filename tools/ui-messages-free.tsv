@@ -266,5 +266,6 @@
 ^You have rapidly advanced (.+?) by (?:.+?) ranks to rank \{\{C\|(\d+)\}\}!$	{0}を急速に上げ、ランク{{C|{1}}}になった！
 ^You have no physical mutations to rapidly advance!$	急速に上げられる身体の変異が無い！
 ^You gain \{\{C\|(\d+)\}\} skill points!$	スキルポイントを{{C|{0}}}得た！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fall|falls) to the ground\.$	{0}は地面に落ちた。
 ^You gather whatever you can find for your meal: (.+?)\.$	食事のため、見つかる物をかき集めた: {0}。
 ^On the (.+?) of (.+?), ((?![A-Z]).+)$	{1}の{0}、{2}
