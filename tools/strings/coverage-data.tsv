@@ -61,9 +61,9 @@ DLC.Genotypes.MutatedVine.example.xml	4	4
 DLC.Mutations.AnimalMutations.example.xml	32	32
 DLC.Mutations.Mutations.example.xml	4	4
 DLC.Mutations.PlantMutations.example.xml	34	34
-DLC.Objects.Creatures.example.xml	33	37
+DLC.Objects.Creatures.example.xml	32	37
 DLC.Objects.Data.example.xml	4	4
-DLC.Objects.Items.example.xml	92	98
+DLC.Objects.Items.example.xml	91	98
 DLC.Objects.MutationEquipment.example.xml	37	38
 DLC.Skills.Polearm.example.xml	4	4
 DLC.Skills.Pounce.example.xml	2	2

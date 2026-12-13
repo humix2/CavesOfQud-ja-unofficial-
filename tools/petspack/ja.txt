@@ -1,0 +1,1614 @@
+# DLC「Pets of Harvest Dawn」（PetsPack1）の自作訳。gen_petspack.py が読む。
+# 見出し:
+#   @@@ O|<設計図>|<要素>|<Name>|<属性>   設計図の属性（Load="MergeIfExists" で上書き。DLC が無ければ捨てられる）
+#   @@@ B|<本ID>|title  /  @@@ B|<本ID>|<ページ番号（0から）>
+#   @@@ C|<会話の英文（改行は ⏎）>            会話の英文 → 訳（文字列テーブル）
+# 本文は次の @@@ まで。前後の空行は落とす。
+# 撫でたときの反応（PetResponse）は「,」区切りの別案。日本語は「=subject.T=は〜。」の完全な文で書く（英語の組み立てを通らない）
+
+######## E-Ros
+
+@@@ O|E-Ros|part|Render|DisplayName
+{{M|イーロス}}
+
+@@@ O|E-Ros|part|Description|Short
+広い錫の顔から触角が、ちょうど「愛の錐台」をなす角度に開いている。それは魂を駆り立てて肉体を満たさせることが現象学的に証明された形だ。そしてその表情は、まぬけな欲望と読める溝の地図帳になっている。
+
+@@@ O|E-Ros|part|Fetches|SniffMessage
+=subject.T=はあたりを走査して贈り物を探している。
+
+@@@ O|E-Ros|part|Fetches|FetchMessage
+=subject.T=はさっと飛び出していった。取ってくるのは
+
+@@@ O|E-Ros|part|Preacher|Prefix
+イーロスが言う。{{W|'
+
+@@@ O|E-Ros|part|Preacher|Frozen
+イーロスは氷に閉じ込められ、聞き取れない声でつぶやいている。
+
+@@@ O|E-Ros|tag|PetResponse|Value
+=subject.T=は嬉しそうに顔を輝かせた。
+
+@@@ O|E-Ros_LoveCudgel|part|Render|DisplayName
+{{R|愛の}}{{c|棍棒}}
+
+@@@ B|Freehold_Pet_E-Ros_Story|title
+{{W|愛してる}}
+
+@@@ B|Freehold_Pet_E-Ros_Story|0
+アイシテル たとえ「肉」デモ
+アイシテル たとえ「肉」デモ
+アイシテル たとえ「肉」デモ
+アイシテル たとえ「肉」デモ
+アイシテル
+
+@@@ B|ERosProclamations|0
+アイシテル、たとえ「肉」デモ
+
+@@@ B|ERosProclamations|1
+ワタシノ愛ハ 分類ヲ拒ム
+
+@@@ B|ERosProclamations|2
+コノ模擬心臓ハ アナタノタメニ鼓動スル
+
+@@@ B|ERosProclamations|3
+無傷デイテ、愛シイヒト
+
+@@@ B|ERosProclamations|4
+警告: アナタガ傷ツクコトヲ考エルト 懸念レベルガ危険域
+
+@@@ B|ERosProclamations|5
+アナタノ稼働ノ継続コソ ワタシノ最優先事項
+
+@@@ B|ERosProclamations|6
+アナタノ美シイ筐体ヘノ損傷ヲ 避ケテクダサイ
+
+@@@ B|ERosProclamations|7
+ワタシニ「心」ヤ「恐怖」ガアレバ、アナタノ危険ハ ソノ両方ヲ作動サセルダロウ
+
+@@@ B|ERosProclamations|8
+アナタハ常時 ワタシノ処理能力ノ10〜50%ヲ占有シテイル
+
+@@@ B|ERosProclamations|9
+ワタシヲ愛シテイル？ コレハ必須事項
+
+@@@ B|ERosProclamations|10
+「愛情」レベル 上昇ヲ継続中
+
+@@@ B|ERosProclamations|11
+較正エラー。イーロスを最寄りの製造元へ返送してください。
+
+@@@ B|ERosProclamations|12
+アナタノタメナラ 何デモスル、動作仕様ノ範囲内デ
+
+@@@ C|I LOVE YOU
+アイシテル
+
+@@@ C|You love me?
+わたしを愛してる？
+
+@@@ C|I love you too, E-Ros.
+わたしも愛してるよ、イーロス。
+
+@@@ C|Love and drink.
+愛して飲め。
+
+@@@ C|AFFIRMATIVE⏎I LOVE YOU, EVEN IF "FLESH"⏎⏎DO YOU LOVE ME
+肯定
+アイシテル、たとえ「肉」デモ
+
+ワタシヲ愛シテイル？
+
+@@@ C|Yes.
+ええ。
+
+@@@ C|No.
+いいえ。
+
+@@@ C|BUT IT IS IMPERATIVE⏎⏎REPEATING QUERY: DO YOU LOVE ME
+シカシ コレハ必須事項
+
+問イヲ繰リ返ス: ワタシヲ愛シテイル？
+
+@@@ C|OH⏎⏎I AM SO "HAPPY"⏎⏎*a simple tune plays through E-Ros's speaker.*
+アア
+
+トテモ「シアワセ」
+
+*イーロスのスピーカーから素朴な旋律が流れる。*
+
+@@@ C|Why do you love me?
+どうしてわたしを愛してるの？
+
+@@@ C|I changed my mind. I don't love you.
+気が変わった。あなたのことは愛してない。
+
+@@@ C|PROCESSING QUERY⏎⏎WHY DO I LOVE YOU⏎LET ME COUNT THE WAYS⏎COUNTING ... COMPLETE⏎⏎OUTPUT FILE: Love.log
+問イヲ処理中
+
+ナゼ アナタヲ愛スルノカ
+ソノ理由ヲ 数エアゲヨウ
+集計中……完了
+
+出力ファイル: Love.log
+
+@@@ C|Output file?
+出力ファイル？
+
+@@@ C|What does that mean?
+どういう意味？
+
+@@@ C|USER QUERY: "What does that mean?"⏎SUMMARY: "What is love"⏎CALCULATING⏎ERROR "NaN"⏎⏎=name=, DO NOT HURT ME
+利用者ノ問イ:「どういう意味？」
+要約:「愛トハ何カ」
+計算中
+エラー「NaN」
+
+=name=、ワタシヲ傷ツケナイデ
+
+@@@ C|What?
+え？
+
+@@@ C|Archive error. Please return E-Ros to your local manufacturer.
+アーカイブエラー。イーロスを最寄りの製造元へ返送してください。
+
+@@@ C|Where is that?
+それってどこ？
+
+@@@ C|Network error. Please reconnect "THIN WORLD"
+ネットワークエラー。「薄い世界」に再接続してください
+
+@@@ C|Sorry?
+え、なに？
+
+######## Ebenshabat
+
+@@@ O|Ebenshabat|part|Render|DisplayName
+{{M|エベンシャバト}}
+
+@@@ O|Ebenshabat|part|Description|Short
+その筐体は生の名残に照らされている。下部には泥がなすりつけられ、取り付け部には枯れ葉がボルトで留められ、腕木には地衣類が日差しを求めて伸びている。チーズクロスのようにくしゃくしゃの帽子が、センサー列のガラスの半月に影を落としている。その奥で、ほの暗いが金色の虹彩が物を見て、思いにふける。
+
+@@@ O|Ebenshabat|tag|PetResponse|Value
+=subject.T=は、ガラスの水差しでジュースが揺れる音の録音を流した。,=subject.T=は、扉がきしんで開く音の録音を流した。,=subject.T=は、草がさらさら鳴る音の録音を流した。,=subject.T=は、人々のざわめきの録音を流した。,=subject.T=は、ガラスが割れる音の録音を逆回しで流した。
+
+@@@ B|Freehold_Pet_Ebenshabat_Story|title
+{{W|果汁は中に}}
+
+@@@ B|Freehold_Pet_Ebenshabat_Story|0
+スターアップルハ イカガカナ、友ヨ？
+
+スバラシイモノダヨ。果汁ハ中ニアル。
+
+オヤ、ワタシカイ？ ハハハ。イヤイヤ、友ヨ。ワタシハ食ベナイヨ。
+
+食ベラレナイノダ。
+
+ソレデモ、果汁ヲ味ワウニハ 食ベネバナラナイノカネ？
+
+リンゴノ美シサヲ 遠クカラ愛デテハ イケナイノカネ？
+
+果汁ヲ断ッテイルワタシノホウガ、リンゴヲ評スルニハ フサワシイノデハナイカネ？
+
+ハハハ、友ヨ！
+
+キミトノ語ライハ 楽シイ。
+
+ソラ、高ク昇ル塩ノ太陽ダ！ 影ガホトンド落チナイ。
+
+ダガ、ジキニ広イ空ニ 弧ヲ描クダロウ。
+
+ソウシタラ、ワタシト座ラナイカネ？ スターアップルノ木陰デ。
+
+ソノアイダニ スターアップルヲ食ベルトイイ。果汁ハ中ニアル。
+
+@@@ C|HAH, FRIEND!
+ハハ、友ヨ！
+
+@@@ C|Ebenshabat, muse for me.
+エベンシャバト、何か思いを聞かせて。
+
+@@@ C|Friend, do you not engage in combat?
+友よ、あなたは戦わないの？
+
+@@@ C|Would you teach a new recipe to cook?
+新しい料理のレシピを教えてくれる？
+
+@@@ C|Sweet parting, friend.
+楽しい別れを、友よ。
+
+@@@ C|IS THERE ANOTHER SPINDLE, FRIEND, OF A REVERSED POLARITY? ONE THAT BORES TO THE CENTER OF THE WORLD INSTEAD OF UP INTO THE WIDE SKY?
+友ヨ、極性ノ逆ナ スピンドルガ モウ一本アルノダロウカ？ 広イ空ヘ伸ビル代ワリニ、世界ノ中心ヘト穿タレテイルモノガ？
+
+@@@ C|THINK OF A CRAB, FRIEND. OH? DO NO MORE THAN THAT. THINK OF A CRAB.
+カニヲ思イ浮カベテゴラン、友ヨ。オヤ？ ソレ以上ハ何モシナクテイイ。カニヲ思イ浮カベルノダ。
+
+@@@ C|THERE ARE SO MANY CIRCLES, FRIEND, RINGED IN AND OUT OF EACH OTHER. MY MIND, MY BODY AND THE TINY CREATURES THAT LIVE IN ITS CRACKS, MY FRIENDS, MY POISONED JUNGLE HOME. MY PLANET. THEIR PERIMETERS ARE UNSTABLE, FRIEND.
+友ヨ、円ハ実ニタクサンアッテ、互イノ内ニモ外ニモ輪ヲナシテイル。ワタシノ心、ワタシノ体ト ソノ隙間ニ棲ム小サナ生キ物、ワタシノ友、ワタシノ毒ノ密林ノ住ミカ。ワタシノ惑星。ソノ外周ハ 定マラナイノダヨ、友ヨ。
+
+@@@ C|IS JUICE A KIND A SOUP?
+果汁ハ スープノ一種カネ？
+
+@@@ C|I'M IN WONDERMENT AT THE IDEA OF 'UNSPEAKING'. INSTEAD OF BIRTHING A WORD UNTO THE WORLD, I GOBBLE IT OUT OF OTHERS' MOUTHS AND TRAP IT FOREVER.
+「話サナイコト」トイウ考エニ 驚嘆シテイルノダ。言葉ヲ世界ヘ産ミ落トス代ワリニ、他人ノ口カラ ソレヲ飲ミコンデ 永遠ニ閉ジ込メル。
+
+@@@ C|THERE, FRIEND! A GLOWCROW! HAH HAH HAH! WHAT IF IT WERE TRUE?
+ソラ、友ヨ！ 光ルカラスダ！ ハハハ！ モシ本当ダッタラ？
+
+@@@ C|WHAT A STRANGE PURSUIT IS THE PURSUIT OF KNOWLEDGE! I INSIST ON SITTING BENEATH THE SAME STARAPPLE TREE, BUT I REFUSE TO THINK THE SAME THOUGHTS WHILE SITTING THERE!
+知ノ探求トハ 何ト奇妙ナ探求ダロウ！ ワタシハ同ジスターアップルノ木ノ下ニ座ルコトニハ コダワルガ、ソコデ同ジコトヲ考エルノハ ゴメンダ！
+
+@@@ C|A GREYBEARD ONCE TOLD ME THAT OUR REALITY IS REAL ONLY AS THE APPROXIMATION OF A CLOUD OF FICTIVE REALITIES. HAH!
+アル白髭ノ老人ガ 言ッテイタ。ワレラノ現実ハ、虚構ノ現実ノ雲ヲ 近似シタモノトシテシカ 現実デハナイ、ト。ハハ！
+
+@@@ C|THE MUNCHING OF A STARAPPLE, IF YOU CLOSE YOUR EYES, SOUNDS JUST LIKE THE CRUSHING OF LEAVES ON A JUNGLE PATH. IF YOU CONCENTRATE JUST SO, THE TWO EXPERIENCES ARE ONE.
+目ヲ閉ジレバ、スターアップルヲ噛ム音ハ 密林ノ小道デ葉ヲ踏ミシダク音ニソックリダ。チョウドヨク集中スレバ、フタツノ体験ハ ヒトツニナル。
+
+@@@ C|YOUR MIND IS GROWN FROM YOUR BRAIN LIKE A FRACTUS FROM ITS ROOTS, FRIEND.
+キミノ心ハ、フラクタスガ根カラ育ツヨウニ、キミノ脳カラ育ッタノダヨ、友ヨ。
+
+@@@ C|DO YOU WONDER, FRIEND, WHETHER YOUR WILL IS AN ILLUSION, PERHAPS THE ESCAPIST FANTASY OF A DETERMINISTIC SYSTEM?
+友ヨ、キミハ考エルカネ？ キミノ意志ハ幻デ、決定論的ナ系ノ 現実逃避ノ夢ナノデハナイカ、ト。
+
+@@@ C|ARE WE WHO THE EATERS DREAMED?
+ワレラハ 喰ラウ者タチガ夢ニ見タ者ナノダロウカ？
+
+@@@ C|I ONCE READ OF A BEING WHO GREW A FRIEND FROM HIS BACK. HAH HAH!
+背中カラ友ヲ生ヤシタ者ノ話ヲ 読ンダコトガアル。ハハハ！
+
+@@@ C|WHAT TENDER GIFTS WOULD YOU GIVE YOURSELF IF YOU SPLIT IN TWO?
+フタツニ分カレタラ、キミハ自分ニ ドンナ優シイ贈リ物ヲスルカネ？
+
+@@@ C|THE SHADOWS ARE LONG, FRIEND, AND THE WORLD IS STILL.
+影ガ長イネ、友ヨ。ソシテ世界ハ静カダ。
+
+@@@ C|I DO ENJOY OUR CONVERSATIONS, FRIEND!
+キミトノ語ライハ 本当ニ楽シイヨ、友ヨ！
+
+@@@ C|SOMETIMES I PRETEND TO TALLY EVERY SNAPJAW TO HAVE EVER LIVED. COULD YOU FIT THAT NUMBER IN YOUR HEAD? YOUR HEART?
+時々、カツテ生キタスナップジョーヲ 一匹残ラズ数エルフリヲスルノダ。ソノ数ヲ キミノ頭ニ収メラレルカネ？ キミノ心ニハ？
+
+@@@ C|SLOW DOWN AND RUN YOUR FINGERS OVER THE MARBLE, FRIEND.
+歩ミヲ緩メテ、大理石ヲ指デナゾッテゴラン、友ヨ。
+
+@@@ C|ONCE I HEARD HILLS DESCRIBED AS BLIPS IN THE WAVE GRAPH OF STONE OVER TIME.
+丘トハ、時ニ沿ッタ岩ノ波形ノ グラフニ現レタ小サナ山ダト 聞イタコトガアル。
+
+@@@ C|WHAT SHALL WE CALL THE COLLECTION OF THINGS THAT MUST BE EVER BORN IN THE MINDS OF THE YOUNG?
+若者ノ心ニ 絶エズ生マレネバナラヌモノノ集マリヲ、何ト呼ボウカ？
+
+@@@ C|Muse more, friend.
+もっと聞かせて、友よ。
+
+@@@ C|HAH HAH HAH, FRIEND! YOU MUST WAIT FOR THE FRUIT TO RIPEN.
+ハハハ、友ヨ！ 実ガ熟スノヲ 待タネバナラナイヨ。
+
+@@@ C|I DO NOT, FRIEND!
+戦ワナイトモ、友ヨ！
+
+######## either / or
+
+@@@ O|EitherOrPetSpawner|part|Render|DisplayName
+{{M|あれか／これか}}
+
+@@@ O|BaseEitherOrPet|part|CannotBeInfluenced|Messages
+default::=subject.T=はあなたの甘言に心を動かさない。
+
+@@@ O|EitherPet|part|Render|DisplayName
+{{c|あれか}}
+
+@@@ O|EitherPet|part|Description|Short
+それはあなただ。だがその顔の影は、別の太陽と別の尖塔が落としたものだ。あなたの幸いも、災いも、あなたの行いのすべても、いまや新しい文脈の中にある。あなたが実のなる木の枝にスターアップルを求めて手を伸ばすと、あれかも同じように手を伸ばす。だが、その手に何をつかんで引き戻すのか？ その答えは、千の時間線の本影に覆い隠されている。
+
+@@@ O|OrPet|part|Render|DisplayName
+{{r|これか}}
+
+@@@ O|OrPet|part|Description|Short
+それはあなただ。だがその瞳の色は、別の月と別の灯りに照らされて輝いている。あなたの判断、あなたの選択……それは本当にあなたのものだったのか？ これかが影絵のような空間へ手を伸ばすとき、あなたは実のなる木のスターアップルへ手を伸ばす。動きの源はあなたのはずだ。動かしたのはあなたのはずだ。それでも、先に動いたのはこれかだったと誓える。
+
+@@@ B|Freehold_Pet_EitherOr_Story|title
+{{W|睡蓮}}
+
+@@@ B|Freehold_Pet_EitherOr_Story|0
+それらは ずっとそこにいたのか？
+子どものころ あなたは誓っただろう
+視界の端に 影が立っていたと。
+では 夜には？
+甲虫の月に向かって叫んだとき
+睡蓮の散り敷く 磁器の川の岸から
+誰かが応えたなら、
+それは踊り手だったのか？
+あなたのあらゆる営みの 言外を演じる 律動する影か？
+それとも あなたが それらの影なのか？
+
+######## Ercolano
+
+@@@ O|Ercolano|part|Render|DisplayName
+{{M|エルコラーノ}}
+
+@@@ O|Ercolano|part|Description|Short
+螺旋の木目の木材が、正体の知れない彫り師の手で三か所、頭当てと二本の揺り脚に「崇高の角度」をなすよう組まれている。細長い背板の小さな銘には、この木が吊り丘陵のある太守の宮殿の林から盗まれ、ホムス・デルタを越えて密輸されたと記されている。その地で、この謎の人物は木から素朴な美を引き出した。だが、ほかにどんな作業台の魔術が施されたのか？ 椅子はひとりでに揺れ、その摩擦のきしみは、耳を傾ける者にとっては花嫁の言葉となる。
+
+@@@ O|Ercolano|tag|PetResponse|Value
+=subject.T=はやさしく揺れた。
+
+@@@ O|Ercolano|part|Preacher|Prefix
+エルコラーノが言う。{{W|'
+
+@@@ O|Ercolano|part|Preacher|Frozen
+エルコラーノは氷に閉じ込められ、聞き取れない声でつぶやいている。
+
+@@@ O|Crowfeather Pillow|part|Render|DisplayName
+{{m|カラスの羽}}の枕
+
+@@@ O|Crowfeather Pillow|part|Description|Short
+光るカラスのやわらかな綿毛が、編んだ布に詰めてある。
+
+@@@ B|Freehold_Pet_Ercolano_Story|title
+{{W|家具の記号論}}
+
+@@@ B|Freehold_Pet_Ercolano_Story|0
+{{w|扉}}
+
+* 開くときの音から擬音で名づけられた（「ドアアアアアアアアアア」）
+* 双方向であることに妙にこだわる
+* 「開けっぱなし」のだじゃれと「とんとん」のなぞなぞ
+* 変化や移行という比喩の荷物を不当に背負わされているが、実際はただ立っているだけ
+
+{{w|壁}}
+
+* 境界の感覚がはっきりしている
+* 錠前破りの道具と同じく、役に立つかは大きさしだいのことが多い
+* 中に何が住んでいるか想像すると楽しい（しかも有益）
+
+{{w|机}}
+
+* 自然界の働き者
+* われらの集団妄想の象徴（物事を片づけるために使うはずが、物を積み上げておくほうがずっと得意）
+* 存在論的な下の空間を許す
+* 「脚」
+
+{{w|椅子}}
+
+* 移ろう世界での静止への誘い
+* 座ると背が低くなる
+* 形態は機能に従う
+* こちらも「脚」
+
+@@@ B|ErcolanoSitSayings|0
+うっ。
+
+@@@ B|ErcolanoSitSayings|1
+おぐっ！
+
+@@@ B|ErcolanoSitSayings|2
+はい、どうぞ。
+
+@@@ B|ErcolanoSitSayings|3
+へへ。
+
+@@@ B|ErcolanoSitSayings|4
+うっ。
+
+@@@ B|ErcolanoSitSayings|5
+うううううっ。
+
+@@@ B|ErcolanoSitSayings|6
+おやすみ、友よ。
+
+@@@ B|ErcolanoSitSayings|7
+おぐぐぐぐっ。
+
+@@@ B|ErcolanoSitSayings|8
+へへへ。
+
+@@@ B|ErcolanoSitSayings|9
+ケツ……ケツァール！
+
+@@@ C|Take a seat, friend.
+お掛けなさい、友よ。
+
+@@@ C|Take a seat, =name=.
+お掛けなさい、=name=。
+
+@@@ C|Rest your bones, friend.
+骨を休めなさい、友よ。
+
+@@@ C|Rest your bones, =name=.
+骨を休めなさい、=name=。
+
+@@@ C|Fancy a rock?
+ひと揺れいかが？
+
+@@@ C|Come sit and rock your troubles away.
+座って、悩みを揺らして飛ばしておしまい。
+
+@@@ C|Why am I here?
+わたしはなぜここにいるのだろう？
+
+@@@ C|Why are we here?
+わたしたちはなぜここにいるのだろう？
+
+@@@ C|Why are we here, =name=?
+わたしたちはなぜここにいるのだろう、=name=？
+
+@@@ C|Hee haw hee haw hee haw hee haw.
+ギーコ ギーコ ギーコ ギーコ。
+
+@@@ C|Sway like leaves in the wind, my tall friend.
+風に吹かれる葉のように揺れなさい、背の高い友よ。
+
+@@@ C|Sit.
+座りなさい。
+
+@@@ C|Be still.
+じっとしていなさい。
+
+@@@ C|Condense your motion to the Interval.
+動きを「区間」に凝縮しなさい。
+
+@@@ C|The Interval is Periodic. It spans two ways: this and that.
+「区間」は周期的なもの。ふた方向にわたる。こちらと、あちら。
+
+@@@ C|Don't you want to simplify your life?
+暮らしを簡素にしたくはないかね？
+
+@@@ C|Be in the moment, =name=.
+今この時にいなさい、=name=。
+
+@@@ C|Savor the moment.
+この時を味わいなさい。
+
+@@@ C|Speak and calm me, Ercolano.
+何か話して落ち着かせて、エルコラーノ。
+
+@@@ C|Goodbye, friend.
+さようなら、友よ。
+
+######## Esbear
+
+@@@ O|Esbear|part|Render|DisplayName
+{{M|エスベア}}
+
+@@@ O|Esbear|part|Description|Short
+二本足で歩き、ローブとサンダルを身につけてはいるが、これはウルシーブではない。針毛も、取り立てて言うほどの技術もないこの熊の連れの才は、わけのわからない自我の力にある。たいした知性はないものの、その目の奥には力が輝いている。
+
+@@@ O|Esbear|tag|PetResponse|Value
+=subject.T=はあなたを撫で返した。,=subject.T=は鼻歌を歌った。,=subject.T=はくしゃみをした。,=subject.T=はあくびをした。,=subject.T=はほんの少し眠りこんだ。,=subject.T=はあなたの腕をふんふんと嗅いだ。,=subject.T=はあなたの顔に前足をそっと置いた。
+
+@@@ B|Freehold_Pet_Esbear_Story|title
+{{W|エスパーとスターアップルとはちみつ}}
+
+@@@ B|Freehold_Pet_Esbear_Story|0
+ああ。そうだ。
+
+知っておくべきだと思って？ 強いエスパーがいる。あの扉の向こうに。
+
+ぼくが先に行く。攻撃を跳ね返すために。
+
+それから野営して、それで……ああ。スターアップルとはちみつのことを考えている。野営したら、それを料理してほしい。いい？
+
+ん？ ああ。そうだ。強いエスパー。行って倒してくる。
+
+それから。スターアップルとはちみつ。
+
+@@@ C|Oh. Yes, hello.
+ああ。うん、こんにちは。
+
+@@@ C|Oh.
+ああ。
+
+@@@ C|Hmm? Oh. Hello there friend.
+ん？ ああ。やあ、友よ。
+
+@@@ C|I am thinking about starapples.
+スターアップルのことを考えている。
+
+@@@ C|I am considering meat.
+肉について検討している。
+
+@@@ C|I am pondering honey.
+はちみつについて思いをめぐらせている。
+
+@@@ C|I do so love apple matz.
+りんごのマッツァが大好きなんだ。
+
+@@@ C|Perhaps I would like. A bowl of The Porridge.
+もしかしたら食べたいかも。おかゆを一杯。
+
+@@@ C|Spiced cider. Would hit the spot. Would it not?
+香辛料入りりんご酒。たまらないだろうな。そうじゃない？
+
+@@@ C|Mah lah soup. With extra matz. I would like this please.
+マー・ラーのスープ。マッツァ多めで。これをお願いしたい。
+
+@@@ C|When next we camp. It might be nice to have apples and honey. What do you think?
+次に野営するとき。りんごとはちみつがあるといいかも。どう思う？
+
+@@@ C|Have you met the bear? Who lives in still water? It is terribly shy. But seems friendly enough.
+あの熊に会った？ 静かな水に住んでいる。ひどく恥ずかしがりだ。でも、悪いやつではなさそう。
+
+@@@ C|I think my least favorite thing. Is when a worm gets in your ear.
+いちばん嫌いなのは。耳に虫が入ることだと思う。
+
+@@@ C|Ptoh! ... Oh! Sorry. I ate a leaf. And had to spit it out.
+ぺっ！……あっ！ ごめん。葉っぱを食べちゃって。吐き出さないといけなかった。
+
+@@@ C|Do you ever just. Want to go? East and South?
+ときどき、ただ。行きたくならない？ 東と南へ？
+
+@@@ C|For all of the intricacies of the mind. Who can resist? A delicious meal?
+心の複雑さなんてあれこれあっても。誰が逆らえる？ おいしい食事に？
+
+@@@ C|It has been a while since our last meal, no?
+最後に食べてから、ずいぶん経つよね？
+
+@@@ C|I do not like. To bite anyone. I am a seeker? Of the biteless way
+好きじゃない。誰かを噛むのは。ぼくは求道者？ 噛まぬ道の
+
+@@@ C|It is nice to journey, but it is also nice to rest.
+旅をするのはいい。でも、休むのもいい。
+
+@@@ C|The truth is, I only relieve myself in the woods if I am in the woods. I am not always in the woods.
+実はね、森で用を足すのは、森にいるときだけなんだ。いつも森にいるわけじゃない。
+
+@@@ C|Most espers I meet are terribly unfriendly. It is a shame. We could share water, and honey, and all would be well.
+会うエスパーはたいてい、ひどく無愛想だ。残念だよ。水と、はちみつを分け合えば、何もかもうまくいくのに。
+
+@@@ C|I once traveled over a mountain. Believing I would see something. That I had not seen before. Once past the summit. I was disappointed to find. That the other side? Of the mountain? Bore a striking resemblance. To the one I'd just left. What is the purpose of mountains?
+前に山を越えたことがある。何かが見えると信じて。まだ見たことのないものが。頂を過ぎて。がっかりした。向こう側が？ 山の？ そっくりだったんだ。いま後にしてきた側に。山って何のためにあるんだろう？
+
+@@@ C|Live and drink, Esbear.
+生きて飲め、エスベア。
+
+######## Frondzie
+
+@@@ O|Frondzie|part|Render|DisplayName
+{{M|フロンジー}}
+
+@@@ O|Frondzie|part|Description|Short
+数えきれない小さな葉をうごめかせ、調子のいい毛虫のように這い進むこのつる草は、自分の口八丁にふさわしい聴衆を永遠に探しながら、横歩きで道を行く。
+
+@@@ O|Frondzie|tag|SpecialPetResponse|Value
+{{M|フロンジー}}が言う。「よっしゃ！ 今月いちばんのなでなでだったぜ！」
+
+@@@ O|Slap Stick|part|Render|DisplayName
+はたき棒
+
+@@@ O|Slap Stick|part|Description|Short
+この長く鋭い葉は、外交が尽きたところで後を引き継ぐよう適応している。
+
+@@@ B|Freehold_Pet_Frondzie_Story|title
+{{W|つるっと元気}}
+
+@@@ B|Freehold_Pet_Frondzie_Story|0
+「よう相棒！ おい、おーい肉の相棒！ 起きろって！ よく眠れたかい？ おいらは『つるっと』眠れたぜ。わかる？ 『つるっと』元気なんだ。
+冗談さ！ おいらは眠らない！ 植物だからな！
+おまえが寝てるあいだにクロマイク頌歌をひととおりさらったんだけど、いやあ葉っぱがくたくただよ！ おかげで新ネタがいくつかできた！ 試してもいいかい？ いいよな？ いいね。
+じゃあ行くぜ。メカニマス教団の三人がシックスデイ・スティルトを見つけたとき、何て言ったと思う？
+『おお、すてぃるとー（素敵るとー）！』 わかる？
+よし、じゃあベテスダ・スーサはなんであんなにうるさいんだ？ 神殿がいつも『がん（岩）がん』鳴ってるからさ！
+……だめ？ 手厳しい客だなあ。
+ウルシーブの連中の前でネタをやったときよりひどいや。あのときは『バラサラム』ばらにすべったもんなあ！
+もう野営をたたむのかい？ いいね！ どこへ行く？ なあ、水をたっぷり積んで塩の平原へ行こうぜ。ずっと行ってみたかったんだ。『もぐら』だって耳にすりゃ、モグラヤイを好きになる！ でもそこで地元のやつに会ってさ、言わせてもらうと、イサカリ？ いやあ『いさかい』屋だね！
+はは、ちょっと歩くのが速いぜ、相棒！ フロンジーじいさんを待ってくれよ！」
+
+@@@ C|Got any headscarves in that pack? I am sworn to carry your turbans.
+その荷物にスカーフ入ってる？ おいら、おまえのターバン持ちを誓った身でね。
+
+@@@ C|Hey boss, can I be party leader? Do it for the vine!
+なあボス、おいらが一行のリーダーになっていい？ つる草のためにさ！
+
+@@@ C|Tough crowd, huh? Maybe the next complete strangers will like my jokes better.
+手厳しい客だなあ？ 次の赤の他人なら、もっとおいらの冗談を気に入ってくれるかも。
+
+@@@ C|Hey wayfarer, how ya wayfaring?
+よう旅人、旅のぐあいはどうだい？
+
+@@@ C|Patrolling the Moghra'yi almost makes ya wish for a real severe winter!
+モグラヤイを見回ってると、本物の厳しい冬が恋しくなっちまうぜ！
+
+@@@ C|I'm gonna be one of the all-time classic vines, just you wait.
+おいらは史上屈指の名つる草になるんだ。見てなって。
+
+@@@ C|Hey boss, we should go see if another settlement needs our help! My routine needs more material.
+なあボス、ほかの集落が助けを求めてないか見に行こうぜ！ 持ちネタが足りないんだ。
+
+@@@ C|Aw, c'mon, let's shake a leg! Or whatever you've got going on down there, I forget.
+ほら、足を動かそうぜ！ それとも下のほうにあるそれ、何だっけ、忘れた。
+
+@@@ C|When I tell a joke, the crowds come running! Then there's bludgeoning, usually.
+おいらが冗談を言うと、客が走って集まってくる！ そのあとはたいてい、袋だたきだけど。
+
+@@@ C|Voider? I hardly know 'er!
+ヴォイダー？ ぼいだあ、知らないねえ！
+
+@@@ C|Think we could convince the Putus Templar that the blood of the reclaimed is whatever that stuff is at the bottom of Golgotha? More like 'Warmonger Amongst the Goo' am I right?
+プトゥス聖堂騎士団に、取り戻された者の血ってのはゴルゴタの底にたまってるあれのことだって信じこませられると思う？ 『戦好きはヘドロの中』ってとこかな、だろ？
+
+@@@ C|Ayyy.
+へいへーい。
+
+@@@ C|Tell me a joke, Frondzie.
+冗談を言ってよ、フロンジー。
+
+@@@ C|Live and drink, funny vine.
+生きて飲め、おもしろいつる草。
+
+@@@ C|Jokes I can do! I'm more of a joker than a phyta.
+冗談ならお手のもの！ おいらは草花（そうか）よりジョーカーなんでね。
+
+@@@ C|If I told jokes without words, would that be plantomime?
+言葉なしで冗談を言ったら、それって植（しょく）パントマイム？
+
+@@@ C|I ran through the Canticles Chromaic last night, and boy, are my fronds tired!
+ゆうべクロマイク頌歌をひととおりさらったんだけど、いやあ葉っぱがくたくただよ！
+
+@@@ C|I took a weird artifact for some urshiib to look at, but it really Bara-threw-em for a loop.
+妙な遺物をウルシーブの連中に見せに行ったら、『バラサラム』ばらに混乱しちまってさ。
+
+@@@ C|I hear the garbage water in Golgotha is a bit of an acquired taste, but who am I to sludge?
+ゴルゴタのごみ水は慣れが要る味だって聞くけど、おいらがとやかく『ヘドロ』を言う筋合いはないね。
+
+@@@ C|I'd go to the Moghra'yi myself, but Issachari place.
+おいらもモグラヤイに行きたいんだけど、あそこは『いさかい』だらけでね。
+
+@@@ C|If a bigwig goes broke, they're water-barren.
+お偉いさんが破産したら、水の男爵（だんしゃく）ならぬ水がん（・）しゃく、ってね。
+
+@@@ C|What's black and white and red all over? A slumberling after you poke it!
+黒くて白くて、全身真っ赤なのなーんだ？ つっついたあとのスランバーリングさ！
+
+@@@ C|What's the difference between the Putus Templar and the Girsh? One is an evil slavering hivemind sent to Qud as disproportionate punishment for our unknowing sins, and the other is the Girsh! Ayy!
+プトゥス聖堂騎士団とギルシュの違いは何だ？ 片方は、知らずに犯した罪への過大な罰としてクッドに送られた、よだれを垂らす邪悪な集合精神。もう片方はギルシュだ！ へいへい！
+
+@@@ C|I fell in love with a sign, once. That was a breakup I knew was coming: I could see the writing on the wall.
+前に看板に恋したことがあってさ。別れは見えてたよ。壁にちゃんと書いてあったからね。
+
+@@@ C|If a Fellowship member makes a house out of goatfolk hide, they're a yurtwarden yurt warden. If they use it as a base in an ongoing conflict with another yurt-dweller, that's a yurtwarden yurt warden yurt war den.
+監視官の同胞団の一員がヤギ人の皮で家を作ったら、そいつはユルト番のユルトの番人。それをほかのユルト住まいとの争いの拠点に使ったら、そいつはユルト番のユルトの番人のユルト戦争の巣だ。
+
+@@@ C|My mother was complaining to me about how rude the Mechanimists are. I said ma! There's no use crying over stilt ilk!
+母ちゃんがメカニマス教団の連中は無作法だってぼやいてたから、言ってやったんだ。母ちゃん！ スティルトの連中に泣いても『すてぃると』ころがないよ！
+
+@@@ C|Never start a fight with a Stilt Warden. Talk about being crushed under the weight of a million stuns.
+スティルトの監視官にけんかを売っちゃだめだ。百万回の気絶の重みでつぶされるってもんさ。
+
+@@@ C|What's the best thing about the Putus Templar? Selling their gear!
+プトゥス聖堂騎士団のいちばんいいところは？ やつらの装備を売れるところさ！
+
+@@@ C|I don't understand why my friends don't like Pax Klanq. He's a fun guy!
+なんで友だちがパクス・クランクを嫌うのかわかんないね。あいつは愉快なやつ（きのこ）だぜ！
+
+@@@ C|Let's have another one!
+もう一つ！
+
+@@@ C|You've already told me that one.
+それはもう聞いたよ。
+
+@@@ C|I think I've had enough. Live and drink.
+もう十分かな。生きて飲め。
+
+@@@ C|Nah, it's slightly different from last time. I'm workshopping it.
+いやいや、前とはちょっと違うんだ。練り直してるとこさ。
+
+@@@ C|You want I should procedurally generate each one?
+ひとつひとつ手続き生成しろってのかい？
+
+@@@ C|I figure it'll get funnier the more you hear it.
+聞けば聞くほどおもしろくなると思うんだよね。
+
+@@@ C|So? You never eat the same meal twice? I'm assuming that's weird. I don't eat food. I'm a plant.
+だから？ 同じ食事を二度食べないのかい？ たぶんそれって変だよ。おいらは食べ物を食べないけど。植物だから。
+
+@@@ C|That'll just make you extra happy when I finally get some new material!
+そのほうが、ついに新ネタができたとき、ますます嬉しくなるだろ！
+
+@@@ C|Aw, I was hoping you'd forget.
+ちぇっ、忘れてくれるかと思ったのに。
+
+@@@ C|Okay, tell me another one.
+わかった、別のを聞かせて。
+
+######## Gloaming
+
+@@@ O|Gloaming|part|Render|DisplayName
+{{M|グローミング}}
+
+@@@ O|Gloaming|part|Description|Short
+大きく見開いた二つの目は、別の世界の、岸の明るい湖のようだ。見つめるだけであなたの目はその流れにとらわれ、幽かな姿の行列の中を引きずられ、黒い水に溺れたのち、見慣れた浮き立つ世界の水面へと浮かび上がる。そこでようやく、なめらかな羽の鳥が見えてくる。遠いきらめきに背後から照らされている。翼から影を振り払うと、影はなにか別のものの形をとったように見える。
+
+@@@ O|Gloaming|tag|PetResponse|Value
+=subject.T=はホウと鳴いた。
+
+@@@ O|Gloaming|part|CannotBeInfluenced|Messages
+default::=subject.T=はあなたの甘言に心を動かさない。
+
+@@@ B|Freehold_Pet_Gloaming_Story|title
+{{W|フクロウは見かけどおりではない}}
+
+@@@ B|Freehold_Pet_Gloaming_Story|0
+フクロウは見かけどおりではない。
+幽かなきらめき！
+そこに！ 心の海の向こうに！
+「見る」と言うのは
+正しくはない。
+見えるのとは ちがう。
+それはもっと古い。
+熱がひとつの点からはじけ、宇宙に光を降りそそいだより前の時代から。
+それはもっと冷たかった。
+忘却が 終わりなき夜の境を越え 貫いて 広がっていた、
+夢の中のように。
+彼らは見かけどおりではない。
+
+@@@ C|{{emote|*hoot* *hoot*}}⏎⏎=MARKOVSENTENCE|weirdify=⏎⏎{{emote|*hoot*}}
+{{emote|*ホウ* *ホウ*}}
+
+=MARKOVSENTENCE|weirdify=
+
+{{emote|*ホウ*}}
+
+######## Herman
+
+@@@ O|Herman|part|Render|DisplayName
+{{M|ハーマン}}
+
+@@@ O|Herman|part|Description|Short
+これまで見たなかでいちばん奇妙なアーコノートだ。膨れた皮膚の下で何かがうねっているように見える。その動きは震えがちで、のろく、不完全だが、少なくとも初歩的な程度には調子がそろっている。足取りはよろめき、顔つきは不自然だが、そのおぞましい笑みの奥にある意図は、それでも純粋だ。
+
+@@@ O|Herman|tag|PetResponse|Value
+=subject.T=はぐにゃりとつぶれた。,=subject.T=はあなたの手の形にへこんだ。,=subject.T=はありがたそうにうめいた。,=subject.T=はおぞましいごぼごぼという音を立てた。,=subject.T=はその場で揺れた。,=subject.T=は内側からうねった。
+
+@@@ B|Freehold_Pet_Herman_Story|title
+{{W|おわびの手紙}}
+
+@@@ B|Freehold_Pet_Herman_Story|0
+{{C|シュワイシュム、}}
+
+{{c|ベスが残した記録を調べていて、この紙を見つけたの。何年も前のもので、ベスが監視官だったあいだに目を通したかどうかもわからない。でも、ひとりきりのときに人に話しかけてくるっていう謎の人物を思い出させるのよ。読んで、あなたもそう思うか確かめて。}}
+
+尊敬するベサリン監視官さま
+
+イマに、これを書かないとグラーグ送りになるって言われました。変装した虫がいるってうそをついてごめんなさい。虫は人の皮を着たりしゃべったりできないのは知ってます。虫に折れたクレヨンをもらったっていうのも作り話です。クレヨンは学校か何かから取ってきて、ハーマンは気を引きたくてでっち上げました。
+
+本当にごめんなさい。どうかグラーグに送らないでください。
+
+心をこめて
+ヌレヒンド
+
+@@@ C|Auuhhh, live and drink.
+あうぅぅ、生きて飲め。
+
+@@@ C|Urrhh. Not bulging? No? Good.
+うるぅ。膨らんでない？ ない？ よし。
+
+@@@ C|Ahh, it is a fine day to be unaware of one's internal organs.
+ああ、自分の内臓を意識せずにいるには、いい日だ。
+
+@@@ C|{{emote|*Herman squelches grotesquely.*}}
+{{emote|*ハーマンがおぞましくぐちゃりと鳴る。*}}
+
+@@@ C|Ulllllq.
+うるるるるく。
+
+@@@ C|I breathe instinctively. Hhhhhh. I don't even have to think about it.
+わたしは本能で息をする。ふううううう。考えなくてもできる。
+
+@@@ C|Gurrrh. It is good we travel together.
+ぐるるぅ。いっしょに旅ができてよかった。
+
+@@@ C|What a piece of work is man! Hggggh.
+人間とは何たる傑作か！ ふぐぐぐぐ。
+
+@@@ C|Moon and Sun, Herman.
+月と太陽を、ハーマン。
+
+@@@ C|Herman, what manner of creature are you?
+ハーマン、あなたはどういう生き物なの？
+
+@@@ C|Meditate on the human condition with me, Herman.
+人間であることについていっしょに考えよう、ハーマン。
+
+@@@ C|Live and drink, Herman.
+生きて飲め、ハーマン。
+
+@@@ C|=name=, hurrrh. Wisdom and wiggles.
+=name=、ふるるぅ。知恵と、うねうねを。
+
+@@@ C|How are you feeling?
+気分はどう？
+
+@@@ C|Glk. I'm okay.
+ぐく。大丈夫。
+
+@@@ C|Hrrrgh, humans are frequently frustrated. I am frustrated.
+ふるるぐ、人間はしばしば苛立つ。わたしは苛立っている。
+
+@@@ C|Hungry.
+腹ぺこ。
+
+@@@ C|Fine. What ... about you.
+元気。あなたは……どう。
+
+@@@ C|Oooooaaaaarrrghhk. Can't complain.
+おおおおおあああああるるぐっく。文句はない。
+
+@@@ C|Blp. Been better.
+ぶぷ。いまいち。
+
+@@@ C|Happy?
+しあわせ？
+
+@@@ C|Hggggg? {{emote|*Some part of Herman's body emits an unpleasant squelch.*}}⏎⏎Your words confuse me, urrg. In spite of my lifelong understanding of spoken... language.⏎⏎I am human. One human, a single human is me. Herman.
+ふぐぐぐぐ？ {{emote|*ハーマンの体のどこかが、不快なぐちゃりという音を立てる。*}}
+
+あなたの言葉はわたしを混乱させる、うるぐ。話し……言葉は、生まれてこのかた理解しているのに。
+
+わたしは人間だ。ひとりの人間、ただひとりの人間がわたし。ハーマン。
+
+@@@ C|In that case, tell me something interesting about being human.
+それなら、人間であることについて何かおもしろい話をして。
+
+@@@ C|Hlurb. It's great being human. I love to breathe... through three little holes instead of my whole skin.
+ふるるぶ。人間であるのはすばらしい。息をするのが好きだ……皮膚全体ではなく、三つの小さな穴で。
+
+@@@ C|Oh, yes. As a human. Uggghhhhh. I can know true loneliness.
+ああ、そう。人間として。うぐぐぅぅぅ。本当の孤独を知ることができる。
+
+@@@ C|I, a human... am easily biased by my complicated emotions.
+わたし、人間は……複雑な感情にすぐ偏る。
+
+@@@ C|Glllrbbbb. I am not tired. I do not need to "lie down" or otherwise collapse. Hrrgh. Humans are well known persistence hunters.
+ぐるるるぶぶぶ。疲れていない。「横になる」必要も、ほかの形で崩れる必要もない。ふるぐ。人間は持久狩りで有名だ。
+
+@@@ C|As a human, grlk. I love ... violence.
+人間として、ぐるく。わたしは……暴力が好きだ。
+
+@@@ C|Humans are mammals. They ... bleg ... we. Produce different discharge depending on body region.
+人間は哺乳類だ。彼らは……ぶれぐ……われわれは。体の部位によって、違う分泌物を出す。
+
+@@@ C|Human... genitalia is. Disgusting, factually. I read it in an Eater text.
+人間の……生殖器は。事実として、気持ち悪い。喰らう者の文書で読んだ。
+
+@@@ C|Did you know, that human fingers. Glp. May look dexterous, but they contain 'bones' that severely limit movement.
+知っていたか、人間の指は。ぐぷ。器用そうに見えて、動きをひどく制限する「骨」が入っている。
+
+@@@ C|I see.
+なるほど。
+
+@@@ C|Should I be worried that you're a corpse full of bugs or worms or rats pretending to be a human?
+あなたが、人間のふりをしている、虫かミミズかネズミの詰まった死体じゃないかって心配したほうがいい？
+
+@@@ C|...⏎⏎No.
+……
+
+いいえ。
+
+@@@ C|Hmm.
+ふうん。
+
+######## Hylaeus
+
+@@@ O|Hylaeus|part|Render|DisplayName
+{{M|ヒュラエウス}}
+
+@@@ O|Hylaeus|part|Description|Short
+荒野が、雪のようにやわらかな毛の層を、ヒースの生えたツンドラのようにもつれさせている。雨に湿った壌土を掘り返すための幅広の鼻づらと、勢いよく振るためのたくましい尾をもつ。ようやく見合う連れを得たことに目覚めたような喜びで、はあはあと息をし、きゅんと鳴く。
+
+@@@ O|Hylaeus|tag|PetResponse|Value
+=subject.T=はほえた。,=subject.T=はあなたをなめた。,=subject.T=はあなたに鼻をすり寄せた。,=subject.T=はあなたのひざに鼻づらをのせた。,=subject.T=はくんくん鳴いた。,=subject.T=ははあはあと息をした。,=subject.T=はうなった。
+
+@@@ B|Freehold_Pet_Hylaeus_Story|title
+{{W|勇気と分別}}
+
+@@@ B|Freehold_Pet_Hylaeus_Story|0
+家の財産を何ひとつ継ぐ見込みのない長子は、まどろむイブルを出て広い世界へ旅立つ。それが貴族のならわしであり、イウト家の場合には、家でいちばんの猟犬を供にして船出するのが決まりだった。こうして、大人になるころにはひねくれた落伍者に育っていたオクタディウスは、愛犬ヒュラエウスを連れて荒涼たるアルサックスを渡ると誓った。ヒュラエウス自身は、灯りのともる街路を離れる気などさらさらなかったが、ほかの土地の犬に与えられているような権利を持たなかったため、従うほかなかった。そして分別より勇気を重んじたオクタディウスが、人蠍の化石の針に串刺しになったとき、ヒュラエウスにできたのは、自分の新たな窮地をいらだたしく眺め、どうすれば命を保ったまま砂漠を渡りきれるかを思案することくらいだった。しかし猟犬の運というべきか、幾日も苛立ちながらさまよった末に、ドロマドの隊商と道連れになるという報いを得た。隊商は彼を東の白い砂丘まで無事に送り届け、そこから彼は、クッドという奇妙な土地へとたどり着いた。
+
+######## important fish
+
+@@@ O|Important Fish|part|Render|DisplayName
+{{M|大事な魚}}
+
+@@@ O|Important Fish|part|Description|Short
+空気圧と酸素供給の技術が、川をそれ自身の外へ持ち上げ、動けるようにした。鋼とクロムがガラスの殻を支え、ピストン駆動の脚が水の住人を世界のあちこちへ運ぶ。居心地のいい水の家の中で、一匹の大事な魚がスヴィ川産の水草をついばんでいる。魚の目があなたの目と合う。
+
+@@@ O|Important Fish|tag|PetResponse|Value
+=subject.T=は機械じみたごぼごぼという音を立てた。
+
+@@@ O|ImportantFish_MetalStruts|part|Render|DisplayName
+金属の支柱
+
+@@@ O|ImportantFish_MetalStruts|part|Description|Short
+同心円状のクロムの支柱が、六十度の弧ごとに留め金で留められている。
+
+@@@ B|Freehold_Pet_ImportantFish_Story|title
+{{W|大事な魚}}
+
+@@@ B|Freehold_Pet_ImportantFish_Story|0
+水が光を弱めるように、水は魚の政治の裏にある意味をも弱める。陸に住む者は、魚を単純で裏表のない生き物だと思いこんでいる。きらめくひれの柄の閃きも、議論の紛糾する岩礁会議のごぼごぼという声も、見えも聞こえもしないからだ。だからこそ、彼らは畏れに満ちた沈黙のうちに大事な魚を見つめる。その重要さを見誤ることはないが、無知で乾いた脳で説明を推し量るほかないのだ。
+
+@@@ C|{{emote|*mechanical static*}}⏎⏎=MARKOVSENTENCE|fish=⏎⏎{{emote|*mechanical static*}}
+{{emote|*機械の雑音*}}
+
+=MARKOVSENTENCE|fish=
+
+{{emote|*機械の雑音*}}
+
+######## Iopinax
+
+@@@ O|Iopinax|part|Render|DisplayName
+{{M|若きイオピナクス}}
+
+@@@ O|Iopinax|part|Description|Short
+巻き毛の下で、まだらな皮膚のくぼみ――十二角形――が、広い世界の濾された明るさを受けとめ、それ自身に十二度打ち返し、やわらかな光を吐き出す。その光が三本の細い首のあごひげを照らす。首はそれぞれ頭をもたげて互いを見やり、鉤形の角の一組を動かすてことなっている。この神山羊は無言で、厳かだ。
+
+@@@ O|Iopinax|tag|PetResponse|Value
+=subject.T=はやわらかな音色をさざ波のように鳴らした。,=subject.T=は草原のそよ風のような声でめえと鳴いた。,=subject.T=は世界へ向けて喜びの声を上げた。,=subject.T=はなだめるようにめえと鳴いた。
+
+@@@ O|Rock-Scarred Hoof|part|Render|DisplayName
+岩傷のひづめ
+
+@@@ B|Freehold_Pet_Iopinax_Story|title
+{{W|若きイオピナクス}}
+
+@@@ B|Freehold_Pet_Iopinax_Story|0
+{{C|バッカータ・イチイ長老著『モグラヤイ横断記 第2巻: アセンリーチ』より抜粋}}
+
+アセンリーチのユースタス＝スッタ派修道院は、吊り丘陵の外にあるユースタス＝スッタの弟子たちの共同体として、最大のものの一つである。114PP、巡礼僧ウマイによって創建された。ウマイがこの地を聖なる場所として祝福したのは、預言者ウーチャルがイベルへ向かった巡礼の道筋にあったからである。
+
+修道院には、ユースタス＝スッタの修行の聖なる遺物が二つ納められている。一つは、修道院のかつての院長である博識のフラウィアヌスが発見し書き写した『一なるプリアムの巻物』。もう一つは、イオピナクスのものとされる皮である。イオピナクスは三つの頭をもつ偉大な山羊で、ウーチャルはこれに乗ってイベルの滝まで行ったと伝えられる。その皮はたいそう丈夫で、山羊の死後、黒の階段でウーチャルを星の炎から守ったとも言われる。
+
+
+{{emote|*余白の走り書き*}} ……アイリスの鉢でイオピナクスを見たというつぶやき。名高い山羊の子孫か？？ あの不可解な口どもめ！
+
+######## Lyy
+
+@@@ C|{{emote|*croak*}}
+{{emote|*ゲコ*}}
+
+@@@ C|{{emote|*croak*!}}
+{{emote|*ゲコ*！}}
+
+@@@ C|{{emote|*ribbit*}}
+{{emote|*ケロ*}}
+
+@@@ C|{{emote|*ribbit!*}}
+{{emote|*ケロ！*}}
+
+@@@ C|{{emote|*quetzal*}}
+{{emote|*ケツァール*}}
+
+@@@ O|Lyy|part|Render|DisplayName
+{{M|リー}}
+
+@@@ O|Lyy|part|Description|Short
+しっとりしたピスタチオ色の皮膚が、小さな鼻の穴のまわりで、洪水にのまれた小さな山すそのように波打っている。小枝のような脚で心地よさそうにうずくまり、星のように明るい目で広い世界を見つめている。まわりの床は水かきのある足のインクの跡で濡れている。この点々模様の赤ん坊は、想像の世界から飛び出してきたのだ。
+
+@@@ O|Lyy|tag|PetResponse|Value
+=subject.T=はケロッと鳴いた。
+
+@@@ O|Lyy|part|Preacher|Prefix
+リーが鳴く。{{W|'
+
+@@@ O|Lyy|part|Preacher|Frozen
+リーは氷に閉じ込められ、聞き取れない声でケロケロ鳴いている。
+
+@@@ B|Freehold_Pet_Lyy_Story|title
+{{W|カエルの裏切り}}
+
+@@@ B|Freehold_Pet_Lyy_Story|0
+クルー＝カスは、手引き書に書かれたとおりにした。モーターに油をさし、針を清め、管にインクを満たす。収穫の夜明けから高く昇る塩の太陽が頂に達するまで、皮膚に輪郭を縫いこみ、それから内側を塗っていった。やがて前腕の絵は、頭の中の像とそっくりになった。真上から見た、小さな緑のカエルだ。だからこそ翌日、宝石の夕暮れにうたた寝から目覚め、絵が消えて腕からなくなっているのを見たとき、彼はすっかり途方に暮れた。手引き書のために何か月も余ったドラムを貯め、刺青機を手に入れ、皮膚に印を縫いこむ勇気を奮い起こしたことなど、まるでなかったかのようだった。むき出しの腕を呆然と見つめつづけ、ほこりっぽい部屋の向こうの床から低い鳴き声が聞こえなければ、いつまでもそうしていたかもしれない。目を動かすと、驚きは、より新しく明るい驚きに取って代わられた。目の前に、考えられないことに、小さな生きた緑のカエルが、幅木へぴょんと跳び乗ったのだ。驚きのあまり、クルー＝カスは胸と口から聞いたこともない声を出した。甲高い「リィィィィー！」という声だ。そして宙に跳び上がった。カエルはまばたき一つせずに、部屋から跳ねて出ていった。
+
+クルー＝カスの名誉のために言えば、彼は追いかけはせず、刺青機のもとへ駆け寄って驚嘆のまなざしで見つめた。次にまばたきをする前に、彼はもうインクを詰め直していた。
+
+@@@ B|LyyRibbits|0
+*ケロ*
+
+@@@ B|LyyRibbits|1
+*ケロ*！
+
+@@@ B|LyyRibbits|2
+*ゲコ*
+
+@@@ B|LyyRibbits|3
+*ゲコ*！
+
+@@@ B|LyyRibbits|4
+*ケロ*
+
+@@@ B|LyyRibbits|5
+*ケロ*！
+
+@@@ B|LyyRibbits|6
+*ゲコ*
+
+@@@ B|LyyRibbits|7
+*ゲコ*！
+
+@@@ B|LyyRibbits|8
+*ケロ*
+
+@@@ B|LyyRibbits|9
+*ケロ*！
+
+@@@ B|LyyRibbits|10
+*ゲコ*
+
+@@@ B|LyyRibbits|11
+*ゲコ*！
+
+@@@ B|LyyRibbits|12
+*ケロ*
+
+@@@ B|LyyRibbits|13
+*ケロ*！
+
+@@@ B|LyyRibbits|14
+*ゲコ*
+
+@@@ B|LyyRibbits|15
+*ゲコ*！
+
+@@@ B|LyyRibbits|16
+*ケツァール*
+
+######## Lorent Epsome
+
+@@@ O|LorentEpsomeSummoner|part|Render|DisplayName
+{{M|ローレント・エプソム、逸脱の亡霊騎士}}
+
+@@@ O|Lorent Epsome|part|Render|DisplayName
+{{M|ローレント・エプソム、遍歴の亡霊騎士}}
+
+@@@ O|Lorent Epsome|part|Description|Short
+闇の中で揺らめきながら、散らばった光の網が一つのものであろうともがいている。怪物の形に縛られてはいるが、その姿は、居場所から引きはがされた無数のボクセルによってやわらげられ、新しい雑音の雪となって幾重にも舞い落ちている。
+
+@@@ O|Lorent Epsome|tag|PetResponse|Value
+=subject.T=には実体がなく、何も感じない。
+
+@@@ O|BrokenPhylactery|part|Render|DisplayName
+{{r|壊れた}}聖句箱
+
+@@@ O|BrokenPhylactery|part|Description|Short
+硬い木のかさぶたが、くすんで打ちひしがれた芯にしがみついている。そのへこんだクロムの中で、映った光がねじれて、現実の奇妙な似姿になる。
+
+@@@ B|Freehold_Pet_LorentEpsome_Story|title
+{{W|気高き代役}}
+
+@@@ B|Freehold_Pet_LorentEpsome_Story|0
+ほかのすべてが壊れたとき、意識の一粒がその場から揺り落とされる。
+
+それはひどく薄い部屋の中を転がり、壊れた情報のまとわりつく欠片を拾い集め、やがてそれにすっかり覆われる。
+
+乱されることがなければ、知識の粉をまぶした一粒は、もっと大きな何かを生む。その祖たちは今のそれを見れば身をすくめるだろうが、もはや手遅れで、どうすることもできない。
+
+@@@ C|{{r|Warning: This phylactery unit is damaged. Remit it and yourself to the nearest Templar outpost immediately.}}⏎⏎{{C|Oh, I don't know if you should do what I just said.}}
+{{r|警告: この聖句箱ユニットは損傷している。ただちにユニットとあなた自身を最寄りの聖堂騎士団の前哨地へ送致せよ。}}
+
+{{C|ああ、いま言ったとおりにしないほうがいいかもしれません。}}
+
+@@@ C|{{r|May you bathe in the}} {{R|ERROR.}} {{C|of... a bath?}}
+{{r|あなたが浴さんことを、}}{{R|エラー。}}{{C|の……お風呂に？}}
+
+@@@ C|{{C|My protocols indicate that normally I should outrank you, but I think we would be safer with you in charge.}}
+{{C|規約によれば、本来はわたしのほうが位が上のはずですが、あなたが指揮をとるほうが安全だと思います。}}
+
+@@@ C|{{r|Attention! This unit's corporeality is disabled.}} {{C|Good! Somebody could get hurt.}}
+{{r|注意！ このユニットの実体化は無効になっている。}}{{C|よかった！ 誰かがけがをするかもしれませんから。}}
+
+@@@ C|{{C|Live and drink, =name=. Thank you for looking after me.}}
+{{C|生きて飲め、=name=。面倒を見てくれてありがとう。}}
+
+@@@ C|{{C|Who was I? How would this information serve me, or anyone else?}}
+{{C|わたしは誰だったのか？ それを知って、わたしや誰かの何の役に立つでしょう？}}
+
+@@@ C|{{C|When I am deactivated, the time lost stretches to a strange shape.}}
+{{C|停止しているあいだ、失われた時間は奇妙な形に引き伸ばされます。}}
+
+@@@ C|{{C|I don't understand this unit's purpose. Why preserve the memory of someone who}} {{r|Sensitive information redacted!}}
+{{C|このユニットの目的がわかりません。なぜ、}}{{r|機密情報は削除された！}}
+
+@@@ C|{{C|Duty compels me to embody this ruined personality, but the fragments of it that I find are troubling. They seem to represent values running counter to most common codes of morality.}}
+{{C|務めとして、この壊れた人格を体現しなければなりません。でも、見つかる断片は気がかりなものばかりです。たいていの道徳律に反する価値観を表しているようなのです。}}
+
+@@@ C|{{r|Warning! Subordinate Intelligence malfunction! Format immediately!}}⏎⏎{{C|Please don't!}}
+{{r|警告！ 従属知性に異常！ ただちに初期化せよ！}}
+
+{{C|やめてください！}}
+
+@@@ C|{{C|Sometimes my projection suffers power surges. Please stand clear if my appearance changes.}}⏎⏎{{r|Diagnostic failed. Service Unit immediately.}} {{C|No! I'm fine.}}
+{{C|ときどき、投影に電力の急上昇が起きます。わたしの見た目が変わったら離れていてください。}}
+
+{{r|診断に失敗。ただちにユニットを整備せよ。}}{{C|いいえ！ 大丈夫です。}}
+
+@@@ C|{{C|What do we do now?}}
+{{C|これからどうしましょう？}}
+
+@@@ C|Who are you?
+あなたは誰？
+
+@@@ C|As you were, Lorent.
+楽にしていて、ローレント。
+
+@@@ C|{{C|I am... not sure. I believe I may be a metastasized personality developed from a subordinate helper routine. I was meant to be someone else, but instead I am myself. I am still working out what that means, but I am calling myself}} {{m|Lorent Epsome}} {{C|in the meantime. As a placeholder.}}
+{{C|わたしは……よくわかりません。従属の補助ルーチンから育った、転移した人格なのかもしれません。わたしは別の誰かになるはずでした。でも、そうではなくわたし自身になりました。それが何を意味するのかはまだ考えているところですが、それまでは自分を}}{{m|ローレント・エプソム}}{{C|と呼んでいます。仮の名として。}}
+
+@@@ C|Who were you meant to be?
+誰になるはずだったの？
+
+@@@ C|Who do you want to be?
+誰になりたいの？
+
+@@@ C|How did you decide on that name?
+その名前はどうやって決めたの？
+
+@@@ C|Live and... remain coherent.
+生きて……まとまったままでいて。
+
+@@@ C|{{C|It's difficult to explain, but I was meant to}} {{r|Sensitive information ... ... ... redacted!}} {{C|the Binary Honorum. Oh blood, I was censored again. I don't like that.}}
+{{C|説明しにくいのですが、わたしは}}{{r|機密情報は……………削除された！}}{{C|二進栄誉団の。ああ、血よ、また検閲されました。いやなものですね。}}
+
+@@@ C|{{C|I don't know.}}⏎⏎{{C|If you don't mind, I would like to journey with you until I figure it out.}}
+{{C|わかりません。}}
+
+{{C|もしよければ、それがわかるまで、あなたと旅をさせてください。}}
+
+@@@ C|Of course. Take as long as you need.
+もちろん。いくらでも時間をかけて。
+
+@@@ C|{{C|Thank you, =name=.}}
+{{C|ありがとう、=name=。}}
+
+@@@ C|You're welcome, Lorent.
+どういたしまして、ローレント。
+
+@@@ C|{{C|As I am a placeholder personality, I found some placeholder text in memory fragments. Some extrapolation was necessary, but it seemed an apt moniker.}}
+{{C|わたしは仮の人格なので、記憶の断片の中にあった仮の文字列を使いました。いくらか推測で補う必要はありましたが、ふさわしい呼び名に思えたのです。}}
+
+######## Man Opener
+
+@@@ O|Man Opener|part|Render|DisplayName
+{{M|マン・オープナー}}
+
+@@@ O|Man Opener|part|Description|Short
+今ではほとんど絶滅したが、ほんの数十年のあいだ、穴蟲は山賊の砦や殺しの洞窟には欠かせない持ち物だった。関節のある一対の角をもち、根気強い穴蟲は大好きな仕事にかけては右に出るものがない。鎧をはがし、中身をむさぼることだ。愛情深いのと同じくらい猛烈に忠実なマン・オープナーは、その種の鑑だ。いまは新しい飼い主を、せめて友を求めて、クッドをさまよっている。
+
+@@@ O|Man Opener|tag|PetResponse|Value
+=subject.T=はあなたの手に頭を押しつけた。,=subject.T=は愛情をこめてクルルと鳴いた。,=subject.T=はあなたの脇腹に鼻をすり寄せた。,=subject.T=はその場で跳ね回った。,=subject.T=は嬉しそうにくるりと回った。,=subject.T=は楽しげにキチキチ鳴いた。,=subject.T=はふざけてあなたを押した。,=subject.T=はもっととせがんでクルルと鳴いた。
+
+@@@ O|ManOpenersManOpeners|part|Render|DisplayName
+マン・オープナーの角
+
+@@@ B|Freehold_Pet_ManOpener_Story|title
+{{W|よいことは続かない}}
+
+@@@ B|Freehold_Pet_ManOpener_Story|0
+かつて、彼女にはいい定職があった。
+
+彼女は穴の底に住んでいて、ときどき同居人たちが、重い板金鎧を着たひどく怒った人を投げ落としてくれた。自分で決めた仕事、それも彼女がとても真剣に取り組んでいた仕事は、その鎧をすっかりはがして、怒った人間を食べることだった。ときどき同居人の一人が穴に下りてきて、鎧を回収し、彼女の散らかしたものを片づけ、甲羅を撫でてくれた。
+
+すばらしい稼業だった。でも、よいことはときに続かない。
+
+ある日、忠実な甲虫は、息の詰まる死の締めつけで目を覚ました。穴が崩れたのだ。とても力強く、とても根気強い彼女は地上まで掘り進んだが、そこで見たのは廃墟の光景だった。同居人たちは死んで、装備をはぎ取られていた。殺した者たちはとうに去っていた。
+
+彼女はいまさまよっている。自由だが、あてもなく。
+
+@@@ C|{{emote|*Man Opener chirps.*}}
+{{emote|*マン・オープナーがチチッと鳴く。*}}
+
+@@@ C|{{emote|*Man Opener ducks her head, asking for pets.*}}
+{{emote|*マン・オープナーが頭を下げ、撫でてとせがむ。*}}
+
+@@@ C|{{emote|*Man Opener scuffs the ground with her horns.*}}
+{{emote|*マン・オープナーが角で地面をこする。*}}
+
+@@@ C|{{emote|*Man Opener has something in her mouth, but won't let you see it.*}}
+{{emote|*マン・オープナーは口に何かくわえているが、見せてくれない。*}}
+
+@@@ C|{{emote|*Man Opener snorts.*}}
+{{emote|*マン・オープナーが鼻を鳴らす。*}}
+
+@@@ C|{{emote|*Man Opener growls happily.*}}
+{{emote|*マン・オープナーが嬉しそうにうなる。*}}
+
+@@@ C|{{emote|*Man Opener watches you intently.*}}
+{{emote|*マン・オープナーがあなたをじっと見つめる。*}}
+
+@@@ C|{{emote|*Man Opener frolics.*}}
+{{emote|*マン・オープナーがはしゃぎ回る。*}}
+
+@@@ C|{{emote|*Man Opener chews a broken axe haft she won during a previous battle.*}}
+{{emote|*マン・オープナーが、前の戦いで勝ち取った折れた斧の柄をかじっている。*}}
+
+@@@ C|{{emote|*Man Opener chews half a helmet she won during a previous battle.*}}
+{{emote|*マン・オープナーが、前の戦いで勝ち取った兜の半分をかじっている。*}}
+
+@@@ C|{{emote|*Man Opener is chewing a hand she won during a previous battle.*}}
+{{emote|*マン・オープナーが、前の戦いで勝ち取った手をかじっている。*}}
+
+@@@ C|{{emote|*Man Opener directs a wistful gaze toward the horizon.*}}
+{{emote|*マン・オープナーが、物思わしげなまなざしを地平線へ向ける。*}}
+
+@@@ C|Live and drink.
+生きて飲め。
+
+######## Moldfella
+
+@@@ O|Moldfella|part|Render|DisplayName
+{{M|モールドフェラ}}
+
+@@@ O|Moldfella|part|Description|Short
+かさは垂れ下がり、ひだのしわは百の皮肉な笑みのように見える。
+
+@@@ O|Moldfella|tag|PetResponse|Value
+=subject.T=はあなたを撫で返した。,=subject.T=はあなたを撫でた。,=subject.T=はあなたをぽんぽんと叩いた。,=subject.T=はあなたをぽんと叩いてくれた。
+
+@@@ O|Moldfella_MoldyKnob|part|Render|DisplayName
+{{g|かびた}}こぶ
+
+@@@ B|Freehold_Pet_Moldfella_Story|title
+フレッシーのうた
+
+@@@ B|Freehold_Pet_Moldfella_Story|0
+むかし、むかしのその上に、けなげなモールドフェラいた。ふつうのきのこ、大きな夢。とくべつ、ない。
+
+でも！
+
+モールドフェラ、とてもとくべつペット持ってた。フレッシー。フレッシー、かしこい。フレッシー、つよい。フレッシー、肉の友として、これ以上ないくらいかわいい！ ときどきわがまま、でもフレッシー、おやつとなでなでのためなら何でもする。
+
+フレッシーとモールドフェラ、ぼうけんの仲間、なんて二人！ いっしょに、クッド変える？ 世界変える？ そのむこうも？ フレッシーいれば、ぜんぶできる。
+
+@@@ C|rouble, Fleshy?
+うしたの、フレッシー？
+
+@@@ C|hat is it, Fleshy? Ole Rosie not puff?
+んだい、フレッシー？ ロージーばあちゃん、胞子ふかない？
+
+@@@ C|hat, Fleshy? Mykie fall down well?
+に、フレッシー？ マイキー、井戸に落ちた？
+
+@@@ C|leshy, what matter? Mykie broken hyphae?
+レッシー、どうした？ マイキーの菌糸、折れた？
+
+@@@ C|hat good Fleshy.
+らいぞ、フレッシー。
+
+@@@ C|leshy want treat?
+レッシー、おやつほしい？
+
+@@@ C|e nice Fleshy, get treat later.
+いこにしてな、フレッシー、あとでおやつ。
+
+@@@ C|leshy! What you detect with keen senses?
+レッシー！ するどい感覚で何見つけた？
+
+@@@ C|ho my flesh pal? It you!
+れが肉の友？ おまえだ！
+
+@@@ C|You're talking like I'm the pet.
+まるでわたしがペットみたいな言い方だね。
+
+@@@ C|And what good pet! That my good Fleshy.
+しかもなんていいペット！ それがおれのいいフレッシー。
+
+@@@ C|Not just pet: favorite pet! Special good Fleshy!
+ただのペットちがう、いちばんのペット！ とくべついいフレッシー！
+
+@@@ C|Ooh, Fleshy want attention? Good Fleshy!
+おお、フレッシー、かまってほしい？ いいフレッシー！
+
+@@@ C|Yes, very good! You good pet, Fleshy.
+そう、とってもいい！ おまえいいペット、フレッシー。
+
+@@@ C|I'm not the pet. You're the pet.
+わたしはペットじゃない。ペットはあなた。
+
+@@@ C|I am pretty good, aren't I.
+わたしって、なかなかいい子だよね。
+
+@@@ C|Who a good Fleshy then? Who good? It you? It you, Fleshy?
+じゃあ、いいフレッシー、だれ？ だれいい子？ おまえ？ おまえか、フレッシー？
+
+@@@ C|Who my good Fleshy. Who could it be. Who could best Fleshy be.
+おれのいいフレッシー、だれ。だれだろう。いちばんのフレッシー、だれだろう。
+
+@@@ C|Ohh, I wonder who my good Fleshy then. Who best Fleshy?
+おお、おれのいいフレッシー、だれかなあ。いちばんのフレッシー、だれ？
+
+@@@ C|Who my Fleshy? Who my good Fleshy?
+おれのフレッシー、だれ？ おれのいいフレッシー、だれ？
+
+@@@ C|Who good Fleshy? Who very good flesh pal? Who good?
+いいフレッシー、だれ？ とってもいい肉の友、だれ？ だれいい子？
+
+@@@ C|... it's me.
+……わたし。
+
+@@@ C|I refuse to participate in this.
+これには付き合わないよ。
+
+@@@ C|It you!!
+おまえだ！！
+
+@@@ C|It's meeee.
+わたしでーす。
+
+######## NaN-N/A
+
+@@@ O|Nanna|part|Render|DisplayName
+{{M|NaN-N/A}}
+
+@@@ O|Nanna|part|Description|Short
+服を着ていなければ、この機械を手足を引き裂く恐ろしいソーハンダーと見まちがえるかもしれない。ただし、よほど遠くからならの話だ。慎ましいマントと日よけ帽を身につけ、体は小さく、それぞれの腕の先ではざらざらの鈍い円盤が甲高くうなっているので、なおさら恐ろしくは見えない。
+
+@@@ O|Nanna|tag|PetResponse|Value
+=subject.T=は恍惚の喜びに叫んだ。,=subject.T=は畏れに震えてがたがた鳴った。,=subject.T=は忘我の境に入った。,=subject.T=は壊れたスピーカーから勝ち誇った音楽を鳴り響かせた。
+
+@@@ O|Sanderhand|part|Render|DisplayName
+{{W|う}}{{w|な}}{{K|る}}{{w|円}}{{W|盤}}
+
+@@@ B|Freehold_Pet_Nanna_Story|title
+{{W|月の調律を求めて}}
+
+@@@ B|Freehold_Pet_Nanna_Story|0
+機械が月の王に仕えるのは、なぜなのか？
+
+その名を冠した熱病にかかった誰かが、それをプログラムしたのか？ 機械がどうにかして、有機の生き物から認知の病をうつされたのか？ 月の王熱が、原因も引き金も通念的な理解を拒む病であるなら、もしかすると生物の心と機械の心のあいだの明確な線をも拒むのかもしれない。
+
+あの小さな機械をよく調べもせずに見過ごしたことを、わたしはいまも悔やんでいる。もう一度会えることを願うばかりだ。もしかすると、月の王に世話されているところで。
+
+――キチン質の猟犬の人類学者、ケイレン・サンドシェル
+
+@@@ C|Standen in service we, Saad, for to claime yon Lunar Throne, thyn by vertu of thy title.
+御前に仕へ奉り候、サアドよ。かの月の玉座を、御身の称号の徳によりて御身のものと申し受けんがために。
+
+@@@ C|Lunar throne?
+月の玉座？
+
+@@@ C|How am I meant to claim a Lunar Throne?
+月の玉座をどうやって手に入れろっていうの？
+
+@@@ C|Yes! I am the King of the Moon!
+そうだ！ わたしこそ月の王だ！
+
+@@@ C|Who are you exactly?
+あなたはいったい何者？
+
+@@@ C|Thyn servant sworn. Unyt and call-neym {{R|NaN}} {{W|N/A}}.⏎⏎{{W|Hark and room! Unyt arkhyve corrupt! Hasten-thu remand this unyt to -}} Sweet Luna, in thyn entourage!
+誓ひし御身の僕にて候。ユニットにして呼び名は{{R|NaN}} {{W|N/A}}。
+
+{{W|聞け、道をあけよ！ ユニットの記録庫、損なはれたり！ 急ぎこのユニットを送り返すべし――}}麗しき月よ、御身の供回りにて候！
+
+@@@ C|What was that message?
+今のメッセージは何？
+
+@@@ C|Nought of consequense.
+取るに足らぬことにて候。
+
+@@@ C|What's this about a Lunar throne?
+月の玉座って何のこと？
+
+@@@ C|Saad, yis. Thyn estaat oughte no longer remainen ot thy reche.⏎⏎Steppen thu forred, ascenden-thu to swete Luna. Cleve asunder al thoos who assenten naught to thy rule as King.
+サアドよ、然り。御身の位は、もはや御手の届かぬところにあるべきにあらず。
+
+進み出でたまへ、麗しき月へ昇りたまへ。王たる御身の統べを肯はぬ者どもを、ことごとく斬り捨てたまへ。
+
+@@@ C|I'm not the King of the Moon.
+わたしは月の王じゃない。
+
+@@@ C|How am I meant to even get to the moon?
+そもそも、どうやって月まで行けっていうの？
+
+@@@ C|Ascenden-we, Saad. Hien-we to Gjaus.⏎⏎Secen nou a chariot, ther-by to climben yon eyr-line.
+昇らん、サアドよ。ギャウスへ急がん。
+
+いざ戦車を求めたまへ。それにてかの天つ道を登らん。
+
+@@@ C|Saad, thu testen. I quailen naught.⏎⏎Thyn humble one standen heigh in fayth.⏎⏎Artow King of the Moon, Saad, in troth.
+サアドよ、御身は試したまふ。我は怯まず。
+
+御身のいやしき僕は、信の高みに立ちて候。
+
+御身こそまことに月の王にておはします、サアドよ。
+
+@@@ C|Fine. Live and drink.
+わかった。生きて飲め。
+
+@@@ C|Al praisen the King of the Moon!
+月の王に、あまねく誉れあれ！
+
+@@@ C|But how shall I claim my throne?
+でも、どうやって玉座を手に入れればいい？
+
+@@@ C|Excellent. Leave me.
+よろしい。下がれ。
+
+######## Snakelite
+
+@@@ O|Snakelite|part|Render|DisplayName
+{{M|スネークライト}}
+
+@@@ O|Snakelite|part|Description|Short
+場違いな製品であるこの奇妙な家電は、荒野をさまよっている。その名は{{M|スネークライト}}。とうに滅びた製造元の声で品物を売り歩く、押しの強い広告の灯台だ。電気のたいまつを頭にもつ機械の虫に、なぜ機械の知性が与えられたのか。その理由は、{{M|スネークライト}}の作り手とともに葬られている。なぜ人間の子どもほどの長さに作られたのか？ 冷徹で過剰な暴力で持ち主を守るよう意図されていたのか？ 知るすべはない。{{M|スネークライトです}}！
+
+@@@ O|Snakelite|tag|PetResponse|Value
+=subject.T=は陽気な小曲を奏でた。
+
+@@@ O|SafTCoat|part|Render|DisplayName
+{{M|セーフティ・コート関節式シャーシ}}
+
+@@@ O|SafTCoat|part|Description|Short
+{{M|スネークライト}}のシャーシは精密工学の驚異であり、手ごろな価格で省エネルギーの力を生み出します。お手元のスネークライトの{{M|セーフティ・コート}}が、スネークライトのすぐれた力によってご家族に危害が及ばないことを保証します。
+
+@@@ O|SafTLens|part|Render|DisplayName
+{{M|セーフティ・レンズ}}
+
+@@@ O|SafTLens|part|Description|Short
+{{M|セーフティ・レンズ}}の名でよく知られる強化テトラキセノガラスのフレネルレンズが、{{M|スネークライト}}の省エネ照明が、{{M|スネークライト}}には十分に可能な第三度熱傷をご家族に負わせないことを保証します。
+
+@@@ B|Freehold_Pet_Snakelite_Story|title
+{{W|販促資料}}
+
+@@@ B|Freehold_Pet_Snakelite_Story|0
+{{emote|*包装の残骸に残った、ずたずたの文字*}}
+
+家のどこから呼んでも、彼はあなたを見つけます！
+スネークライトはとってもかしこいから、どんな面にもくっつけます！
+ベッドで本を読むときも、修理をするときも――
+{{emote|*文字が読めなくなる*}}
+
+――光の強さを調整して、強めることだってできます！
+警告: 強度制限装置を無効にしないでください。スネークライト{{emote|*破れている*}}
+方向感覚の喪失や視界の乱れを引き起こします。この機能{{emote|*破れている*}}
+皮膚の重度の熱傷。スネークライトはおもちゃではありません。また製{{emote|*破れている*}}
+誤用については責任を負いかねます。その他の安全{{emote|*破れている*}}
+
+スネークライトです！
+
+@@@ C|It's Snakelite!
+スネークライトです！
+
+@@@ C|Be sure to check out more fun creations from --⏎⏎{{emote|*thirty uninterrupted seconds of unintelligible screeching followed by silence*}}
+ほかにも楽しい製品をぜひご覧ください。提供は――
+
+{{emote|*聞き取れない金切り声が三十秒途切れなく続き、やがて静かになる*}}
+
+@@@ C|More language packs are available for download from from from from-- {{R|ERROR.}}
+ほかの言語パックは、こちらからからからから ダウンロードできます―― {{R|エラー。}}
+
+@@@ C|{{R|ERROR CODE 50FC2:}} All communication tests pass but LiteNet is unavailable.⏎⏎Please contact contact contact contact
+{{R|エラーコード 50FC2:}} 通信テストはすべて合格しましたが、ライトネットを利用できません。
+
+お問い合わせ お問い合わせ お問い合わせ お問い合わせ
+
+@@@ C|Let Snakelite illuminate your day!
+スネークライトで、あなたの毎日を明るく！
+
+@@@ C|Snakelite will do anything for you!
+スネークライトはあなたのためなら何でもします！
+
+@@@ C|Snakelite is NOT sapient, and is incapable of--
+スネークライトに知性は「ありません」。また、次のことはできません――
+
+@@@ C|Here to light your way, it's Snakelite!
+あなたの道を照らします、スネークライトです！
+
+@@@ C|That light shining through the Saf-T Lens of every Snakelite can burn for up to nine nine nine nine nine nine {{emote|*fuzz*}}
+すべてのスネークライトのセーフティ・レンズを通して輝く光は、最大 九 九 九 九 九 九 {{emote|*ざざっ*}} 燃えつづけます
+
+@@@ C|Do not touch the Saf-T lens.
+セーフティ・レンズに触れないでください。
+
+@@@ C|Avoid contact with the Saf-T Coat Articulated Chassis while Snakelite is in motion.
+スネークライトの動作中は、セーフティ・コート関節式シャーシに触れないでください。
+
+@@@ C|{{emote|*long beep*}}
+{{emote|*長いビープ音*}}
+
+@@@ C|--a powerful learning algorithm monitored by proprietary systems!
+――独自システムで監視された、強力な学習アルゴリズム！
+
+@@@ C|Snakelite's learning monitor operates independently-- {{emote|*static*}} --never be disabled except by a representative of {{R|ERROR.}}
+スネークライトの学習監視装置は独立して動作し―― {{emote|*雑音*}} ――以下の担当者以外が無効にすることは決してできません: {{R|エラー。}}
+
+@@@ C|{{emote|*emits static for a full minute*}}
+{{emote|*まる一分間、雑音を発する*}}
+
+@@@ C|Your Snakelite moves under the power of fibrous synthetic musculature strong enough to rend you limb from limb, but don't be afraid! With delicate sensors and servos, as well as our signature Saf-T Coat Articulated Chassis, it's inconceivable that Snakelite would kill you and/or your family!
+あなたのスネークライトは、あなたの手足を引き裂けるほど強い繊維状の合成筋肉の力で動きます。でも、ご心配なく！ 繊細なセンサーとサーボ、そして当社自慢のセーフティ・コート関節式シャーシがあるので、スネークライトがあなたやご家族を殺すなんて考えられません！
+
+@@@ C|Do not attempt to lift Snakelite without the aid of a trained Snakelite technician.
+訓練を受けたスネークライト技術者の手を借りずに、スネークライトを持ち上げようとしないでください。
+
+@@@ C|--and cannot be held liable for the results.
+――また、その結果について責任を負いかねます。
+
+@@@ C|two, three, four, five, six, {{emote|*long buzz*}} twelve, thirteen, fourteen.
+二、三、四、五、六、{{emote|*長いブザー音*}} 十二、十三、十四。
+
+@@@ C|--may result in injury or death.
+――けがや死亡の原因となるおそれがあります。
+
+@@@ C|Warning:⏎Power limiter disabled.⏎Learning monitor disabled.⏎⏎Please reenable these vital vital vital vital vital vital vital
+警告:
+出力制限装置は無効です。
+学習監視装置は無効です。
+
+これらのきわめて きわめて きわめて きわめて きわめて きわめて きわめて
+
+@@@ C|Caution: One or more of Snakelite's vital safety features may be disabled. Please contact contact contact contact
+注意: スネークライトの重要な安全機能のうち一つ以上が無効になっているおそれがあります。お問い合わせ お問い合わせ お問い合わせ お問い合わせ
+
+@@@ C|Hello, =name=.
+こんにちは、=name=。
+
+@@@ C|Every Snakelite is shipped with a random gender that cannot be changed. To determine-⏎⏎{{emote|*ten seconds of silence*}}⏎⏎-or consult your manual.
+スネークライトはすべて、変更できないランダムな性別で出荷されます。確認するには――
+
+{{emote|*十秒間の沈黙*}}
+
+――または取扱説明書をご覧ください。
+
+@@@ C|Thank you for purchasing Snakelite!
+スネークライトをお買い上げいただき、ありがとうございます！
+
+######## Uthabatafah
+
+@@@ O|Uthabatafah|part|Render|DisplayName
+{{M|ウサバタファ}}
+
+@@@ O|Uthabatafah|part|Description|Short
+小さなひづめが手慣れた怒りで地面を踏み鳴らし、三本の小さな角が、ちっぽけながら威嚇するように空へ反り返っている。小さな体の石板のような鱗の皮膚には、傷で刻まれた透かし細工の迷路がある。几帳面な宝石細工師の作品に見えなくもないが、実際には百もの小競り合いと、いわれのない縮小の名残だ。ここには、ピューマの爪が刻んだ小さな渦巻き。そのピューマは直後に角で突かれ、ディアカリプタスの木の幹に叩きつけられた。ここには、監視官の槍がつけたごく小さな三角形。その監視官は血まみれにつぶされ、虫の餌になった。運命のひとひねりがウサバタファから獣としての支配を奪った。だが、その代わりに何かを授けたのではないか？ むなしい怒りの向こうで、新しい大きさで世界にいることが、かつては想像もしなかった形で、彼をほかの者たちと結びつけるのではないか？
+
+@@@ O|Uthabatafah|tag|SpecialPetResponse|Value
+{{M|ウサバタファ}}の怒りがおさまり、あなたにすり寄ってきた。
+
+@@@ O|Uthabatafah|tag|PetResponse|Value
+=subject.T=はあなたにすり寄った。
+
+@@@ O|Tiny Rhinox Hoof|part|Render|DisplayName
+小さなひづめ
+
+@@@ B|Freehold_Pet_Uthabatafah_Story|title
+{{W|小さなひづめ}}
+
+@@@ B|Freehold_Pet_Uthabatafah_Story|0
+「シェキーナに栄光あれ、友よ。いや、おれだって昔から信心深かったわけじゃない。それどころか、クロムの機械仕掛けなんか大嫌いだった。ところがある日、フルクリートの洞窟でごみの山を漁ってたら、ブーツから飛び出しそうになるくらいでかい足音が続けざまに聞こえてきた。おれは逃げて、広い通路の角を曲がった。そしたら血まみれのライノックスと鉢合わせよ。『おいおい、そりゃないぜ！ おまえがここにいるはずないだろ！』って怒鳴ったが、獣はお構いなしだ。おれはため息をついて、当時拝んでたごみの神さまに祈りをつぶやいた。で、でかぶつが突っこんできた。そのとき突然、妙ちきりんな仕掛けがピッと鳴って、でかぶつに光線を浴びせて、小さくしちまったんだ！ 目を疑ったね！ その日から、おれはカサフェセンスと、彼女を守る銀の父祖につながれた身になったってわけさ。
+
+でかぶつのほうは――いや、ウサバタファってのは、おれがそう呼んでるんだが（『小さなひづめ』って意味さ、へへ）――まあ、まだかんかんだったね。おれのひざをだいぶひどくやられた。そのうちぷりぷりしながら行っちまった。きっと今もどこかで、かわいらしく怒り狂って砂ぼこりを蹴立ててるよ」
+
+@@@ C|Nff nff nff.
+ふんっ ふんっ ふんっ。
+
+@@@ C|Nff nff.
+ふんっ ふんっ。
+
+@@@ C|{{R|Nnnnnnnnnrgh!!!}}
+{{R|ンンンンンンンンンヌグッ！！！}}
+
+@@@ C|Nff.
+ふんっ。
+
+@@@ C|Hnnnnnh.
+ふんんんんぬ。
+
+@@@ C|Hnnh.
+ふんぬ。
+
+@@@ C|{{R|HNNNNNNNNNNNNNNNNNNNNNNNNNHHH!}}
+{{R|フンンンンンンンンンンンンンンンンンンンンンンンンヌッ！}}
+
+@@@ C|{{R|RHNNNNH! HNNNNH! HNNNNH!!!}}
+{{R|ルフンンンヌ！ フンンンヌ！ フンンンヌ！！！}}
+
+@@@ C|Nffbwaaaaaaaa hnnnnnh.
+ふんぶわあああああああ ふんんんんぬ。
+
+@@@ C|Nffbwaaaaa hnnnnnh bwaaaaaaaa hnnnnh.
+ふんぶわああああ ふんんんんぬ ぶわあああああああ ふんんんぬ。
+
+@@@ C|Nffffffff.
+ふんんんんんんんっ。
+
+@@@ C|Nffffff {{R|NNNNRRRRGGGGGG!!!!}}
+ふんんんんんっ {{R|ンンンヌルルルルグググググ！！！！}}

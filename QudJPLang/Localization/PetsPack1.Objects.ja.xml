@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Lang="ja" Encoding="utf-8">
+  <object Name="E-Ros" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|イーロス}}" />
+    <part Name="Description" Short="広い錫の顔から触角が、ちょうど「愛の錐台」をなす角度に開いている。それは魂を駆り立てて肉体を満たさせることが現象学的に証明された形だ。そしてその表情は、まぬけな欲望と読める溝の地図帳になっている。" />
+    <part Name="Fetches" SniffMessage="=subject.T=はあたりを走査して贈り物を探している。" FetchMessage="=subject.T=はさっと飛び出していった。取ってくるのは" />
+    <part Name="Preacher" Prefix="イーロスが言う。{{W|'" Frozen="イーロスは氷に閉じ込められ、聞き取れない声でつぶやいている。" />
+    <tag Name="PetResponse" Value="=subject.T=は嬉しそうに顔を輝かせた。" />
+  </object>
+  <object Name="E-Ros_LoveCudgel" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{R|愛の}}{{c|棍棒}}" />
+  </object>
+  <object Name="Ebenshabat" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|エベンシャバト}}" />
+    <part Name="Description" Short="その筐体は生の名残に照らされている。下部には泥がなすりつけられ、取り付け部には枯れ葉がボルトで留められ、腕木には地衣類が日差しを求めて伸びている。チーズクロスのようにくしゃくしゃの帽子が、センサー列のガラスの半月に影を落としている。その奥で、ほの暗いが金色の虹彩が物を見て、思いにふける。" />
+    <tag Name="PetResponse" Value="=subject.T=は、ガラスの水差しでジュースが揺れる音の録音を流した。,=subject.T=は、扉がきしんで開く音の録音を流した。,=subject.T=は、草がさらさら鳴る音の録音を流した。,=subject.T=は、人々のざわめきの録音を流した。,=subject.T=は、ガラスが割れる音の録音を逆回しで流した。" />
+  </object>
+  <object Name="EitherOrPetSpawner" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|あれか／これか}}" />
+  </object>
+  <object Name="BaseEitherOrPet" Load="MergeIfExists">
+    <part Name="CannotBeInfluenced" Messages="default::=subject.T=はあなたの甘言に心を動かさない。" />
+  </object>
+  <object Name="EitherPet" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{c|あれか}}" />
+    <part Name="Description" Short="それはあなただ。だがその顔の影は、別の太陽と別の尖塔が落としたものだ。あなたの幸いも、災いも、あなたの行いのすべても、いまや新しい文脈の中にある。あなたが実のなる木の枝にスターアップルを求めて手を伸ばすと、あれかも同じように手を伸ばす。だが、その手に何をつかんで引き戻すのか？ その答えは、千の時間線の本影に覆い隠されている。" />
+  </object>
+  <object Name="OrPet" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{r|これか}}" />
+    <part Name="Description" Short="それはあなただ。だがその瞳の色は、別の月と別の灯りに照らされて輝いている。あなたの判断、あなたの選択……それは本当にあなたのものだったのか？ これかが影絵のような空間へ手を伸ばすとき、あなたは実のなる木のスターアップルへ手を伸ばす。動きの源はあなたのはずだ。動かしたのはあなたのはずだ。それでも、先に動いたのはこれかだったと誓える。" />
+  </object>
+  <object Name="Ercolano" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|エルコラーノ}}" />
+    <part Name="Description" Short="螺旋の木目の木材が、正体の知れない彫り師の手で三か所、頭当てと二本の揺り脚に「崇高の角度」をなすよう組まれている。細長い背板の小さな銘には、この木が吊り丘陵のある太守の宮殿の林から盗まれ、ホムス・デルタを越えて密輸されたと記されている。その地で、この謎の人物は木から素朴な美を引き出した。だが、ほかにどんな作業台の魔術が施されたのか？ 椅子はひとりでに揺れ、その摩擦のきしみは、耳を傾ける者にとっては花嫁の言葉となる。" />
+    <tag Name="PetResponse" Value="=subject.T=はやさしく揺れた。" />
+    <part Name="Preacher" Prefix="エルコラーノが言う。{{W|'" Frozen="エルコラーノは氷に閉じ込められ、聞き取れない声でつぶやいている。" />
+  </object>
+  <object Name="Crowfeather Pillow" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{m|カラスの羽}}の枕" />
+    <part Name="Description" Short="光るカラスのやわらかな綿毛が、編んだ布に詰めてある。" />
+  </object>
+  <object Name="Esbear" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|エスベア}}" />
+    <part Name="Description" Short="二本足で歩き、ローブとサンダルを身につけてはいるが、これはウルシーブではない。針毛も、取り立てて言うほどの技術もないこの熊の連れの才は、わけのわからない自我の力にある。たいした知性はないものの、その目の奥には力が輝いている。" />
+    <tag Name="PetResponse" Value="=subject.T=はあなたを撫で返した。,=subject.T=は鼻歌を歌った。,=subject.T=はくしゃみをした。,=subject.T=はあくびをした。,=subject.T=はほんの少し眠りこんだ。,=subject.T=はあなたの腕をふんふんと嗅いだ。,=subject.T=はあなたの顔に前足をそっと置いた。" />
+  </object>
+  <object Name="Frondzie" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|フロンジー}}" />
+    <part Name="Description" Short="数えきれない小さな葉をうごめかせ、調子のいい毛虫のように這い進むこのつる草は、自分の口八丁にふさわしい聴衆を永遠に探しながら、横歩きで道を行く。" />
+    <tag Name="SpecialPetResponse" Value="{{M|フロンジー}}が言う。「よっしゃ！ 今月いちばんのなでなでだったぜ！」" />
+  </object>
+  <object Name="Slap Stick" Load="MergeIfExists">
+    <part Name="Render" DisplayName="はたき棒" />
+    <part Name="Description" Short="この長く鋭い葉は、外交が尽きたところで後を引き継ぐよう適応している。" />
+  </object>
+  <object Name="Gloaming" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|グローミング}}" />
+    <part Name="Description" Short="大きく見開いた二つの目は、別の世界の、岸の明るい湖のようだ。見つめるだけであなたの目はその流れにとらわれ、幽かな姿の行列の中を引きずられ、黒い水に溺れたのち、見慣れた浮き立つ世界の水面へと浮かび上がる。そこでようやく、なめらかな羽の鳥が見えてくる。遠いきらめきに背後から照らされている。翼から影を振り払うと、影はなにか別のものの形をとったように見える。" />
+    <tag Name="PetResponse" Value="=subject.T=はホウと鳴いた。" />
+    <part Name="CannotBeInfluenced" Messages="default::=subject.T=はあなたの甘言に心を動かさない。" />
+  </object>
+  <object Name="Herman" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|ハーマン}}" />
+    <part Name="Description" Short="これまで見たなかでいちばん奇妙なアーコノートだ。膨れた皮膚の下で何かがうねっているように見える。その動きは震えがちで、のろく、不完全だが、少なくとも初歩的な程度には調子がそろっている。足取りはよろめき、顔つきは不自然だが、そのおぞましい笑みの奥にある意図は、それでも純粋だ。" />
+    <tag Name="PetResponse" Value="=subject.T=はぐにゃりとつぶれた。,=subject.T=はあなたの手の形にへこんだ。,=subject.T=はありがたそうにうめいた。,=subject.T=はおぞましいごぼごぼという音を立てた。,=subject.T=はその場で揺れた。,=subject.T=は内側からうねった。" />
+  </object>
+  <object Name="Hylaeus" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|ヒュラエウス}}" />
+    <part Name="Description" Short="荒野が、雪のようにやわらかな毛の層を、ヒースの生えたツンドラのようにもつれさせている。雨に湿った壌土を掘り返すための幅広の鼻づらと、勢いよく振るためのたくましい尾をもつ。ようやく見合う連れを得たことに目覚めたような喜びで、はあはあと息をし、きゅんと鳴く。" />
+    <tag Name="PetResponse" Value="=subject.T=はほえた。,=subject.T=はあなたをなめた。,=subject.T=はあなたに鼻をすり寄せた。,=subject.T=はあなたのひざに鼻づらをのせた。,=subject.T=はくんくん鳴いた。,=subject.T=ははあはあと息をした。,=subject.T=はうなった。" />
+  </object>
+  <object Name="Important Fish" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|大事な魚}}" />
+    <part Name="Description" Short="空気圧と酸素供給の技術が、川をそれ自身の外へ持ち上げ、動けるようにした。鋼とクロムがガラスの殻を支え、ピストン駆動の脚が水の住人を世界のあちこちへ運ぶ。居心地のいい水の家の中で、一匹の大事な魚がスヴィ川産の水草をついばんでいる。魚の目があなたの目と合う。" />
+    <tag Name="PetResponse" Value="=subject.T=は機械じみたごぼごぼという音を立てた。" />
+  </object>
+  <object Name="ImportantFish_MetalStruts" Load="MergeIfExists">
+    <part Name="Render" DisplayName="金属の支柱" />
+    <part Name="Description" Short="同心円状のクロムの支柱が、六十度の弧ごとに留め金で留められている。" />
+  </object>
+  <object Name="Iopinax" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|若きイオピナクス}}" />
+    <part Name="Description" Short="巻き毛の下で、まだらな皮膚のくぼみ――十二角形――が、広い世界の濾された明るさを受けとめ、それ自身に十二度打ち返し、やわらかな光を吐き出す。その光が三本の細い首のあごひげを照らす。首はそれぞれ頭をもたげて互いを見やり、鉤形の角の一組を動かすてことなっている。この神山羊は無言で、厳かだ。" />
+    <tag Name="PetResponse" Value="=subject.T=はやわらかな音色をさざ波のように鳴らした。,=subject.T=は草原のそよ風のような声でめえと鳴いた。,=subject.T=は世界へ向けて喜びの声を上げた。,=subject.T=はなだめるようにめえと鳴いた。" />
+  </object>
+  <object Name="Rock-Scarred Hoof" Load="MergeIfExists">
+    <part Name="Render" DisplayName="岩傷のひづめ" />
+  </object>
+  <object Name="Lyy" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|リー}}" />
+    <part Name="Description" Short="しっとりしたピスタチオ色の皮膚が、小さな鼻の穴のまわりで、洪水にのまれた小さな山すそのように波打っている。小枝のような脚で心地よさそうにうずくまり、星のように明るい目で広い世界を見つめている。まわりの床は水かきのある足のインクの跡で濡れている。この点々模様の赤ん坊は、想像の世界から飛び出してきたのだ。" />
+    <tag Name="PetResponse" Value="=subject.T=はケロッと鳴いた。" />
+    <part Name="Preacher" Prefix="リーが鳴く。{{W|'" Frozen="リーは氷に閉じ込められ、聞き取れない声でケロケロ鳴いている。" />
+  </object>
+  <object Name="LorentEpsomeSummoner" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|ローレント・エプソム、逸脱の亡霊騎士}}" />
+  </object>
+  <object Name="Lorent Epsome" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|ローレント・エプソム、遍歴の亡霊騎士}}" />
+    <part Name="Description" Short="闇の中で揺らめきながら、散らばった光の網が一つのものであろうともがいている。怪物の形に縛られてはいるが、その姿は、居場所から引きはがされた無数のボクセルによってやわらげられ、新しい雑音の雪となって幾重にも舞い落ちている。" />
+    <tag Name="PetResponse" Value="=subject.T=には実体がなく、何も感じない。" />
+  </object>
+  <object Name="BrokenPhylactery" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{r|壊れた}}聖句箱" />
+    <part Name="Description" Short="硬い木のかさぶたが、くすんで打ちひしがれた芯にしがみついている。そのへこんだクロムの中で、映った光がねじれて、現実の奇妙な似姿になる。" />
+  </object>
+  <object Name="Man Opener" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|マン・オープナー}}" />
+    <part Name="Description" Short="今ではほとんど絶滅したが、ほんの数十年のあいだ、穴蟲は山賊の砦や殺しの洞窟には欠かせない持ち物だった。関節のある一対の角をもち、根気強い穴蟲は大好きな仕事にかけては右に出るものがない。鎧をはがし、中身をむさぼることだ。愛情深いのと同じくらい猛烈に忠実なマン・オープナーは、その種の鑑だ。いまは新しい飼い主を、せめて友を求めて、クッドをさまよっている。" />
+    <tag Name="PetResponse" Value="=subject.T=はあなたの手に頭を押しつけた。,=subject.T=は愛情をこめてクルルと鳴いた。,=subject.T=はあなたの脇腹に鼻をすり寄せた。,=subject.T=はその場で跳ね回った。,=subject.T=は嬉しそうにくるりと回った。,=subject.T=は楽しげにキチキチ鳴いた。,=subject.T=はふざけてあなたを押した。,=subject.T=はもっととせがんでクルルと鳴いた。" />
+  </object>
+  <object Name="ManOpenersManOpeners" Load="MergeIfExists">
+    <part Name="Render" DisplayName="マン・オープナーの角" />
+  </object>
+  <object Name="Moldfella" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|モールドフェラ}}" />
+    <part Name="Description" Short="かさは垂れ下がり、ひだのしわは百の皮肉な笑みのように見える。" />
+    <tag Name="PetResponse" Value="=subject.T=はあなたを撫で返した。,=subject.T=はあなたを撫でた。,=subject.T=はあなたをぽんぽんと叩いた。,=subject.T=はあなたをぽんと叩いてくれた。" />
+  </object>
+  <object Name="Moldfella_MoldyKnob" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{g|かびた}}こぶ" />
+  </object>
+  <object Name="Nanna" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|NaN-N/A}}" />
+    <part Name="Description" Short="服を着ていなければ、この機械を手足を引き裂く恐ろしいソーハンダーと見まちがえるかもしれない。ただし、よほど遠くからならの話だ。慎ましいマントと日よけ帽を身につけ、体は小さく、それぞれの腕の先ではざらざらの鈍い円盤が甲高くうなっているので、なおさら恐ろしくは見えない。" />
+    <tag Name="PetResponse" Value="=subject.T=は恍惚の喜びに叫んだ。,=subject.T=は畏れに震えてがたがた鳴った。,=subject.T=は忘我の境に入った。,=subject.T=は壊れたスピーカーから勝ち誇った音楽を鳴り響かせた。" />
+  </object>
+  <object Name="Sanderhand" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{W|う}}{{w|な}}{{K|る}}{{w|円}}{{W|盤}}" />
+  </object>
+  <object Name="Snakelite" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|スネークライト}}" />
+    <part Name="Description" Short="場違いな製品であるこの奇妙な家電は、荒野をさまよっている。その名は{{M|スネークライト}}。とうに滅びた製造元の声で品物を売り歩く、押しの強い広告の灯台だ。電気のたいまつを頭にもつ機械の虫に、なぜ機械の知性が与えられたのか。その理由は、{{M|スネークライト}}の作り手とともに葬られている。なぜ人間の子どもほどの長さに作られたのか？ 冷徹で過剰な暴力で持ち主を守るよう意図されていたのか？ 知るすべはない。{{M|スネークライトです}}！" />
+    <tag Name="PetResponse" Value="=subject.T=は陽気な小曲を奏でた。" />
+  </object>
+  <object Name="SafTCoat" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|セーフティ・コート関節式シャーシ}}" />
+    <part Name="Description" Short="{{M|スネークライト}}のシャーシは精密工学の驚異であり、手ごろな価格で省エネルギーの力を生み出します。お手元のスネークライトの{{M|セーフティ・コート}}が、スネークライトのすぐれた力によってご家族に危害が及ばないことを保証します。" />
+  </object>
+  <object Name="SafTLens" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|セーフティ・レンズ}}" />
+    <part Name="Description" Short="{{M|セーフティ・レンズ}}の名でよく知られる強化テトラキセノガラスのフレネルレンズが、{{M|スネークライト}}の省エネ照明が、{{M|スネークライト}}には十分に可能な第三度熱傷をご家族に負わせないことを保証します。" />
+  </object>
+  <object Name="Uthabatafah" Load="MergeIfExists">
+    <part Name="Render" DisplayName="{{M|ウサバタファ}}" />
+    <part Name="Description" Short="小さなひづめが手慣れた怒りで地面を踏み鳴らし、三本の小さな角が、ちっぽけながら威嚇するように空へ反り返っている。小さな体の石板のような鱗の皮膚には、傷で刻まれた透かし細工の迷路がある。几帳面な宝石細工師の作品に見えなくもないが、実際には百もの小競り合いと、いわれのない縮小の名残だ。ここには、ピューマの爪が刻んだ小さな渦巻き。そのピューマは直後に角で突かれ、ディアカリプタスの木の幹に叩きつけられた。ここには、監視官の槍がつけたごく小さな三角形。その監視官は血まみれにつぶされ、虫の餌になった。運命のひとひねりがウサバタファから獣としての支配を奪った。だが、その代わりに何かを授けたのではないか？ むなしい怒りの向こうで、新しい大きさで世界にいることが、かつては想像もしなかった形で、彼をほかの者たちと結びつけるのではないか？" />
+    <tag Name="SpecialPetResponse" Value="{{M|ウサバタファ}}の怒りがおさまり、あなたにすり寄ってきた。" />
+    <tag Name="PetResponse" Value="=subject.T=はあなたにすり寄った。" />
+  </object>
+  <object Name="Tiny Rhinox Hoof" Load="MergeIfExists">
+    <part Name="Render" DisplayName="小さなひづめ" />
+  </object>
+</objects>

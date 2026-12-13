@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="ja" Encoding="utf-8">
+  <string ID="I LOVE YOU">アイシテル</string>
+  <string ID="You love me?">わたしを愛してる？</string>
+  <string ID="I love you too, E-Ros.">わたしも愛してるよ、イーロス。</string>
+  <string ID="Love and drink.">愛して飲め。</string>
+  <string ID="AFFIRMATIVE&#10;I LOVE YOU, EVEN IF &quot;FLESH&quot;&#10;&#10;DO YOU LOVE ME">肯定
+アイシテル、たとえ「肉」デモ
+
+ワタシヲ愛シテイル？</string>
+  <string ID="Yes.">ええ。</string>
+  <string ID="No.">いいえ。</string>
+  <string ID="BUT IT IS IMPERATIVE&#10;&#10;REPEATING QUERY: DO YOU LOVE ME">シカシ コレハ必須事項
+
+問イヲ繰リ返ス: ワタシヲ愛シテイル？</string>
+  <string ID="OH&#10;&#10;I AM SO &quot;HAPPY&quot;&#10;&#10;*a simple tune plays through E-Ros's speaker.*">アア
+
+トテモ「シアワセ」
+
+*イーロスのスピーカーから素朴な旋律が流れる。*</string>
+  <string ID="Why do you love me?">どうしてわたしを愛してるの？</string>
+  <string ID="I changed my mind. I don't love you.">気が変わった。あなたのことは愛してない。</string>
+  <string ID="PROCESSING QUERY&#10;&#10;WHY DO I LOVE YOU&#10;LET ME COUNT THE WAYS&#10;COUNTING ... COMPLETE&#10;&#10;OUTPUT FILE: Love.log">問イヲ処理中
+
+ナゼ アナタヲ愛スルノカ
+ソノ理由ヲ 数エアゲヨウ
+集計中……完了
+
+出力ファイル: Love.log</string>
+  <string ID="Output file?">出力ファイル？</string>
+  <string ID="What does that mean?">どういう意味？</string>
+  <string ID="USER QUERY: &quot;What does that mean?&quot;&#10;SUMMARY: &quot;What is love&quot;&#10;CALCULATING&#10;ERROR &quot;NaN&quot;&#10;&#10;=name=, DO NOT HURT ME">利用者ノ問イ:「どういう意味？」
+要約:「愛トハ何カ」
+計算中
+エラー「NaN」
+
+=name=、ワタシヲ傷ツケナイデ</string>
+  <string ID="What?">え？</string>
+  <string ID="Archive error. Please return E-Ros to your local manufacturer.">アーカイブエラー。イーロスを最寄りの製造元へ返送してください。</string>
+  <string ID="Where is that?">それってどこ？</string>
+  <string ID="Network error. Please reconnect &quot;THIN WORLD&quot;">ネットワークエラー。「薄い世界」に再接続してください</string>
+  <string ID="Sorry?">え、なに？</string>
+  <string ID="HAH, FRIEND!">ハハ、友ヨ！</string>
+  <string ID="Ebenshabat, muse for me.">エベンシャバト、何か思いを聞かせて。</string>
+  <string ID="Friend, do you not engage in combat?">友よ、あなたは戦わないの？</string>
+  <string ID="Would you teach a new recipe to cook?">新しい料理のレシピを教えてくれる？</string>
+  <string ID="Sweet parting, friend.">楽しい別れを、友よ。</string>
+  <string ID="IS THERE ANOTHER SPINDLE, FRIEND, OF A REVERSED POLARITY? ONE THAT BORES TO THE CENTER OF THE WORLD INSTEAD OF UP INTO THE WIDE SKY?">友ヨ、極性ノ逆ナ スピンドルガ モウ一本アルノダロウカ？ 広イ空ヘ伸ビル代ワリニ、世界ノ中心ヘト穿タレテイルモノガ？</string>
+  <string ID="THINK OF A CRAB, FRIEND. OH? DO NO MORE THAN THAT. THINK OF A CRAB.">カニヲ思イ浮カベテゴラン、友ヨ。オヤ？ ソレ以上ハ何モシナクテイイ。カニヲ思イ浮カベルノダ。</string>
+  <string ID="THERE ARE SO MANY CIRCLES, FRIEND, RINGED IN AND OUT OF EACH OTHER. MY MIND, MY BODY AND THE TINY CREATURES THAT LIVE IN ITS CRACKS, MY FRIENDS, MY POISONED JUNGLE HOME. MY PLANET. THEIR PERIMETERS ARE UNSTABLE, FRIEND.">友ヨ、円ハ実ニタクサンアッテ、互イノ内ニモ外ニモ輪ヲナシテイル。ワタシノ心、ワタシノ体ト ソノ隙間ニ棲ム小サナ生キ物、ワタシノ友、ワタシノ毒ノ密林ノ住ミカ。ワタシノ惑星。ソノ外周ハ 定マラナイノダヨ、友ヨ。</string>
+  <string ID="IS JUICE A KIND A SOUP?">果汁ハ スープノ一種カネ？</string>
+  <string ID="I'M IN WONDERMENT AT THE IDEA OF 'UNSPEAKING'. INSTEAD OF BIRTHING A WORD UNTO THE WORLD, I GOBBLE IT OUT OF OTHERS' MOUTHS AND TRAP IT FOREVER.">「話サナイコト」トイウ考エニ 驚嘆シテイルノダ。言葉ヲ世界ヘ産ミ落トス代ワリニ、他人ノ口カラ ソレヲ飲ミコンデ 永遠ニ閉ジ込メル。</string>
+  <string ID="THERE, FRIEND! A GLOWCROW! HAH HAH HAH! WHAT IF IT WERE TRUE?">ソラ、友ヨ！ 光ルカラスダ！ ハハハ！ モシ本当ダッタラ？</string>
+  <string ID="WHAT A STRANGE PURSUIT IS THE PURSUIT OF KNOWLEDGE! I INSIST ON SITTING BENEATH THE SAME STARAPPLE TREE, BUT I REFUSE TO THINK THE SAME THOUGHTS WHILE SITTING THERE!">知ノ探求トハ 何ト奇妙ナ探求ダロウ！ ワタシハ同ジスターアップルノ木ノ下ニ座ルコトニハ コダワルガ、ソコデ同ジコトヲ考エルノハ ゴメンダ！</string>
+  <string ID="A GREYBEARD ONCE TOLD ME THAT OUR REALITY IS REAL ONLY AS THE APPROXIMATION OF A CLOUD OF FICTIVE REALITIES. HAH!">アル白髭ノ老人ガ 言ッテイタ。ワレラノ現実ハ、虚構ノ現実ノ雲ヲ 近似シタモノトシテシカ 現実デハナイ、ト。ハハ！</string>
+  <string ID="THE MUNCHING OF A STARAPPLE, IF YOU CLOSE YOUR EYES, SOUNDS JUST LIKE THE CRUSHING OF LEAVES ON A JUNGLE PATH. IF YOU CONCENTRATE JUST SO, THE TWO EXPERIENCES ARE ONE.">目ヲ閉ジレバ、スターアップルヲ噛ム音ハ 密林ノ小道デ葉ヲ踏ミシダク音ニソックリダ。チョウドヨク集中スレバ、フタツノ体験ハ ヒトツニナル。</string>
+  <string ID="YOUR MIND IS GROWN FROM YOUR BRAIN LIKE A FRACTUS FROM ITS ROOTS, FRIEND.">キミノ心ハ、フラクタスガ根カラ育ツヨウニ、キミノ脳カラ育ッタノダヨ、友ヨ。</string>
+  <string ID="DO YOU WONDER, FRIEND, WHETHER YOUR WILL IS AN ILLUSION, PERHAPS THE ESCAPIST FANTASY OF A DETERMINISTIC SYSTEM?">友ヨ、キミハ考エルカネ？ キミノ意志ハ幻デ、決定論的ナ系ノ 現実逃避ノ夢ナノデハナイカ、ト。</string>
+  <string ID="ARE WE WHO THE EATERS DREAMED?">ワレラハ 喰ラウ者タチガ夢ニ見タ者ナノダロウカ？</string>
+  <string ID="I ONCE READ OF A BEING WHO GREW A FRIEND FROM HIS BACK. HAH HAH!">背中カラ友ヲ生ヤシタ者ノ話ヲ 読ンダコトガアル。ハハハ！</string>
+  <string ID="WHAT TENDER GIFTS WOULD YOU GIVE YOURSELF IF YOU SPLIT IN TWO?">フタツニ分カレタラ、キミハ自分ニ ドンナ優シイ贈リ物ヲスルカネ？</string>
+  <string ID="THE SHADOWS ARE LONG, FRIEND, AND THE WORLD IS STILL.">影ガ長イネ、友ヨ。ソシテ世界ハ静カダ。</string>
+  <string ID="I DO ENJOY OUR CONVERSATIONS, FRIEND!">キミトノ語ライハ 本当ニ楽シイヨ、友ヨ！</string>
+  <string ID="SOMETIMES I PRETEND TO TALLY EVERY SNAPJAW TO HAVE EVER LIVED. COULD YOU FIT THAT NUMBER IN YOUR HEAD? YOUR HEART?">時々、カツテ生キタスナップジョーヲ 一匹残ラズ数エルフリヲスルノダ。ソノ数ヲ キミノ頭ニ収メラレルカネ？ キミノ心ニハ？</string>
+  <string ID="SLOW DOWN AND RUN YOUR FINGERS OVER THE MARBLE, FRIEND.">歩ミヲ緩メテ、大理石ヲ指デナゾッテゴラン、友ヨ。</string>
+  <string ID="ONCE I HEARD HILLS DESCRIBED AS BLIPS IN THE WAVE GRAPH OF STONE OVER TIME.">丘トハ、時ニ沿ッタ岩ノ波形ノ グラフニ現レタ小サナ山ダト 聞イタコトガアル。</string>
+  <string ID="WHAT SHALL WE CALL THE COLLECTION OF THINGS THAT MUST BE EVER BORN IN THE MINDS OF THE YOUNG?">若者ノ心ニ 絶エズ生マレネバナラヌモノノ集マリヲ、何ト呼ボウカ？</string>
+  <string ID="Muse more, friend.">もっと聞かせて、友よ。</string>
+  <string ID="HAH HAH HAH, FRIEND! YOU MUST WAIT FOR THE FRUIT TO RIPEN.">ハハハ、友ヨ！ 実ガ熟スノヲ 待タネバナラナイヨ。</string>
+  <string ID="I DO NOT, FRIEND!">戦ワナイトモ、友ヨ！</string>
+  <string ID="Take a seat, friend.">お掛けなさい、友よ。</string>
+  <string ID="Take a seat, =name=.">お掛けなさい、=name=。</string>
+  <string ID="Rest your bones, friend.">骨を休めなさい、友よ。</string>
+  <string ID="Rest your bones, =name=.">骨を休めなさい、=name=。</string>
+  <string ID="Fancy a rock?">ひと揺れいかが？</string>
+  <string ID="Come sit and rock your troubles away.">座って、悩みを揺らして飛ばしておしまい。</string>
+  <string ID="Why am I here?">わたしはなぜここにいるのだろう？</string>
+  <string ID="Why are we here?">わたしたちはなぜここにいるのだろう？</string>
+  <string ID="Why are we here, =name=?">わたしたちはなぜここにいるのだろう、=name=？</string>
+  <string ID="Hee haw hee haw hee haw hee haw.">ギーコ ギーコ ギーコ ギーコ。</string>
+  <string ID="Sway like leaves in the wind, my tall friend.">風に吹かれる葉のように揺れなさい、背の高い友よ。</string>
+  <string ID="Sit.">座りなさい。</string>
+  <string ID="Be still.">じっとしていなさい。</string>
+  <string ID="Condense your motion to the Interval.">動きを「区間」に凝縮しなさい。</string>
+  <string ID="The Interval is Periodic. It spans two ways: this and that.">「区間」は周期的なもの。ふた方向にわたる。こちらと、あちら。</string>
+  <string ID="Don't you want to simplify your life?">暮らしを簡素にしたくはないかね？</string>
+  <string ID="Be in the moment, =name=.">今この時にいなさい、=name=。</string>
+  <string ID="Savor the moment.">この時を味わいなさい。</string>
+  <string ID="Speak and calm me, Ercolano.">何か話して落ち着かせて、エルコラーノ。</string>
+  <string ID="Goodbye, friend.">さようなら、友よ。</string>
+  <string ID="Oh. Yes, hello.">ああ。うん、こんにちは。</string>
+  <string ID="Oh.">ああ。</string>
+  <string ID="Hmm? Oh. Hello there friend.">ん？ ああ。やあ、友よ。</string>
+  <string ID="I am thinking about starapples.">スターアップルのことを考えている。</string>
+  <string ID="I am considering meat.">肉について検討している。</string>
+  <string ID="I am pondering honey.">はちみつについて思いをめぐらせている。</string>
+  <string ID="I do so love apple matz.">りんごのマッツァが大好きなんだ。</string>
+  <string ID="Perhaps I would like. A bowl of The Porridge.">もしかしたら食べたいかも。おかゆを一杯。</string>
+  <string ID="Spiced cider. Would hit the spot. Would it not?">香辛料入りりんご酒。たまらないだろうな。そうじゃない？</string>
+  <string ID="Mah lah soup. With extra matz. I would like this please.">マー・ラーのスープ。マッツァ多めで。これをお願いしたい。</string>
+  <string ID="When next we camp. It might be nice to have apples and honey. What do you think?">次に野営するとき。りんごとはちみつがあるといいかも。どう思う？</string>
+  <string ID="Have you met the bear? Who lives in still water? It is terribly shy. But seems friendly enough.">あの熊に会った？ 静かな水に住んでいる。ひどく恥ずかしがりだ。でも、悪いやつではなさそう。</string>
+  <string ID="I think my least favorite thing. Is when a worm gets in your ear.">いちばん嫌いなのは。耳に虫が入ることだと思う。</string>
+  <string ID="Ptoh! ... Oh! Sorry. I ate a leaf. And had to spit it out.">ぺっ！……あっ！ ごめん。葉っぱを食べちゃって。吐き出さないといけなかった。</string>
+  <string ID="Do you ever just. Want to go? East and South?">ときどき、ただ。行きたくならない？ 東と南へ？</string>
+  <string ID="For all of the intricacies of the mind. Who can resist? A delicious meal?">心の複雑さなんてあれこれあっても。誰が逆らえる？ おいしい食事に？</string>
+  <string ID="It has been a while since our last meal, no?">最後に食べてから、ずいぶん経つよね？</string>
+  <string ID="I do not like. To bite anyone. I am a seeker? Of the biteless way">好きじゃない。誰かを噛むのは。ぼくは求道者？ 噛まぬ道の</string>
+  <string ID="It is nice to journey, but it is also nice to rest.">旅をするのはいい。でも、休むのもいい。</string>
+  <string ID="The truth is, I only relieve myself in the woods if I am in the woods. I am not always in the woods.">実はね、森で用を足すのは、森にいるときだけなんだ。いつも森にいるわけじゃない。</string>
+  <string ID="Most espers I meet are terribly unfriendly. It is a shame. We could share water, and honey, and all would be well.">会うエスパーはたいてい、ひどく無愛想だ。残念だよ。水と、はちみつを分け合えば、何もかもうまくいくのに。</string>
+  <string ID="I once traveled over a mountain. Believing I would see something. That I had not seen before. Once past the summit. I was disappointed to find. That the other side? Of the mountain? Bore a striking resemblance. To the one I'd just left. What is the purpose of mountains?">前に山を越えたことがある。何かが見えると信じて。まだ見たことのないものが。頂を過ぎて。がっかりした。向こう側が？ 山の？ そっくりだったんだ。いま後にしてきた側に。山って何のためにあるんだろう？</string>
+  <string ID="Live and drink, Esbear.">生きて飲め、エスベア。</string>
+  <string ID="Got any headscarves in that pack? I am sworn to carry your turbans.">その荷物にスカーフ入ってる？ おいら、おまえのターバン持ちを誓った身でね。</string>
+  <string ID="Hey boss, can I be party leader? Do it for the vine!">なあボス、おいらが一行のリーダーになっていい？ つる草のためにさ！</string>
+  <string ID="Tough crowd, huh? Maybe the next complete strangers will like my jokes better.">手厳しい客だなあ？ 次の赤の他人なら、もっとおいらの冗談を気に入ってくれるかも。</string>
+  <string ID="Hey wayfarer, how ya wayfaring?">よう旅人、旅のぐあいはどうだい？</string>
+  <string ID="Patrolling the Moghra'yi almost makes ya wish for a real severe winter!">モグラヤイを見回ってると、本物の厳しい冬が恋しくなっちまうぜ！</string>
+  <string ID="I'm gonna be one of the all-time classic vines, just you wait.">おいらは史上屈指の名つる草になるんだ。見てなって。</string>
+  <string ID="Hey boss, we should go see if another settlement needs our help! My routine needs more material.">なあボス、ほかの集落が助けを求めてないか見に行こうぜ！ 持ちネタが足りないんだ。</string>
+  <string ID="Aw, c'mon, let's shake a leg! Or whatever you've got going on down there, I forget.">ほら、足を動かそうぜ！ それとも下のほうにあるそれ、何だっけ、忘れた。</string>
+  <string ID="When I tell a joke, the crowds come running! Then there's bludgeoning, usually.">おいらが冗談を言うと、客が走って集まってくる！ そのあとはたいてい、袋だたきだけど。</string>
+  <string ID="Voider? I hardly know 'er!">ヴォイダー？ ぼいだあ、知らないねえ！</string>
+  <string ID="Think we could convince the Putus Templar that the blood of the reclaimed is whatever that stuff is at the bottom of Golgotha? More like 'Warmonger Amongst the Goo' am I right?">プトゥス聖堂騎士団に、取り戻された者の血ってのはゴルゴタの底にたまってるあれのことだって信じこませられると思う？ 『戦好きはヘドロの中』ってとこかな、だろ？</string>
+  <string ID="Ayyy.">へいへーい。</string>
+  <string ID="Tell me a joke, Frondzie.">冗談を言ってよ、フロンジー。</string>
+  <string ID="Live and drink, funny vine.">生きて飲め、おもしろいつる草。</string>
+  <string ID="Jokes I can do! I'm more of a joker than a phyta.">冗談ならお手のもの！ おいらは草花（そうか）よりジョーカーなんでね。</string>
+  <string ID="If I told jokes without words, would that be plantomime?">言葉なしで冗談を言ったら、それって植（しょく）パントマイム？</string>
+  <string ID="I ran through the Canticles Chromaic last night, and boy, are my fronds tired!">ゆうべクロマイク頌歌をひととおりさらったんだけど、いやあ葉っぱがくたくただよ！</string>
+  <string ID="I took a weird artifact for some urshiib to look at, but it really Bara-threw-em for a loop.">妙な遺物をウルシーブの連中に見せに行ったら、『バラサラム』ばらに混乱しちまってさ。</string>
+  <string ID="I hear the garbage water in Golgotha is a bit of an acquired taste, but who am I to sludge?">ゴルゴタのごみ水は慣れが要る味だって聞くけど、おいらがとやかく『ヘドロ』を言う筋合いはないね。</string>
+  <string ID="I'd go to the Moghra'yi myself, but Issachari place.">おいらもモグラヤイに行きたいんだけど、あそこは『いさかい』だらけでね。</string>
+  <string ID="If a bigwig goes broke, they're water-barren.">お偉いさんが破産したら、水の男爵（だんしゃく）ならぬ水がん（・）しゃく、ってね。</string>
+  <string ID="What's black and white and red all over? A slumberling after you poke it!">黒くて白くて、全身真っ赤なのなーんだ？ つっついたあとのスランバーリングさ！</string>
+  <string ID="What's the difference between the Putus Templar and the Girsh? One is an evil slavering hivemind sent to Qud as disproportionate punishment for our unknowing sins, and the other is the Girsh! Ayy!">プトゥス聖堂騎士団とギルシュの違いは何だ？ 片方は、知らずに犯した罪への過大な罰としてクッドに送られた、よだれを垂らす邪悪な集合精神。もう片方はギルシュだ！ へいへい！</string>
+  <string ID="I fell in love with a sign, once. That was a breakup I knew was coming: I could see the writing on the wall.">前に看板に恋したことがあってさ。別れは見えてたよ。壁にちゃんと書いてあったからね。</string>
+  <string ID="If a Fellowship member makes a house out of goatfolk hide, they're a yurtwarden yurt warden. If they use it as a base in an ongoing conflict with another yurt-dweller, that's a yurtwarden yurt warden yurt war den.">監視官の同胞団の一員がヤギ人の皮で家を作ったら、そいつはユルト番のユルトの番人。それをほかのユルト住まいとの争いの拠点に使ったら、そいつはユルト番のユルトの番人のユルト戦争の巣だ。</string>
+  <string ID="My mother was complaining to me about how rude the Mechanimists are. I said ma! There's no use crying over stilt ilk!">母ちゃんがメカニマス教団の連中は無作法だってぼやいてたから、言ってやったんだ。母ちゃん！ スティルトの連中に泣いても『すてぃると』ころがないよ！</string>
+  <string ID="Never start a fight with a Stilt Warden. Talk about being crushed under the weight of a million stuns.">スティルトの監視官にけんかを売っちゃだめだ。百万回の気絶の重みでつぶされるってもんさ。</string>
+  <string ID="What's the best thing about the Putus Templar? Selling their gear!">プトゥス聖堂騎士団のいちばんいいところは？ やつらの装備を売れるところさ！</string>
+  <string ID="I don't understand why my friends don't like Pax Klanq. He's a fun guy!">なんで友だちがパクス・クランクを嫌うのかわかんないね。あいつは愉快なやつ（きのこ）だぜ！</string>
+  <string ID="Let's have another one!">もう一つ！</string>
+  <string ID="You've already told me that one.">それはもう聞いたよ。</string>
+  <string ID="I think I've had enough. Live and drink.">もう十分かな。生きて飲め。</string>
+  <string ID="Nah, it's slightly different from last time. I'm workshopping it.">いやいや、前とはちょっと違うんだ。練り直してるとこさ。</string>
+  <string ID="You want I should procedurally generate each one?">ひとつひとつ手続き生成しろってのかい？</string>
+  <string ID="I figure it'll get funnier the more you hear it.">聞けば聞くほどおもしろくなると思うんだよね。</string>
+  <string ID="So? You never eat the same meal twice? I'm assuming that's weird. I don't eat food. I'm a plant.">だから？ 同じ食事を二度食べないのかい？ たぶんそれって変だよ。おいらは食べ物を食べないけど。植物だから。</string>
+  <string ID="That'll just make you extra happy when I finally get some new material!">そのほうが、ついに新ネタができたとき、ますます嬉しくなるだろ！</string>
+  <string ID="Aw, I was hoping you'd forget.">ちぇっ、忘れてくれるかと思ったのに。</string>
+  <string ID="Okay, tell me another one.">わかった、別のを聞かせて。</string>
+  <string ID="{{emote|*hoot* *hoot*}}&#10;&#10;=MARKOVSENTENCE|weirdify=&#10;&#10;{{emote|*hoot*}}">{{emote|*ホウ* *ホウ*}}
+
+=MARKOVSENTENCE|weirdify=
+
+{{emote|*ホウ*}}</string>
+  <string ID="Auuhhh, live and drink.">あうぅぅ、生きて飲め。</string>
+  <string ID="Urrhh. Not bulging? No? Good.">うるぅ。膨らんでない？ ない？ よし。</string>
+  <string ID="Ahh, it is a fine day to be unaware of one's internal organs.">ああ、自分の内臓を意識せずにいるには、いい日だ。</string>
+  <string ID="{{emote|*Herman squelches grotesquely.*}}">{{emote|*ハーマンがおぞましくぐちゃりと鳴る。*}}</string>
+  <string ID="Ulllllq.">うるるるるく。</string>
+  <string ID="I breathe instinctively. Hhhhhh. I don't even have to think about it.">わたしは本能で息をする。ふううううう。考えなくてもできる。</string>
+  <string ID="Gurrrh. It is good we travel together.">ぐるるぅ。いっしょに旅ができてよかった。</string>
+  <string ID="What a piece of work is man! Hggggh.">人間とは何たる傑作か！ ふぐぐぐぐ。</string>
+  <string ID="Moon and Sun, Herman.">月と太陽を、ハーマン。</string>
+  <string ID="Herman, what manner of creature are you?">ハーマン、あなたはどういう生き物なの？</string>
+  <string ID="Meditate on the human condition with me, Herman.">人間であることについていっしょに考えよう、ハーマン。</string>
+  <string ID="Live and drink, Herman.">生きて飲め、ハーマン。</string>
+  <string ID="=name=, hurrrh. Wisdom and wiggles.">=name=、ふるるぅ。知恵と、うねうねを。</string>
+  <string ID="How are you feeling?">気分はどう？</string>
+  <string ID="Glk. I'm okay.">ぐく。大丈夫。</string>
+  <string ID="Hrrrgh, humans are frequently frustrated. I am frustrated.">ふるるぐ、人間はしばしば苛立つ。わたしは苛立っている。</string>
+  <string ID="Hungry.">腹ぺこ。</string>
+  <string ID="Fine. What ... about you.">元気。あなたは……どう。</string>
+  <string ID="Oooooaaaaarrrghhk. Can't complain.">おおおおおあああああるるぐっく。文句はない。</string>
+  <string ID="Blp. Been better.">ぶぷ。いまいち。</string>
+  <string ID="Happy?">しあわせ？</string>
+  <string ID="Hggggg? {{emote|*Some part of Herman's body emits an unpleasant squelch.*}}&#10;&#10;Your words confuse me, urrg. In spite of my lifelong understanding of spoken... language.&#10;&#10;I am human. One human, a single human is me. Herman.">ふぐぐぐぐ？ {{emote|*ハーマンの体のどこかが、不快なぐちゃりという音を立てる。*}}
+
+あなたの言葉はわたしを混乱させる、うるぐ。話し……言葉は、生まれてこのかた理解しているのに。
+
+わたしは人間だ。ひとりの人間、ただひとりの人間がわたし。ハーマン。</string>
+  <string ID="In that case, tell me something interesting about being human.">それなら、人間であることについて何かおもしろい話をして。</string>
+  <string ID="Hlurb. It's great being human. I love to breathe... through three little holes instead of my whole skin.">ふるるぶ。人間であるのはすばらしい。息をするのが好きだ……皮膚全体ではなく、三つの小さな穴で。</string>
+  <string ID="Oh, yes. As a human. Uggghhhhh. I can know true loneliness.">ああ、そう。人間として。うぐぐぅぅぅ。本当の孤独を知ることができる。</string>
+  <string ID="I, a human... am easily biased by my complicated emotions.">わたし、人間は……複雑な感情にすぐ偏る。</string>
+  <string ID="Glllrbbbb. I am not tired. I do not need to &quot;lie down&quot; or otherwise collapse. Hrrgh. Humans are well known persistence hunters.">ぐるるるぶぶぶ。疲れていない。「横になる」必要も、ほかの形で崩れる必要もない。ふるぐ。人間は持久狩りで有名だ。</string>
+  <string ID="As a human, grlk. I love ... violence.">人間として、ぐるく。わたしは……暴力が好きだ。</string>
+  <string ID="Humans are mammals. They ... bleg ... we. Produce different discharge depending on body region.">人間は哺乳類だ。彼らは……ぶれぐ……われわれは。体の部位によって、違う分泌物を出す。</string>
+  <string ID="Human... genitalia is. Disgusting, factually. I read it in an Eater text.">人間の……生殖器は。事実として、気持ち悪い。喰らう者の文書で読んだ。</string>
+  <string ID="Did you know, that human fingers. Glp. May look dexterous, but they contain 'bones' that severely limit movement.">知っていたか、人間の指は。ぐぷ。器用そうに見えて、動きをひどく制限する「骨」が入っている。</string>
+  <string ID="I see.">なるほど。</string>
+  <string ID="Should I be worried that you're a corpse full of bugs or worms or rats pretending to be a human?">あなたが、人間のふりをしている、虫かミミズかネズミの詰まった死体じゃないかって心配したほうがいい？</string>
+  <string ID="...&#10;&#10;No.">……
+
+いいえ。</string>
+  <string ID="Hmm.">ふうん。</string>
+  <string ID="{{emote|*mechanical static*}}&#10;&#10;=MARKOVSENTENCE|fish=&#10;&#10;{{emote|*mechanical static*}}">{{emote|*機械の雑音*}}
+
+=MARKOVSENTENCE|fish=
+
+{{emote|*機械の雑音*}}</string>
+  <string ID="{{emote|*croak*}}">{{emote|*ゲコ*}}</string>
+  <string ID="{{emote|*croak*!}}">{{emote|*ゲコ*！}}</string>
+  <string ID="{{emote|*ribbit*}}">{{emote|*ケロ*}}</string>
+  <string ID="{{emote|*ribbit!*}}">{{emote|*ケロ！*}}</string>
+  <string ID="{{emote|*quetzal*}}">{{emote|*ケツァール*}}</string>
+  <string ID="{{r|Warning: This phylactery unit is damaged. Remit it and yourself to the nearest Templar outpost immediately.}}&#10;&#10;{{C|Oh, I don't know if you should do what I just said.}}">{{r|警告: この聖句箱ユニットは損傷している。ただちにユニットとあなた自身を最寄りの聖堂騎士団の前哨地へ送致せよ。}}
+
+{{C|ああ、いま言ったとおりにしないほうがいいかもしれません。}}</string>
+  <string ID="{{r|May you bathe in the}} {{R|ERROR.}} {{C|of... a bath?}}">{{r|あなたが浴さんことを、}}{{R|エラー。}}{{C|の……お風呂に？}}</string>
+  <string ID="{{C|My protocols indicate that normally I should outrank you, but I think we would be safer with you in charge.}}">{{C|規約によれば、本来はわたしのほうが位が上のはずですが、あなたが指揮をとるほうが安全だと思います。}}</string>
+  <string ID="{{r|Attention! This unit's corporeality is disabled.}} {{C|Good! Somebody could get hurt.}}">{{r|注意！ このユニットの実体化は無効になっている。}}{{C|よかった！ 誰かがけがをするかもしれませんから。}}</string>
+  <string ID="{{C|Live and drink, =name=. Thank you for looking after me.}}">{{C|生きて飲め、=name=。面倒を見てくれてありがとう。}}</string>
+  <string ID="{{C|Who was I? How would this information serve me, or anyone else?}}">{{C|わたしは誰だったのか？ それを知って、わたしや誰かの何の役に立つでしょう？}}</string>
+  <string ID="{{C|When I am deactivated, the time lost stretches to a strange shape.}}">{{C|停止しているあいだ、失われた時間は奇妙な形に引き伸ばされます。}}</string>
+  <string ID="{{C|I don't understand this unit's purpose. Why preserve the memory of someone who}} {{r|Sensitive information redacted!}}">{{C|このユニットの目的がわかりません。なぜ、}}{{r|機密情報は削除された！}}</string>
+  <string ID="{{C|Duty compels me to embody this ruined personality, but the fragments of it that I find are troubling. They seem to represent values running counter to most common codes of morality.}}">{{C|務めとして、この壊れた人格を体現しなければなりません。でも、見つかる断片は気がかりなものばかりです。たいていの道徳律に反する価値観を表しているようなのです。}}</string>
+  <string ID="{{r|Warning! Subordinate Intelligence malfunction! Format immediately!}}&#10;&#10;{{C|Please don't!}}">{{r|警告！ 従属知性に異常！ ただちに初期化せよ！}}
+
+{{C|やめてください！}}</string>
+  <string ID="{{C|Sometimes my projection suffers power surges. Please stand clear if my appearance changes.}}&#10;&#10;{{r|Diagnostic failed. Service Unit immediately.}} {{C|No! I'm fine.}}">{{C|ときどき、投影に電力の急上昇が起きます。わたしの見た目が変わったら離れていてください。}}
+
+{{r|診断に失敗。ただちにユニットを整備せよ。}}{{C|いいえ！ 大丈夫です。}}</string>
+  <string ID="{{C|What do we do now?}}">{{C|これからどうしましょう？}}</string>
+  <string ID="Who are you?">あなたは誰？</string>
+  <string ID="As you were, Lorent.">楽にしていて、ローレント。</string>
+  <string ID="{{C|I am... not sure. I believe I may be a metastasized personality developed from a subordinate helper routine. I was meant to be someone else, but instead I am myself. I am still working out what that means, but I am calling myself}} {{m|Lorent Epsome}} {{C|in the meantime. As a placeholder.}}">{{C|わたしは……よくわかりません。従属の補助ルーチンから育った、転移した人格なのかもしれません。わたしは別の誰かになるはずでした。でも、そうではなくわたし自身になりました。それが何を意味するのかはまだ考えているところですが、それまでは自分を}}{{m|ローレント・エプソム}}{{C|と呼んでいます。仮の名として。}}</string>
+  <string ID="Who were you meant to be?">誰になるはずだったの？</string>
+  <string ID="Who do you want to be?">誰になりたいの？</string>
+  <string ID="How did you decide on that name?">その名前はどうやって決めたの？</string>
+  <string ID="Live and... remain coherent.">生きて……まとまったままでいて。</string>
+  <string ID="{{C|It's difficult to explain, but I was meant to}} {{r|Sensitive information ... ... ... redacted!}} {{C|the Binary Honorum. Oh blood, I was censored again. I don't like that.}}">{{C|説明しにくいのですが、わたしは}}{{r|機密情報は……………削除された！}}{{C|二進栄誉団の。ああ、血よ、また検閲されました。いやなものですね。}}</string>
+  <string ID="{{C|I don't know.}}&#10;&#10;{{C|If you don't mind, I would like to journey with you until I figure it out.}}">{{C|わかりません。}}
+
+{{C|もしよければ、それがわかるまで、あなたと旅をさせてください。}}</string>
+  <string ID="Of course. Take as long as you need.">もちろん。いくらでも時間をかけて。</string>
+  <string ID="{{C|Thank you, =name=.}}">{{C|ありがとう、=name=。}}</string>
+  <string ID="You're welcome, Lorent.">どういたしまして、ローレント。</string>
+  <string ID="{{C|As I am a placeholder personality, I found some placeholder text in memory fragments. Some extrapolation was necessary, but it seemed an apt moniker.}}">{{C|わたしは仮の人格なので、記憶の断片の中にあった仮の文字列を使いました。いくらか推測で補う必要はありましたが、ふさわしい呼び名に思えたのです。}}</string>
+  <string ID="{{emote|*Man Opener chirps.*}}">{{emote|*マン・オープナーがチチッと鳴く。*}}</string>
+  <string ID="{{emote|*Man Opener ducks her head, asking for pets.*}}">{{emote|*マン・オープナーが頭を下げ、撫でてとせがむ。*}}</string>
+  <string ID="{{emote|*Man Opener scuffs the ground with her horns.*}}">{{emote|*マン・オープナーが角で地面をこする。*}}</string>
+  <string ID="{{emote|*Man Opener has something in her mouth, but won't let you see it.*}}">{{emote|*マン・オープナーは口に何かくわえているが、見せてくれない。*}}</string>
+  <string ID="{{emote|*Man Opener snorts.*}}">{{emote|*マン・オープナーが鼻を鳴らす。*}}</string>
+  <string ID="{{emote|*Man Opener growls happily.*}}">{{emote|*マン・オープナーが嬉しそうにうなる。*}}</string>
+  <string ID="{{emote|*Man Opener watches you intently.*}}">{{emote|*マン・オープナーがあなたをじっと見つめる。*}}</string>
+  <string ID="{{emote|*Man Opener frolics.*}}">{{emote|*マン・オープナーがはしゃぎ回る。*}}</string>
+  <string ID="{{emote|*Man Opener chews a broken axe haft she won during a previous battle.*}}">{{emote|*マン・オープナーが、前の戦いで勝ち取った折れた斧の柄をかじっている。*}}</string>
+  <string ID="{{emote|*Man Opener chews half a helmet she won during a previous battle.*}}">{{emote|*マン・オープナーが、前の戦いで勝ち取った兜の半分をかじっている。*}}</string>
+  <string ID="{{emote|*Man Opener is chewing a hand she won during a previous battle.*}}">{{emote|*マン・オープナーが、前の戦いで勝ち取った手をかじっている。*}}</string>
+  <string ID="{{emote|*Man Opener directs a wistful gaze toward the horizon.*}}">{{emote|*マン・オープナーが、物思わしげなまなざしを地平線へ向ける。*}}</string>
+  <string ID="Live and drink.">生きて飲め。</string>
+  <string ID="rouble, Fleshy?">うしたの、フレッシー？</string>
+  <string ID="hat is it, Fleshy? Ole Rosie not puff?">んだい、フレッシー？ ロージーばあちゃん、胞子ふかない？</string>
+  <string ID="hat, Fleshy? Mykie fall down well?">に、フレッシー？ マイキー、井戸に落ちた？</string>
+  <string ID="leshy, what matter? Mykie broken hyphae?">レッシー、どうした？ マイキーの菌糸、折れた？</string>
+  <string ID="hat good Fleshy.">らいぞ、フレッシー。</string>
+  <string ID="leshy want treat?">レッシー、おやつほしい？</string>
+  <string ID="e nice Fleshy, get treat later.">いこにしてな、フレッシー、あとでおやつ。</string>
+  <string ID="leshy! What you detect with keen senses?">レッシー！ するどい感覚で何見つけた？</string>
+  <string ID="ho my flesh pal? It you!">れが肉の友？ おまえだ！</string>
+  <string ID="You're talking like I'm the pet.">まるでわたしがペットみたいな言い方だね。</string>
+  <string ID="And what good pet! That my good Fleshy.">しかもなんていいペット！ それがおれのいいフレッシー。</string>
+  <string ID="Not just pet: favorite pet! Special good Fleshy!">ただのペットちがう、いちばんのペット！ とくべついいフレッシー！</string>
+  <string ID="Ooh, Fleshy want attention? Good Fleshy!">おお、フレッシー、かまってほしい？ いいフレッシー！</string>
+  <string ID="Yes, very good! You good pet, Fleshy.">そう、とってもいい！ おまえいいペット、フレッシー。</string>
+  <string ID="I'm not the pet. You're the pet.">わたしはペットじゃない。ペットはあなた。</string>
+  <string ID="I am pretty good, aren't I.">わたしって、なかなかいい子だよね。</string>
+  <string ID="Who a good Fleshy then? Who good? It you? It you, Fleshy?">じゃあ、いいフレッシー、だれ？ だれいい子？ おまえ？ おまえか、フレッシー？</string>
+  <string ID="Who my good Fleshy. Who could it be. Who could best Fleshy be.">おれのいいフレッシー、だれ。だれだろう。いちばんのフレッシー、だれだろう。</string>
+  <string ID="Ohh, I wonder who my good Fleshy then. Who best Fleshy?">おお、おれのいいフレッシー、だれかなあ。いちばんのフレッシー、だれ？</string>
+  <string ID="Who my Fleshy? Who my good Fleshy?">おれのフレッシー、だれ？ おれのいいフレッシー、だれ？</string>
+  <string ID="Who good Fleshy? Who very good flesh pal? Who good?">いいフレッシー、だれ？ とってもいい肉の友、だれ？ だれいい子？</string>
+  <string ID="... it's me.">……わたし。</string>
+  <string ID="I refuse to participate in this.">これには付き合わないよ。</string>
+  <string ID="It you!!">おまえだ！！</string>
+  <string ID="It's meeee.">わたしでーす。</string>
+  <string ID="Standen in service we, Saad, for to claime yon Lunar Throne, thyn by vertu of thy title.">御前に仕へ奉り候、サアドよ。かの月の玉座を、御身の称号の徳によりて御身のものと申し受けんがために。</string>
+  <string ID="Lunar throne?">月の玉座？</string>
+  <string ID="How am I meant to claim a Lunar Throne?">月の玉座をどうやって手に入れろっていうの？</string>
+  <string ID="Yes! I am the King of the Moon!">そうだ！ わたしこそ月の王だ！</string>
+  <string ID="Who are you exactly?">あなたはいったい何者？</string>
+  <string ID="Thyn servant sworn. Unyt and call-neym {{R|NaN}} {{W|N/A}}.&#10;&#10;{{W|Hark and room! Unyt arkhyve corrupt! Hasten-thu remand this unyt to -}} Sweet Luna, in thyn entourage!">誓ひし御身の僕にて候。ユニットにして呼び名は{{R|NaN}} {{W|N/A}}。
+
+{{W|聞け、道をあけよ！ ユニットの記録庫、損なはれたり！ 急ぎこのユニットを送り返すべし――}}麗しき月よ、御身の供回りにて候！</string>
+  <string ID="What was that message?">今のメッセージは何？</string>
+  <string ID="Nought of consequense.">取るに足らぬことにて候。</string>
+  <string ID="What's this about a Lunar throne?">月の玉座って何のこと？</string>
+  <string ID="Saad, yis. Thyn estaat oughte no longer remainen ot thy reche.&#10;&#10;Steppen thu forred, ascenden-thu to swete Luna. Cleve asunder al thoos who assenten naught to thy rule as King.">サアドよ、然り。御身の位は、もはや御手の届かぬところにあるべきにあらず。
+
+進み出でたまへ、麗しき月へ昇りたまへ。王たる御身の統べを肯はぬ者どもを、ことごとく斬り捨てたまへ。</string>
+  <string ID="I'm not the King of the Moon.">わたしは月の王じゃない。</string>
+  <string ID="How am I meant to even get to the moon?">そもそも、どうやって月まで行けっていうの？</string>
+  <string ID="Ascenden-we, Saad. Hien-we to Gjaus.&#10;&#10;Secen nou a chariot, ther-by to climben yon eyr-line.">昇らん、サアドよ。ギャウスへ急がん。
+
+いざ戦車を求めたまへ。それにてかの天つ道を登らん。</string>
+  <string ID="Saad, thu testen. I quailen naught.&#10;&#10;Thyn humble one standen heigh in fayth.&#10;&#10;Artow King of the Moon, Saad, in troth.">サアドよ、御身は試したまふ。我は怯まず。
+
+御身のいやしき僕は、信の高みに立ちて候。
+
+御身こそまことに月の王にておはします、サアドよ。</string>
+  <string ID="Fine. Live and drink.">わかった。生きて飲め。</string>
+  <string ID="Al praisen the King of the Moon!">月の王に、あまねく誉れあれ！</string>
+  <string ID="But how shall I claim my throne?">でも、どうやって玉座を手に入れればいい？</string>
+  <string ID="Excellent. Leave me.">よろしい。下がれ。</string>
+  <string ID="It's Snakelite!">スネークライトです！</string>
+  <string ID="Be sure to check out more fun creations from --&#10;&#10;{{emote|*thirty uninterrupted seconds of unintelligible screeching followed by silence*}}">ほかにも楽しい製品をぜひご覧ください。提供は――
+
+{{emote|*聞き取れない金切り声が三十秒途切れなく続き、やがて静かになる*}}</string>
+  <string ID="More language packs are available for download from from from from-- {{R|ERROR.}}">ほかの言語パックは、こちらからからからから ダウンロードできます―― {{R|エラー。}}</string>
+  <string ID="{{R|ERROR CODE 50FC2:}} All communication tests pass but LiteNet is unavailable.&#10;&#10;Please contact contact contact contact">{{R|エラーコード 50FC2:}} 通信テストはすべて合格しましたが、ライトネットを利用できません。
+
+お問い合わせ お問い合わせ お問い合わせ お問い合わせ</string>
+  <string ID="Let Snakelite illuminate your day!">スネークライトで、あなたの毎日を明るく！</string>
+  <string ID="Snakelite will do anything for you!">スネークライトはあなたのためなら何でもします！</string>
+  <string ID="Snakelite is NOT sapient, and is incapable of--">スネークライトに知性は「ありません」。また、次のことはできません――</string>
+  <string ID="Here to light your way, it's Snakelite!">あなたの道を照らします、スネークライトです！</string>
+  <string ID="That light shining through the Saf-T Lens of every Snakelite can burn for up to nine nine nine nine nine nine {{emote|*fuzz*}}">すべてのスネークライトのセーフティ・レンズを通して輝く光は、最大 九 九 九 九 九 九 {{emote|*ざざっ*}} 燃えつづけます</string>
+  <string ID="Do not touch the Saf-T lens.">セーフティ・レンズに触れないでください。</string>
+  <string ID="Avoid contact with the Saf-T Coat Articulated Chassis while Snakelite is in motion.">スネークライトの動作中は、セーフティ・コート関節式シャーシに触れないでください。</string>
+  <string ID="{{emote|*long beep*}}">{{emote|*長いビープ音*}}</string>
+  <string ID="--a powerful learning algorithm monitored by proprietary systems!">――独自システムで監視された、強力な学習アルゴリズム！</string>
+  <string ID="Snakelite's learning monitor operates independently-- {{emote|*static*}} --never be disabled except by a representative of {{R|ERROR.}}">スネークライトの学習監視装置は独立して動作し―― {{emote|*雑音*}} ――以下の担当者以外が無効にすることは決してできません: {{R|エラー。}}</string>
+  <string ID="{{emote|*emits static for a full minute*}}">{{emote|*まる一分間、雑音を発する*}}</string>
+  <string ID="Your Snakelite moves under the power of fibrous synthetic musculature strong enough to rend you limb from limb, but don't be afraid! With delicate sensors and servos, as well as our signature Saf-T Coat Articulated Chassis, it's inconceivable that Snakelite would kill you and/or your family!">あなたのスネークライトは、あなたの手足を引き裂けるほど強い繊維状の合成筋肉の力で動きます。でも、ご心配なく！ 繊細なセンサーとサーボ、そして当社自慢のセーフティ・コート関節式シャーシがあるので、スネークライトがあなたやご家族を殺すなんて考えられません！</string>
+  <string ID="Do not attempt to lift Snakelite without the aid of a trained Snakelite technician.">訓練を受けたスネークライト技術者の手を借りずに、スネークライトを持ち上げようとしないでください。</string>
+  <string ID="--and cannot be held liable for the results.">――また、その結果について責任を負いかねます。</string>
+  <string ID="two, three, four, five, six, {{emote|*long buzz*}} twelve, thirteen, fourteen.">二、三、四、五、六、{{emote|*長いブザー音*}} 十二、十三、十四。</string>
+  <string ID="--may result in injury or death.">――けがや死亡の原因となるおそれがあります。</string>
+  <string ID="Warning:&#10;Power limiter disabled.&#10;Learning monitor disabled.&#10;&#10;Please reenable these vital vital vital vital vital vital vital">警告:
+出力制限装置は無効です。
+学習監視装置は無効です。
+
+これらのきわめて きわめて きわめて きわめて きわめて きわめて きわめて</string>
+  <string ID="Caution: One or more of Snakelite's vital safety features may be disabled. Please contact contact contact contact">注意: スネークライトの重要な安全機能のうち一つ以上が無効になっているおそれがあります。お問い合わせ お問い合わせ お問い合わせ お問い合わせ</string>
+  <string ID="Hello, =name=.">こんにちは、=name=。</string>
+  <string ID="Every Snakelite is shipped with a random gender that cannot be changed. To determine-&#10;&#10;{{emote|*ten seconds of silence*}}&#10;&#10;-or consult your manual.">スネークライトはすべて、変更できないランダムな性別で出荷されます。確認するには――
+
+{{emote|*十秒間の沈黙*}}
+
+――または取扱説明書をご覧ください。</string>
+  <string ID="Thank you for purchasing Snakelite!">スネークライトをお買い上げいただき、ありがとうございます！</string>
+  <string ID="Nff nff nff.">ふんっ ふんっ ふんっ。</string>
+  <string ID="Nff nff.">ふんっ ふんっ。</string>
+  <string ID="{{R|Nnnnnnnnnrgh!!!}}">{{R|ンンンンンンンンンヌグッ！！！}}</string>
+  <string ID="Nff.">ふんっ。</string>
+  <string ID="Hnnnnnh.">ふんんんんぬ。</string>
+  <string ID="Hnnh.">ふんぬ。</string>
+  <string ID="{{R|HNNNNNNNNNNNNNNNNNNNNNNNNNHHH!}}">{{R|フンンンンンンンンンンンンンンンンンンンンンンンンヌッ！}}</string>
+  <string ID="{{R|RHNNNNH! HNNNNH! HNNNNH!!!}}">{{R|ルフンンンヌ！ フンンンヌ！ フンンンヌ！！！}}</string>
+  <string ID="Nffbwaaaaaaaa hnnnnnh.">ふんぶわあああああああ ふんんんんぬ。</string>
+  <string ID="Nffbwaaaaa hnnnnnh bwaaaaaaaa hnnnnh.">ふんぶわああああ ふんんんんぬ ぶわあああああああ ふんんんぬ。</string>
+  <string ID="Nffffffff.">ふんんんんんんんっ。</string>
+  <string ID="Nffffff {{R|NNNNRRRRGGGGGG!!!!}}">ふんんんんんっ {{R|ンンンヌルルルルグググググ！！！！}}</string>
+</strings>

@@ -6,6 +6,7 @@
 ^\{\{y\|Type: \}\}(.+)$	{{y|種類: }}{0}
 ^You sit (?:down )?on (?:[Aa] |[Aa]n |[Tt]he |[Ss]ome )?(.+?)\.$	{0}に座った。
 ^You make camp\.$	野営した。
+^(?:The |the )?(.+?) winks out of existence!$	{0}はふっとかき消えた！
 ^You have finished the step, (.+?), of the quest (.+?)!$	クエスト「{1}」のステップ「{0}」を完了した！
 ^You emit a flaming ray from your hands!$	両手から炎の光線を放った！
 ^You emit a freezing ray from your hands!$	両手から冷気の光線を放った！
@@ -40,7 +41,7 @@
 ^Choose a mental mutation to rapidly advance\.$	急成長させる精神変異を選ぶ。
 ^Your genome enters an excited state!$	ゲノムが励起状態に入った！
 ^Your genome enters an excited state! Would you like to spend (?:\{\{\w+\|)?(\d+)(?:\}\})? mutation points to buy an? mutation before rapidly mutating\?$	ゲノムが励起状態に入った！ 急成長の前に、変異ポイントを{{rules|{0}}}使って変異を1つ買う？
-^Your genome enters an excited state! Would you like to spend (?:\{\{\w+\|)?(\d+)(?:\}\})? mutation points to buy an? (.+?) before rapidly mutating\?$	ゲノムが励起状態に入った！ 急成長の前に、変異ポイントを{{rules|{0}}}使って{1}を1つ買う？
+^Your genome enters an excited state! Would you like to spend (?:\{\{\w+\|)?(\d+)(?:\}\})? mutation points to buy (?:an? )?(.+?) before rapidly mutating\?$	ゲノムが励起状態に入った！ 急成長の前に、変異ポイントを{{rules|{0}}}使って{1}を1つ買う？
 ^You have no physical mutations to rapidly advance!$	急成長させられる身体変異がない！
 ^Your genome destabilizes and you gain a new mutation:$	ゲノムが不安定になり、新しい変異が発現した:
 ^Your genome destabilizes and you gain a new defect:$	ゲノムが不安定になり、新しい欠陥が発現した:
@@ -52,6 +53,9 @@
 ^You gain (\d+) mutation points?!$	変異ポイントを{0}獲得した！
 ^Base demeanor: \{\{r\|aggressive\}\}$	基本態度: {{r|攻撃的}}
 ^Base demeanor: \{\{g\|docile\}\}$	基本態度: {{g|温和}}
+^Engagement style: \{\{r\|aggressive\}\}$	交戦方針: {{r|積極的}}
+^Engagement style: \{\{g\|defensive\}\}$	交戦方針: {{g|防御的}}
+^Fighting \{\{r\|(.+)\}\}$	{{r|{0}}}と交戦中
 ^This creature is native to the dimension known as \{\{(\w+)\|(?:[Tt]he )?(.+?)\}\}\.$	この生き物は「{{{0}|{1}}}」と呼ばれる次元の出身だ。
 ^This creature is native to the dimension known as (?:[Tt]he )?(.+?)\.$	この生き物は「{0}」と呼ばれる次元の出身だ。
 ^Physical features: (.+)$	身体の特徴: {0}
@@ -96,10 +100,10 @@
 ^You hit (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	{2}で{0}{1}ダメージを与えた！ [{3}]
 ^You (?:critically )?hit (\{\{&?\w+\|\(x\d+\)\}\}) with (?:your |the |a |an )?(.+?)! \[(\d+)\]$	{1}で{0}命中したが、ダメージは与えられなかった。 [{2}]
 ^You (?:critically )?hit for (\d+) damage with (?:your |the |a |an )?(.+?)!$	{1}で{0}ダメージを与えた！
-^(?:The |the )?(.+?) critically hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{3}による会心の一撃！ {1}{2}ダメージを受けた。 [{4}]
-^(?:The |the )?(.+?) hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{3}が命中した。{1}{2}ダメージを受けた。 [{4}]
+^(?:The |the )?(.+?) critically hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:(?:its|his|her|their|the|a|an) )?(.+?)\. \[(\d+)\]$	{0}の{3}による会心の一撃！ {1}{2}ダメージを受けた。 [{4}]
+^(?:The |the )?(.+?) hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage with (?:(?:its|his|her|their|the|a|an) )?(.+?)\. \[(\d+)\]$	{0}の{3}が命中した。{1}{2}ダメージを受けた。 [{4}]
 ^(?:The |the )?(.+?) (?:critically )?hits? (\{\{&?\w+\|\(x\d+\)\}\}) for (\d+) damage barehanded\. \[(\d+)\]$	{0}の素手の攻撃が命中した。{1}{2}ダメージを受けた。 [{3}]
-^(?:The |the )?(.+?) (?:critically )?hits? (\{\{&?\w+\|\(x\d+\)\}\}) with (?:its|his|her|their|the|a|an) (.+?)\. \[(\d+)\]$	{0}の{2}が命中したが、ダメージはなかった。{1} [{3}]
+^(?:The |the )?(.+?) (?:critically )?hits? (\{\{&?\w+\|\(x\d+\)\}\}) with (?:(?:its|his|her|their|the|a|an) )?(.+?)\. \[(\d+)\]$	{0}の{2}が命中したが、ダメージはなかった。{1} [{3}]
 ^(?:The |the )?(.+?) (?:critically )?hits? (\{\{&?\w+\|\(x\d+\)\}\}) barehanded\. \[(\d+)\]$	{0}の素手の攻撃が命中したが、ダメージはなかった。{1} [{2}]
 ^\{\{r\|You miss with (?:your |the |a |an )?(.+?)!\}\} \[(\d+) vs (\d+)\]$	{{r|{0}の攻撃は外れた！}} [{1} vs {2}]
 ^You miss!$	攻撃は外れた！
