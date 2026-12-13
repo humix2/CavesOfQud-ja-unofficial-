@@ -1,0 +1,724 @@
+# 領域（elements）の語。形の決まり:
+#   adjectives: 名詞の前に付く形 / nouns・nounsPlural・materials・quality・ruinDescription: 名詞
+#   babeTrait: 「〜て」で終わる（「=babeTrait=、産着にくるまれた赤子」「=babeTrait=いる姿」）
+#   inspirationsVerbPhrase・mythicalEvent: 文末の過去形 / practices: 終止形（「〜こと」「〜夢」につなぐ）
+#   murdermethods: 「〜て」「〜で」で終わる（「首領を=murdermethods=殺した」）
+#   mythicalBattleVista: 「、」の前に置く副詞句（=var= は形容詞）
+#   ravaging: 「AとBの〜」に続く過去形の句 / ruinReason: 「あまりにも〜ため」に入る過去形
+#   weddingConditions: 「、」の前に置く副詞句
+#   nouns の並びは遺物の種類の判定にも使うので、英語と同じ数・同じ順で書く
+
+@@@ elements.chance.adjectives
+幸運の
+でたらめな
+気まぐれな
+運命の
+僥倖の
+まじないのかかった
+いかさまの
+呪われた
+祝福された
+@@@ elements.chance.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.chance.inspirationsVerbPhrase
+地の裂け目に落ちながら、万に一つの幸運で生き延びた
+投げた硬貨が十回続けて表を出すのを見た
+自分が=^:practices.!random=夢を見た
+@@@ elements.chance.materials
+偶然そのもの
+銅
+運
+運命
+銀
+金
+白金
+@@@ elements.chance.murdermethods
+=^:materials.!random=でできた=^:nouns.!random=で
+硬貨を投げ、その結果しだいで相手か自分のどちらかが死ぬと取り決めて
+弾を一発だけ込めた回転式拳銃で
+@@@ elements.chance.mythicalBattleVista
+=var=前兆を占ったのち
+@@@ elements.chance.mythicalEvent
+どの家でも=var=が見つかった
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.chance.nouns
+=spice:numbers.!random=面のさいころ
+硬貨
+吉兆
+凶兆
+しるし
+お守り
+運命の器
+@@@ elements.chance.nounsPlural
+=spice:numbers.!random=面のさいころ
+硬貨
+吉兆
+凶兆
+しるし
+お守り
+運命の器
+@@@ elements.chance.practices
+=spice:numbers.!random=面のさいころを振る
+硬貨を投げる
+物事の成り行きを運に任せる
+骨を投げて未来を占う
+鳥の飛び方から吉凶を読む
+@@@ elements.chance.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.chance.ravaging
+家々のうちどれを壊すかを、さいころを振って決めた
+@@@ elements.chance.ruinDescription (文字列)
+ひどい不運
+@@@ elements.chance.ruinReason (文字列)
+凶兆に満ちていた
+@@@ elements.chance.weddingConditions
+でたらめに伴侶を選んだのち
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.circuitry.adjectives
+アナログの
+デジタルの
+論理の
+電池の
+電算化された
+電気の
+配線された
+銅めっきの
+巻かれた
+@@@ elements.circuitry.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.circuitry.inspirationsVerbPhrase
+電算化された自分自身に出会った
+自分が=^:practices.!random=夢を見た
+@@@ elements.circuitry.materials
+導線
+銅
+ケイ素
+回路
+電流
+論理
+ダイオード
+トランジスタ
+コンデンサ
+コイル
+真空管
+@@@ elements.circuitry.murdermethods
+=^:materials.!random=でできた=^:nouns.!random=で
+悪意あるはんだ付けで
+何百もの=^:nounsPlural.!random=に配線でつないで
+ゼロで割って
+@@@ elements.circuitry.mythicalBattleVista
+=var=機械の中で
+@@@ elements.circuitry.mythicalEvent
+どの家でも=var=が灯った
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.circuitry.nouns
+回路基板
+回路
+論理ゲート
+電球
+電池
+真空管
+オシロスコープ
+@@@ elements.circuitry.nounsPlural
+回路基板
+回路
+論理ゲート
+電球
+電池
+真空管
+オシロスコープ
+@@@ elements.circuitry.practices
+=spice:elements.!random.nounsPlural.!random=を=spice:elements.!random.nounsPlural.!random=に配線でつなぐ
+@@@ elements.circuitry.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.circuitry.ravaging
+子どもたちをはんだ付けでつなぎ合わせた
+@@@ elements.circuitry.ruinDescription (文字列)
+電気の三日月
+@@@ elements.circuitry.ruinReason (文字列)
+電弧に満ちていた
+@@@ elements.circuitry.weddingConditions
+遠く離れた職場から通信しながら
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.glass.adjectives
+釉をかけた
+色ガラスの
+透きとおった
+虹色にきらめく
+@@@ elements.glass.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.glass.inspirationsVerbPhrase
+川面に映る自分の姿を見た
+自分が=^:practices.!random=夢を見た
+@@@ elements.glass.materials
+ガラス
+砂
+@@@ elements.glass.murdermethods
+プリズムに閉じ込めて
+=^:materials.!random=でできた短剣で
+@@@ elements.glass.mythicalBattleVista
+=var=三日月の幕の下で
+@@@ elements.glass.mythicalEvent
+どの家でも=var=が砕け散った
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.glass.nouns
+プリズム
+ガラス
+鏡
+@@@ elements.glass.nounsPlural
+プリズム
+ガラス
+鏡
+@@@ elements.glass.practices
+鏡をじっと見つめる
+ガラスを色で染める
+ガラスを吹く
+プリズムを土の下に埋める
+@@@ elements.glass.quality
+透きとおった面差し
+砂色の髪
+鏡のような瞳
+誰かを=^:murdermethods.!random=殺したという評判
+@@@ elements.glass.ravaging
+家々のガラスをことごとく打ち砕いた
+@@@ elements.glass.ruinDescription (文字列)
+ガラスの散り敷く小山
+@@@ elements.glass.ruinReason (文字列)
+激しいガラスの嵐に荒らされた
+@@@ elements.glass.weddingConditions
+色ガラスの大聖堂で
+鏡の間で
+巨大なプリズムの中で
+激しいガラスの嵐のさなかに
+
+@@@ elements.ice.adjectives
+凍てつく
+霜の降りた
+氷の
+凍りつく
+氷河の
+冬の
+@@@ elements.ice.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.ice.inspirationsVerbPhrase
+命なきツンドラをひとりで踏破した
+自分が=^:practices.!random=夢を見た
+@@@ elements.ice.materials
+氷
+雪
+霜
+樹氷
+@@@ elements.ice.murdermethods
+=^:nouns.!random=に閉じ込めて
+=^:materials.!random=でできた短剣で
+熱的死の避けられぬ宇宙で生きつづけさせて
+@@@ elements.ice.mythicalBattleVista
+薄く=var=大気の中で
+@@@ elements.ice.mythicalEvent
+あらゆる場所に雪が降った
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.ice.nouns
+氷塊
+小さな氷河
+雪の結晶
+つらら
+@@@ elements.ice.nounsPlural
+氷塊
+小さな氷河
+雪の結晶
+つらら
+@@@ elements.ice.practices
+首まで雪に埋まる
+氷を彫る
+物を氷に閉じ込める
+ツンドラを抜ける修行の旅をする
+雪の中で暮らして皮膚を厚くする
+@@@ elements.ice.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.ice.ravaging
+村々の暖房ランプから油を盗んだ
+@@@ elements.ice.ruinDescription (文字列)
+身を切る強風
+@@@ elements.ice.ruinReason (文字列)
+凍てつく風に荒らされた
+@@@ elements.ice.weddingConditions
+凍える寒さの中で一糸まとわぬ姿で
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.jewels.adjectives
+宝石をちりばめた
+輝く
+まばゆい
+つややかな
+澄んだ光の
+きらめく
+@@@ elements.jewels.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.jewels.inspirationsVerbPhrase
+=^:adjectives.!random==^:nounsPlural.!random=の宝の山に行き当たった
+自分が=^:practices.!random=夢を見た
+@@@ elements.jewels.materials
+宝石
+水晶
+ルビー
+サファイア
+エメラルド
+瑪瑙
+碧玉
+宝玉
+ペリドット
+@@@ elements.jewels.murdermethods
+=^:nouns.!random=に閉じ込めて
+=^:materials.!random=でできた短剣で
+@@@ elements.jewels.mythicalBattleVista
+=var=光を浴びて
+@@@ elements.jewels.mythicalEvent
+=spice:commonPhrases.epic.!random==var=が見つかった
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.jewels.nouns
+宝石
+ルビー
+サファイア
+エメラルド
+瑪瑙
+碧玉
+宝玉
+紫水晶
+ペリドット
+@@@ elements.jewels.nounsPlural
+宝石
+ルビー
+サファイア
+エメラルド
+瑪瑙
+碧玉
+宝玉
+紫水晶
+ペリドット
+@@@ elements.jewels.practices
+宝石で身を飾る
+=spice:jewelry.!random=に宝石をはめ込む
+=^:nounsPlural.!random=を掘り出す
+=^:nounsPlural.!random=をため込む
+@@@ elements.jewels.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.jewels.ravaging
+家々から宝石を残らず奪い去った
+@@@ elements.jewels.ruinDescription (文字列)
+人喰いの晶洞
+@@@ elements.jewels.ruinReason (文字列)
+肉を喰らう晶洞がひしめいていた
+@@@ elements.jewels.weddingConditions
+=^:nounsPlural.!random=と=^:nounsPlural.!random=で身を飾って
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.might.adjectives
+力強い
+巨大な
+支配する
+強大な
+威風堂々たる
+@@@ elements.might.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.might.inspirationsVerbPhrase
+酒場の乱闘に加わった
+頭蓋骨と骨の野を踏み越えた
+自分が=^:practices.!random=夢を見た
+@@@ elements.might.materials
+ゼタクローム
+クリスティール
+鉄
+ダイヤモンド
+骨
+@@@ elements.might.murdermethods
+=^:materials.!random=でできた=^:nouns.!random=で
+首を絞めて
+その一族を皆殺しにして
+@@@ elements.might.mythicalBattleVista
+=var=威容でそびえ立って
+@@@ elements.might.mythicalEvent
+大いなる戦いに勝利した
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.might.nouns
+剣
+鎚矛
+斧
+鉄の籠手
+頭蓋骨
+槌
+柄頭
+兜
+胸当て
+籠手
+長靴
+@@@ elements.might.nounsPlural
+剣
+銃
+鎚矛
+斧
+鉄の籠手
+頭蓋骨
+槌
+柄頭
+骨
+兜
+胸当て
+籠手
+長靴
+@@@ elements.might.practices
+物を粉々に打ち砕く
+頭蓋を叩き割る
+要求を突きつける
+己の意志を押しつける
+敵の嘆きに耳を傾ける
+はかりで品物を量り、結果が気に入らずにはかりを叩き壊す
+@@@ elements.might.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.might.ravaging
+家々を跡形もなく打ち壊した
+嘆きの声をことのほか楽しんだ
+@@@ elements.might.ruinDescription (文字列)
+ごみの山
+@@@ elements.might.ruinReason (文字列)
+砕けた瓦礫であふれていた
+@@@ elements.might.weddingConditions
+敵を=^:murdermethods.!random=殺したのち
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.salt.adjectives
+塩辛い
+塩のきらめく
+干からびた
+@@@ elements.salt.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.salt.inspirationsVerbPhrase
+命なき塩原を踏破し、謎めいた石柱に出くわした
+自分が=^:practices.!random=夢を見た
+@@@ elements.salt.materials
+塩
+塩水
+@@@ elements.salt.murdermethods
+肌から水気を吸い尽くして
+目に塩を注ぎ込んで
+飲み水に毒を入れて
+@@@ elements.salt.mythicalBattleVista
+=var=葉を噛みしめて
+@@@ elements.salt.mythicalEvent
+あらゆる者の口に=var=の味が広がった
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.salt.nouns
+ひとつまみの塩
+ひとしずくの塩水
+香辛料の根
+葉
+@@@ elements.salt.nounsPlural
+塩
+塩水
+香辛料
+葉
+@@@ elements.salt.practices
+料理に味をつける
+水だけで断食する
+@@@ elements.salt.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.salt.ravaging
+畑に塩をまいた
+@@@ elements.salt.ruinDescription (文字列)
+骨まで乾いた砂漠
+@@@ elements.salt.ruinReason (文字列)
+水気という水気を干上がらせられた
+@@@ elements.salt.weddingConditions
+=spice:instancesOf.twoToTen.!random=日のあいだ水を断ったのち
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.scholarship.adjectives
+哲学的な
+聡い
+探究心にあふれた
+@@@ elements.scholarship.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.scholarship.inspirationsVerbPhrase
+孤独のうちに物事の本質を思索した
+自分が=^:practices.!random=夢を見た
+@@@ elements.scholarship.materials
+インク
+ぜんまい仕掛けの道具
+データディスク
+@@@ elements.scholarship.murdermethods
+実存の絶望で満たして
+ぜんまい仕掛けの甲虫を作って放って
+歴史の年代記から書き消して
+@@@ elements.scholarship.mythicalBattleVista
+=var=目を見開いて
+@@@ elements.scholarship.mythicalEvent
+学寮が創設された
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.scholarship.nouns
+羽根ペン
+インク壺
+巻物
+@@@ elements.scholarship.nounsPlural
+羽根ペン
+インク壺
+巻物
+@@@ elements.scholarship.practices
+物事の意味を思索する
+物を測る
+@@@ elements.scholarship.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.scholarship.ravaging
+家々からいちばん賢い子どもたちをさらった
+@@@ elements.scholarship.ruinDescription (文字列)
+データの破損
+@@@ elements.scholarship.ruinReason (文字列)
+焼け焦げた本と腐食したデータディスクであふれていた
+@@@ elements.scholarship.weddingConditions
+お気に入りの論文をそらんじながら
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.stars.adjectives
+輝く
+まばゆい
+光を放つ
+きらめく
+白熱した
+@@@ elements.stars.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.stars.inspirationsVerbPhrase
+夜空に正体の知れぬ物体を見つけた
+流れ星を目にした
+=^:adjectives.!random==^:nounsPlural.!random=の宝の山に行き当たった
+自分が=^:practices.!random=夢を見た
+@@@ elements.stars.materials
+星屑
+隕石
+光の粒
+星明かり
+@@@ elements.stars.murdermethods
+=^:nouns.!random=に閉じ込めて
+=^:materials.!random=でできた短剣で
+その破滅を予言して
+@@@ elements.stars.mythicalBattleVista
+=var=光を浴びて
+@@@ elements.stars.mythicalEvent
+星々が並び、=var=の形の星座をなした
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.stars.nouns
+隕石
+光の粒
+瓶詰めの星
+望遠鏡
+@@@ elements.stars.nounsPlural
+星屑
+隕石
+光の粒
+瓶詰めの星
+望遠鏡
+@@@ elements.stars.practices
+夜空を見つめる
+星々を崇める
+星座を描き写す
+=^:nounsPlural.!random=をため込む
+@@@ elements.stars.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.stars.ravaging
+集落に空から隕石を降らせた
+@@@ elements.stars.ruinDescription (文字列)
+煙を上げる星の露
+@@@ elements.stars.ruinReason (文字列)
+くすぶる星屑に荒らされた
+@@@ elements.stars.weddingConditions
+お気に入りの星の性質をそらんじながら
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.time.adjectives
+永劫の
+果てなき
+周期的な
+律動する
+軌道を巡る
+@@@ elements.time.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.time.inspirationsVerbPhrase
+井戸に落ちて百の生を生きた
+逆さに流れる川に行き当たった
+=^:adjectives.!random==^:nounsPlural.!random=の宝の山に行き当たった
+自分が=^:practices.!random=夢を見た
+@@@ elements.time.materials
+小さな歯車
+時そのもの
+時の織物
+@@@ elements.time.murdermethods
+=^:nouns.!random=に閉じ込めて
+=^:materials.!random=でできた短剣で
+その肉をエントロピーに食らわせて
+@@@ elements.time.mythicalBattleVista
+優美で=var=身のこなしで
+@@@ elements.time.mythicalEvent
+どの家でも=var=が止まった
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.time.nouns
+小さな時計
+気ままに選ばれた一瞬
+砂時計
+原子時計
+@@@ elements.time.nounsPlural
+小さな時計
+人生の忘れられた一秒一秒
+砂時計
+原子時計
+@@@ elements.time.practices
+砂時計の砂が落ちるのを見つめる
+過去と現在と未来を崇める
+時を止める
+=^:nounsPlural.!random=をため込む
+@@@ elements.time.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.time.ravaging
+村々に真夜中の襲撃をかけた
+@@@ elements.time.ruinDescription (文字列)
+ほつれた現実の縁
+@@@ elements.time.ruinReason (文字列)
+よその場所や時代へ通じる迷い門に満ちていた
+@@@ elements.time.weddingConditions
+まる一年続いた式の中で
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって
+
+@@@ elements.travel.adjectives
+異国の
+見知らぬ
+奇妙な
+古びた
+世慣れた
+旅する
+さすらう
+異界の
+@@@ elements.travel.babeTrait
+口いっぱいに=^:materials.!random=をほおばって
+両目に=^:nounsPlural.!random=をのせて
+両手に=^:adjectives.!random==^:nouns.!random=を握りしめて
+@@@ elements.travel.inspirationsVerbPhrase
+巡礼者とパンを分け合った
+聖なる祠へ旅をした
+自分が=^:practices.!random=夢を見た
+@@@ elements.travel.materials
+水
+別れ
+煉瓦
+革
+木
+絹
+紙
+縄
+風
+帆布
+焚き火の灰
+@@@ elements.travel.murdermethods
+=^:materials.!random=でできた=^:nouns.!random=で
+力尽きるまで追い回して
+食料にするため料理して
+@@@ elements.travel.mythicalBattleVista
+奇妙で=var=砂を望みながら
+@@@ elements.travel.mythicalEvent
+新たな惑星が見つかった
+名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた
+@@@ elements.travel.nouns
+羅針盤
+高度計
+アストロラーベ
+地図
+六分儀
+寝袋
+日誌
+舟
+サンダル
+@@@ elements.travel.nounsPlural
+羅針盤
+高度計
+アストロラーベ
+地図
+六分儀
+寝袋
+日誌
+舟
+サンダル
+@@@ elements.travel.practices
+あてもなくさまよう
+巡礼をする
+山に登る
+星々をかすめて飛ぶ
+故郷を永遠に去る
+名高い=spice:elements.!random.nouns.!random=を探す冒険に旅立つ
+@@@ elements.travel.quality
+=^:adjectives.!random=瞳
+誰かを=^:murdermethods.!random=殺したという評判
+=^:adjectives.!random=面差し
+@@@ elements.travel.ravaging
+家族を力ずくで立ち退かせた
+@@@ elements.travel.ruinDescription (文字列)
+虚無
+@@@ elements.travel.ruinReason (文字列)
+生き物の気配が絶えた
+@@@ elements.travel.weddingConditions
+大巡礼を終えたのちに
+巨大な=^:nouns.!random=の中で
+=^:nounsPlural.!random=で飾られた大聖堂で
+=^:materials.!random=の湖に腰までつかって

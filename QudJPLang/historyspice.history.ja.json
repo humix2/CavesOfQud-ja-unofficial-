@@ -1,0 +1,4050 @@
+{
+ "lang": "ja",
+ "spice": {
+  "2Dshapes=": [
+   "円",
+   "輪",
+   "正方形",
+   "多角形",
+   "バルビス",
+   "タイル",
+   "ポリフォーム",
+   "一角形",
+   "一辺形",
+   "二角形",
+   "三角形",
+   "四辺形",
+   "菱形",
+   "長方形",
+   "偏菱形",
+   "四角形",
+   "不等辺四角形",
+   "台形",
+   "五角形",
+   "六角形",
+   "無限角形",
+   "七角形",
+   "八角形",
+   "十角形",
+   "九角形",
+   "二十角形",
+   "星形",
+   "六芒星",
+   "八芒星",
+   "円環",
+   "アルベロス",
+   "三日月",
+   "弓形",
+   "サリノン",
+   "三つ巴の結び目",
+   "半円",
+   "螺旋",
+   "アステロイド",
+   "カージオイド",
+   "楕円",
+   "デルトイド",
+   "ハート形",
+   "卵形",
+   "卵形体"
+  ],
+  "3Dshapes=": [
+   "角柱",
+   "円環体",
+   "楕円体",
+   "球",
+   "立方体",
+   "四面体",
+   "角錐",
+   "円柱",
+   "円錐",
+   "多面体",
+   "八面体",
+   "二十面体",
+   "十二面体",
+   "回転楕円体",
+   "双曲面体",
+   "放物面体",
+   "ホソヘドロン",
+   "二面体"
+  ],
+  "actornouns=": [
+   "の舞い手",
+   "の紡ぎ手",
+   "の仲買人",
+   "の船頭",
+   "の叫び手",
+   "の呼び手",
+   "の目覚まし手"
+  ],
+  "adjectives=": [
+   "=spice:commonPhrases.astral.!random=",
+   "=spice:commonPhrases.odious.!random=",
+   "=spice:commonPhrases.intrepid.!random=",
+   "=spice:anatomicalLocation.!random=",
+   "=spice:colors.!random=",
+   "=spice:metals.!random=",
+   "=spice:elements.!random.adjectives.!random=",
+   "=spice:elements.!random.adjectives.!random=",
+   "=spice:commonPhrases.strange.!random=",
+   "=spice:commonPhrases.liberated.!random=",
+   "=spice:commonPhrases.rescued.!random=",
+   "=spice:commonPhrases.wrapped.!random=",
+   "=spice:commonPhrases.crowned.!random=",
+   "=spice:commonPhrases.bygone.!random=",
+   "=spice:commonPhrases.stamped.!random=",
+   "=spice:commonPhrases.eminent.!random=",
+   "=spice:commonPhrases.reputable.!random=",
+   "=spice:commonPhrases.traveling.!random=",
+   "=spice:commonPhrases.despicable.!random=",
+   "=spice:commonPhrases.kind.!random=",
+   "=spice:commonPhrases.artful.!random=",
+   "=spice:commonPhrases.humble.!random=",
+   "=spice:commonPhrases.embraced.!random=",
+   "=spice:commonPhrases.abandoned.!random=",
+   "=spice:commonPhrases.noble.!random=",
+   "=spice:instancesOf.bodyPartMaimed.!random=",
+   "=spice:commonPhrases.blessed.!random=",
+   "=spice:commonPhrases.betrothed.!random=",
+   "=spice:history.gospels.EarlySultanate.adjective.!random=",
+   "=spice:history.gospels.LateSultanate.adjective.!random="
+  ],
+  "adjectivesJudgement=": [
+   "=spice:commonPhrases.strange.!random=",
+   "=spice:commonPhrases.despicable.!random=",
+   "=spice:elements.!random.adjectives.!random=",
+   "=spice:commonPhrases.artful.!random="
+  ],
+  "anatomicalLocation=": [
+   "矢状の",
+   "正中の",
+   "前頭の",
+   "冠状の",
+   "横断の",
+   "前方の",
+   "後方の",
+   "背側の",
+   "腹側の",
+   "内側の",
+   "外側の",
+   "近位の",
+   "遠位の",
+   "上位の",
+   "下位の",
+   "反対側の",
+   "同側の",
+   "両側の",
+   "片側の",
+   "吻側の",
+   "頭側の",
+   "前傾の",
+   "後傾の",
+   "軸の",
+   "頭頂の",
+   "末端の"
+  ],
+  "colors=": [
+   "真紅の",
+   "緋色の",
+   "絹糸色の",
+   "木蓮色の",
+   "象牙色の",
+   "銀色の",
+   "白金色の",
+   "黒檀色の",
+   "縞瑪瑙色の",
+   "アマランス色の",
+   "マゼンタの",
+   "テレマゼンタの",
+   "ワインレッドの",
+   "赤紫の",
+   "朱色の",
+   "琥珀色の",
+   "黄水晶色の",
+   "マホガニー色の",
+   "栗色の",
+   "珊瑚色の",
+   "マリーゴールド色の",
+   "オーレリオン色の",
+   "シャルトルーズ色の",
+   "シアンの",
+   "苔色の",
+   "ピスタチオ色の",
+   "ターコイズの",
+   "ビリジアンの",
+   "藍玉色の",
+   "セルリアンの",
+   "紺碧の",
+   "コバルト色の",
+   "藍色の",
+   "群青色の"
+  ],
+  "commonPhrases": {
+   "abandoned=": [
+    "見捨てられた",
+    "打ち捨てられた",
+    "放棄された",
+    "見捨てられた"
+   ],
+   "abhor=": [
+    "忌み嫌う",
+    "嫌悪する",
+    "非難する",
+    "蔑む",
+    "辱める"
+   ],
+   "adventurer=": [
+    "冒険者",
+    "放浪者",
+    "旅人",
+    "流れ者",
+    "遊牧の民",
+    "友"
+   ],
+   "allThroughout=": [
+    "に",
+    "を通じて",
+    "の全土で"
+   ],
+   "artful=": [
+    "巧みな",
+    "見事な",
+    "ずる賢い",
+    "抜け目ない",
+    "独創的な",
+    "劇的な",
+    "精妙な",
+    "優美な",
+    "詩的な",
+    "趣味のよい"
+   ],
+   "ascended=": [
+    "王位に就いた",
+    "王冠を戴いた",
+    "王座に昇った",
+    "自らスルタンを名乗った",
+    "権力の手綱を握った",
+    "王冠を奪った",
+    "金の王笏を奪い取った"
+   ],
+   "astral=": [
+    "星界の",
+    "影の",
+    "幽玄の",
+    "幻の",
+    "崇高な",
+    "抽象の",
+    "永遠の",
+    "原初の"
+   ],
+   "band=": [
+    "一行",
+    "一団",
+    "一座",
+    "旅芸人の一座",
+    "徒党",
+    "一味"
+   ],
+   "bane=": [
+    "災い",
+    "破滅",
+    "病",
+    "嘆き"
+   ],
+   "bequeathed=": [
+    "譲り渡した",
+    "与えた",
+    "授けた",
+    "委ねた",
+    "託した",
+    "認めた"
+   ],
+   "betrothed=": [
+    "契りを結んだ",
+    "連れ添った",
+    "結ばれた",
+    "番った"
+   ],
+   "blessed=": [
+    "祝福された",
+    "崇められた",
+    "聖なる"
+   ],
+   "bodyOfWater=": [
+    "海",
+    "大洋",
+    "湖",
+    "潟",
+    "池",
+    "貯水槽",
+    "飲み水",
+    "塩水",
+    "寄せ波"
+   ],
+   "boon=": [
+    "恵み",
+    "友",
+    "贈り物"
+   ],
+   "bygone=": [
+    "いにしえの",
+    "かつての",
+    "往年の",
+    "古き"
+   ],
+   "calmly=": [
+    "落ち着いて",
+    "穏やかに",
+    "静かに"
+   ],
+   "celebrate=": [
+    "祝え",
+    "思い起こせ",
+    "守り伝えよ",
+    "たたえよ",
+    "喜べ"
+   ],
+   "celebrated=": [
+    "喜びの声を上げた",
+    "酔いつぶれるまで飲んだ",
+    "物語を語り合い、友情を新たにした"
+   ],
+   "celebration=": [
+    "祝い",
+    "喜び",
+    "祝祭",
+    "陽気な騒ぎ",
+    "歓喜"
+   ],
+   "challenge=": [
+    "挑む",
+    "盾突く",
+    "逆らう"
+   ],
+   "chastisement=": [
+    "懲らしめ",
+    "戒め",
+    "叱責",
+    "=^:curse.!random="
+   ],
+   "coalition=": [
+    "連合",
+    "同盟",
+    "連邦",
+    "連盟",
+    "共謀",
+    "連合体",
+    "連帯",
+    "一党"
+   ],
+   "commandeered=": [
+    "奪った",
+    "乗っ取った",
+    "接収した",
+    "横取りした"
+   ],
+   "congregated=": [
+    "集まってきた",
+    "寄り集まってきた",
+    "群れ集ってきた",
+    "結集してきた"
+   ],
+   "conquered=": [
+    "征服した",
+    "併合した",
+    "発見した",
+    "服属させた"
+   ],
+   "corrupt=": [
+    "腐敗した",
+    "不正な",
+    "金に汚い",
+    "放蕩な",
+    "卑しい",
+    "不実な",
+    "狡猾な",
+    "裏切り者の"
+   ],
+   "crowned=": [
+    "戴いた",
+    "推戴した",
+    "迎えた"
+   ],
+   "cult=": [
+    "教団",
+    "修道会",
+    "結社",
+    "教会",
+    "民",
+    "一族",
+    "家",
+    "一党",
+    "民衆",
+    "氏族",
+    "群れ",
+    "宗派",
+    "同族",
+    "秘密結社",
+    "軍勢"
+   ],
+   "curse=": [
+    "呪い",
+    "祟り",
+    "天罰",
+    "責め苦"
+   ],
+   "defied=": [
+    "ものともせず",
+    "一笑に付し",
+    "あざ笑い",
+    "はねつけ",
+    "打ち破り",
+    "蔑み",
+    "かわし"
+   ],
+   "demonstrate=": [
+    "示す",
+    "見せる",
+    "証明する",
+    "披露する",
+    "明かす"
+   ],
+   "depravity=": [
+    "退廃",
+    "堕落",
+    "腐敗",
+    "邪悪",
+    "倒錯"
+   ],
+   "despicable=": [
+    "卑劣な",
+    "恥ずべき",
+    "下劣な",
+    "惨めな",
+    "忌まわしい",
+    "穢れた",
+    "呪われた",
+    "身の毛もよだつ"
+   ],
+   "despots=": [
+    "暴君ども",
+    "領主ども",
+    "貴族ども",
+    "指導者ども",
+    "為政者ども",
+    "牧者ども"
+   ],
+   "embraced=": [
+    "受け入れられた",
+    "認められた",
+    "取り入れられた",
+    "忘れ去られた"
+   ],
+   "emerged=": [
+    "現れた",
+    "姿を現した",
+    "躍り出た"
+   ],
+   "eminent=": [
+    "偉大なる",
+    "恐るべき",
+    "天に定められし",
+    "運命の",
+    "予言されし",
+    "高名なる",
+    "栄光の",
+    "名高き",
+    "誉れ高き",
+    "尊き"
+   ],
+   "epic=": [
+    "美しい",
+    "比類なき",
+    "魅惑の",
+    "崇高な"
+   ],
+   "farm=": [
+    "農場",
+    "農家",
+    "屋敷",
+    "畑",
+    "田畑",
+    "地所"
+   ],
+   "fate=": [
+    "運命",
+    "命運"
+   ],
+   "festival=": [
+    "祭り",
+    "宴",
+    "謝肉祭",
+    "記念祭",
+    "祝日"
+   ],
+   "finesse=": [
+    "巧み",
+    "軽やか",
+    "見事",
+    "巧妙",
+    "芸術的",
+    "器用",
+    "非凡",
+    "鮮やか"
+   ],
+   "foes=": [
+    "敵",
+    "仇"
+   ],
+   "folks=": [
+    "人々",
+    "民",
+    "者たち"
+   ],
+   "forever=": [
+    "永遠に",
+    "とこしえに",
+    "今もこれからも永遠に",
+    "未来永劫"
+   ],
+   "found=": [
+    "見つけられた",
+    "発見された"
+   ],
+   "fromThenOn=": [
+    "それ以来",
+    "その日から",
+    "それから生涯にわたって"
+   ],
+   "gather=": [
+    "集う",
+    "寄り合う",
+    "共に暮らす",
+    "群れ集う",
+    "一堂に会する",
+    "共に生きる"
+   ],
+   "ghost=": [
+    "亡霊",
+    "影",
+    "幽鬼",
+    "悪魔",
+    "生霊"
+   ],
+   "gift=": [
+    "贈り物",
+    "恩寵",
+    "下賜品",
+    "持参品",
+    "恵み"
+   ],
+   "grave=": [
+    "深い",
+    "厳かな",
+    "喜びに満ちた",
+    "心からの"
+   ],
+   "hark=": [
+    "聞け",
+    "心せよ",
+    "耳を傾けよ",
+    "注意せよ",
+    "=^:adventurer.!random=よ"
+   ],
+   "hearth=": [
+    "炉辺",
+    "家",
+    "炉石",
+    "棲み処",
+    "座所",
+    "ねぐら"
+   ],
+   "historic=": [
+    "歴史的な",
+    "名高い",
+    "影響力のある",
+    "輝かしい",
+    "帝王にふさわしい"
+   ],
+   "honored=": [
+    "祝われる",
+    "たたえられる",
+    "称揚される",
+    "寿がれる",
+    "聖別される",
+    "讃えられる",
+    "崇められる",
+    "賛美される"
+   ],
+   "humble=": [
+    "慎ましい",
+    "静かな",
+    "質素な",
+    "穏やかな"
+   ],
+   "importance=": [
+    "大切さ",
+    "価値",
+    "意義",
+    "=^:sanctity.!random=",
+    "=^:sanctity.!random="
+   ],
+   "inHonorOf=": [
+    "この=^:occasion.!random=を祝して",
+    "この=^:occasion.!random=をたたえて",
+    "感謝のしるしとして",
+    "この=^:occasion.!random=を祝い",
+    "この=^:occasion.!random=を寿ぐため"
+   ],
+   "inauguration=": [
+    "開所",
+    "開設",
+    "創設"
+   ],
+   "inspired=": [
+    "心を動かされ",
+    "奮い立ち",
+    "心を揺さぶられ"
+   ],
+   "intrepid=": [
+    "勇猛なる",
+    "大胆な",
+    "勇気ある",
+    "雄々しき",
+    "獅子の心をもつ",
+    "勇敢なる"
+   ],
+   "itWasDiscovered=": [
+    "明らかになった",
+    "人々の知るところとなった",
+    "クッドの人々の知るところとなった"
+   ],
+   "killed=": [
+    "殺された",
+    "謀殺された",
+    "八つ裂きにされた",
+    "追放された",
+    "投獄された",
+    "軌道へと打ち上げられた",
+    "地の底深くに埋められた",
+    "=spice:elements.entity@elements[random].nouns.!random=に閉じ込められた",
+    "裁かれたのち赦された"
+   ],
+   "kin=": [
+    "一族",
+    "民",
+    "同族",
+    "仲間",
+    "同胞",
+    "部族",
+    "氏族"
+   ],
+   "kind=": [
+    "優しい",
+    "寛大な",
+    "慈悲深い",
+    "思いやりのある",
+    "穏やかな",
+    "礼儀正しい",
+    "寛容な",
+    "心温かい"
+   ],
+   "larvae=": [
+    "稚魚",
+    "幼生",
+    "地虫",
+    "蛆",
+    "蠕虫"
+   ],
+   "laws=": [
+    "法",
+    "教義",
+    "法令",
+    "勅令",
+    "条例",
+    "禁令"
+   ],
+   "liberated=": [
+    "解放した",
+    "自由にした",
+    "救い出した"
+   ],
+   "lost=": [
+    "失われた",
+    "消え去った",
+    "朽ち果てた",
+    "荒れ果てた",
+    "滅び去った"
+   ],
+   "lostInTavern=": [
+    "さいころ賭博で",
+    "地元の盗人のせいで",
+    "地元のすりのせいで",
+    "無謀な賭けで"
+   ],
+   "love=": [
+    "愛せ",
+    "崇めよ",
+    "敬え",
+    "崇拝せよ",
+    "慈しめ",
+    "畏敬せよ",
+    "重んじよ",
+    "大切にせよ",
+    "讃えよ"
+   ],
+   "luckily=": [
+    "幸運にも",
+    "運命の計らいで",
+    "幸いにも",
+    "偶然にも"
+   ],
+   "marriage=": [
+    "婚姻",
+    "結合",
+    "契り",
+    "婚礼",
+    "夫婦の縁",
+    "結婚",
+    "祝言",
+    "婚約",
+    "愛",
+    "歓び",
+    "献身"
+   ],
+   "marvel=": [
+    "驚嘆せよ",
+    "見とれよ",
+    "畏れよ",
+    "畏怖せよ"
+   ],
+   "merrily=": [
+    "楽しげに",
+    "嬉々として",
+    "陽気に",
+    "喜びいさんで"
+   ],
+   "might=": [
+    "力",
+    "権勢",
+    "武勇"
+   ],
+   "misuse=": [
+    "悪用",
+    "濫用",
+    "歪曲"
+   ],
+   "morality=": [
+    "道徳",
+    "品位",
+    "美徳",
+    "貞節",
+    "敬神",
+    "節操",
+    "道徳律"
+   ],
+   "mug=": [
+    "杯",
+    "大杯",
+    "皮袋",
+    "獣の膀胱の袋",
+    "水差し",
+    "壺",
+    "水筒",
+    "玻璃杯",
+    "碗"
+   ],
+   "noble=": [
+    "高潔な",
+    "徳高き",
+    "誉れある"
+   ],
+   "observe=": [
+    "見よ",
+    "刮目せよ",
+    "見つめよ",
+    "仰ぎ見よ",
+    "読め"
+   ],
+   "occasion=": [
+    "慶事",
+    "式典",
+    "出来事",
+    "結びつき"
+   ],
+   "odious=": [
+    "憎むべき",
+    "邪悪な",
+    "悪魔のごとき",
+    "極悪な",
+    "忌まわしい",
+    "堕落した",
+    "鬼のごとき",
+    "穢れた",
+    "非道な"
+   ],
+   "oneStarryNight=": [
+    "ある星降る夕べ",
+    "満月の夜",
+    "=spice:myth.mythicDays.!random=の夜明け",
+    "甲虫の月が照らすある夜",
+    "ある吉日",
+    "大いなる戦いの記念日"
+   ],
+   "onlooker=": [
+    "見守る者",
+    "目にする者",
+    "見物人",
+    "証人"
+   ],
+   "people=": [
+    "人々",
+    "民",
+    "共同体",
+    "同胞",
+    "家族たち",
+    "一族"
+   ],
+   "plan=": [
+    "計画",
+    "策略",
+    "着想",
+    "計略",
+    "謀",
+    "詭計"
+   ],
+   "practice=": [
+    "実践",
+    "技"
+   ],
+   "prayer=": [
+    "祈り",
+    "祝福"
+   ],
+   "pretender=": [
+    "僭称者",
+    "権利を主張する者",
+    "野心家"
+   ],
+   "prized=": [
+    "大切な",
+    "貴い",
+    "愛された",
+    "秘蔵の"
+   ],
+   "profane=": [
+    "冒涜する",
+    "嘲る",
+    "蔑む",
+    "踏みにじる",
+    "罵る"
+   ],
+   "profanity=": [
+    "冒涜",
+    "猥褻",
+    "瀆神",
+    "不敬",
+    "不遜"
+   ],
+   "prohibited=": [
+    "禁じる",
+    "禁止する",
+    "違法とする"
+   ],
+   "protection=": [
+    "保護する",
+    "支援する",
+    "奨励する",
+    "推進する",
+    "後援する"
+   ],
+   "ravaged=": [
+    "蹂躙した",
+    "荒らし回った",
+    "略奪した",
+    "奪い尽くした",
+    "荒廃させた",
+    "焦土と化した"
+   ],
+   "remember=": [
+    "思い出せ",
+    "忘れるな"
+   ],
+   "reputable=": [
+    "名声ある",
+    "高名な",
+    "尊敬される",
+    "名高い",
+    "著名な",
+    "名の知れた",
+    "注目すべき"
+   ],
+   "rescued=": [
+    "救い出された",
+    "回収された",
+    "取り戻された",
+    "引き出された"
+   ],
+   "restore=": [
+    "取り戻す",
+    "立て直す",
+    "救う",
+    "よみがえらせる",
+    "贖う",
+    "若返らせる",
+    "取り返す"
+   ],
+   "reverence=": [
+    "崇敬",
+    "畏敬",
+    "崇拝",
+    "敬慕",
+    "献身",
+    "敬虔な祈り",
+    "讃仰",
+    "愛",
+    "敬意"
+   ],
+   "rife=": [
+    "はびこった",
+    "蔓延した",
+    "広まった",
+    "支配した",
+    "横行した"
+   ],
+   "rogue=": [
+    "無法の",
+    "悪辣な",
+    "山賊の",
+    "ペテン師の",
+    "悪党の"
+   ],
+   "ruins=": [
+    "荒野",
+    "廃墟",
+    "朽ち地",
+    "荒れ地",
+    "不毛の地",
+    "平原",
+    "悪地",
+    "砂丘",
+    "残骸",
+    "沼",
+    "湿地",
+    "荒れ野",
+    "虚空",
+    "泥沼"
+   ],
+   "sacked=": [
+    "略奪された",
+    "滅ぼされた",
+    "蹂躙された",
+    "荒らされた",
+    "焼き払われた"
+   ],
+   "sacred=": [
+    "神聖なる",
+    "聖なる",
+    "神の",
+    "清められた",
+    "天使のごとき",
+    "聖別された",
+    "敬虔なる",
+    "清らかなる",
+    "聖化された",
+    "尊き"
+   ],
+   "sanctity=": [
+    "尊さ",
+    "神性",
+    "清らかさ",
+    "善",
+    "=^:wisdom.!random=",
+    "徳"
+   ],
+   "savior=": [
+    "救世主",
+    "解放者",
+    "守護者"
+   ],
+   "scion=": [
+    "子",
+    "子羊",
+    "世継ぎ",
+    "末裔",
+    "種",
+    "血族",
+    "赤子",
+    "継嗣",
+    "落とし子",
+    "若芽"
+   ],
+   "scourge=": [
+    "災い",
+    "恐怖",
+    "禍",
+    "厄介者",
+    "悲嘆",
+    "嘆き"
+   ],
+   "settle=": [
+    "住みつく",
+    "訪れる",
+    "住まう",
+    "宿る",
+    "根を下ろす",
+    "居を構える"
+   ],
+   "settled=": [
+    "住みついた",
+    "身を寄せた",
+    "逗留した",
+    "暮らした",
+    "居を構えた"
+   ],
+   "ship=": [
+    "船",
+    "舟",
+    "方舟",
+    "運搬船",
+    "艀",
+    "飛行船"
+   ],
+   "shire=": [
+    "郷",
+    "果て",
+    "生垣",
+    "畝",
+    "炉辺",
+    "砦",
+    "辺地"
+   ],
+   "shortHearth=": [
+    "郷",
+    "中洲"
+   ],
+   "shrine=": [
+    "聖遺物",
+    "祠",
+    "祭壇"
+   ],
+   "slaughtered=": [
+    "虐殺した",
+    "迫害した"
+   ],
+   "society=": [
+    "社会",
+    "文化",
+    "市民生活",
+    "社会秩序"
+   ],
+   "spouse=": [
+    "伴侶",
+    "相方",
+    "連れ",
+    "つがい"
+   ],
+   "spouseByGender": {
+    "female=": [
+     "妻"
+    ],
+    "male=": [
+     "夫"
+    ]
+   },
+   "stamped=": [
+    "型押しされた",
+    "描かれた",
+    "彫られた",
+    "浮き彫りにされた",
+    "刻まれた",
+    "飾られた",
+    "彫刻された"
+   ],
+   "strange=": [
+    "奇妙な",
+    "不可思議な",
+    "珍しい",
+    "まれなる",
+    "驚くべき",
+    "不気味な"
+   ],
+   "stretches=": [
+    "広がる"
+   ],
+   "sultanClone=": [
+    "=spice.entity:name=の複製",
+    "=spice.entity:name=の写し身",
+    "=spice.entity:name=の双子"
+   ],
+   "supports=": [
+    "支持する",
+    "守る",
+    "広める",
+    "擁護する",
+    "応援する"
+   ],
+   "tamed=": [
+    "手なずけた",
+    "鎮めた",
+    "従わせた",
+    "馴らした",
+    "服従させた"
+   ],
+   "thankful=": [
+    "深く感謝し",
+    "恩に感じ",
+    "大いにかたじけなく思い"
+   ],
+   "traveling=": [
+    "旅の",
+    "来訪した",
+    "放浪の"
+   ],
+   "treating=": [
+    "交渉した",
+    "取引をまとめた",
+    "協議した"
+   ],
+   "trekked=": [
+    "旅立った",
+    "歩みを進めた",
+    "旅した",
+    "船出した"
+   ],
+   "vanquished=": [
+    "打ち負かした",
+    "征服した",
+    "敗走させた",
+    "屈服させた",
+    "打ち破った"
+   ],
+   "voice=": [
+    "捧げよ",
+    "唱えよ",
+    "口にせよ",
+    "響かせよ"
+   ],
+   "wagon=": [
+    "荷車",
+    "辻馬車",
+    "馬車",
+    "戦車"
+   ],
+   "warning=": [
+    "警告",
+    "教訓",
+    "戒め",
+    "見せしめ",
+    "警鐘"
+   ],
+   "whileExploringRegion=": [
+    "=region=の奥深くで",
+    "=region=をさまよっていたとき",
+    "=region=の荒野の奥深くで"
+   ],
+   "wild=": [
+    "野生の",
+    "荒々しい",
+    "獰猛な",
+    "野蛮な",
+    "未開の"
+   ],
+   "wisdom=": [
+    "知恵",
+    "知識",
+    "悟り"
+   ],
+   "woe=": [
+    "悲嘆",
+    "悲惨",
+    "憂い",
+    "苦悶",
+    "苦痛",
+    "悲しみ",
+    "恥",
+    "苦しみ"
+   ],
+   "wonder=": [
+    "驚嘆",
+    "驚き",
+    "畏怖",
+    "崇敬"
+   ],
+   "worship=": [
+    "崇拝",
+    "偶像崇拝",
+    "儀式",
+    "愛"
+   ],
+   "wrapped=": [
+    "包まれた",
+    "覆われた",
+    "巻かれた",
+    "くるまれた"
+   ],
+   "yard=": [
+    "庭",
+    "囲い",
+    "中庭",
+    "広場",
+    "方庭"
+   ],
+   "yearsAgo=": [
+    "何年も前",
+    "時の淵を越えた昔",
+    "ムサの実がいつも熟していたころ",
+    "最初の=spice:personNouns.!random=がクッドをさまようより前",
+    "レシェフの治世が終わってまもないころ",
+    "遠い昔",
+    "最初の=^:larvae.!random=が=spice:placeNouns.!random=から這い出したころ"
+   ],
+   "lovers=": [
+    "恋人たち",
+    "=^:betrothed.!random=ふたり"
+   ]
+  },
+  "professions": {
+   "astrologist": {
+    "actions=": [
+     "星占いをしてみせた"
+    ],
+    "forge=": "こしらえる",
+    "forged=": "こしらえた",
+    "foundingVerbTombInscription=": [
+     "=var=を用いて、いかにして=activity=べきかを占う"
+    ],
+    "guildhall=": "天文台",
+    "items=": [
+     "星占いの書"
+    ],
+    "plural=": "占星術師たち",
+    "singular=": "占星術師",
+    "studying=": "の形に星々をなぞらえる",
+    "training=": "見習い"
+   },
+   "astronomer": {
+    "actions=": [
+     "近くの星までの距離を計算した"
+    ],
+    "forge=": "考案する",
+    "forged=": "考案した",
+    "foundingVerbTombInscription=": [
+     "=var=を用いて、宇宙からいかにして=activity=べきかを探る"
+    ],
+    "guildhall=": "天文台",
+    "items=": [
+     "星の道具"
+    ],
+    "plural=": "天文学者たち",
+    "singular=": "天文学者",
+    "studying=": "の形に星々をなぞらえる",
+    "training=": "見習い"
+   },
+   "cook": {
+    "actions=": [
+     "満足のいく食事をこしらえた"
+    ],
+    "forge=": "料理する",
+    "forged=": "料理した",
+    "foundingVerbTombInscription=": [
+     "=var=と、=activity=ことから着想を得た料理を作る"
+    ],
+    "guildhall=": "酒場",
+    "items=": [
+     "ごちそう",
+     "食事"
+    ],
+    "plural=": "料理人たち",
+    "singular=": "料理人",
+    "studying=": "から着想を得た料理を作る",
+    "training=": "下働きの料理人"
+   },
+   "electrician": {
+    "actions=": [
+     "=spice:elements.circuitry.nounsPlural.!random=をはんだ付けしてつないだ"
+    ],
+    "forge=": "はんだ付けする",
+    "forged=": "はんだ付けした",
+    "foundingVerbTombInscription=": [
+     "=activity=ために=var=をはんだ付けしてつなぐ"
+    ],
+    "guildhall=": "工房",
+    "items=": [
+     "遺物"
+    ],
+    "plural=": "電気技師たち",
+    "singular=": "電気技師",
+    "studying=": "に電力を送る配線をはんだ付けする",
+    "training=": "弟子"
+   },
+   "explorer": {
+    "actions=": [
+     "聖なる=spice:elements.!random.nouns.!random=を探す冒険に旅立った"
+    ],
+    "forge=": "見つける",
+    "forged=": "見つけた",
+    "foundingVerbTombInscription=": [
+     "=activity=ために=var=を探してさすらう"
+    ],
+    "guildhall=": "酒場",
+    "items=": [
+     "遺物"
+    ],
+    "plural=": "探検家たち",
+    "singular=": "探検家",
+    "studying=": "を探してさすらう",
+    "training=": "さすらい人"
+   },
+   "gambler": {
+    "actions=": [
+     "夜通し運任せの勝負に興じた"
+    ],
+    "forge=": "賭けで手に入れる",
+    "forged=": "賭けで勝ち取った",
+    "foundingVerbTombInscription=": [
+     "=activity=ために=var=をでたらめに使う"
+    ],
+    "guildhall=": "賭博場",
+    "items=": [
+     "硬貨",
+     "=spice:numbers.!random=面のさいころ"
+    ],
+    "plural=": "賭博師たち",
+    "singular=": "賭博師",
+    "studying=": "をでたらめに選んで物事を決める",
+    "training=": "カモ"
+   },
+   "geologist": {
+    "actions=": [
+     "大地の地層を掘り進めた"
+    ],
+    "forge=": "掘り出す",
+    "forged=": "掘り出した",
+    "foundingVerbTombInscription=": [
+     "かつて=activity=ために使われた古代の=var=を発掘する"
+    ],
+    "guildhall=": "発掘現場",
+    "items=": [
+     "遺物"
+    ],
+    "plural=": "地質学者たち",
+    "singular=": "地質学者",
+    "studying=": "の古代の遺物を発掘する",
+    "training=": "見習い"
+   },
+   "gladiator": {
+    "actions=": [
+     "永遠の栄光を求めて戦った"
+    ],
+    "forge=": "盗み出す",
+    "forged=": "贈られた",
+    "foundingVerbTombInscription=": [
+     "=var=と、=activity=ことをめぐる儀式の戦いに身を投じる"
+    ],
+    "guildhall=": "闘技場",
+    "plural=": "剣闘士たち",
+    "singular=": "剣闘士",
+    "studying=": "を褒美として儀式の戦いに身を投じる",
+    "training=": "奴隷"
+   },
+   "glassblower": {
+    "actions=": [
+     "ガラスのあずまやを建てた"
+    ],
+    "forge=": "吹いて作る",
+    "forged=": "吹いて作った",
+    "foundingVerbTombInscription=": [
+     "=activity=ためにガラスの=var=を吹いて作る"
+    ],
+    "guildhall=": "工房",
+    "items=": [
+     "短剣"
+    ],
+    "plural=": "ガラス吹きたち",
+    "singular=": "ガラス吹き",
+    "studying=": "をガラスで吹いて作る",
+    "training=": "弟子"
+   },
+   "historian": {
+    "actions=": [
+     "歴史の記録を書きつづった"
+    ],
+    "forge=": "著す",
+    "forged=": "著した",
+    "foundingVerbTombInscription=": [
+     "=var=と、=activity=ことの歴史を読み解く"
+    ],
+    "guildhall=": "学寮",
+    "items=": [
+     "記録"
+    ],
+    "plural=": "歴史家たち",
+    "singular=": "歴史家",
+    "studying=": "の歴史を読み解く",
+    "training=": "学生"
+   },
+   "jeweler": {
+    "actions=": [
+     "=spice:elements.jewels.adjectives.!random==spice:elements.jewels.nouns.!random=を、打ち上げたばかりの=spice:jewelry.!random=にはめ込んだ"
+    ],
+    "forge=": "打ち出す",
+    "forged=": "打ち出した",
+    "foundingVerbTombInscription=": [
+     "=var=と、=activity=ことから着想を得た装身具を作る"
+    ],
+    "guildhall=": "工房",
+    "items=": [
+     "腕輪"
+    ],
+    "plural=": "宝石職人たち",
+    "singular=": "宝石職人",
+    "studying=": "から着想を得た装身具を作る",
+    "training=": "弟子"
+   },
+   "nomad": {
+    "actions=": [
+     "新たな住みかを見つけた"
+    ],
+    "forge=": "見つける",
+    "forged=": "見つけた",
+    "foundingVerbTombInscription=": [
+     "=activity=ために=var=を探してさすらう"
+    ],
+    "guildhall=": "ユルト",
+    "items=": [
+     "遺物"
+    ],
+    "plural=": "遊牧民たち",
+    "singular=": "遊牧民",
+    "studying=": "を探し求める",
+    "training=": "流れ者"
+   },
+   "philosopher": {
+    "actions=": [
+     "その体験の意味に思いをめぐらせた"
+    ],
+    "forge=": "打ち立てる",
+    "forged=": "打ち立てた",
+    "foundingVerbTombInscription=": [
+     "=var=と、=activity=こととの意味のつながりを読み解く"
+    ],
+    "guildhall=": "学寮",
+    "items=": [
+     "哲学"
+    ],
+    "plural=": "哲学者たち",
+    "singular=": "哲学者",
+    "studying=": "の意味を読み解く",
+    "training=": "学生"
+   },
+   "scholar": {
+    "actions=": [
+     "論文を書き上げた"
+    ],
+    "forge=": "書き上げる",
+    "forged=": "書き上げた",
+    "foundingVerbTombInscription=": [
+     "=var=をどうすれば=activity=ことに役立てられるかを研究する"
+    ],
+    "guildhall=": "学院",
+    "items=": [
+     "論文"
+    ],
+    "plural=": "学者たち",
+    "singular=": "学者",
+    "studying=": "を研究する",
+    "training=": "学生"
+   },
+   "scientist": {
+    "actions=": [
+     "その出来事について仮説を立てた"
+    ],
+    "forge=": "打ち立てる",
+    "forged=": "打ち立てた",
+    "foundingVerbTombInscription=": [
+     "=var=をどうすれば=activity=ことに使えるかを実験する"
+    ],
+    "guildhall=": "研究所",
+    "items=": [
+     "仮説"
+    ],
+    "plural=": "科学者たち",
+    "singular=": "科学者",
+    "studying=": "を測定する",
+    "training=": "学生"
+   },
+   "scribe": {
+    "actions=": [
+     "生涯の最後の一年の出来事を書き記した"
+    ],
+    "forge=": "書き記す",
+    "forged=": "書き記した",
+    "foundingVerbTombInscription=": [
+     "=var=がいかに=activity=ことに使われるかを年代記に記す"
+    ],
+    "guildhall=": "写字室",
+    "items=": [
+     "年代記"
+    ],
+    "plural=": "書記たち",
+    "singular=": "書記",
+    "studying=": "の年代記を書く",
+    "training=": "書記見習い"
+   },
+   "soldier": {
+    "actions=": [
+     "村の略奪に加わり、家々を焼き払った"
+    ],
+    "forge=": "略奪する",
+    "forged=": "略奪した",
+    "foundingVerbTombInscription=": [
+     "=activity=ために奪い返した=var=を蓄える"
+    ],
+    "guildhall=": "砦",
+    "plural=": "兵士たち",
+    "singular=": "兵士",
+    "studying=": "の略奪品を蓄える",
+    "training=": "新兵"
+   },
+   "stargazer": {
+    "actions=": [
+     "燃える太陽を戴く獣や怪物の絵を描いた"
+    ],
+    "forge=": "目覚めさせる",
+    "forged=": "目覚めさせた",
+    "foundingVerbTombInscription=": [
+     "=var=を用いて、宇宙からいかにして=activity=べきかを探る"
+    ],
+    "guildhall=": "祈りのユルト",
+    "items=": [
+     "寓話"
+    ],
+    "plural=": "星読みたち",
+    "singular=": "星読み",
+    "studying=": "を異星の者たちがどう使うのかに思いをめぐらす",
+    "training=": "修練者"
+   },
+   "tinker": {
+    "actions=": [
+     "新しいからくりを組み立てた"
+    ],
+    "forge=": "組み立てる",
+    "forged=": "組み立てた",
+    "foundingVerbTombInscription=": [
+     "=activity=ために=var=を組み合わせてからくりを作る"
+    ],
+    "guildhall=": "工房",
+    "items=": [
+     "遺物"
+    ],
+    "plural=": "細工師たち",
+    "singular=": "細工師",
+    "studying=": "をもとにからくりを組み立てる",
+    "training=": "弟子"
+   },
+   "window maker": {
+    "actions=": [
+     "ガラス窓を色で染めた"
+    ],
+    "forge=": "吹いて作る",
+    "forged=": "吹いて作った",
+    "foundingVerbTombInscription=": [
+     "=activity=ためにガラスの=var=を吹いて作る"
+    ],
+    "guildhall=": "工房",
+    "items=": [
+     "盾"
+    ],
+    "plural=": "窓職人たち",
+    "singular=": "窓職人",
+    "studying=": "をガラスで吹いて作る",
+    "training=": "弟子"
+   },
+   "winter eremite": {
+    "actions=": [
+     "高い代償と引き換えに知恵を授けた"
+    ],
+    "forge=": "明かす",
+    "forged=": "明かした",
+    "foundingVerbTombInscription=": [
+     "=activity=ために=var=を用いることを讃えて詠唱する"
+    ],
+    "guildhall=": "庵",
+    "items=": [
+     "冬の真理"
+    ],
+    "plural=": "冬の隠者たち",
+    "singular=": "冬の隠者",
+    "studying=": "を讃えて詠唱する",
+    "training=": "世捨て人"
+   }
+  },
+  "elements": {
+   "chance": {
+    "adjectives=": [
+     "幸運の",
+     "でたらめな",
+     "気まぐれな",
+     "運命の",
+     "僥倖の",
+     "まじないのかかった",
+     "いかさまの",
+     "呪われた",
+     "祝福された"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "地の裂け目に落ちながら、万に一つの幸運で生き延びた",
+     "投げた硬貨が十回続けて表を出すのを見た",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "偶然そのもの",
+     "銅",
+     "運",
+     "運命",
+     "銀",
+     "金",
+     "白金"
+    ],
+    "murdermethods=": [
+     "=^:materials.!random=でできた=^:nouns.!random=で",
+     "硬貨を投げ、その結果しだいで相手か自分のどちらかが死ぬと取り決めて",
+     "弾を一発だけ込めた回転式拳銃で"
+    ],
+    "mythicalBattleVista=": [
+     "=var=前兆を占ったのち"
+    ],
+    "mythicalEvent=": [
+     "どの家でも=var=が見つかった",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "=spice:numbers.!random=面のさいころ",
+     "硬貨",
+     "吉兆",
+     "凶兆",
+     "しるし",
+     "お守り",
+     "運命の器"
+    ],
+    "nounsPlural=": [
+     "=spice:numbers.!random=面のさいころ",
+     "硬貨",
+     "吉兆",
+     "凶兆",
+     "しるし",
+     "お守り",
+     "運命の器"
+    ],
+    "practices=": [
+     "=spice:numbers.!random=面のさいころを振る",
+     "硬貨を投げる",
+     "物事の成り行きを運に任せる",
+     "骨を投げて未来を占う",
+     "鳥の飛び方から吉凶を読む"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "家々のうちどれを壊すかを、さいころを振って決めた"
+    ],
+    "ruinDescription=": "ひどい不運",
+    "ruinReason=": "凶兆に満ちていた",
+    "weddingConditions=": [
+     "でたらめに伴侶を選んだのち",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "circuitry": {
+    "adjectives=": [
+     "アナログの",
+     "デジタルの",
+     "論理の",
+     "電池の",
+     "電算化された",
+     "電気の",
+     "配線された",
+     "銅めっきの",
+     "巻かれた"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "電算化された自分自身に出会った",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "導線",
+     "銅",
+     "ケイ素",
+     "回路",
+     "電流",
+     "論理",
+     "ダイオード",
+     "トランジスタ",
+     "コンデンサ",
+     "コイル",
+     "真空管"
+    ],
+    "murdermethods=": [
+     "=^:materials.!random=でできた=^:nouns.!random=で",
+     "悪意あるはんだ付けで",
+     "何百もの=^:nounsPlural.!random=に配線でつないで",
+     "ゼロで割って"
+    ],
+    "mythicalBattleVista=": [
+     "=var=機械の中で"
+    ],
+    "mythicalEvent=": [
+     "どの家でも=var=が灯った",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "回路基板",
+     "回路",
+     "論理ゲート",
+     "電球",
+     "電池",
+     "真空管",
+     "オシロスコープ"
+    ],
+    "nounsPlural=": [
+     "回路基板",
+     "回路",
+     "論理ゲート",
+     "電球",
+     "電池",
+     "真空管",
+     "オシロスコープ"
+    ],
+    "practices=": [
+     "=spice:elements.!random.nounsPlural.!random=を=spice:elements.!random.nounsPlural.!random=に配線でつなぐ"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "子どもたちをはんだ付けでつなぎ合わせた"
+    ],
+    "ruinDescription=": "電気の三日月",
+    "ruinReason=": "電弧に満ちていた",
+    "weddingConditions=": [
+     "遠く離れた職場から通信しながら",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "glass": {
+    "adjectives=": [
+     "釉をかけた",
+     "色ガラスの",
+     "透きとおった",
+     "虹色にきらめく"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "川面に映る自分の姿を見た",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "ガラス",
+     "砂"
+    ],
+    "murdermethods=": [
+     "プリズムに閉じ込めて",
+     "=^:materials.!random=でできた短剣で"
+    ],
+    "mythicalBattleVista=": [
+     "=var=三日月の幕の下で"
+    ],
+    "mythicalEvent=": [
+     "どの家でも=var=が砕け散った",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "プリズム",
+     "ガラス",
+     "鏡"
+    ],
+    "nounsPlural=": [
+     "プリズム",
+     "ガラス",
+     "鏡"
+    ],
+    "practices=": [
+     "鏡をじっと見つめる",
+     "ガラスを色で染める",
+     "ガラスを吹く",
+     "プリズムを土の下に埋める"
+    ],
+    "quality=": [
+     "透きとおった面差し",
+     "砂色の髪",
+     "鏡のような瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判"
+    ],
+    "ravaging=": [
+     "家々のガラスをことごとく打ち砕いた"
+    ],
+    "ruinDescription=": "ガラスの散り敷く小山",
+    "ruinReason=": "激しいガラスの嵐に荒らされた",
+    "weddingConditions=": [
+     "色ガラスの大聖堂で",
+     "鏡の間で",
+     "巨大なプリズムの中で",
+     "激しいガラスの嵐のさなかに"
+    ]
+   },
+   "ice": {
+    "adjectives=": [
+     "凍てつく",
+     "霜の降りた",
+     "氷の",
+     "凍りつく",
+     "氷河の",
+     "冬の"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "命なきツンドラをひとりで踏破した",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "氷",
+     "雪",
+     "霜",
+     "樹氷"
+    ],
+    "murdermethods=": [
+     "=^:nouns.!random=に閉じ込めて",
+     "=^:materials.!random=でできた短剣で",
+     "熱的死の避けられぬ宇宙で生きつづけさせて"
+    ],
+    "mythicalBattleVista=": [
+     "薄く=var=大気の中で"
+    ],
+    "mythicalEvent=": [
+     "あらゆる場所に雪が降った",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "氷塊",
+     "小さな氷河",
+     "雪の結晶",
+     "つらら"
+    ],
+    "nounsPlural=": [
+     "氷塊",
+     "小さな氷河",
+     "雪の結晶",
+     "つらら"
+    ],
+    "practices=": [
+     "首まで雪に埋まる",
+     "氷を彫る",
+     "物を氷に閉じ込める",
+     "ツンドラを抜ける修行の旅をする",
+     "雪の中で暮らして皮膚を厚くする"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "村々の暖房ランプから油を盗んだ"
+    ],
+    "ruinDescription=": "身を切る強風",
+    "ruinReason=": "凍てつく風に荒らされた",
+    "weddingConditions=": [
+     "凍える寒さの中で一糸まとわぬ姿で",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "jewels": {
+    "adjectives=": [
+     "宝石をちりばめた",
+     "輝く",
+     "まばゆい",
+     "つややかな",
+     "澄んだ光の",
+     "きらめく"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "=^:adjectives.!random==^:nounsPlural.!random=の宝の山に行き当たった",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "宝石",
+     "水晶",
+     "ルビー",
+     "サファイア",
+     "エメラルド",
+     "瑪瑙",
+     "碧玉",
+     "宝玉",
+     "ペリドット"
+    ],
+    "murdermethods=": [
+     "=^:nouns.!random=に閉じ込めて",
+     "=^:materials.!random=でできた短剣で"
+    ],
+    "mythicalBattleVista=": [
+     "=var=光を浴びて"
+    ],
+    "mythicalEvent=": [
+     "=spice:commonPhrases.epic.!random==var=が見つかった",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "宝石",
+     "ルビー",
+     "サファイア",
+     "エメラルド",
+     "瑪瑙",
+     "碧玉",
+     "宝玉",
+     "紫水晶",
+     "ペリドット"
+    ],
+    "nounsPlural=": [
+     "宝石",
+     "ルビー",
+     "サファイア",
+     "エメラルド",
+     "瑪瑙",
+     "碧玉",
+     "宝玉",
+     "紫水晶",
+     "ペリドット"
+    ],
+    "practices=": [
+     "宝石で身を飾る",
+     "=spice:jewelry.!random=に宝石をはめ込む",
+     "=^:nounsPlural.!random=を掘り出す",
+     "=^:nounsPlural.!random=をため込む"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "家々から宝石を残らず奪い去った"
+    ],
+    "ruinDescription=": "人喰いの晶洞",
+    "ruinReason=": "肉を喰らう晶洞がひしめいていた",
+    "weddingConditions=": [
+     "=^:nounsPlural.!random=と=^:nounsPlural.!random=で身を飾って",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "might": {
+    "adjectives=": [
+     "力強い",
+     "巨大な",
+     "支配する",
+     "強大な",
+     "威風堂々たる"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "酒場の乱闘に加わった",
+     "頭蓋骨と骨の野を踏み越えた",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "ゼタクローム",
+     "クリスティール",
+     "鉄",
+     "ダイヤモンド",
+     "骨"
+    ],
+    "murdermethods=": [
+     "=^:materials.!random=でできた=^:nouns.!random=で",
+     "首を絞めて",
+     "その一族を皆殺しにして"
+    ],
+    "mythicalBattleVista=": [
+     "=var=威容でそびえ立って"
+    ],
+    "mythicalEvent=": [
+     "大いなる戦いに勝利した",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "剣",
+     "鎚矛",
+     "斧",
+     "鉄の籠手",
+     "頭蓋骨",
+     "槌",
+     "柄頭",
+     "兜",
+     "胸当て",
+     "籠手",
+     "長靴"
+    ],
+    "nounsPlural=": [
+     "剣",
+     "銃",
+     "鎚矛",
+     "斧",
+     "鉄の籠手",
+     "頭蓋骨",
+     "槌",
+     "柄頭",
+     "骨",
+     "兜",
+     "胸当て",
+     "籠手",
+     "長靴"
+    ],
+    "practices=": [
+     "物を粉々に打ち砕く",
+     "頭蓋を叩き割る",
+     "要求を突きつける",
+     "己の意志を押しつける",
+     "敵の嘆きに耳を傾ける",
+     "はかりで品物を量り、結果が気に入らずにはかりを叩き壊す"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "家々を跡形もなく打ち壊した",
+     "嘆きの声をことのほか楽しんだ"
+    ],
+    "ruinDescription=": "ごみの山",
+    "ruinReason=": "砕けた瓦礫であふれていた",
+    "weddingConditions=": [
+     "敵を=^:murdermethods.!random=殺したのち",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "salt": {
+    "adjectives=": [
+     "塩辛い",
+     "塩のきらめく",
+     "干からびた"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "命なき塩原を踏破し、謎めいた石柱に出くわした",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "塩",
+     "塩水"
+    ],
+    "murdermethods=": [
+     "肌から水気を吸い尽くして",
+     "目に塩を注ぎ込んで",
+     "飲み水に毒を入れて"
+    ],
+    "mythicalBattleVista=": [
+     "=var=葉を噛みしめて"
+    ],
+    "mythicalEvent=": [
+     "あらゆる者の口に=var=の味が広がった",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "ひとつまみの塩",
+     "ひとしずくの塩水",
+     "香辛料の根",
+     "葉"
+    ],
+    "nounsPlural=": [
+     "塩",
+     "塩水",
+     "香辛料",
+     "葉"
+    ],
+    "practices=": [
+     "料理に味をつける",
+     "水だけで断食する"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "畑に塩をまいた"
+    ],
+    "ruinDescription=": "骨まで乾いた砂漠",
+    "ruinReason=": "水気という水気を干上がらせられた",
+    "weddingConditions=": [
+     "=spice:instancesOf.twoToTen.!random=日のあいだ水を断ったのち",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "scholarship": {
+    "adjectives=": [
+     "哲学的な",
+     "聡い",
+     "探究心にあふれた"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "孤独のうちに物事の本質を思索した",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "インク",
+     "ぜんまい仕掛けの道具",
+     "データディスク"
+    ],
+    "murdermethods=": [
+     "実存の絶望で満たして",
+     "ぜんまい仕掛けの甲虫を作って放って",
+     "歴史の年代記から書き消して"
+    ],
+    "mythicalBattleVista=": [
+     "=var=目を見開いて"
+    ],
+    "mythicalEvent=": [
+     "学寮が創設された",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "羽根ペン",
+     "インク壺",
+     "巻物"
+    ],
+    "nounsPlural=": [
+     "羽根ペン",
+     "インク壺",
+     "巻物"
+    ],
+    "practices=": [
+     "物事の意味を思索する",
+     "物を測る"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "家々からいちばん賢い子どもたちをさらった"
+    ],
+    "ruinDescription=": "データの破損",
+    "ruinReason=": "焼け焦げた本と腐食したデータディスクであふれていた",
+    "weddingConditions=": [
+     "お気に入りの論文をそらんじながら",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "stars": {
+    "adjectives=": [
+     "輝く",
+     "まばゆい",
+     "光を放つ",
+     "きらめく",
+     "白熱した"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "夜空に正体の知れぬ物体を見つけた",
+     "流れ星を目にした",
+     "=^:adjectives.!random==^:nounsPlural.!random=の宝の山に行き当たった",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "星屑",
+     "隕石",
+     "光の粒",
+     "星明かり"
+    ],
+    "murdermethods=": [
+     "=^:nouns.!random=に閉じ込めて",
+     "=^:materials.!random=でできた短剣で",
+     "その破滅を予言して"
+    ],
+    "mythicalBattleVista=": [
+     "=var=光を浴びて"
+    ],
+    "mythicalEvent=": [
+     "星々が並び、=var=の形の星座をなした",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "隕石",
+     "光の粒",
+     "瓶詰めの星",
+     "望遠鏡"
+    ],
+    "nounsPlural=": [
+     "星屑",
+     "隕石",
+     "光の粒",
+     "瓶詰めの星",
+     "望遠鏡"
+    ],
+    "practices=": [
+     "夜空を見つめる",
+     "星々を崇める",
+     "星座を描き写す",
+     "=^:nounsPlural.!random=をため込む"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "集落に空から隕石を降らせた"
+    ],
+    "ruinDescription=": "煙を上げる星の露",
+    "ruinReason=": "くすぶる星屑に荒らされた",
+    "weddingConditions=": [
+     "お気に入りの星の性質をそらんじながら",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "time": {
+    "adjectives=": [
+     "永劫の",
+     "果てなき",
+     "周期的な",
+     "律動する",
+     "軌道を巡る"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "井戸に落ちて百の生を生きた",
+     "逆さに流れる川に行き当たった",
+     "=^:adjectives.!random==^:nounsPlural.!random=の宝の山に行き当たった",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "小さな歯車",
+     "時そのもの",
+     "時の織物"
+    ],
+    "murdermethods=": [
+     "=^:nouns.!random=に閉じ込めて",
+     "=^:materials.!random=でできた短剣で",
+     "その肉をエントロピーに食らわせて"
+    ],
+    "mythicalBattleVista=": [
+     "優美で=var=身のこなしで"
+    ],
+    "mythicalEvent=": [
+     "どの家でも=var=が止まった",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "小さな時計",
+     "気ままに選ばれた一瞬",
+     "砂時計",
+     "原子時計"
+    ],
+    "nounsPlural=": [
+     "小さな時計",
+     "人生の忘れられた一秒一秒",
+     "砂時計",
+     "原子時計"
+    ],
+    "practices=": [
+     "砂時計の砂が落ちるのを見つめる",
+     "過去と現在と未来を崇める",
+     "時を止める",
+     "=^:nounsPlural.!random=をため込む"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "村々に真夜中の襲撃をかけた"
+    ],
+    "ruinDescription=": "ほつれた現実の縁",
+    "ruinReason=": "よその場所や時代へ通じる迷い門に満ちていた",
+    "weddingConditions=": [
+     "まる一年続いた式の中で",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   },
+   "travel": {
+    "adjectives=": [
+     "異国の",
+     "見知らぬ",
+     "奇妙な",
+     "古びた",
+     "世慣れた",
+     "旅する",
+     "さすらう",
+     "異界の"
+    ],
+    "babeTrait=": [
+     "口いっぱいに=^:materials.!random=をほおばって",
+     "両目に=^:nounsPlural.!random=をのせて",
+     "両手に=^:adjectives.!random==^:nouns.!random=を握りしめて"
+    ],
+    "inspirationsVerbPhrase=": [
+     "巡礼者とパンを分け合った",
+     "聖なる祠へ旅をした",
+     "自分が=^:practices.!random=夢を見た"
+    ],
+    "materials=": [
+     "水",
+     "別れ",
+     "煉瓦",
+     "革",
+     "木",
+     "絹",
+     "紙",
+     "縄",
+     "風",
+     "帆布",
+     "焚き火の灰"
+    ],
+    "murdermethods=": [
+     "=^:materials.!random=でできた=^:nouns.!random=で",
+     "力尽きるまで追い回して",
+     "食料にするため料理して"
+    ],
+    "mythicalBattleVista=": [
+     "奇妙で=var=砂を望みながら"
+    ],
+    "mythicalEvent=": [
+     "新たな惑星が見つかった",
+     "名高い=^.set:@professions.!random:$prof==spice:professions.$prof.singular=が、伝説の=var=を完成させた"
+    ],
+    "nouns=": [
+     "羅針盤",
+     "高度計",
+     "アストロラーベ",
+     "地図",
+     "六分儀",
+     "寝袋",
+     "日誌",
+     "舟",
+     "サンダル"
+    ],
+    "nounsPlural=": [
+     "羅針盤",
+     "高度計",
+     "アストロラーベ",
+     "地図",
+     "六分儀",
+     "寝袋",
+     "日誌",
+     "舟",
+     "サンダル"
+    ],
+    "practices=": [
+     "あてもなくさまよう",
+     "巡礼をする",
+     "山に登る",
+     "星々をかすめて飛ぶ",
+     "故郷を永遠に去る",
+     "名高い=spice:elements.!random.nouns.!random=を探す冒険に旅立つ"
+    ],
+    "quality=": [
+     "=^:adjectives.!random=瞳",
+     "誰かを=^:murdermethods.!random=殺したという評判",
+     "=^:adjectives.!random=面差し"
+    ],
+    "ravaging=": [
+     "家族を力ずくで立ち退かせた"
+    ],
+    "ruinDescription=": "虚無",
+    "ruinReason=": "生き物の気配が絶えた",
+    "weddingConditions=": [
+     "大巡礼を終えたのちに",
+     "巨大な=^:nouns.!random=の中で",
+     "=^:nounsPlural.!random=で飾られた大聖堂で",
+     "=^:materials.!random=の湖に腰までつかって"
+    ]
+   }
+  },
+  "instancesOf": {
+   "aCurseUpon=": [
+    "=spice:commonPhrases.curse.!random=あれ",
+    "=spice:commonPhrases.curse.!random=が降りかかれ",
+    "=spice:commonPhrases.woe.!random=あれ",
+    "=spice:commonPhrases.woe.!random=あれ"
+   ],
+   "abdicate=": [
+    "退位する",
+    "摂政に統治を任せる",
+    "長い休暇を取る",
+    "身を引く"
+   ],
+   "abdicated=": [
+    "退位した",
+    "謎めいた状況で世を去った",
+    "姿を消した",
+    "暗殺された"
+   ],
+   "afterTumultuousYears=": [
+    "激動の数年を経て",
+    "=^:illness.!random=をわずらったのち",
+    "=spice:professions.!random.plural=の一団を敵に回したのち",
+    "人望ある好敵手を=spice:elements.!random.murdermethods.!random=殺したのち"
+   ],
+   "ascensionReasons_VAR=": [
+    "=var==var2=ゆえに",
+    "=spice.entity:name=自身がそれを求めたため",
+    "=var==var2=を買われて"
+   ],
+   "backToLife=": [
+    "=spice.entity:name=が=^:fakedDeath.!random=死を偽っていた",
+    "=spice:commonPhrases.sultanClone.!random=こそが死んだ者であった",
+    "=spice.entity:name=の命がひそかに=^:lifeSaveReasons.!random=救われていた"
+   ],
+   "bless=": [
+    "祝福あれ",
+    "感謝せよ",
+    "栄光あれ",
+    "感謝を捧げよ",
+    "賛美を捧げよ",
+    "敬意を表せ"
+   ],
+   "bodyPartMaimed=": [
+    "損なわれた",
+    "切り刻まれた",
+    "押しつぶされた",
+    "平たくつぶれた",
+    "切断された",
+    "穴の開いた"
+   ],
+   "brokeFaithWith=": [
+    "裏切った",
+    "欺いた",
+    "売り渡した",
+    "謀った",
+    "たばかった"
+   ],
+   "build=": [
+    "建てる",
+    "移す",
+    "顕現させる"
+   ],
+   "careFor=": [
+    "世話する",
+    "面倒を見る",
+    "洗う",
+    "手入れする",
+    "いたわる",
+    "守る",
+    "掃除する",
+    "磨く",
+    "直す",
+    "修理する",
+    "修復する"
+   ],
+   "chantedOrSang=": [
+    "唱え",
+    "歌い",
+    "叫び",
+    "口ずさみ",
+    "高らかに歌い上げ",
+    "轟かせ"
+   ],
+   "commonFolk=": [
+    "庶民",
+    "民草",
+    "平民",
+    "下々の者",
+    "群衆",
+    "大衆"
+   ],
+   "countered=": [
+    "諫めた者たちをひとり残らず=spice:elements.entity@elements[random].murdermethods.!random=殺した",
+    "その日は=spice:elements.entity@elements[random].practices.!random=ことに費やし、何事もなかったかのように統治を続けた",
+    "なぜ同意しないのかを=spice:commonPhrases.calmly.!random=説き、顧問たちを安心させた"
+   ],
+   "criedOut=": [
+    "叫んだ",
+    "声を張り上げた",
+    "叫び声を上げた"
+   ],
+   "deadlyLiquids=": [
+    "溶岩",
+    "酸",
+    "中性子束",
+    "溶岩",
+    "酸",
+    "黒い軟泥",
+    "緑のねばねば",
+    "茶色のヘドロ",
+    "アスファルト",
+    "溶岩",
+    "酸",
+    "溶けた蝋"
+   ],
+   "dearOnes=": [
+    "友",
+    "恋人たち",
+    "子どもたち",
+    "仲間",
+    "戦友"
+   ],
+   "disparaged=": [
+    "崖から突き落とされる",
+    "宴の席で辱められる",
+    "軌道へと打ち上げられる",
+    "=spice:elements.!random.nounsPlural.!random=に閉じ込められる"
+   ],
+   "divineFeeling=": [
+    "知恵",
+    "思慮",
+    "分別",
+    "愛",
+    "神聖",
+    "神性"
+   ],
+   "dwellOrWork=": [
+    "暮らし",
+    "住み",
+    "働き",
+    "汗を流し",
+    "労働に励み"
+   ],
+   "explosives=": [
+    "爆薬",
+    "内破薬",
+    "弾薬",
+    "中性子束"
+   ],
+   "fakedDeath=": [
+    "農民に=spice.entity:name=のふりをさせて",
+    "双子と入れ替わって",
+    "本物そっくりのホログラムを巧みに用いて"
+   ],
+   "flockedTo=": [
+    "押し寄せた",
+    "大挙して集まった",
+    "群がり集まった",
+    "群れをなして押しかけた"
+   ],
+   "forAllTime=": [
+    "未来永劫",
+    "永遠に",
+    "二度と",
+    "金輪際"
+   ],
+   "illness=": [
+    "鬱",
+    "痛風",
+    "肺病",
+    "脳の錆病",
+    "アイアンシャンク",
+    "壊血病",
+    "脳ダニ",
+    "重い皮膚病",
+    "実存的絶望"
+   ],
+   "inYear=": [
+    "のこと",
+    "の初め",
+    "の終わり",
+    "のいつか"
+   ],
+   "openingTime=": [
+    "=year=年=^:inYear.!random=",
+    "=spice:commonPhrases.oneStarryNight.!random="
+   ],
+   "justice=": [
+    "正義",
+    "愛",
+    "真理",
+    "平等",
+    "公平",
+    "信仰",
+    "恩寵",
+    "美徳",
+    "名誉",
+    "慈善"
+   ],
+   "kindred=": [
+    "血族",
+    "きょうだい",
+    "いとこ",
+    "一族の男",
+    "一族の女",
+    "同族",
+    "はらから",
+    "兄弟",
+    "姉妹"
+   ],
+   "letItAlwaysBeSo=": [
+    "常にかくあれかし",
+    "それが変わることのなきように",
+    "=spice:commonPhrases.forever.!random=かくあれ"
+   ],
+   "lifeSaveReasons=": [
+    "サイバネティック手術によって",
+    "幽体離脱によって",
+    "極めてエントロピーの高い存在との契約によって"
+   ],
+   "lostFaithIn=": [
+    "信じなくなった",
+    "=spice:commonPhrases.abhor.!random=ようになった"
+   ],
+   "lostInterestIn=": [
+    "顧みなくなった",
+    "軽んじるようになった",
+    "捨て去った",
+    "拒んだ"
+   ],
+   "marriageBlessing=": [
+    "=spice:commonPhrases.betrothed.!random=ふたりに=spice:commonPhrases.prayer.!random=あれ",
+    "=spice:commonPhrases.lovers.!random=のために=spice:commonPhrases.prayer.!random=を=spice:commonPhrases.voice.!random="
+   ],
+   "murderedVerb=": [
+    "刺し殺した",
+    "刃で突き殺した",
+    "撃ち殺した",
+    "毒殺した",
+    "崖から突き落とした",
+    "だまして=^:deadlyLiquids.!random=の池に飛び込ませた",
+    "=^:deadlyLiquids.!random=の湖に沈めた",
+    "=^:deadlyLiquids.!random=の池に投げ込んだ",
+    "生きたまま食らった",
+    "暗殺した",
+    "煮て食糧にした",
+    "細切れに刻んだ",
+    "=^:deadlyLiquids.!random=まみれにした"
+   ],
+   "observeInWonder=": [
+    "=spice:commonPhrases.wonder.!random=をもって=spice:commonPhrases.observe.!random=",
+    "仰ぎ見て=spice:commonPhrases.marvel.!random="
+   ],
+   "ofCourse=": [
+    "言うまでもなく",
+    "当然ながら",
+    "疑いなく",
+    "明らかに",
+    "まことに"
+   ],
+   "overTime=": [
+    "時とともに",
+    "年月を経て",
+    "年が過ぎるにつれ",
+    "やがて",
+    "いつしか"
+   ],
+   "priest=": [
+    "司祭",
+    "異端者",
+    "教皇",
+    "修道士",
+    "聖職者",
+    "異教徒",
+    "隠者",
+    "女司祭",
+    "背教者"
+   ],
+   "priestAdj=": [
+    "敬虔な",
+    "信心深い",
+    "異端の",
+    "神々しい",
+    "道徳堅固な",
+    "聖者のごとき",
+    "分派の",
+    "異を唱えた"
+   ],
+   "profaneFeeling=": [
+    "冒涜",
+    "残酷さ",
+    "瀆神",
+    "汚穢",
+    "醜悪さ",
+    "下劣さ"
+   ],
+   "reemerged=": [
+    "再び姿を現した",
+    "新たに現れた",
+    "再び現れた",
+    "舞い戻った"
+   ],
+   "rejoicedAt=": [
+    "祝った",
+    "喜び祝った",
+    "祝い騒いだ",
+    "祝った"
+   ],
+   "royalAdj=": [
+    "神聖なる",
+    "皇帝の",
+    "至高の",
+    "聖なる",
+    "神のごとき",
+    "王たる",
+    "女王たる",
+    "養子の"
+   ],
+   "sandOrSalt=": [
+    "砂",
+    "塩",
+    "芝土",
+    "壌土",
+    "大地",
+    "土"
+   ],
+   "seceded=": [
+    "離反した",
+    "袂を分かった",
+    "自らを隔てた",
+    "孤立した",
+    "閉じこもった",
+    "去った"
+   ],
+   "specialPlace=": [
+    "金庫室",
+    "地下聖堂",
+    "神殿",
+    "祠",
+    "聖所",
+    "反応炉",
+    "中核"
+   ],
+   "stamped_VAR=": [
+    "=var=の小さな絵で=spice:commonPhrases.stamped.!random=装飾が施されている",
+    "=var=を空想ゆたかに描いた図で=spice:commonPhrases.stamped.!random=装飾が施されている",
+    "美しい=var=で=spice:commonPhrases.stamped.!random=装飾が施されている"
+   ],
+   "stepDown=": [
+    "身を引く",
+    "退位する",
+    "権力を手放す"
+   ],
+   "sultanKnownFor=": [
+    "=spice:elements.entity@elements[random].quality.!random=",
+    "=spice:elements.entity@elements[random].practices.!random=という評判"
+   ],
+   "tinyBodyPart=": [
+    "髪",
+    "爪",
+    "指",
+    "皮膚"
+   ],
+   "tutor=": [
+    "家庭教師",
+    "詭弁家",
+    "師",
+    "講師",
+    "学者",
+    "卜占官",
+    "科学者",
+    "哲学者",
+    "賢者",
+    "偶像破壊者",
+    "歴史家",
+    "書記"
+   ],
+   "tutorAdj=": [
+    "賢明な",
+    "抜け目ない",
+    "学識ある",
+    "博識な",
+    "物議を醸した",
+    "理知的な",
+    "深遠な",
+    "几帳面な"
+   ],
+   "twoToTen=": [
+    "二",
+    "三",
+    "四",
+    "五",
+    "六",
+    "七",
+    "八",
+    "九",
+    "十"
+   ],
+   "unseated=": [
+    "失脚させた",
+    "追放した",
+    "廃した",
+    "王座から引きずり下ろした",
+    "=^:murderedVerb.!random="
+   ],
+   "venerated=": [
+    "椅子ごと担ぎ上げられる",
+    "喜びのあまり宙に放り上げられる",
+    "偶像として崇められる",
+    "楽しい宴でもてなされる"
+   ],
+   "warrior=": [
+    "戦士",
+    "剣闘士",
+    "勇者",
+    "傭兵",
+    "決闘者",
+    "剣の民",
+    "斧の民",
+    "短剣の民",
+    "銃の民",
+    "鎚矛の民",
+    "=spice:personNouns.!random="
+   ],
+   "warriorAdj=": [
+    "高潔な",
+    "誉れ高い",
+    "恐るべき",
+    "好戦的な",
+    "騎士のごとき",
+    "無慈悲な",
+    "猛々しい",
+    "粗暴な"
+   ],
+   "yeGodless=": [
+    "神なき者ども",
+    "異教徒ども",
+    "疑り深き者ども",
+    "疑う者ども"
+   ]
+  },
+  "temperaments": {
+   "Angry": {
+    "action=": [
+     "崖から突き落とした",
+     "宴の席で辱めた",
+     "軌道へと打ち上げた",
+     "=spice:elements.!random.nounsPlural.!random=に閉じ込めた"
+    ],
+    "synonym=": [
+     "怒り",
+     "憤怒"
+    ]
+   }
+  },
+  "history": {
+   "gospels": {
+    "Celebration": {
+     "EarlySultanate=": [
+      "クリスティールの溶鉱炉によじ登った",
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=に触れた",
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=によじ登った",
+      "スリップストリームを泳いだ"
+     ],
+     "LateSultanate=": [
+      "燃える鐘楼によじ登った",
+      "=spice:objectNouns.!random=をごみの海に投げ込んだ",
+      "頁岩に倒れた尖塔の境の層から財宝をもぎ取った",
+      "パーチの水槽を叩き割った",
+      "ウル繊維を身にまとった",
+      "尖塔の火をともした"
+     ]
+    },
+    "CivilizationActivity": {
+     "EarlySultanate=": [
+      "難解な定理を証明する",
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random=を=spice:randomGerund.!random=",
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random=を=spice:randomGerund.!random=",
+      "スリップストリームの流れを逆転させる"
+     ],
+     "LateSultanate=": [
+      "ごみの海を網でさらう",
+      "頁岩に倒れた尖塔から戦利品をもぎ取る",
+      "尖塔の火をともす",
+      "=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=を=spice:randomGerund.!random=",
+      "=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=を=spice:randomGerund.!random=",
+      "=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=を=spice:randomGerund.!random="
+     ]
+    },
+    "CommittedWrongAgainstSultan": {
+     "EarlySultanate=": [
+      "=spice.entity:name=の=spice:history.gospels.EarlySultanate.vehicle.!random=を=spice:commonPhrases.commandeered.!random=",
+      "=spice.entity:name=の=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=から=spice:elements.entity@elements[random].materials.!random=を盗んだ",
+      "=spice:instancesOf.seceded.!random=のち、=spice:placeNouns.!random=の=spice:history.gospels.EarlySultanate.location.!random=を打ち立てた"
+     ],
+     "LateSultanate=": [
+      "=spice.entity:name=の=spice:history.gospels.LateSultanate.vehicle.!random=を=spice:commonPhrases.commandeered.!random=",
+      "=spice.entity:name=の=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=から=spice:elements.entity@elements[random].materials.!random=を盗んだ",
+      "=spice:instancesOf.seceded.!random=のち、=spice:placeNouns.!random=の=spice:history.regions.government.city-states.name.!random=を打ち立てた"
+     ]
+    },
+    "CrashedVehicle": {
+     "EarlySultanate=": [
+      "=spice:history.gospels.EarlySultanate.location.!random=に突っ込んだ"
+     ],
+     "LateSultanate=": [
+      "=spice:history.gospels.LateSultanate.location.!random=に突っ込んだ"
+     ]
+    },
+    "EarlySultanate": {
+     "adjective=": [
+      "星の",
+      "宇宙の",
+      "時の",
+      "時間の",
+      "空間の",
+      "宇宙的な",
+      "天上の",
+      "エーテルの",
+      "代数の",
+      "星界の",
+      "光り輝く",
+      "星々の",
+      "高き"
+     ],
+     "vehicle=": [
+      "星の飛行船",
+      "星の=spice:3Dshapes.!random=",
+      "=spice:geometricPatterns.!random=の=spice:commonPhrases.ship.!random="
+     ]
+    },
+    "LateSultanate": {
+     "vehicle=": [
+      "=spice:instancesOf.sandOrSalt.!random=の=spice:3Dshapes.!random=",
+      "=spice:geometricPatterns.!random=の=spice:commonPhrases.wagon.!random="
+     ],
+     "adjective=": [
+      "砂の",
+      "塩の",
+      "塵の",
+      "大地の",
+      "魚の",
+      "ガラスの",
+      "低き",
+      "鉱滓の",
+      "海の",
+      "燃えさしの"
+     ]
+    },
+    "EnemyHostName": {
+     "EarlySultanate=": [
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:commonPhrases.cult.!random=",
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random=の=spice:commonPhrases.cult.!random="
+     ],
+     "LateSultanate=": [
+      "=spice:history.gospels.LateSultanate.adjective.!random==spice:commonPhrases.cult.!random=",
+      "=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=の=spice:commonPhrases.cult.!random="
+     ]
+    },
+    "ImmoralPractice": {
+     "EarlySultanate=": [
+      "=spice:history.gospels.EarlySultanate.worshipObject.!random=の=spice:commonPhrases.worship.!random="
+     ],
+     "LateSultanate=": [
+      "=spice:history.gospels.LateSultanate.worshipObject.!random=の=spice:commonPhrases.worship.!random="
+     ]
+    },
+    "HumblePractice": {
+     "EarlySultanate=": [
+      "=spice:history.gospels.EarlySultanate.objectNoun.!random=を=spice:instancesOf.careFor.!random="
+     ],
+     "LateSultanate=": [
+      "=spice:history.gospels.LateSultanate.objectNoun.!random=を=spice:instancesOf.careFor.!random="
+     ]
+    },
+    "RitualName": {
+     "EarlySultanate=": [
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random="
+     ],
+     "LateSultanate=": [
+      "=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random="
+     ]
+    },
+    "LostItem": {
+     "EarlySultanate=": [
+      "大切にしていた=item=を盗人の=spice:history.gospels.EnemyHostName.EarlySultanate.!random=に盗まれた",
+      "盗賊たちが=spice:history.gospels.CommittedWrongAgainstSultan.EarlySultanate.!random=とき、大切にしていた=item=を失った",
+      "=spice:history.gospels.RitualName.EarlySultanate.!random=の儀式のさなかに、大切にしていた=item=を失った",
+      "町の人々が=spice:history.gospels.CivilizationActivity.EarlySultanate.!random=のに忙しいあいだに、大切にしていた=item=を失った",
+      "=spice:history.gospels.Celebration.EarlySultanate.!random=あとで、大切にしていた=item=を失った"
+     ],
+     "LateSultanate=": [
+      "大切にしていた=item=を盗人の=spice:history.gospels.EnemyHostName.LateSultanate.!random=に盗まれた",
+      "盗賊たちが=spice:history.gospels.CommittedWrongAgainstSultan.LateSultanate.!random=とき、大切にしていた=item=を失った",
+      "=spice:history.gospels.RitualName.LateSultanate.!random=の儀式のさなかに、大切にしていた=item=を失った",
+      "町の人々が=spice:history.gospels.CivilizationActivity.LateSultanate.!random=のに忙しいあいだに、大切にしていた=item=を失った",
+      "=spice:history.gospels.Celebration.LateSultanate.!random=あとで、大切にしていた=item=を失った"
+     ]
+    },
+    "MarriageAllianceResult": {
+     "EarlySultanate=": [
+      "=group=が=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の中に=hall=を=spice:instancesOf.build.!random=ことを許した",
+      "=spice:history.gospels.EnemyHostName.EarlySultanate.!random=と、その=spice:commonPhrases.despicable.!random==spice:history.gospels.ImmoralPractice.EarlySultanate.!random=の習わしを打ち砕いた",
+      "=group=が=spice:history.gospels.CivilizationActivity.EarlySultanate.!random=ことを可能にした"
+     ],
+     "LateSultanate=": [
+      "=group=が=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=の中に=hall=を=spice:instancesOf.build.!random=ことを許した",
+      "=spice:history.gospels.EnemyHostName.LateSultanate.!random=と、その=spice:commonPhrases.despicable.!random==spice:history.gospels.ImmoralPractice.LateSultanate.!random=の習わしを打ち砕いた",
+      "=group=が=spice:history.gospels.CivilizationActivity.LateSultanate.!random=ことを可能にした"
+     ]
+    },
+    "ObjectFoundBy": {
+     "EarlySultanate=": [
+      "クリスティールの溶鉱炉から=spice:commonPhrases.rescued.!random=",
+      "エメラルドのやっとこでこじ取られた",
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の中で=spice:commonPhrases.found.!random=",
+      "=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の中で=spice:commonPhrases.found.!random=",
+      "スリップストリームから網ですくわれた",
+      "初期宇宙の虚空の峰で冷やされた"
+     ],
+     "LateSultanate=": [
+      "鉱石漁師たちの手でごみの海から=spice:commonPhrases.rescued.!random=",
+      "ウウフラックスに=spice:commonPhrases.wrapped.!random=",
+      "頁岩に倒れた尖塔の境の層からもぎ取られた",
+      "パーチの水槽から=spice:commonPhrases.rescued.!random=",
+      "町の旋盤で磨かれた",
+      "ウル繊維に=spice:commonPhrases.wrapped.!random=",
+      "尖塔の火の中から=spice:commonPhrases.rescued.!random="
+     ]
+    },
+    "VehicularSabotage": {
+     "EarlySultanate=": [
+      "手を加えて=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=を損ない",
+      "=spice:instancesOf.explosives.!random=を仕掛け",
+      "手を加えて=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の配線をつなぎ替え"
+     ],
+     "LateSultanate=": [
+      "手を加えて=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=を損ない",
+      "=spice:instancesOf.explosives.!random=を仕掛け",
+      "手を加えて=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=の配線をつなぎ替え"
+     ]
+    },
+    "VehicularSabotageResult": {
+     "EarlySultanate=": [
+      "内側へ崩れ落ちさせた",
+      "爆発させた",
+      "存在の位相の外へ消し去った",
+      "=spice:history.gospels.EarlySultanate.location.!random=に激突させた",
+      "蒸発させた",
+      "粉々に分解させた"
+     ],
+     "LateSultanate=": [
+      "内側へ崩れ落ちさせた",
+      "爆発させた",
+      "存在の位相の外へ消し去った",
+      "=spice:history.gospels.LateSultanate.location.!random=に激突させた",
+      "蒸発させた",
+      "粉々に分解させた"
+     ]
+    }
+   },
+   "regions": {
+    "government": {
+     "city-states": {
+      "name=": [
+       "専制国",
+       "共和国",
+       "都市国家",
+       "王国",
+       "貴族国",
+       "寡頭国",
+       "民主国",
+       "神権国"
+      ]
+     },
+     "districts": {
+      "name=": [
+       "地区"
+      ]
+     },
+     "precincts": {
+      "name=": [
+       "管区"
+      ]
+     },
+     "provinces": {
+      "name=": [
+       "州"
+      ]
+     },
+     "quarters": {
+      "name=": [
+       "街区"
+      ]
+     }
+    },
+    "namesWithFlair=": [
+     "=basename=尖塔",
+     "=basename=の小村",
+     "=basename=の祠",
+     "=basename=鐘楼",
+     "=basename=網",
+     "新=basename=",
+     "旧=basename=",
+     "=basename=岩屋",
+     "=basename=洞窟",
+     "=basename=の巣穴",
+     "=basename=窪",
+     "=basename=砂丘",
+     "=basename=の藪",
+     "=basename=沼",
+     "=basename=の結び目"
+    ],
+    "organizingPrinciple": {
+     "function": {
+      "barracks": {
+       "thingsTheyDid=": [
+        "兵士たちが倒れた者たちへの哀歌に合わせて行進した"
+       ],
+       "titles=": [
+        "兵舎",
+        "駐屯地"
+       ]
+      },
+      "college": {
+       "thingsTheyDid=": [
+        "喰らう者たちが謎めいた研究を進めた"
+       ],
+       "titles=": [
+        "学寮",
+        "学園",
+        "神学校"
+       ]
+      },
+      "consulate": {
+       "thingsTheyDid=": [
+        "喰らう者たちが自分たちよりもさらに奇妙な文化と交わった"
+       ],
+       "titles=": [
+        "領事館",
+        "大使館"
+       ]
+      },
+      "food storage": {
+       "thingsTheyDid=": [
+        "小麦がゆっくりとしおれていった"
+       ],
+       "titles=": [
+        "穀倉",
+        "サイロ"
+       ]
+      },
+      "forums": {
+       "thingsTheyDid=": [
+        "論争や言葉の競い合いが繰り広げられた"
+       ],
+       "titles=": [
+        "討論広場"
+       ]
+      },
+      "gardens": {
+       "thingsTheyDid=": [
+        "喰らう者たちが奇妙な草花をめでた"
+       ],
+       "titles=": [
+        "庭園",
+        "樹木園",
+        "果樹園"
+       ]
+      },
+      "market": {
+       "thingsTheyDid=": [
+        "骨董品が手袋をはめた手から手へと渡った"
+       ],
+       "titles=": [
+        "市場"
+       ]
+      },
+      "museums": {
+       "thingsTheyDid=": [
+        "芸術品が集められ、大切にされた"
+       ],
+       "titles=": [
+        "博物館",
+        "図書館"
+       ]
+      },
+      "pipe hub": {
+       "thingsTheyDid=": [
+        "迷宮のような配管が喰らう者たちの財貨を運んだ"
+       ],
+       "titles=": [
+        "配管",
+        "水道",
+        "水路"
+       ]
+      },
+      "pools": {
+       "thingsTheyDid=": [
+        "静かな池が喰らう者たちの心を鎮めた"
+       ],
+       "titles=": [
+        "湖",
+        "泉",
+        "池"
+       ]
+      },
+      "prison": {
+       "thingsTheyDid=": [
+        "不運な者たちが追いやられ、忘れ去られた"
+       ],
+       "titles=": [
+        "牢獄"
+       ]
+      },
+      "residential": {
+       "thingsTheyDid=": [
+        "喰らう者たちが住まい、夢を見た"
+       ],
+       "titles=": [
+        "家",
+        "住居"
+       ]
+      },
+      "tavern": {
+       "thingsTheyDid=": [
+        "さいころが振られ、鼻であしらう仕草が交わされた"
+       ],
+       "titles=": [
+        "酒場",
+        "居酒屋",
+        "倶楽部"
+       ]
+      },
+      "temple": {
+       "thingsTheyDid=": [
+        "喰らう者たちが奇妙な神々に供物を捧げた"
+       ],
+       "titles=": [
+        "神殿",
+        "祠",
+        "幕屋"
+       ]
+      },
+      "theaters": {
+       "thingsTheyDid=": [
+        "役者たちが宇宙の台本を演じた"
+       ],
+       "titles=": [
+        "劇場",
+        "競馬場",
+        "音楽堂",
+        "円形闘技場",
+        "体育場"
+       ]
+      },
+      "waste": {
+       "thingsTheyDid=": [
+        "ごみが蓄えられ、圧し固められ、原子にまで分解された"
+       ],
+       "titles=": [
+        "廃物",
+        "ごみ",
+        "滓"
+       ]
+      }
+     },
+     "profession": {
+      "generic": {
+       "thingsTheyDid=": [
+        "=spice:professions.entity@organizingPrincipleType.plural=がひっそりと技を磨いた",
+        "=spice:professions.entity@organizingPrincipleType.plural=が集い、その技を振るった"
+       ]
+      }
+     },
+     "religion": {
+      "generic": {
+       "thingsTheyDid=": [
+        "喰らう者たちが=spice.entity:orgPrincipleStash=を聖別した",
+        "喰らう者たちが=spice.entity:orgPrincipleStash=の神性をたたえた"
+       ]
+      },
+      "godless": {
+       "thingsTheyDid=": [
+        "喰らう者たちが神々の祠に唾を吐いた"
+       ]
+      },
+      "sultans": {
+       "nouns=": [
+        "スルタン"
+       ],
+       "thingsTheyDid=": [
+        "喰らう者たちが歴代のスルタンを聖人に列し、その賛歌を歌った"
+       ]
+      }
+     },
+     "wealth": {
+      "middle-class": {
+       "thingsTheyDid=": [
+        "中流の人々が散歩しては冷笑した",
+        "通りが直角に交わっていた"
+       ],
+       "titles=": [
+        "屋敷",
+        "ねぐら",
+        "住宅街"
+       ]
+      },
+      "poor": {
+       "thingsTheyDid=": [
+        "貧しい者たちが身を寄せ合って夢を見た",
+        "貧しい者たちを雨露から守るため、柱に薄い金属板が張られた"
+       ],
+       "titles=": [
+        "貧民街",
+        "隔離街",
+        "下町"
+       ]
+      },
+      "rich": {
+       "thingsTheyDid=": [
+        "富める者たちが高い塔に閉じこもった",
+        "富める者たちが自らをたたえる豪奢な記念碑を建てた"
+       ],
+       "titles=": [
+        "邸宅",
+        "館",
+        "宮殿",
+        "荘園",
+        "城"
+       ]
+      }
+     }
+    },
+    "terrain": {
+     "BananaGrove": {
+      "over=": [
+       "川の奔流に洗われて",
+       "塩水に朽ちて",
+       "巨人たちのクロムの骸の下で"
+      ]
+     },
+     "BaroqueRuins": {
+      "over=": [
+       "クリスティールの欄干の下で",
+       "星蘭のコーニスの上で",
+       "謎めいたフリーズの陰で",
+       "回路の石棺に葬られて"
+      ]
+     },
+     "DeepJungle": {
+      "over=": [
+       "息詰まる林冠に隠れて",
+       "根の迷路に巻きついて",
+       "うつろになったニンバスビームの内で"
+      ]
+     },
+     "DesertCanyon": {
+      "over=": [
+       "大地の裂け目の奥深くで",
+       "迷宮のような陰の下で",
+       "崩れゆく頁岩に抱かれて"
+      ],
+      "pluralRegionName=": [
+       "砂漠の峡谷"
+      ],
+      "regionCrop=": [
+       "スターアップルの木"
+      ]
+     },
+     "Flowerfields": {
+      "over=": [
+       "虹色の壌土の上で",
+       "スイカズラの草原で",
+       "花びらの散り敷く草原を抜けて"
+      ]
+     },
+     "Fungal": {
+      "over=": [
+       "胞子の星雲の中で",
+       "原始のスープの小川を抜けて",
+       "茸の万華鏡の下で"
+      ]
+     },
+     "Hills": {
+      "over=": [
+       "塩きらめく丘のあいだに抱かれて",
+       "裂けた谷間で",
+       "高く昇る塩の太陽に照らされて"
+      ],
+      "pluralRegionName=": [
+       "丘陵"
+      ],
+      "regionCrop=": [
+       "スターアップルの木"
+      ]
+     },
+     "Jungle": {
+      "over=": [
+       "息詰まる林冠に隠れて",
+       "根に絡めとられて地に伏し",
+       "そのクロムの壁に猿の叫びをこだまさせて"
+      ]
+     },
+     "LakeHinnom": {
+      "over=": [
+       "藻の花が咲くなかで",
+       "珊瑚の指に縫いとられて",
+       "海綿の穴だらけの床を抜けて"
+      ]
+     },
+     "MoonStair": {
+      "over=": [
+       "水晶の迷宮を抜けて",
+       "生ぬるい静電気の池に囲まれて",
+       "黒い大理石の空き地で",
+       "うなりに包まれて"
+      ]
+     },
+     "MountainStream": {
+      "over=": [
+       "沖積の奔流に洗われて",
+       "塩水に朽ちて",
+       "巨人たちのクロムの骸の下で"
+      ]
+     },
+     "Mountains": {
+      "over=": [
+       "高き砦の上で",
+       "毒の密林を見下ろして",
+       "石灰岩に刻まれて"
+      ]
+     },
+     "OpalDuskwaters": {
+      "over=": [
+       "オパール川の奔流に洗われて",
+       "塩水に朽ちて",
+       "巨人たちのクロムの骸の下で"
+      ]
+     },
+     "PalladiumReef": {
+      "over=": [
+       "ポリプの散る格子の下で",
+       "珊瑚の指に縫いとられて",
+       "珊瑚の迷宮に襞をなして"
+      ]
+     },
+     "RiverOpal": {
+      "over=": [
+       "オパール川の奔流に洗われて",
+       "塩水に朽ちて",
+       "巨人たちのクロムの骸の下で"
+      ]
+     },
+     "RiverSvy": {
+      "over=": [
+       "スヴィ川の奔流に洗われて",
+       "塩水に朽ちて",
+       "巨人たちのクロムの骸の下で"
+      ]
+     },
+     "RiverYonth": {
+      "over=": [
+       "ヨンス川の奔流に洗われて",
+       "塩水に朽ちて",
+       "巨人たちのクロムの骸の下で"
+      ]
+     },
+     "Ruins": {
+      "over=": [
+       "クロムのアーチの下で",
+       "編まれた錆の結び目を抜けて",
+       "回路の石棺に葬られて"
+      ]
+     },
+     "RustWell": {
+      "over=": [
+       "クロムのアーチの下で",
+       "編まれた錆の結び目を抜けて",
+       "回路の石棺に葬られて"
+      ]
+     },
+     "Saltdunes": {
+      "over=": [
+       "塩の平原の上で",
+       "毒を含んだ塩の突風の下で",
+       "三日月形の砂丘の下に埋もれて"
+      ]
+     },
+     "Saltmarsh": {
+      "over=": [
+       "蛍の光の粒に包まれて",
+       "塩水草に絡まれて",
+       "静かな沼の水の中で"
+      ],
+      "pluralRegionName=": [
+       "湿地"
+      ],
+      "regionCrop=": [
+       "ウォーターヴァイン"
+      ]
+     },
+     "Tremblezone": {
+      "over=": [
+       "塩の平原の上で",
+       "毒を含んだ塩の突風の下で",
+       "三日月形の砂丘の下に埋もれて"
+      ]
+     },
+     "Water": {
+      "over=": [
+       "川の奔流に洗われて",
+       "塩水に朽ちて",
+       "巨人たちのクロムの骸の下で"
+      ]
+     },
+     "Watervine": {
+      "over=": [
+       "蛍の光の粒に包まれて",
+       "塩水草に絡まれて",
+       "静かな沼の水の中で"
+      ]
+     }
+    }
+   },
+   "relics": {
+    "names=": [
+     "=spice:adjectives.!random==spice:elements.$element.nouns.!random=の=spice:itemTypes.$itemType.!random=",
+     "=spice:elements.$element.adjectives.!random==spice:nouns.!random=の=spice:itemTypes.$itemType.!random=",
+     "=spice:adjectives.!random==spice:elements.$element.nounsPlural.!random=の=spice:itemTypes.$itemType.!random=",
+     "=creature.a.name's==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=",
+     "=creature.a.name's|strip==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=",
+     "=creature.a.name's|strip==spice:itemTypes.$itemType.!random=",
+     "=spice:nouns.!random=・=spice:nouns.!random="
+    ]
+   }
+  },
+  "randomGerund=": [
+   "建造する",
+   "建てる",
+   "崇拝する",
+   "破壊する",
+   "崇める",
+   "発見する",
+   "修復する",
+   "解体する"
+  ],
+  "geometricPatterns=": [
+   "十字",
+   "結び目",
+   "五点形",
+   "星",
+   "鎌",
+   "樹",
+   "杖",
+   "花",
+   "三つ組",
+   "印章",
+   "薔薇",
+   "輪",
+   "五芒星",
+   "眼",
+   "アンク",
+   "五芒の護符",
+   "車輪",
+   "テトラクテュス",
+   "心臓",
+   "三つ葉",
+   "鋤",
+   "菱形",
+   "山形",
+   "三日月"
+  ],
+  "itemTypes": {
+   "Arm=": [
+    "鎖",
+    "環",
+    "帯"
+   ],
+   "Artifact=": [
+    "飾り",
+    "玩具",
+    "小間物"
+   ],
+   "Axe=": [
+    "刃",
+    "手斧",
+    "伐り斧",
+    "断ち斧"
+   ],
+   "Body=": [
+    "胸甲",
+    "胴着",
+    "鎖帷子"
+   ],
+   "Book=": [
+    "写本",
+    "大冊",
+    "書巻",
+    "地図帳",
+    "辞書",
+    "二つ折り本",
+    "全集",
+    "大作"
+   ],
+   "Cudgel=": [
+    "鎚矛",
+    "棒",
+    "杖",
+    "棍"
+   ],
+   "Curio=": [
+    "飾り",
+    "玩具",
+    "小間物"
+   ],
+   "Face=": [
+    "面紗",
+    "仮装",
+    "仮面"
+   ],
+   "Feet=": [
+    "木靴",
+    "鋲靴",
+    "忍び靴"
+   ],
+   "Floating=": [
+    "宝珠",
+    "球"
+   ],
+   "Food=": [
+    "パン",
+    "糧",
+    "肉",
+    "飯"
+   ],
+   "Hands=": [
+    "手袋",
+    "手覆い",
+    "手套"
+   ],
+   "Head=": [
+    "兜",
+    "帽子",
+    "蓋",
+    "頭巾"
+   ],
+   "Implant=": [
+    "器官",
+    "クロム",
+    "機構",
+    "機械",
+    "導線",
+    "変容",
+    "強化体"
+   ],
+   "LongBlade=": [
+    "刃",
+    "名剣",
+    "薙刀"
+   ],
+   "Pistol=": [
+    "拳銃",
+    "銃",
+    "携行銃"
+   ],
+   "Rifle=": [
+    "ライフル",
+    "大砲",
+    "轟音筒",
+    "長銃"
+   ],
+   "Shield=": [
+    "守り",
+    "神盾",
+    "護り",
+    "盾"
+   ],
+   "ShortBlade=": [
+    "短刀",
+    "切っ先",
+    "匕首",
+    "刺し刃",
+    "クリス"
+   ]
+  },
+  "items": {
+   "armor=": [
+    "兜",
+    "胴着",
+    "胸当て",
+    "長靴",
+    "仮面",
+    "手袋"
+   ],
+   "weapons=": [
+    "剣",
+    "斧",
+    "槌",
+    "短剣",
+    "ライフル",
+    "拳銃"
+   ],
+   "misc=": [
+    "腕輪",
+    "浮遊する宝珠"
+   ],
+   "blessing=": [
+    "祝福",
+    "贈り物",
+    "喜び",
+    "勝利",
+    "恍惚",
+    "魅惑",
+    "至福",
+    "誇り",
+    "驚異",
+    "法悦",
+    "宝石",
+    "褒美",
+    "歓楽",
+    "慰め",
+    "凱歌",
+    "美",
+    "恩寵",
+    "魔力",
+    "鑑",
+    "夢",
+    "誘い",
+    "約束",
+    "恵み",
+    "乳飲み子",
+    "小さき者",
+    "若芽",
+    "いたずらっ子",
+    "少年",
+    "少女",
+    "友",
+    "仲間",
+    "いとこ",
+    "兄弟",
+    "姉妹",
+    "母",
+    "父",
+    "同志",
+    "恋人",
+    "炎",
+    "求婚者",
+    "敵",
+    "好敵手",
+    "星",
+    "太陽",
+    "月",
+    "息子",
+    "娘",
+    "愛しき者",
+    "最愛の者",
+    "愛し子",
+    "花"
+   ]
+  },
+  "jewelry=": [
+   "護符",
+   "腕輪",
+   "魔除け",
+   "指輪",
+   "宝冠",
+   "足輪"
+  ],
+  "lovesick=": [
+   "=text=だが、それに何の意味があったのだろう？",
+   "=text=だが=lover.refname:withDefiniteArticle:long:withTitles=はあなたを愛してはいなかった。それなら、何の意味があったというのか？",
+   "心が枯れてゆくなか、=text=",
+   "=text=あなたは=lover.refname:withDefiniteArticle:long:withTitles=のためにそれをした。すべては=lover.refname:withDefiniteArticle=のためだった。",
+   "=text.stutterize:{{emote|*すすり泣き*}}=",
+   "=text=そのあいだずっと、あなたは泣いていた。"
+  ],
+  "metals=": [
+   "アルミニウムの",
+   "ビスマスの",
+   "真鍮の",
+   "青銅の",
+   "カドミウムの",
+   "クロムの",
+   "コバルトの",
+   "銅の",
+   "金の",
+   "鉄の",
+   "鉛の",
+   "マグネシウムの",
+   "水銀の",
+   "ニッケルの",
+   "白金の",
+   "パラジウムの",
+   "銀の",
+   "鋼の",
+   "タンタルの",
+   "錫の",
+   "チタンの",
+   "タングステンの",
+   "亜鉛の"
+  ],
+  "myth": {
+   "mythicDays=": [
+    "秋の初日",
+    "春の初日",
+    "夏の初日",
+    "冬の初日",
+    "夏至",
+    "冬至"
+   ],
+   "mythicPrepPlaces=": [
+    "聖なる石塚の上で",
+    "古き川のほとりで",
+    "雌狼の口の中で",
+    "聖なる木立の中で",
+    "磨かれたクロムの浮き台の上で"
+   ]
+  },
+  "numbers=": [
+   "一",
+   "二",
+   "三",
+   "四",
+   "五",
+   "六",
+   "七",
+   "八",
+   "九",
+   "十",
+   "二十",
+   "十二"
+  ],
+  "time": {
+   "partsOfDay=": [
+    "夕暮れ",
+    "夜明け",
+    "正午",
+    "真夜中",
+    "曙光",
+    "黄昏"
+   ]
+  },
+  "villages": {
+   "festivalName=": [
+    "=spice:adjectives.!random==spice:nouns.!random=の=spice:commonPhrases.festival.!random=",
+    "=spice:adjectives.!random==spice:nouns.!random==spice:commonPhrases.festival.!random="
+   ],
+   "food": {
+    "specialDishNames=": [
+     "=descriptor=の=spice:jaHistory.dishes.$dishName.!random=",
+     "=descriptor==spice:jaHistory.dishes.$dishName.!random=",
+     "=descriptor=風の=spice:jaHistory.dishes.$dishName.!random=",
+     "=descriptor=風=spice:jaHistory.dishes.$dishName.!random="
+    ]
+   },
+   "government": {
+    "representativeDemocracy": {
+     "council": {
+      "governor=": [
+       "評議会"
+      ],
+      "name=": "評議会"
+     },
+     "parliament": {
+      "governor=": [
+       "議会"
+      ],
+      "name=": "議会"
+     },
+     "senate": {
+      "governor=": [
+       "元老院"
+      ],
+      "name=": "元老院"
+     }
+    }
+   },
+   "mayorTemplate": {
+    "Councilor": {
+     "name=": "評議員"
+    },
+    "Parliamentarian": {
+     "name=": "議員"
+    },
+    "Senator": {
+     "name=": "元老"
+    }
+   }
+  },
+  "jaHistory": {
+   "dishes": {
+    "generic=": [
+     "パン",
+     "ローフ",
+     "コールスロー",
+     "シチュー",
+     "スープ",
+     "ブリスケット",
+     "ボルシチ",
+     "ディップ",
+     "バクラヴァ",
+     "コンポート",
+     "ハッシュ",
+     "粥",
+     "マッツァー",
+     "クッキー",
+     "ヨーグルト",
+     "グヤーシュ",
+     "米",
+     "フムス",
+     "クニッシュ",
+     "ブロス",
+     "クーゲル",
+     "ラトケス",
+     "シュニッツェル",
+     "パンケーキ",
+     "ロースト",
+     "シャワルマ",
+     "平パン",
+     "ミートボール",
+     "ペストリー",
+     "キャセロール",
+     "ケーキ",
+     "団子",
+     "ドーナツ",
+     "タジン",
+     "クスクス",
+     "ドルマ",
+     "ケバブ",
+     "切り身"
+    ],
+    "grazed=": [
+     "コールスロー",
+     "葉",
+     "茂み",
+     "低木",
+     "草",
+     "根",
+     "種",
+     "棘",
+     "干し草"
+    ],
+    "picked=": [
+     "ベリー",
+     "葉",
+     "無花果",
+     "茎",
+     "新芽",
+     "根",
+     "虫",
+     "幼虫",
+     "種",
+     "樹皮"
+    ],
+    "insects=": [
+     "虫",
+     "幼虫"
+    ],
+    "smallmeat=": [
+     "シチュー",
+     "ハッシュ",
+     "グヤーシュ",
+     "ミートボール"
+    ],
+    "metal=": [
+     "くず鉄",
+     "合金",
+     "針金",
+     "ダイオード",
+     "回路"
+    ],
+    "sweet=": [
+     "コンポート",
+     "ペストリー",
+     "ドーナツ"
+    ],
+    "fish=": [
+     "切り身"
+    ],
+    "meat=": [
+     "ミートローフ",
+     "ブリスケット",
+     "ハッシュ",
+     "グヤーシュ",
+     "シュニッツェル",
+     "ロースト",
+     "シャワルマ",
+     "ミートボール",
+     "シチュー",
+     "タジン",
+     "ケバブ"
+    ],
+    "bones=": [
+     "髄",
+     "骨"
+    ],
+    "smallsea=": [
+     "二枚貝",
+     "ムール貝",
+     "巻貝",
+     "藻",
+     "蠕虫"
+    ],
+    "rocks=": [
+     "岩",
+     "砂利",
+     "小石",
+     "大岩"
+    ],
+    "rotted=": [
+     "腐葉土",
+     "腐れ",
+     "死骸"
+    ]
+   }
+  }
+ }
+}

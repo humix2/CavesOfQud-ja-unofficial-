@@ -1,0 +1,362 @@
+# 歴史文の語彙の訳（1）。書式は dump_spice.py の出力と同じ（@@@ 経路、1 行 1 語、# は注記）。
+# 形の決まり:
+#   形容詞の並び（adjectives から届くもの）は名詞の前に付く形（「勇敢な」「星の」「見捨てられた」）。
+#   動詞の並びは文末に置ける過去形（「王位に就いた」）。雛形の側で文を切ってつなぐ。
+#   英語のフィルタ（|article |pluralize |'s など）は付けない。
+
+@@@ 2Dshapes
+円
+輪
+正方形
+多角形
+バルビス
+タイル
+ポリフォーム
+一角形
+一辺形
+二角形
+三角形
+四辺形
+菱形
+長方形
+偏菱形
+四角形
+不等辺四角形
+台形
+五角形
+六角形
+無限角形
+七角形
+八角形
+十角形
+九角形
+二十角形
+星形
+六芒星
+八芒星
+円環
+アルベロス
+三日月
+弓形
+サリノン
+三つ巴の結び目
+半円
+螺旋
+アステロイド
+カージオイド
+楕円
+デルトイド
+ハート形
+卵形
+卵形体
+
+@@@ 3Dshapes
+角柱
+円環体
+楕円体
+球
+立方体
+四面体
+角錐
+円柱
+円錐
+多面体
+八面体
+二十面体
+十二面体
+回転楕円体
+双曲面体
+放物面体
+ホソヘドロン
+二面体
+
+@@@ actornouns
+の舞い手
+の紡ぎ手
+の仲買人
+の船頭
+の叫び手
+の呼び手
+の目覚まし手
+
+@@@ adjectives
+=spice:commonPhrases.astral.!random=
+=spice:commonPhrases.odious.!random=
+=spice:commonPhrases.intrepid.!random=
+=spice:anatomicalLocation.!random=
+=spice:colors.!random=
+=spice:metals.!random=
+=spice:elements.!random.adjectives.!random=
+=spice:elements.!random.adjectives.!random=
+=spice:commonPhrases.strange.!random=
+=spice:commonPhrases.liberated.!random=
+=spice:commonPhrases.rescued.!random=
+=spice:commonPhrases.wrapped.!random=
+=spice:commonPhrases.crowned.!random=
+=spice:commonPhrases.bygone.!random=
+=spice:commonPhrases.stamped.!random=
+=spice:commonPhrases.eminent.!random=
+=spice:commonPhrases.reputable.!random=
+=spice:commonPhrases.traveling.!random=
+=spice:commonPhrases.despicable.!random=
+=spice:commonPhrases.kind.!random=
+=spice:commonPhrases.artful.!random=
+=spice:commonPhrases.humble.!random=
+=spice:commonPhrases.embraced.!random=
+=spice:commonPhrases.abandoned.!random=
+=spice:commonPhrases.noble.!random=
+=spice:instancesOf.bodyPartMaimed.!random=
+=spice:commonPhrases.blessed.!random=
+=spice:commonPhrases.betrothed.!random=
+=spice:history.gospels.EarlySultanate.adjective.!random=
+=spice:history.gospels.LateSultanate.adjective.!random=
+
+@@@ adjectivesJudgement
+=spice:commonPhrases.strange.!random=
+=spice:commonPhrases.despicable.!random=
+=spice:elements.!random.adjectives.!random=
+=spice:commonPhrases.artful.!random=
+
+@@@ anatomicalLocation
+# 解剖学の位置の語。「矢状の」のように名詞の前に付く形
+矢状の
+正中の
+前頭の
+冠状の
+横断の
+前方の
+後方の
+背側の
+腹側の
+内側の
+外側の
+近位の
+遠位の
+上位の
+下位の
+反対側の
+同側の
+両側の
+片側の
+吻側の
+頭側の
+前傾の
+後傾の
+軸の
+頭頂の
+末端の
+
+@@@ colors
+# 色。名詞の前に付く形（「真紅の」）。UnderWeirdSky・OpeningStory でも「=color=の空」のように使う
+真紅の
+緋色の
+絹糸色の
+木蓮色の
+象牙色の
+銀色の
+白金色の
+黒檀色の
+縞瑪瑙色の
+アマランス色の
+マゼンタの
+テレマゼンタの
+ワインレッドの
+赤紫の
+朱色の
+琥珀色の
+黄水晶色の
+マホガニー色の
+栗色の
+珊瑚色の
+マリーゴールド色の
+オーレリオン色の
+シャルトルーズ色の
+シアンの
+苔色の
+ピスタチオ色の
+ターコイズの
+ビリジアンの
+藍玉色の
+セルリアンの
+紺碧の
+コバルト色の
+藍色の
+群青色の
+
+@@@ commonPhrases.abandoned
+見捨てられた
+打ち捨てられた
+放棄された
+見捨てられた
+
+@@@ commonPhrases.abhor
+忌み嫌う
+嫌悪する
+非難する
+蔑む
+辱める
+
+@@@ commonPhrases.adventurer
+冒険者
+放浪者
+旅人
+流れ者
+遊牧の民
+友
+
+@@@ commonPhrases.allThroughout
+# 「=allThroughout= =year=」「=allThroughout= =region=」。日本語では年・地域の後ろに付く
+に
+を通じて
+の全土で
+
+@@@ commonPhrases.artful
+巧みな
+見事な
+ずる賢い
+抜け目ない
+独創的な
+劇的な
+精妙な
+優美な
+詩的な
+趣味のよい
+
+@@@ commonPhrases.ascended
+王位に就いた
+王冠を戴いた
+王座に昇った
+自らスルタンを名乗った
+権力の手綱を握った
+王冠を奪った
+金の王笏を奪い取った
+
+@@@ commonPhrases.astral
+星界の
+影の
+幽玄の
+幻の
+崇高な
+抽象の
+永遠の
+原初の
+
+@@@ commonPhrases.band
+一行
+一団
+一座
+旅芸人の一座
+徒党
+一味
+
+@@@ commonPhrases.bane
+災い
+破滅
+病
+嘆き
+
+@@@ commonPhrases.bequeathed
+譲り渡した
+与えた
+授けた
+委ねた
+託した
+認めた
+
+@@@ commonPhrases.betrothed
+契りを結んだ
+連れ添った
+結ばれた
+番った
+
+@@@ commonPhrases.blessed
+祝福された
+崇められた
+聖なる
+
+@@@ commonPhrases.bodyOfWater
+海
+大洋
+湖
+潟
+池
+貯水槽
+飲み水
+塩水
+寄せ波
+
+@@@ commonPhrases.boon
+恵み
+友
+贈り物
+
+@@@ commonPhrases.bygone
+いにしえの
+かつての
+往年の
+古き
+
+@@@ commonPhrases.calmly
+落ち着いて
+穏やかに
+静かに
+
+@@@ commonPhrases.celebrate
+# 「=celebrate= the …」の命令の形。「〜を祝え」の「祝え」
+祝え
+思い起こせ
+守り伝えよ
+たたえよ
+喜べ
+
+@@@ commonPhrases.celebrated
+喜びの声を上げた
+酔いつぶれるまで飲んだ
+物語を語り合い、友情を新たにした
+
+@@@ commonPhrases.celebration
+祝い
+喜び
+祝祭
+陽気な騒ぎ
+歓喜
+
+@@@ commonPhrases.challenge
+挑む
+盾突く
+逆らう
+
+@@@ commonPhrases.chastisement
+懲らしめ
+戒め
+叱責
+=^:curse.!random=
+
+@@@ commonPhrases.coalition
+連合
+同盟
+連邦
+連盟
+共謀
+連合体
+連帯
+一党
+
+@@@ commonPhrases.commandeered
+# 「=commandeered= =pronoun= =vehicle=」→ 日本語の型では「=vehicle=を=commandeered=」
+奪った
+乗っ取った
+接収した
+横取りした
+
+@@@ commonPhrases.congregated
+集まってきた
+寄り集まってきた
+群れ集ってきた
+結集してきた
+
+@@@ commonPhrases.conquered
+征服した
+併合した
+発見した
+服属させた

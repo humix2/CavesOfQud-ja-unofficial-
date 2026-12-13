@@ -1,0 +1,460 @@
+# その他の並び
+
+@@@ geometricPatterns
+十字
+結び目
+五点形
+星
+鎌
+樹
+杖
+花
+三つ組
+印章
+薔薇
+輪
+五芒星
+眼
+アンク
+五芒の護符
+車輪
+テトラクテュス
+心臓
+三つ葉
+鋤
+菱形
+山形
+三日月
+
+# --- 遺物の名に付く種類の名詞
+
+@@@ itemTypes.Arm
+鎖
+環
+帯
+
+@@@ itemTypes.Artifact
+飾り
+玩具
+小間物
+
+@@@ itemTypes.Axe
+刃
+手斧
+伐り斧
+断ち斧
+
+@@@ itemTypes.Body
+胸甲
+胴着
+鎖帷子
+
+@@@ itemTypes.Book
+写本
+大冊
+書巻
+地図帳
+辞書
+二つ折り本
+全集
+大作
+
+@@@ itemTypes.Cudgel
+鎚矛
+棒
+杖
+棍
+
+@@@ itemTypes.Curio
+飾り
+玩具
+小間物
+
+@@@ itemTypes.Face
+面紗
+仮装
+仮面
+
+@@@ itemTypes.Feet
+木靴
+鋲靴
+忍び靴
+
+@@@ itemTypes.Floating
+宝珠
+球
+
+@@@ itemTypes.Food
+パン
+糧
+肉
+飯
+
+@@@ itemTypes.Hands
+手袋
+手覆い
+手套
+
+@@@ itemTypes.Head
+兜
+帽子
+蓋
+頭巾
+
+@@@ itemTypes.Implant
+器官
+クロム
+機構
+機械
+導線
+変容
+強化体
+
+@@@ itemTypes.LongBlade
+刃
+名剣
+薙刀
+
+@@@ itemTypes.Pistol
+拳銃
+銃
+携行銃
+
+@@@ itemTypes.Rifle
+ライフル
+大砲
+轟音筒
+長銃
+
+@@@ itemTypes.Shield
+守り
+神盾
+護り
+盾
+
+@@@ itemTypes.ShortBlade
+短刀
+切っ先
+匕首
+刺し刃
+クリス
+
+# --- items.*（遺物の種類の対応表 RelicTypes.ja.xml に使うので、英語と同じ数・同じ順に）
+
+@@@ items.armor
+兜
+胴着
+胸当て
+長靴
+仮面
+手袋
+
+@@@ items.weapons
+剣
+斧
+槌
+短剣
+ライフル
+拳銃
+
+@@@ items.misc
+腕輪
+浮遊する宝珠
+
+@@@ items.blessing
+祝福
+贈り物
+喜び
+勝利
+恍惚
+魅惑
+至福
+誇り
+驚異
+法悦
+宝石
+褒美
+歓楽
+慰め
+凱歌
+美
+恩寵
+魔力
+鑑
+夢
+誘い
+約束
+恵み
+乳飲み子
+小さき者
+若芽
+いたずらっ子
+少年
+少女
+友
+仲間
+いとこ
+兄弟
+姉妹
+母
+父
+同志
+恋人
+炎
+求婚者
+敵
+好敵手
+星
+太陽
+月
+息子
+娘
+愛しき者
+最愛の者
+愛し子
+花
+
+@@@ jewelry
+護符
+腕輪
+魔除け
+指輪
+宝冠
+足輪
+
+@@@ lovesick
+# 実績の文（日本語は「。」で終わる）のあとに続ける
+=text=だが、それに何の意味があったのだろう？
+=text=だが=lover.refname:withDefiniteArticle:long:withTitles=はあなたを愛してはいなかった。それなら、何の意味があったというのか？
+心が枯れてゆくなか、=text=
+=text=あなたは=lover.refname:withDefiniteArticle:long:withTitles=のためにそれをした。すべては=lover.refname:withDefiniteArticle=のためだった。
+=text.stutterize:{{emote|*すすり泣き*}}=
+=text=そのあいだずっと、あなたは泣いていた。
+
+@@@ metals
+# 名詞の前に付く形
+アルミニウムの
+ビスマスの
+真鍮の
+青銅の
+カドミウムの
+クロムの
+コバルトの
+銅の
+金の
+鉄の
+鉛の
+マグネシウムの
+水銀の
+ニッケルの
+白金の
+パラジウムの
+銀の
+鋼の
+タンタルの
+錫の
+チタンの
+タングステンの
+亜鉛の
+
+@@@ myth.mythicDays
+秋の初日
+春の初日
+夏の初日
+冬の初日
+夏至
+冬至
+
+@@@ myth.mythicPrepPlaces
+# 「〜、産着にくるまれた赤子が見つかった」
+聖なる石塚の上で
+古き川のほとりで
+雌狼の口の中で
+聖なる木立の中で
+磨かれたクロムの浮き台の上で
+
+@@@ numbers
+# 「=numbers=面のさいころ」。遺物の種類の対応表のため英語と同じ数・同じ順に
+一
+二
+三
+四
+五
+六
+七
+八
+九
+十
+二十
+十二
+
+@@@ time.partsOfDay
+夕暮れ
+夜明け
+正午
+真夜中
+曙光
+黄昏
+
+# --- 村
+
+@@@ villages.festivalName
+=spice:adjectives.!random==spice:nouns.!random=の=spice:commonPhrases.festival.!random=
+=spice:adjectives.!random==spice:nouns.!random==spice:commonPhrases.festival.!random=
+
+@@@ villages.food.specialDishNames
+# cooking.recipeNames は料理レシピの名づけと共用なので、日本語の料理名は jaHistory.dishes に置く
+=descriptor=の=spice:jaHistory.dishes.$dishName.!random=
+=descriptor==spice:jaHistory.dishes.$dishName.!random=
+=descriptor=風の=spice:jaHistory.dishes.$dishName.!random=
+=descriptor=風=spice:jaHistory.dishes.$dishName.!random=
+
+@@@ jaHistory.dishes.generic
+パン
+ローフ
+コールスロー
+シチュー
+スープ
+ブリスケット
+ボルシチ
+ディップ
+バクラヴァ
+コンポート
+ハッシュ
+粥
+マッツァー
+クッキー
+ヨーグルト
+グヤーシュ
+米
+フムス
+クニッシュ
+ブロス
+クーゲル
+ラトケス
+シュニッツェル
+パンケーキ
+ロースト
+シャワルマ
+平パン
+ミートボール
+ペストリー
+キャセロール
+ケーキ
+団子
+ドーナツ
+タジン
+クスクス
+ドルマ
+ケバブ
+切り身
+
+@@@ jaHistory.dishes.grazed
+コールスロー
+葉
+茂み
+低木
+草
+根
+種
+棘
+干し草
+
+@@@ jaHistory.dishes.picked
+ベリー
+葉
+無花果
+茎
+新芽
+根
+虫
+幼虫
+種
+樹皮
+
+@@@ jaHistory.dishes.insects
+虫
+幼虫
+
+@@@ jaHistory.dishes.smallmeat
+シチュー
+ハッシュ
+グヤーシュ
+ミートボール
+
+@@@ jaHistory.dishes.metal
+くず鉄
+合金
+針金
+ダイオード
+回路
+
+@@@ jaHistory.dishes.sweet
+コンポート
+ペストリー
+ドーナツ
+
+@@@ jaHistory.dishes.fish
+切り身
+
+@@@ jaHistory.dishes.meat
+ミートローフ
+ブリスケット
+ハッシュ
+グヤーシュ
+シュニッツェル
+ロースト
+シャワルマ
+ミートボール
+シチュー
+タジン
+ケバブ
+
+@@@ jaHistory.dishes.bones
+髄
+骨
+
+@@@ jaHistory.dishes.smallsea
+二枚貝
+ムール貝
+巻貝
+藻
+蠕虫
+
+@@@ jaHistory.dishes.rocks
+岩
+砂利
+小石
+大岩
+
+@@@ jaHistory.dishes.rotted
+腐葉土
+腐れ
+死骸
+
+@@@ villages.government.representativeDemocracy.council.governor
+評議会
+
+@@@ villages.government.representativeDemocracy.council.name  (文字列)
+評議会
+
+@@@ villages.government.representativeDemocracy.parliament.governor
+議会
+
+@@@ villages.government.representativeDemocracy.parliament.name  (文字列)
+議会
+
+@@@ villages.government.representativeDemocracy.senate.governor
+元老院
+
+@@@ villages.government.representativeDemocracy.senate.name  (文字列)
+元老院
+
+@@@ villages.mayorTemplate.Councilor.name  (文字列)
+評議員
+
+@@@ villages.mayorTemplate.Parliamentarian.name  (文字列)
+議員
+
+@@@ villages.mayorTemplate.Senator.name  (文字列)
+元老

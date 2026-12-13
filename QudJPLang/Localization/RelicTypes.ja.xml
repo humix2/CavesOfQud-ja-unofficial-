@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- tools/history/gen_history_spice.py が作る。日本語の遺物の種類の語 → 遺物の種類（手で直さない） -->
+<relics Lang="ja" Encoding="utf-8">
+  <relictypes>
+    <relictype Name="Axe" />
+    <relictype Name="ShortBlade" />
+    <relictype Name="LongBlade" />
+    <relictype Name="Cudgel" />
+    <relictype Name="Rifle" />
+    <relictype Name="Pistol" />
+    <relictype Name="Head" />
+    <relictype Name="Body" />
+    <relictype Name="Face" />
+    <relictype Name="Arm" />
+    <relictype Name="Feet" />
+    <relictype Name="Hands" />
+    <relictype Name="Floating" />
+    <relictype Name="Artifact" />
+    <relictype Name="Book" />
+    <relictype Name="Curio" />
+    <relictype Name="Shield" />
+    <relictype Name="Food" />
+  </relictypes>
+  <relictypemappings>
+    <relictypemapping Name="ごちそう" Type="Food" />
+    <relictypemapping Name="ライフル" Type="Rifle" />
+    <relictypemapping Name="一面のさいころ" Type="Curio" />
+    <relictypemapping Name="七面のさいころ" Type="Curio" />
+    <relictypemapping Name="三面のさいころ" Type="Curio" />
+    <relictypemapping Name="九面のさいころ" Type="Curio" />
+    <relictypemapping Name="二十面のさいころ" Type="Curio" />
+    <relictypemapping Name="二面のさいころ" Type="Curio" />
+    <relictypemapping Name="五面のさいころ" Type="Curio" />
+    <relictypemapping Name="仮説" Type="Book" />
+    <relictypemapping Name="仮面" Type="Face" />
+    <relictypemapping Name="兜" Type="Head" />
+    <relictypemapping Name="八面のさいころ" Type="Curio" />
+    <relictypemapping Name="六面のさいころ" Type="Curio" />
+    <relictypemapping Name="冬の真理" Type="Book" />
+    <relictypemapping Name="剣" Type="LongBlade" />
+    <relictypemapping Name="十二面のさいころ" Type="Curio" />
+    <relictypemapping Name="十面のさいころ" Type="Curio" />
+    <relictypemapping Name="哲学" Type="Book" />
+    <relictypemapping Name="四面のさいころ" Type="Curio" />
+    <relictypemapping Name="宴" Type="Food" />
+    <relictypemapping Name="寓話" Type="Book" />
+    <relictypemapping Name="年代記" Type="Book" />
+    <relictypemapping Name="手套" Type="Hands" />
+    <relictypemapping Name="手袋" Type="Hands" />
+    <relictypemapping Name="拳銃" Type="Pistol" />
+    <relictypemapping Name="斧" Type="Axe" />
+    <relictypemapping Name="星の道具" Type="Artifact" />
+    <relictypemapping Name="星占いの書" Type="Book" />
+    <relictypemapping Name="柄頭" Type="Cudgel" />
+    <relictypemapping Name="槌" Type="Cudgel" />
+    <relictypemapping Name="浮遊する宝珠" Type="Floating" />
+    <relictypemapping Name="盾" Type="Shield" />
+    <relictypemapping Name="短刀" Type="ShortBlade" />
+    <relictypemapping Name="短剣" Type="ShortBlade" />
+    <relictypemapping Name="硬貨" Type="Curio" />
+    <relictypemapping Name="籠手" Type="Hands" />
+    <relictypemapping Name="胴着" Type="Body" />
+    <relictypemapping Name="胸当て" Type="Body" />
+    <relictypemapping Name="腕輪" Type="Arm" />
+    <relictypemapping Name="記録" Type="Book" />
+    <relictypemapping Name="論文" Type="Book" />
+    <relictypemapping Name="遺物" Type="Artifact" />
+    <relictypemapping Name="鉄の籠手" Type="Hands" />
+    <relictypemapping Name="銃" Type="Pistol" />
+    <relictypemapping Name="鎚矛" Type="Cudgel" />
+    <relictypemapping Name="長銃" Type="Rifle" />
+    <relictypemapping Name="長靴" Type="Feet" />
+    <relictypemapping Name="頭蓋骨" Type="Curio" />
+    <relictypemapping Name="食事" Type="Food" />
+  </relictypemappings>
+</relics>

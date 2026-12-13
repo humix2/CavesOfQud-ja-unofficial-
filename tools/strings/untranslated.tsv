@@ -1,206 +1,6 @@
 # Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
-Region Discovery mural text	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the location of =region=, once thought lost to the sands of time.
-Region Discovery gospel text	In =year=, =name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated the practice of =spice:elements.$domain.practices.!random= in =player.possessiveAdjective= name.
-QudHistoryHelpers NameItemNounRoot	=coinflip.if:the ==spice:items.blessing.!random= of =object|randomMeaningfulWord=
-QudHistoryHelpers GenerateLocationName	=seed|wordRoot|capitalize=abad
-QudHistoryHelpers GenerateLocationName	=seed|wordRoot|capitalize=grad
-QudHistoryHelpers GenerateLocationName	=seed|wordRoot|capitalize=platz
-QudHistoryHelpers GenerateLocationName	=seed|randomMeaningfulWord|capitalize= City
-QudHistoryHelpers GenerateSultanYearName	Year of the =spice:adjectives.!random|title= =spice:nouns.!random|randomMeaningfulWord|title=
-HistoricEvent InitializeRegion newName 40%	the =functionType|title= of =generatedName|title=
-HistoricEvent InitializeRegion name	the =spice:professions.$organizingPrincipleType.plural|title|'s= =governmentType|title= of =generatedName|title=
-HistoricEvent InitializeRegion name	=generatedName|titleCaseWithArticle=, =spice:commonPhrases.bygone.!random|title= =spice:commonPhrases.hearth.!random|title= of =spice:professions.$organizingPrincipleType.plural|title=
-HistoricEvent InitializeRegion	the godless =governmentType|titleCaseWithArticle= of =generatedName|title=
-HistoricEvent InitializeRegion Name	the =idol|randomMeaningfulWord=-worshipping =governmentType|titleCaseWithArticle= of =generatedName|title=
-HistoricEvent InitializeRegion Name	the =generatedName|title= =idol|randomMeaningfulWord|title==spice:commonPhrases.yard.!random|title=
-HistoricEvent Abdicate gospel	=spice:instancesOf.inYear.!random|capitalize= %=year=%, =spice:instancesOf.afterTumultuousYears.!random=, the sultan of Qud =spice:instancesOf.abdicated.!random=. Because =spice:instancesOf.ascensionReasons_VAR.!random=, =spice.entity:subjectPronoun= was chosen as the successor.
-HistoricEvent Abdicate tombInscription	=spice:commonPhrases.celebrate.!random|capitalize= the =spice:commonPhrases.sacred.!random= =yearName=, when =spice.entity:name= was dowered with the =maskName= and named sultan of Qud! =spice.entity:possessivePronoun|capitalize= ancestors the Fossilized Saads looked on in approval, since -- just like them -- =spice.entity:subjectPronoun= was known by =spice.entity:possessivePronoun= =sultanKnownFor=.
-HistoricEvent Abdicate gospel	=spice:instancesOf.inYear.!random|capitalize= %=year=%, =afterTumultousYears=, =spice.entity:name|'s= counselors suggested =spice.entity:subjectPronoun= =spice:instancesOf.abdicate.!random=. Instead, =spice.entity:subjectPronoun= =countered=.
-HistoricEvent Abdicate tombInscription	=spice:commonPhrases.remember.!random|capitalize= the lesson that =spice.entity:name= taught =spice.entity:possessivePronoun= advisors when they suggested =spice.entity:subjectPronoun= abdicate the throne =afterTumultuousYears=. Did =spice.entity:subjectPronoun= do any such thing? No! Instead, =spice.entity:subjectPronoun= =countered=.
-HistoricEvent BattleItem itemName	=spice.nameItemAdjectiveRoot#itemAdjective|title=, the =liberate.if:Boon:Bane= of =faction.formattedName|randomMeaningfulWord|title=
-HistoricEvent BattleItem gospel	At the Battle of =location=, =spice.entity:name= fought to =liberate.if:liberate:subjugate= =faction.formattedName=. =spice.entity:subjectPronoun|capitalize= wielded =itemAdjective|article= =spice:items.weapons.!random= with such =spice:commonPhrases.finesse.!random= that it became forever known as =itemName=.
-HistoricEvent BattleItem gospel	At the Battle of =location=, =spice.entity:name= fought as a mercenary =isSultan.if:sultan =to =liberate.if:liberate:subjugate= =faction.formattedName=. =spice.entity:subjectPronoun|capitalize= wielded =itemAdjective|article= =spice:items.weapons.!random= with such =spice:commonPhrases.finesse.!random= that it became forever known as =itemName=.
-HistoricEvent BattleItem tombInscription	=spice:commonPhrases.remember.!random|capitalize= the Battle of =location=, where -- =spice:elements.$element.mythicalBattleVista.!random= -- =spice.entity:name= wielded =spice.entity:possessivePronoun= =weapon= and struck down the =spice:history.gospels.EnemyHostName.entity@era.!random= in the name of =spice:instancesOf.justice.!random=. =spice:commonPhrases.remember.!random|capitalize= how =faction.formattedName= and =spice:instancesOf.dearOnes.!random= =spice:instancesOf.criedOut.!random= in =spice:commonPhrases.celebration.!random= for days and days.
-HistoricEvent BattleItem tombInscription	=spice:commonPhrases.remember.!random|capitalize= the Battle of =location=, where -- =spice:elements.$element.mythicalBattleVista.!random= -- =spice.entity:name= wielded =spice.entity:possessivePronoun= =weapon= and struck down the =spice:history.gospels.EnemyHostName.entity@era.!random= in the name of =spice:instancesOf.justice.!random=. =spice:commonPhrases.remember.!random|capitalize= how =faction.formattedName= and =spice:instancesOf.dearOnes.!random= =spice:instancesOf.criedOut.!random= in =spice:commonPhrases.woe.!random= for days and days.
-HistoricEvent BornAsHeir cognomen	the =spice:commonPhrases.eminent.!random|title= =var|title=
-HistoricEvent BornAsHeir cognomen	=var|randomMeaningfulWord|title=born
-HistoricEvent BornAsHeir gospel	=spice:commonPhrases.oneStarryNight.!random|capitalize= in =spice.entity:region=, a healthy child was born to the sultan at =spice.entity:location=. At the moment of =spice.entity:possessivePronoun= birth, =miracle=, and in celebration the people =spice:commonPhrases.celebrated.!random=. The babe was named =spice.entity:name=, but the people called =spice.entity:objectPronoun= =cognomen=.
-HistoricEvent BornAsHeir tombInscription	=spice:commonPhrases.onlooker.!random|capitalize=! =spice:instancesOf.observeInWonder.!random|capitalize= the life of =spice.entity:name= -- called =cognomen=! -- scion of the Fossilized Saads and who was dowered the =maskName=. Observe the twin miracles of the =yearName=: the =male.if:heir:heiress= was born, and =miracle|giveFamousPersonAName=.
-HistoricEvent FoundAsBabe Gospel (simple)	=spice:commonPhrases.oneStarryNight.!random|capitalize=, a babe was found swaddled =spice:myth.mythicPrepPlaces.!random= =spice:elements.entity@elements[random].babeTrait.!random=. That babe came to be known as =spice.entity:name=.
-HistoricEvent FoundAsBabe Gospel (profession)	=spice:commonPhrases.oneStarryNight.!random|capitalize=, a =spice:professions.$profession.singular= found a babe =spice:elements.$element.babeTrait.!random= outside =person.possessive= =spice:professions.$profession.guildhall=. =person.Subjective= and =person.possessive= fellow =spice:professions.$profession.plural= adopted the babe and named =spice.entity:objectPronoun= =spice.entity:name=.
-HistoricEvent FoundAsBabe faction cognomen	=coinflip.if:the ==spice:elements.$element.adjectives.!random|capitalize= =spice:commonPhrases.scion.!random|capitalize= of =faction.formattedName|titleCaseWithArticle=
-HistoricEvent FoundAsBabe Gospel (faction)	=spice:commonPhrases.oneStarryNight.!random|capitalize=, a babe was found swaddled =spice:elements.$element.babeTrait.!random= by a group of =faction.formattedName= in =spice.entity:region=. They took =spice.entity:objectPronoun= into their fold and fostered =spice.entity:objectPronoun=, and =spice.entity:subjectPronoun= became known as =spice.entity:name=, =cognomen=.
-HistoricEvent BloodyBattle newLocationName	The =spice:elements.$element.adjectives.!random|title= =spice:commonPhrases.ruins.!random|title=
-HistoricEvent BloodyBattle gospel	In %=year=%, =spice.entity:name= won a decisive victory against the combined forces of =region= at the bloody Battle of =location=, though =spice.entity:subjectPronoun= lost =spice.entity:possessivePronoun= prized =item= during the course of the conflict. As a result of the battle, =location= was so =spice:elements.$element.ruinReason= that it was renamed =newLocation=.
-HistoricEvent BloodyBattle gospel	In %=year=%, =spice.entity:name= won a decisive victory against the combined forces of =region= at the bloody Battle of =location=. As a result of the battle, =location= was so =spice:elements.$element.ruinReason= that it was renamed =newLocation=.
-HistoricEvent BloodyBattle tombInscription	In the =yearName=, =spice.entity:name= =spice:commonPhrases.vanquished.!random= the =spice:history.gospels.EnemyHostName.entity@era.!random=, who =spice:history.gospels.CommittedWrongAgainstSultan.entity@era.!random=. Let the =spice:elements.$element.ruinDescription= of =newLocation= serve as a testament to the =spice:commonPhrases.might.!random= of =spice.entity:name= and a =spice:commonPhrases.warning.!random= to those who would =spice:commonPhrases.challenge.!random= =spice.entity:objectPronoun=.
-HistoricEvent CapturedByBandits prefix	While traveling near =location= in =region=
-HistoricEvent CapturedByBandits prefix	On an expedition around =region=
-HistoricEvent CapturedByBandits prefix	Near the location of =location=
-HistoricEvent CapturedByBandits gospel	=prefix=, =spice.entity:name= was captured by bandits. =spice.entity:subjectPronoun|capitalize= murdered their leader =spice:elements.$element.murdermethods.!random=, and was thenceforth known as =cognomen=.
-HistoricEvent CapturedByBandits tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =spice:commonPhrases.fate.!random= of =spice.entity:name|'s= =spice:commonPhrases.foes.!random=! =gospel=
-HistoricEvent CapturedByBandits gospel	=prefix=, =spice.entity:name= was captured by bandits. =spice.entity:subjectPronoun|capitalize= languished in captivity for =duration= years, eventually escaping to =newLocation=.
-HistoricEvent CapturedByBandits tombInscription	For the sake of =spice:commonPhrases.wisdom.!random=, =spice.entity:name= =spice:commonPhrases.settled.!random= at =location= in =region= to =spice:instancesOf.dwellOrWork.!random= among the =spice:instancesOf.commonFolk.!random= and =spice:history.gospels.HumblePractice.entity@era.!random=. After =duration.cardinal= =spice:commonPhrases.humble.!random= years, =spice.entity:subjectPronoun= =spice:instancesOf.reemerged.!random= at =newLocation=.
-HistoricEvent ChallengeSultan gospel prefix	In %=year=%,
-HistoricEvent ChallengeSultan gospel prefix	While leading a small army in =region=,
-HistoricEvent ChallengeSultan gospel prefix	In early %=year=%,
-HistoricEvent ChallengeSultan gospel prefix	In late %=year=%,
-HistoricEvent ChallengeSultan gospel duelType	challenged the sultan of Qud to a duel
-HistoricEvent ChallengeSultan gospel duelType	challenged the legitimacy of the sultan of Qud
-HistoricEvent ChallengeSultan gospel duelType	assassinated the sultan of Qud
-HistoricEvent ChallengeSultan gospel duelReason	over the rights of =faction.formattedName=
-HistoricEvent ChallengeSultan gospel oldTradition	venerating =faction.formattedName=
-HistoricEvent ChallengeSultan gospel duelReason	over an ordinance prohibiting the practice of =oldTradition=
-HistoricEvent ChallengeSultan gospel duelReason	over the sanctioned persecution of =spice:professions.entity@profession.plural=
-HistoricEvent ChallengeSultan gospel oldTradition	venerating =spice:professions.entity@profession.plural=
-HistoricEvent ChallengeSultan gospel	=prefix= =spice.entity:name= =duelType= =duelReason=. =spice.entity:subjectPronoun|capitalize= won and =spice:commonPhrases.ascended.!random=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
-HistoricEvent ChallengeSultan tombInscription	In =spice.entity:region=, =spice.entity:name= averred =spice.entity:possessivePronoun= descendancy from the Fossilized Saads, who were known for =oldTradition=. By =spice:commonPhrases.sacred.!random= right, =spice.entity:subjectPronoun= ousted the pretender sultan, who had prohibited =oldTradition= in favor of =spice:history.gospels.$era.worshipObject.!random= worship, and crowned =spice.entity:reflexivePronoun= sultan of Qud. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
-HistoricEvent ChallengeSultan duelType	was challenged by =spice:commonPhrases.pretender.!random|article= to a duel
-HistoricEvent ChallengeSultan duelType	had =spice.entity:possessivePronoun= legitimacy challenged by =spice:commonPhrases.pretender.!random|article=
-HistoricEvent ChallengeSultan duelType	was assailed by =spice:commonPhrases.pretender.!random|article=
-HistoricEntity ChallengeSultan duelReason	over the rights of =faction.formattedName=
-HistoricEntity ChallengeSultan oldTradition	venerating =faction.formattedName=
-HistoricEntity ChallengeSultan duelReason	over the rights of =oldTradition=
-HistoricEntity ChallengeSultan duelReason	over the sanctioned persecution of =professionPlural=
-HistoricEntity ChallengeSultan oldTradition	venerating =professionPlural=
-HistoricEvent ChallengeSultan gospel	=prefix= =spice.entity:name= =duelType= =duelReason=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
-HistoricEvent ChallengeSultan tombInscription	In the =yearName=, an aspirant claimed descendancy from the Fossilized Saads and challenged =spice.entity:name= over the tradition of =oldTradition=. =spice:instancesOf.ofCourse.!random|capitalize=, =spice.entity:name= won and had the =spice:commonPhrases.pretender.!random= =spice:commonPhrases.killed.!random=.
-HistoricEvent ChallengeSultan gospel	=prefix= =spice.entity:name= =duelType= =duelReason=. =spice.entity:subjectPronoun|capitalize= lost and was =spice:commonPhrases.killed.!random=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
-HistoricEvent ChallengeSultan tombInscription	In the =yearName=, an aspirant claimed descendancy from the Fossilized Saads and challenged =spice.entity:name= over the tradition of =oldTradition=. The aspirant won and =spice.entity:name= was =spice:commonPhrases.killed.!random=. =spice.entity:subjectPronoun|capitalize= was =age.cardinal= years old.
-HistoricEvent ChariotDriveOffCliff drivenReason	=spice.entity:name|'s= chariot was driven off a cliff by =spice:commonPhrases.rogue.!random|article= =spice:commonPhrases.band.!random= of =faction.name=
-HistoricEvent ChariotDriveOffCliff drivenReasonInscription	=spice:commonPhrases.band.!random|article= of treacherous =faction.name= =spice:history.gospels.VehicularSabotage.entity@era.!random= in =spice.entity:name|'s= =spice:history.gospels.entity@era.vehicle.!random=, causing it to =spice:history.gospels.VehicularSabotageResult.entity@era.!random=
-HistoricEvent ChariotDriveOffCliff drivenReasonInscriptionWithPronoun	=spice:commonPhrases.band.!random|article= of treacherous =faction.name= =spice:history.gospels.VehicularSabotage.entity@era.!random= in =spice.entity:possessivePronoun= =spice:history.gospels.entity@era.vehicle.!random=, causing it to =spice:history.gospels.VehicularSabotageResult.entity@era.!random=
-HistoricEvent ChariotDriveOffCliff drivenReason	=spice.entity:name= lost control of =spice.entity:possessivePronoun= chariot and drove it off a cliff
-HistoricEvent ChariotDriveOffCliff drivenReasonInscription	=spice.entity:name= lost control of =spice.entity:possessivePronoun= =spice:history.gospels.entity@era.vehicle.!random= and =spice:history.gospels.CrashedVehicle.entity@era.!random=
-HistoricEvent ChariotDriveOffCliff drivenReasonInscriptionWithPronoun	=spice.entity:subjectPronoun= lost control of =spice.entity:possessivePronoun= =spice:history.gospels.entity@era.vehicle.!random= and =spice:history.gospels.CrashedVehicle.entity@era.!random=
-HistoricEvent ChariotDrivesOffCliff Gospel	=spice:commonPhrases.whileTraveling.!random|capitalize= =spice:commonPhrases.in.!random= =region=, =drivenReason=. =spice:commonPhrases.luckily.!random|capitalize=, a group of nearby =faction.name= came to =spice.entity:possessivePronoun= rescue. For the rest of =spice.entity:possessivePronoun= life, =spice.entity:name= was indebted to =faction.name=.
-HistoricEvent ChariotDrivesOffCliff tombInscription	=spice:instancesOf.bless.!random|capitalize= the =spice:commonPhrases.noble.!random= =faction.name= of =region=, who came to =spice.entity:name|'s= rescue when =drivenReasonInscriptionWithPronoun=.
-HistoricEvent ChariotDrivesOffCliff Gospel	=spice:commonPhrases.whileTraveling.!random|capitalize= =spice:commonPhrases.in.!random= =region=, =drivenReason=. =spice:commonPhrases.luckily.!random|capitalize=, a group of nearby =spice:professions.$profession.plural= came to =spice.entity:possessivePronoun= rescue. Moved by their kindness, =spice.entity:name= enrolled at a local =spice:professions.$profession.guildhall= as a =professionRank=.
-HistoricEvent ChariotDrivesOffCliff tombInscription	=spice:instancesOf.bless.!random|capitalize= the =spice:commonPhrases.noble.!random= =spice:professions.$profession.plural= of =region=, who came to =spice.entity:name|'s= rescue when =drivenReasonInscriptionWithPronoun=.
-HistoricEvent ChariotDrivesOffCliff Gospel	=spice:commonPhrases.whileTraveling.!random|capitalize= =spice:commonPhrases.in.!random= =region=, =drivenReason=. =spice.entity:subjectPronoun|capitalize= was killed at =age= years old.
-HistoricEvent ChariotDrivesOffCliff tombInscription	In =region=, =drivenReasonInscription=. =spice.entity:subjectPronoun|capitalize= was presumed dead at =age= years old.
-HistoricEvent CorruptAdministrator gospel	In %=year=%, a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed the practice of =practice=, and =spice.entity:name= was forced to flee.
-HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed the practice of =practice=, and =spice.entity:name= was forced to flee.
-HistoricEvent CorruptAdministrator gospel	In %=year=%, =spice.entity:name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated the practice of =practice= in =spice.entity:name|'s= name.
-HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when the moral =spice:commonPhrases.depravity.!random= of =spice:history.gospels.ImmoralPractice.entity@era.!random= was =spice:commonPhrases.rife.!random= in =region=. =spice:commonPhrases.remember.!random|capitalize= that =spice.entity:name=, to =spice:commonPhrases.restore.!random= =spice:commonPhrases.morality.!random=, appointed a minister who mandated the practice of =practice=.
-HistoricEvent CorruptAdministrator gospel	In %=year=%, a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed association with =faction.formattedName=, and =spice.entity:name= was forced to flee.
-HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when a corrupt administrator was appointed minister of =region=. =person.Subjective= outlawed association with =faction.formattedName=, and =spice.entity:name= was forced to flee.
-HistoricEvent CorruptAdministrator gospel	In %=year=%, =spice.entity:name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated association with =faction.formattedName= in =spice.entity:name|'s= name.
-HistoricEvent CorruptAdministrator tombInscription	=spice:commonPhrases.remember.!random|capitalize= the =yearName=, when the moral =spice:commonPhrases.depravity.!random= of =spice:history.gospels.ImmoralPractice.entity@era.!random= was =spice:commonPhrases.rife.!random= in =region=. =spice:commonPhrases.remember.!random|capitalize= that =spice.entity:name=, to =spice:commonPhrases.restore.!random= =spice:commonPhrases.morality.!random=, appointed a minister who mandated the association with =faction.formattedName=.
-HistoricEvent FakedDeath cognomen	the =spice:elements.$element.adjectives.!random|title= =spice:commonPhrases.ghost.!random|title=
-HistoricEvent FakedDeath cognomen	the =spice.entity:colors[random]|title= =spice:commonPhrases.ghost.!random|title=
-HistoricEvent FakedDeath gospel	In %=year=%, =spice:commonPhrases.itWasDiscovered.!random= that =spice:instancesOf.backToLife.!random=. Despite reports to the contrary, =spice.entity:name= was alive and well. =spice.entity:subjectPronoun|capitalize= was known thenceforth as =cognomen=.
 HistoricEvent FakedDeath gospel search for e'ntropic'	ntropic
-HistoricEvent FakedDeath tombInscription	=spice:commonPhrases.onlooker.!random|capitalize=! =spice:instancesOf.observeInWonder.!random|capitalize= =cognomen=, who in the =yearName= =spice:commonPhrases.defied.!random= death and =spice:commonPhrases.emerged.!random= from the =spice:history.gospels.entity@era.adjective.!random= =spice:history.gospels.entity@era.location.!random=.
-HistoricEvent ForgeItem prefix	While visiting an obscure =spice:professions.$profession.guildhall=
-HistoricEvent ForgeItem prefix	At a remote =spice:professions.$profession.guildhall=
-HistoricEvent ForgeItem prefix add region	=prefix= in =region=
-HistoricEvent ForgeItem gospel	=prefix=, =spice.entity:name= =spice:professions.$profession.forged= =item|article= that evoked the presence of =itemDescriptionAdjective|article= =itemDescriptionNoun=.
-HistoricEvent ForgeItem tombInscription	=spice:commonPhrases.inspired.!random|capitalize= by a =spice:commonPhrases.prized.!random= =itemDescriptionNoun= =spice:history.gospels.ObjectFoundBy.entity@era.!random=, =spice.entity:name= visited =spice.entity:possessivePronoun= =spice:professions.$profession.guildhall= and =spice:professions.$profession.forged= =item|article=.
-HistoricEvent ForgeItem gospel	=prefix=, =spice.entity:name= met with a group of =spice:professions.$profession.plural= and commissioned =item|article= that evoked the presence of =itemDescriptionAdjective|article= =itemDescriptionNoun=.
-HistoricEvent ForgeItem tombInscription	=spice:commonPhrases.inspired.!random|capitalize= by a =spice:commonPhrases.prized.!random= =itemDescriptionNoun= =spice:history.gospels.ObjectFoundBy.entity@era.!random=, =spice.entity:name= visited =spice.entity:possessivePronoun= =spice:professions.$profession.guildhall= and commissioned a group of =spice:professions.$profession.plural= to =spice:professions.$profession.forge= =item|article=.
-HistoricEvent ForgeItem gospel appendix	=gospel= =spice.entity:subjectPronoun|capitalize= named it =itemName=.
-HistoricEvent ForgeItem tombInscription appendix	=tombInscription= =spice.entity:subjectPronoun|capitalize= named it =itemName=.
-HistoricEvent FoundGuild newLocationName	the =spice:elements.$element.adjectives.!random|title= =spice:professions.$profession.guildhall|title=
-HistoricEvent FoundGuild newLocationName	the =spice:professions.$profession.guildhall|title= of the =spice:elements.$element.adjectives.!random|title=
-HistoricEvent FoundGuild gospel	After =spice:commonPhrases.treating.!random= with =faction.formattedName=, =spice.entity:name= convinced them to help =spice.entity:objectPronoun= found =spice:professions.$profession.guildhall|article= in =newRegion= for the purpose of =spice:professions.$profession.studying= =spice:elements.$element.nounsPlural.!random=. They named it =newLocationName=.
-HistoricEvent FoundGuild tombInscription	In =yearName= we =spice:instancesOf.rejoicedAt.!random= the =spice:commonPhrases.inauguration.!random= of =newLocationName=, where =faction.formattedName= =spice:professions.$profession.foundingVerbTombInscription.!random=.
-HistoricEvent GenericDeath gospel	In %=year=%, =spice.entity:name==listOfCognomen= died of natural causes. =spice.entity:subjectPronoun|capitalize= was =age= years old.
-HistoricEvent GenericDeath tombInscription	In the =yearName=, =spice.entity:name==listOfCognomen= laid =spice.entity:possessivePronoun= body to rest and crossed into Brightsheol. =spice.entity:subjectPronoun|capitalize= was =age= years old.
-HistoricEvent InspiringExperience prefix	Somewhere in =region=
-HistoricEvent InspiringExperience gospel	=prefix=, =spice.entity:name= =spice:elements.$element.inspirationsVerbPhrase.!random=. =spice:commonPhrases.fromThenOn.!random|capitalize=, =spice.entity:subjectPronoun= was obsessed with =spice:elements.$element.nounsPlural.!random=.
-HistoricEvent InspiringExperience gospel	=prefix=, =spice.entity:name= =spice:elements.$element.inspirationsVerbPhrase.!random=. =spice:commonPhrases.fromThenOn.!random|capitalize=, =spice.entity:subjectPronoun= always kept some =spice:elements.$element.nounsPlural.!random= hidden on =spice.entity:possessivePronoun= person.
-HistoricEvent LiberateCity =actingOn= (color)	Acting against the prohibition on the color =color=,
-HistoricEvent LiberateCity =friendTo= (color)	friend in =color=
-HistoricEvent LiberateCity =actingOn= (liked faction)	Acting against the persecution of =faction.formattedName=,
-HistoricEvent LiberateCity =friendTo= (liked faction)	friend to =faction.formattedName=
-HistoricEvent LiberateCity =actingOn= (hated faction)	Acting against the enfranchisement of =faction.formattedName=,
-HistoricEvent LiberateCity =friendTo= (hated faction)	foe to =faction.formattedName=
-HistoricEvent LiberateCity =actingOn= (liked profession)	Acting against labor laws restricting the rights of =spice:professions.entity@profession.plural=,
-HistoricEvent LiberateCity =friendTo= (liked profession)	friend to =spice:professions.entity@profession.plural=
-HistoricEvent LiberateCity actingOn	Acting against the prohibition on the practice of =spice:elements.entity@elements[random].practices.!random=,
-HistoricEvent LiberateCity friendTo	child of =spice:elements.entity@elements[random].materials.!random=
-HistoricEvent LiberateCity	=actingOn= =spice.entity:name= led an army to the gates of =location=. =spice.entity:subjectPronoun|capitalize= =spice:commonPhrases.liberated.!random= its citizens, and in =spice.entity:possessivePronoun= honor they thenceforth called it =newLocation=.
-HistoricEvent LiberateCity tombInscription	=spice:commonPhrases.love.!random|capitalize= =spice.entity:name=, =friendTo= and =spice:commonPhrases.savior.!random= of =location=, who led an army to its gates and =spice:instancesOf.unseated.!random= its =spice:commonPhrases.corrupt.!random= =spice:commonPhrases.despots.!random=. The people of the city =spice:history.gospels.Celebration.$era.!random= in =spice:commonPhrases.celebration.!random=, =spice:instancesOf.chantedOrSang.!random= =spice.entity:name|'s= name, and renamed =location= to =newLocation= in =spice.entity:possessivePronoun= honor.
-HistoricEvent LiberateCity	=actingOn= =spice.entity:name= led an army to the gates of =location=. =spice.entity:subjectPronoun|capitalize= =spice:commonPhrases.liberated.!random= its citizens, and they =spice:commonPhrases.crowned.!random= =spice.entity:objectPronoun= sultan of Qud, dowering =spice.entity:objectPronoun= with the =maskName=. In =spice.entity:possessivePronoun= honor they changed the name of =location= to =newLocation=.
-HistoricEvent LiberateCity tombInscription	=spice:commonPhrases.love.!random|capitalize= =spice.entity:name=, =friendTo= and =spice:commonPhrases.savior.!random= of =location=, who led an army to its gates and =spice:instancesOf.unseated.!random= its =spice:commonPhrases.corrupt.!random= =spice:commonPhrases.despots.!random=. The people of the city =spice:history.gospels.Celebration.$era.!random= in =spice:commonPhrases.celebration.!random=, dowered =spice.entity:name= with the =maskName=, and =spice:commonPhrases.crowned.!random= =spice.entity:objectPronoun= sultan of Qud. In =spice.entity:possessivePronoun= honor they renamed =location= to =newLocation=.
-HistoricEvent LiberateCity gospel	=actingOn= =spice.entity:name= led an army to the gates of =location=. =spice.entity:subjectPronoun|capitalize= sacked =location= and =spice:commonPhrases.slaughtered.!random= its citizens, forcing them to change its name to =newLocation=.
-HistoricEvent LoseItemAtTavern gospel	While traveling through =region=, =spice.entity:name= stopped at a market in =location=. At an obscure shop, =spice.entity:subjectPronoun= purchased =itemDescription|article= =itemType= and named it =itemName=. Then =spice.entity:subjectPronoun= went to a nearby tavern and lost =itemName= =spice:commonPhrases.lostInTavern.!random=. =spice.entity:subjectPronoun|capitalize= cursed the tavern and left =location=.
-HistoricEvent LoseItemAtTavern gospel	While traveling through =region=, =spice.entity:name= stopped at a tavern in =location=. There =spice.entity:subjectPronoun= lost =spice.entity:possessivePronoun= prized =itemName= =spice:commonPhrases.lostInTavern.!random=. =spice.entity:subjectPronoun|capitalize= cursed the tavern and left =location=.
-HistoricEvent LoseItemAtTavern tombInscription	=spice:instancesOf.aCurseUpon.!random|capitalize= =location= of =region=! It was there that =spice.entity:name= =spice:history.gospels.LostItem.entity@era.!random=.
-HistoricEntity Marry cognomen	=spouse= to =spouseName=
-HistoricEntity Marry cognomen	=spouse= of =spouseName=
-HistoricEntity Marry gospel faction friend	=weddingConditions|capitalize=, =spice.entity:name= cemented =spice.entity:possessivePronoun= friendship with =faction.formattedName= by marrying =spouseName=.
-HistoricEntity Marry gospel appendix faction friend	=gospel= =spice:commonPhrases.inHonorOf.!random|capitalize=, the =faction.name= bestowed upon =spice.entity:name= a wedding gift they called =itemName=.
-HistoricEvent Marry tombInscription faction friend	=spice:instancesOf.marriageBlessing.!random|capitalize=, =spice.entity:name= and =spouseName=, whose =spice:commonPhrases.historic.!random= alliance by marriage =spice:history.gospels.MarriageAllianceResult.entity@era.!random=.
-HistoricEntity Marry gospel profession friend	=weddingConditions|capitalize=, =spice.entity:name= cemented =spice.entity:possessivePronoun= friendship with =spice:professions.$profession.plural= by marrying =spouseName=.
-HistoricEntity Marry gospel appendix profession friend	=gospel= =spice:commonPhrases.inHonorOf.!random|capitalize=, the =spice:professions.$profession.plural= bestowed upon =spice.entity:name= a wedding gift they called =itemName=.
-HistoricEvent Marry tombInscription	=spice:instancesOf.marriageBlessing.!random|capitalize=, =spice.entity:name= and =spouseName=, whose =spice:commonPhrases.historic.!random= alliance by marriage =spice:history.gospels.MarriageAllianceResult.entity@era.!random=.
-HistoricEvent MeetFaction prefix	deep in =region=
-HistoricEvent MeetFaction prefix	while wandering around =region=
-HistoricEvent MeetFaction prefix	deep in the wilds of =region=
-HistoricEvent MeetFaction gospel	=prefix|capitalize=, =spice.entity:name= discovered =newLocation=. There =spice.entity:subjectPronoun= befriended =faction.formattedName= and =professionAction=.
-HistoricEvent MeetFaction tombInscription	Let us =spice:commonPhrases.remember.!random= the =yearName=, when, =prefix=, =spice.entity:name= =spice:commonPhrases.conquered.!random= =newLocation= and =spice:commonPhrases.tamed.!random= the =spice:commonPhrases.wild.!random= =faction.name= who lived there. To =spice:commonPhrases.demonstrate.!random= =spice.entity:possessivePronoun= =spice:commonPhrases.wisdom.!random= to them, =spice.entity:subjectPronoun= =professionAction=.
 QudHistoryFactory article chance	the
-QudHistoryFactory cultName chance	=spice:commonPhrases.cult.!random|capitalize= of the =spice.entity:cognomen[random]|trimLeadingThe=
-QudHistoryFactory cultName chance	=suffix.ordinal|title= =spice.entity:nameRoot|wordRoot=ian =spice:commonPhrases.cult.!random|capitalize=
-QudHistoryFactory cultName chance	=spice.entity:nameRoot|wordRoot=ian =spice:commonPhrases.cult.!random|capitalize=
-HistoricEvent RampageRegion cognomen	the =spice.entity:colors[random]|title= =spice:commonPhrases.scourge.!random|title= of =regionRoot|title=
-HistoricEvent RampageRegion cognomen	the =spice:commonPhrases.scourge.!random|trimLeadingThe|title= of =regionRoot|title=
-HistoricEvent RampageRegion cognomen	the =regionRoot|title= =spice:commonPhrases.scourge.!random|title=
-HistoricEvent RampageRegion gospel	=spice:commonPhrases.allThroughout.!random|capitalize= %=year=%, =spice.entity:name= =spice:commonPhrases.ravaged.!random= all of =region=, =spice:elements.entity@elements[random].ravaging.!random= of =faction1.formattedName= and =faction2.formattedName=. =spice.entity:subjectPronoun|capitalize= became known as =cognomen=.
-HistoricEvent RampageRegion tombInscription	=remember|capitalize=, =spice:instancesOf.yeGodless.!random=! In the =yearName=, a =spice:commonPhrases.coalition.!random= of =faction1.formattedName= and =faction2.formattedName= =spice:instancesOf.brokeFaithWith.!random= =spice.entity:name= and =spice:history.gospels.CommittedWrongAgainstSultan.entity@era.!random=. =remember|capitalize= the =spice:commonPhrases.chastisement.!random= put upon them by =spice.entity:name=, =cognomen=!
-HistoricEvent SecretRitual Gospel	=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= stumbled upon a clan of =faction.name= performing a secret ritual. Because of =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=, they accepted =spice.entity:objectPronoun= into their fold and taught =spice.entity:objectPronoun= their secrets.
-HistoricEvent SecretRitual tombInscription	=spice:commonPhrases.remember.!random|capitalize= when, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= taught a clan of =faction.name= the ritual of the =spice:history.gospels.RitualName.entity@era.!random=, which can only be performed by one with =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=. The =faction.name= were =spice:commonPhrases.thankful.!random=, and in return they accepted =spice.entity:objectPronoun= into their fold and taught =spice.entity:objectPronoun= their secrets.
-HistoricEvent SecretRitual Gospel	=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= stumbled upon a clan of =faction.formattedName= performing a secret ritual. Because of =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=, they furiously rebuked =spice.entity:objectPronoun= and declared =spice.entity:objectPronoun= a villain to their kind.
-HistoricEvent SecretRitual tombInscription	=spice:commonPhrases.remember.!random|capitalize= when, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= taught a clan of =faction.name= the ritual of the =spice:history.gospels.RitualName.entity@era.!random=, which can only be performed by one with =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=. The treacherous =faction.name= =spice:instancesOf.brokeFaithWith.!random= =spice.entity:objectPronoun= and stole the secrets of the ritual.
-HistoricEvent UnderWeirdSky cognomen	the =color|title= =elementNoun|title=
-HistoricEvent UnderWeirdSky cognomen	=elementNoun|randomMeaningfulWord|title=-in-=color|title=
-HistoricEvent UnderWeirdSky Gospel	At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =location= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =spice.entity:name=, and after =spice.entity:subjectPronoun= came and left =location=, the people built a monument to =spice.entity:objectPronoun=, and thenceforth called =spice.entity:objectPronoun= =cognomen=.
-HistoricEvent Abandoned Gospel	In %=year=%, the village of =spice.entity:name= was =spice:commonPhrases.sacked.!random= by =faction.formattedName=.|=id=
-HistoricEvent Abandoned Gospel	=spice:instancesOf.aCurseUpon.!random|capitalize= =spice.entity:sacredThing= and the =spice:commonPhrases.despicable.!random= village of =spice.entity:name=! Let no =spice:personNouns.!random= =spice:commonPhrases.settle.!random= here =spice:instancesOf.forAllTime.!random=.|=id=
-HistoricEvent Abandoned Gospel	=spice:instancesOf.overTime.!random|capitalize=, the villagers of =spice.entity:name= =spice:instancesOf.lostInterestIn.!random= =spice.entity:sacredThing=, and the village was =spice:commonPhrases.abandoned.!random=.|=id=
-HistoricEvent Abandoned Gospel	=spice:instancesOf.overTime.!random|capitalize=, the =spice:commonPhrases.profanity.!random= of =spice.entity:profaneThing= was =spice:commonPhrases.embraced.!random= by the villagers of =spice.entity:name=. Having lost the cohesion of its communal principles, the village was =spice:commonPhrases.abandoned.!random= in %=year=%.|=id=
-HistoricEvent Abandoned Gospel	=spice:instancesOf.overTime.!random|capitalize=, the villagers of =spice.entity:name= =spice:instancesOf.lostFaithIn.!random= =spice.entity:governor=, and the village was =spice:commonPhrases.abandoned.!random=.|=id=
-HistoricEvent BecomesKnownFor profaneThing	those who =spice:commonPhrases.profane.!random= =item.pluralName|strip=
-HistoricEvent BecomesKnownFor Gospel	=spice:commonPhrases.yearsAgo.!random|capitalize=, on the =spice:myth.mythicDays.!random=, =founderName= founded =spice.entity:name= with =item.refname:BecomesKnownForAppear:withIndefiniteArticle|strip= in each hand. =fromThenOn|capitalize=, the villagers of =spice.entity:name= were known as the people of =item.refname:BecomesKnownForPeople:withDefiniteArticle=.|=id=
-HistoricEvent BecomesKnownFor sacredThing	the =spice:commonPhrases.practice.!random= of =skillOrPower.snippet=
-HistoricEvent BecomesKnownFor profaneThing	the =spice:commonPhrases.misuse.!random= of =skillOrPower.snippet=
-HistoricEvent BecomesKnownFor Gospel	=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= from =spice.entity:name= =spice:commonPhrases.trekked.!random= through land =spice:history.regions.terrain.entity$region.over.!random=. There =person.subjective= visited =spice:professions.@random.guildhall|article= and met =person2.a.name= who taught =person.objective= the way of =skillOrPower.snippet=. =person.Subjective= returned home and taught what =person.subjective= had learned to the =spice:commonPhrases.cult.!random= of =spice.entity:name=.|=id=
-HistoricEvent BecomesKnownFor Gospel	=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= from a nearby =spice:placeNouns.!random= visited =spice.entity:name= and insulted =spice.entity:sacredThing=. The villagers of =spice.entity:name= responded with great =spice:temperaments.Angry.synonym.!random= and had =person.objective= =spice:temperaments.Angry.action.!random=.|=id=
-HistoricEntity BecomesKnownFor profaneThing	those who =spice:commonPhrases.profane.!random= the =historicItemName=
-HistoricEntity BecomesKnownFor Gospel	=spice:commonPhrases.yearsAgo.!random|capitalize=, =spice:commonPhrases.people.!random= gathered around =historicItemName= in =spice:commonPhrases.grave.!random= =spice:commonPhrases.reverence.!random=. Thus the village of =spice.entity:name= was founded.|=id=
-HistoricEvent Despises Gospel	The =spice:instancesOf.profaneFeeling.!random= of =spice.entity:name= was revealed to the people of =village= through =spice.entity:profaneThing=.|=id=
-HistoricEvent Despises Gospel	The =spice:instancesOf.profaneFeeling.!random= of =factionName= was revealed to the people of =spice.entity:name= through =factionName=.|=id=
-HistoricEvent Despises Gospel	=spice:instancesOf.aCurseUpon.!random= =subject.refname:Despise:long:withTitles=, who =spice:commonPhrases.supports.!random= =spice.entity:despises_profaneThing=!|=id=
-HistoricEvent ImportedFoodOrDrink Gospel	No =spice:items.blessing.!random= shall be =spice:commonPhrases.honored.!random= in =spice.entity:name= without lifting a =spice:commonPhrases.mug.!random= of =liquid=!|=id=
-HistoricEvent ImportedFoodOrDrink Gospel	No =spice:items.blessing.!random= shall be =spice:commonPhrases.honored.!random= in =spice.entity:name= without lifting a =spice:commonPhrases.mug.!random= of =liquid= and proposing a toast to =spice.entity:sacredThing=!|=id=
-HistoricEvent ImportedFoodOrDrink sacredThing	the dish known as =specialDishName=
-HistoricEvent ImportedFoodOrDrink Gospel	Since the first =spice:villages.festivalName.!random|titleCaseWithArticle=, the villagers of =spice.entity:name= have =spice:commonPhrases.merrily.!random= feasted on =specialDishName=.|=id=
-HistoricEvent ImportedFoodOrDrink Gospel	The villagers of =spice.entity:name= are known throughout the =terrain.displayNameOnlyDirect|strip= for their =spice:adjectivesJudgement.!random= use of =ingredientName= in meal preparation.|=id=
-HistoricEvent ImportedFoodOrDrink generateFactionName	=spice:commonPhrases.cult.!random|capitalize= of the =root|title=
-HistoricEvent NewGovernment Gospel	=spice:commonPhrases.love.!random|capitalize= the memory of =founderName=, who founded the monarchy of =spice.entity:name= for =spice.entity:sacredThing=.|=id=
-HistoricEvent NewGovernment profaneThing	those who =spice:commonPhrases.profane.!random= the king
-HistoricEvent NewGovernment profaneThing	those who =spice:commonPhrases.profane.!random= the queen
-HistoricEvent NewGovernment Gospel	In %=year=%, the villagers of =spice.entity:name= demanded that =spice.entity:governor= =spice:instancesOf.stepDown.!random= so the people could govern themselves. The two pillars of =spice:commonPhrases.society.!random= in =spice.entity:name= thus became democracy and =spice.entity:sacredThing=.|=id=
-HistoricEvent NewGovernment	those who =spice:commonPhrases.profane.!random= the democracy
-HistoricEvent NewGovernment Gospel	In %=year=%, the villagers of =spice.entity:name= deposed =spice.entity:governor= and =spice:commonPhrases.bequeathed.!random= power to an elected =spice:villages.government.representativeDemocracy.$councilType.name=. The =spice:villages.mayorTemplate.$newMayorTemplate.name|pluralize|initLower= promised to forever uphold the =spice:commonPhrases.sanctity.!random= of =spice.entity:sacredThing=.|=id=
-HistoricEvent NewGovernment profaneThing	those who =spice:commonPhrases.profane.!random= =spice.entity:governor=
-HistoricEvent NewGovernment governor	the =colonist.displayNameOnlyDirect|strip= colonists
-HistoricEvent NewGovernment Gospel	In %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= settled in =spice.entity:name=, unseating =spice.entity:governor= and imposing =spice:commonPhrases.laws.!random= that =spice:commonPhrases.prohibited.!random= =onceSacredThing=.|=id=
-HistoricEvent NewGovernment Gospel	In %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= settled in =spice.entity:name=, unseating =spice.entity:governor= and imposing =spice:commonPhrases.laws.!random= that =spice:commonPhrases.protection.!random= =onceProfaneThing=.|=id=
-HistoricEvent NewGovernment Gospel	In %=year=%, the villagers of =spice.entity:name= demanded that =spice.entity:governor= =spice:instancesOf.stepDown.!random= and all forms of hierarchy be abolished from their village. The two pillars of =spice:commonPhrases.society.!random= in =spice.entity:name= thus became anarchy and =spice.entity:sacredThing=.|=id=
-VillageHistory PopulationInflux Immigrant Gospel	=spice:instancesOf.openingTime.!random=, =immigrant.basename|strip= grew tired of =immigrant.fragment.activity= and =spice:commonPhrases.trekked.!random= to a place =spice:history.regions.terrain.entity$region.over.!random=. There =immigrant.they= came upon =spice.entity:name= and its inhabitants. =villageActivity=.|=id=
-VillageHistory PopulationInflux Crowd Gospel	As the gospel of =spice.entity:sacredThing= spread, =spice:commonPhrases.folks.!random= =spice:instancesOf.flockedTo.!random= the village of =spice.entity:name=.|=id=
-HistoricEntity SharedMutation gospel	Since the time of the =spice:adjectives.!random= =spice:personNouns.!random=, =snippet= have =spice:commonPhrases.congregated.!random= inside the =spice:commonPhrases.sacred.!random= walls of =spice.entity:name=.|=id=
-HistoricEntity SharedMutation gospel	=snippet|capitalize= are welcome in =spice.entity:name=. By the grace of =sacredThing=, =spice:instancesOf.letItAlwaysBeSo.!random=.|=id=
-HistoricEntity SharedMutation gospel	=spice:commonPhrases.hark.!random|capitalize=! =snippet|capitalize= =spice:commonPhrases.gather.!random= here. Be =spice:commonPhrases.kind.!random= to them, or may the =spice:adjectives.!random= =spice:personNouns.!random= take you.|=id=
-History Worships profaneThings	=spice:commonPhrases.profanity.!random= toward =sultanName=
-History Worships Gospel	The =spice:instancesOf.divineFeeling.!random= of =sultanName= was revealed to the people of =spice.entity:name= through =sacredThing=.|=id=
-History Worship profaneThings	=spice:commonPhrases.profanity.!random= toward =faction.the.name=
-History Worship Gospel	The =spice:instancesOf.divineFeeling.!random= of =faction.the.name= was revealed to the people of =spice.entity:name= through =sacredThing=.|=id=
-History Worships profaneThing	=spice:commonPhrases.profanity.!random= toward =subject.refname:Worship:long:withTitles|strip=
-History Worships Gospel	The villagers of =spice.entity:name= laid offerings at the feet of =subject.refname:Worship:long:withTitles|strip= in exchange for =spice:commonPhrases.wisdom.!random= about =sacredThing=.|=id=
 MakeAndList Final And	and
 MakeOrList Final Or	or
 FactionInterest (should never be used except mods, and river is untranslated)	locations along the River =@river|capitalize=
@@ -234,56 +34,38 @@ InteractWithAnObjectDynamicQuestTemplate quest name (50/50)	=subject.basename's|
 InteractWithAnObjectDynamicQuestTemplate quest intro	=spice:quests.InteractWithAnObject.strangeplan.intro.!random=\n\n=spice:quests.InteractWithAnObject.strangeplan.comeClose.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.myPlan.!random|capitalize=. =spice:quests.InteractWithAnObject.strangeplan.goTo.!random|capitalize=. No, I cannot tell you why. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.IRewardYou.!random|capitalize=.\n\n=spice:quests.InteractWithAnObject.strangeplan.byThe_TellNoOne.!random|capitalize=.
 InteractWithAnObjectDynamicQuestTemplate incomplete option	I haven't =verb.pastParticiple= =item.the.basename|strip= yet.
 hostile perception verb	perceive
-Faction Heirloom Name	=spice:elements.$element.adjectives.!random= =spice:itemTypes.$type.!random= of =namedRuin=
 Faction Heirloom Article	the
-BodyPart Cybernetics Install Gospel	While wandering around =player.terrain.t=, =name= stumbled upon a clan of machine folk. Because of =player.name's|strip= =spice:elements.$element.quality.!random=, they accepted =player.objective= into their fold and helped =player.objective= Become by installing =cybernetic.a.name|strip=.
 KithAndKin Thief Name - conversations =thiefName=	a kendren
 KithAndKin Thief Name - conversations =thiefName=	Eskhind
 KithAndKin Thief Name - conversations =thiefName=	Kesehind
 KithAndKin Thief Name - conversations =thiefName=	Keh
-Beguiled Effect Journal Accomplishment Gospel	=spice:elements.$domain.weddingConditions.!random|capitalize=, =player.name= cemented =player.possessiveAdjective= friendship with =beguiled.the.faction:base= by marrying =beguiled.a.name=.
 CookingDomainDensity_UnitPermanentAV Accomplishment	Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.
 CookingDomainSpecial_UnitSlogTransform gospelText	Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.
 CookingDomainSpecial_UnitCrystalTransform muralText	=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.
-Glotrot Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted glotrot. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
-Ironshank Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted ironshank. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
-Monochrome Effect Remove Accomplishment Gospel	Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted monochrome. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.
 Hooked Effect Break Free Message	=subject.Does:break= free from =object.the.name:withTitles=!
-Lovesick Effect Gospel Text	=spice:elements.$element.weddingConditions.!random|capitalize=, =name= cemented =player.their= friendship with =player.the.faction:base= by marrying =object.a.name=.
-Lovesick Effect Cured Gospel Text	=spice:elements.$element.weddingConditions.!random|capitalize=, =name= cemented =player.their= friendship with =player.the.faction:base= by annulling =player.their= marriage to =object.a.name=.
 RealityStabilized ShortCircuitDevice, other user	=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.
-WakingDream peaceful muralText	=spice:commonPhrases.blessed.!random|capitalize= =name= dreamed of a thousand years of peace, and the people of Qud =spice:history.gospels.Celebration.LateSultanate.!random= in =spice:commonPhrases.celebration.!random=.
-WakingDream fitful muralText	=spice:commonPhrases.blessed.!random|capitalize= =name= dreamed of a thousand years of woe, and the people of Qud =spice:history.gospels.Celebration.LateSultanate.!random= in =spice:commonPhrases.woe.!random=.
 CellTeleport default arriveVerb	appear
 CellTeleport default LeaveVerb	disappear
 TeleportTo default leaveVerb	disappear
 TeleportTo default arriveVerb	appear
 GameObject ConfirmUseImportant DefaultVerb	use
 RandomAltarBaetyl Bestowal Item Name (namedRuin)	the =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random= of =ruins.text=
-Body Limb Dismember Mural	While fighting a battle to protect the practice of =spice:elements.$element.practices.!random=, =name= valorously had =player.possessive= =limb.ordinalName= dismembered.
 Joppa Zealot Yell	=subject.Does:yell:withTitles=, {{W|'=message='}}
 treasure grass grabbed	grabbed
 treasure grass by	by
 FabricateFromSelf Default FabricateVerb	fabricate
 FabricateFromSelf Ability DisplayName	Fabricate =sample.name:asIfKnown|pluralize=
 FabricateFromSelf MessageLog	=subject.Does#fabricateVerb= =number.a.or.cardinal.names#object= from =source=.
-GivesRep DeathCurse Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender before tragically realizing =spice:pronouns.subject.!random= was =player.possessiveAdjective= water-sib.
-GivesRep Death Mural Text	In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.
-GivesRep Death Gospel Text	In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender =spice:elements.$domain.murdermethods.!random=.
 Grabber Default StuckAdjective	grabbed
 Grabber Default StuckPreposition	by
 hostile perception verb	detect
 CyberneticsSocialCoprocessor Tech-Scanning Status Name	SocialCoprocessor
-OpeningStory Gospel	At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =villageName= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =player.name=, and after =player.subjective= came and left, the people of =villageName= built a monument to =name= and thenceforth called =player.objective= =elementNoun|title=-in-=color|title=.
 Examiner Partial Success snapshotDoesSeem	=item.It.does:seem=
 Rebekahs tombstone engraving	=spice:tombstones.intro.!random=\n\n=name=\n\nSuccumbed to glotrot.\n\n=stringgamestate:MarkOfDeath=
-SultanShrine Relic Discovery Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= recovered =relic=, a historic relic once thought lost to the sands of time.
 TeleportGate DisplayName Base	secant
 TeleportGate DisplayName Base	=n=-ring
 Inventory CommandEquipObject Error	=subject.T=] Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)
 AccelerativeTeleporter Techscan Failure	NoGroundContact
-AnimateObject Mural	While traveling in =zone.prosaic=, =name= performed a sacred ritual with =object.a.name=, imbuing =object.them= with life and arranging =object.them= =spice:elements.$domain.babeTrait.!random=. Many of the local denizens declared it a miracle. Some weren't so sure.
-AnimateObject Gospel	While traveling in =zone.prosaic=, =name= performed a sacred ritual with =object.a.name=, imbuing =object.them= with life and arranging =object.them= =spice:elements.$domain.babeTrait.!random=. Many of the local denizens declared it a miracle.
 BootSequence Default VerbOnBootInitialized	beep
 BootSequence Default VerbOnBootDone	click
 BootSequence Default VerbOnBootAborted	bloop
@@ -292,7 +74,6 @@ DeployableInfrastructure Default Verb	deploy
 DismemberAdjacentHostiles Techscanning NameForStatus	AntipersonnelSystems
 Displacer Techscanning NameForStatus	SpatialTransposer
 Engraver NameForStatus	PrecisionEngraver
-FungalInfection Cure Accomplishment Gospel	While traveling around =player.terrain.t=, =name= stumbled upon a clan of fungi performing a secret ritual. Because of =name|'s= =spice:elements.$domain.quality.!random=, they furiously rebuked =player.objective= and dissolved the =object.name|strip= infection on =name|'s= =part.ordinalName=.
 GasTumbler NameForStatus TechScanning	GasDensifier
 HologramProjector NameForStatus TechScanning	Holography
 ITeleporter FailureDescription FAIL_WORLD	RelativityCompensationFailure
@@ -363,26 +144,9 @@ Proselytize Fail no tongue, telepathy failed	Without a tongue, you cannot prosel
 Proselytize Fail no tongue	Without a tongue, you cannot proselytize =object.the.name=.
 Proselytize Fail Frozen	Frozen solid, you cannot proselytize =object.the.name=.
 Spear Primary Missing	You must have a spear equipped in your primary hand to use that ability.
-BeyLahSurface Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered Bey Lah, once thought lost to the sands of time.
-BeyLah Surface Gospel	=spice:commonPhrases.allThroughout.!random|capitalize= =year=, =name= =spice:commonPhrases.ravaged.!random= the flower fields and brought turmoil to the troubled village of Bey Lah. =player.They= became known as the Hindren =spice:commonPhrases.scourge.!random|capitalize=.
-HydroponSurface Discovery Mural Text	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the Hydropon.
-HydroponSurface Discovery Gospel Text	Acting against labor laws restricting the rights of newly sentient plant-people, =name= led an army to the gates of the Hydropon. =player.They= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.
-LocationFinder Discovery Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.
-LocationFinder Travel Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.
 StiltWell Verb ConfirmUseImportant	throw
-SultanRegion Description 2 Terrains	=terrainFragment|capitalize= and =terrainFragment2=, here =spice:commonPhrases.stretches.!random= the ancient =spice.entity:governmentType= where =spice:history.regions.organizingPrinciple.$organizingPrinciple.entity@organizingPrincipleType.thingsTheyDid.!random=.
-SultanRegion Description Single Terrain	=spice:history.regions.organizingPrinciple.$organizingPrinciple.entity@organizingPrincipleType.thingsTheyDid.!random|capitalize= in the =spice:commonPhrases.lost.!random= =spice.entity:governmentType= whose ruins lie =terrainFragment=.
-SultanRegionSurface Mural	=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =regionName=, once thought lost to the sands of time.
-SultanRegionSurface Gospel	Acting against the enfranchisement of =faction.formattedName=, =name= led an army to the historic site of =regionName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.
-TempleDedication Plaque Inscription Text	This temple was built in 638,01qy by the Exhaustiers' Guild, who detached from their egregore =spice:egregorePrefix.!random|title= =spice:nouns.!random|title= in the =spice:nouns.!random|title= Era
-VillageRegionSurface Mural	In the month of =month= of =year=, =name= founded the village of =villageName= to =spice:history.gospels.HumblePractice.LateSultanate.!random=.
-VillageRegionSurface Gospel	Acting against the prohibition on the practice of =spice:elements.$domain.practices.!random=, =name= led an army to the gates of =villageName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.
 Vehicle NameForStatus	PrimeMover
 VehicleIntercom NameForStatus	Intercom
-RelicGenerator Name By Region	=spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =spice.entity:newName|title=
-RelicGenerator Liked Factions	 There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=.
-RelicGenerator Loved Factions	 There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=.
-RelicGenerator Liked Factions	 There's an engraving of =faction.factionName= being =spice:instancesOf.disparaged.!random=.
 Golem Quest Mount Build Key	Backspace
 Settlements Generate Farm Name fallback nameRoot	Urist
 Settlements pig farm name 15%	=spice:commonPhrases.secluded.!random|Article= pig farm
@@ -391,12 +155,6 @@ Settlements farm name random article prefix	the
 Settlements Generate Farm Name TitleFinal chance	the =suffix|title= of =article|spaceAfter==prefix=
 keybind	{{W|Alt}}
 =intoWalls#totalWalls= replacer	into =totalWalls.a.or.cardinal.things:wall:walls|color#color=
-VillageBase getAVillageCanvas canvas description	A leather wrought from the peeled and tanned =primaryAnimal.fragment:Skin:skin= of =primaryAnimal.refname:VillageCanvas:withIndefiniteArticle|strip= was hung in a fashion inspired by =spice:nouns.!random=.
-VillageBase getAVillageWall planks description	=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and rope.
-VillageBase getAVillageWall planks description	=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and =secondaryPlant.semantic:Fiber:strip|pluralize= of =secondaryPlant.refname|strip= =secondaryPlant.semantic:FiberMaterial:bark=.
-VillageBase getAVillageWall planks sinew description	=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and =secondaryAnimal.skin.of.name|strip=.
-VillageBase getAVillageWall bone description animal proper name	Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of =primaryAnimal.refname|strip=.
-VillageBase getAVillageWall bone description animal not proper name	Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of several slaughtered =primaryAnimal.refname|strip|pluralize=.
 JoppaWorldBuilder ZoneName IndefiniteArticle - Village Outskirts	some
 JoppaWorldBuilder ZoneName Article - Village Outskirts Sky	the
 JoppaWorldBuilder ZoneName Article - Village Sky	the

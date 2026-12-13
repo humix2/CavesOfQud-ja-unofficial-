@@ -1,0 +1,869 @@
+# commonPhrases（corrupt 〜 yearsAgo）
+# 形はテンプレートでの使われ方に合わせる。連体形の形容詞、「〜を〜。」に入る過去形、命令形など。
+
+@@@ commonPhrases.corrupt
+腐敗した
+不正な
+金に汚い
+放蕩な
+卑しい
+不実な
+狡猾な
+裏切り者の
+
+@@@ commonPhrases.crowned
+# 「〜をクッドのスルタンとして〜。」
+戴いた
+推戴した
+迎えた
+
+@@@ commonPhrases.cult
+教団
+修道会
+結社
+教会
+民
+一族
+家
+一党
+民衆
+氏族
+群れ
+宗派
+同族
+秘密結社
+軍勢
+
+@@@ commonPhrases.curse
+呪い
+祟り
+天罰
+責め苦
+
+@@@ commonPhrases.defied
+# 「死を〜、」
+ものともせず
+一笑に付し
+あざ笑い
+はねつけ
+打ち破り
+蔑み
+かわし
+
+@@@ commonPhrases.demonstrate
+示す
+見せる
+証明する
+披露する
+明かす
+
+@@@ commonPhrases.depravity
+退廃
+堕落
+腐敗
+邪悪
+倒錯
+
+@@@ commonPhrases.despicable
+卑劣な
+恥ずべき
+下劣な
+惨めな
+忌まわしい
+穢れた
+呪われた
+身の毛もよだつ
+
+@@@ commonPhrases.despots
+暴君ども
+領主ども
+貴族ども
+指導者ども
+為政者ども
+牧者ども
+
+@@@ commonPhrases.embraced
+# 「XのYが〜。」
+受け入れられた
+認められた
+取り入れられた
+忘れ去られた
+
+@@@ commonPhrases.emerged
+現れた
+姿を現した
+躍り出た
+
+@@@ commonPhrases.eminent
+偉大なる
+恐るべき
+天に定められし
+運命の
+予言されし
+高名なる
+栄光の
+名高き
+誉れ高き
+尊き
+
+@@@ commonPhrases.epic
+美しい
+比類なき
+魅惑の
+崇高な
+
+@@@ commonPhrases.farm
+農場
+農家
+屋敷
+畑
+田畑
+地所
+
+@@@ commonPhrases.fate
+運命
+命運
+
+@@@ commonPhrases.festival
+祭り
+宴
+謝肉祭
+記念祭
+祝日
+
+@@@ commonPhrases.finesse
+# 「あまりに〜であった」
+巧み
+軽やか
+見事
+巧妙
+芸術的
+器用
+非凡
+鮮やか
+
+@@@ commonPhrases.foes
+敵
+仇
+
+@@@ commonPhrases.folks
+人々
+民
+者たち
+
+@@@ commonPhrases.forever
+永遠に
+とこしえに
+今もこれからも永遠に
+未来永劫
+
+@@@ commonPhrases.found
+見つけられた
+発見された
+
+@@@ commonPhrases.fromThenOn
+それ以来
+その日から
+それから生涯にわたって
+
+@@@ commonPhrases.gather
+# 「〜はここに〜。」
+集う
+寄り合う
+共に暮らす
+群れ集う
+一堂に会する
+共に生きる
+
+@@@ commonPhrases.ghost
+亡霊
+影
+幽鬼
+悪魔
+生霊
+
+@@@ commonPhrases.gift
+贈り物
+恩寵
+下賜品
+持参品
+恵み
+
+@@@ commonPhrases.grave
+深い
+厳かな
+喜びに満ちた
+心からの
+
+@@@ commonPhrases.hark
+聞け
+心せよ
+耳を傾けよ
+注意せよ
+=^:adventurer.!random=よ
+
+@@@ commonPhrases.hearth
+炉辺
+家
+炉石
+棲み処
+座所
+ねぐら
+
+@@@ commonPhrases.historic
+歴史的な
+名高い
+影響力のある
+輝かしい
+帝王にふさわしい
+
+@@@ commonPhrases.honored
+# 「いかなるXも〜ことはない」
+祝われる
+たたえられる
+称揚される
+寿がれる
+聖別される
+讃えられる
+崇められる
+賛美される
+
+@@@ commonPhrases.humble
+慎ましい
+静かな
+質素な
+穏やかな
+
+@@@ commonPhrases.importance
+大切さ
+価値
+意義
+=^:sanctity.!random=
+=^:sanctity.!random=
+
+@@@ commonPhrases.inHonorOf
+# 前の文のあと「〜、Xは…」
+この=^:occasion.!random=を祝して
+この=^:occasion.!random=をたたえて
+感謝のしるしとして
+この=^:occasion.!random=を祝い
+この=^:occasion.!random=を寿ぐため
+
+@@@ commonPhrases.inauguration
+開所
+開設
+創設
+
+@@@ commonPhrases.inspired
+# 「Xに〜、」
+心を動かされ
+奮い立ち
+心を揺さぶられ
+
+@@@ commonPhrases.intrepid
+勇猛なる
+大胆な
+勇気ある
+雄々しき
+獅子の心をもつ
+勇敢なる
+
+@@@ commonPhrases.itWasDiscovered
+明らかになった
+人々の知るところとなった
+クッドの人々の知るところとなった
+
+@@@ commonPhrases.killed
+# 「〜は〜。」（受け身）
+殺された
+謀殺された
+八つ裂きにされた
+追放された
+投獄された
+軌道へと打ち上げられた
+地の底深くに埋められた
+=spice:elements.entity@elements[random].nouns.!random=に閉じ込められた
+裁かれたのち赦された
+
+@@@ commonPhrases.kin
+一族
+民
+同族
+仲間
+同胞
+部族
+氏族
+
+@@@ commonPhrases.kind
+優しい
+寛大な
+慈悲深い
+思いやりのある
+穏やかな
+礼儀正しい
+寛容な
+心温かい
+
+@@@ commonPhrases.larvae
+稚魚
+幼生
+地虫
+蛆
+蠕虫
+
+@@@ commonPhrases.laws
+法
+教義
+法令
+勅令
+条例
+禁令
+
+@@@ commonPhrases.liberated
+解放した
+自由にした
+救い出した
+
+@@@ commonPhrases.lost
+失われた
+消え去った
+朽ち果てた
+荒れ果てた
+滅び去った
+
+@@@ commonPhrases.lostInTavern
+# 「〜「X」を失った」
+さいころ賭博で
+地元の盗人のせいで
+地元のすりのせいで
+無謀な賭けで
+
+@@@ commonPhrases.love
+# 「Xを〜。」（命令）
+愛せ
+崇めよ
+敬え
+崇拝せよ
+慈しめ
+畏敬せよ
+重んじよ
+大切にせよ
+讃えよ
+
+@@@ commonPhrases.luckily
+幸運にも
+運命の計らいで
+幸いにも
+偶然にも
+
+@@@ commonPhrases.marriage
+婚姻
+結合
+契り
+婚礼
+夫婦の縁
+結婚
+祝言
+婚約
+愛
+歓び
+献身
+
+@@@ commonPhrases.marvel
+驚嘆せよ
+見とれよ
+畏れよ
+畏怖せよ
+
+@@@ commonPhrases.merrily
+楽しげに
+嬉々として
+陽気に
+喜びいさんで
+
+@@@ commonPhrases.might
+力
+権勢
+武勇
+
+@@@ commonPhrases.misuse
+悪用
+濫用
+歪曲
+
+@@@ commonPhrases.morality
+道徳
+品位
+美徳
+貞節
+敬神
+節操
+道徳律
+
+@@@ commonPhrases.mug
+杯
+大杯
+皮袋
+獣の膀胱の袋
+水差し
+壺
+水筒
+玻璃杯
+碗
+
+@@@ commonPhrases.noble
+高潔な
+徳高き
+誉れある
+
+@@@ commonPhrases.observe
+見よ
+刮目せよ
+見つめよ
+仰ぎ見よ
+読め
+
+@@@ commonPhrases.occasion
+慶事
+式典
+出来事
+結びつき
+
+@@@ commonPhrases.odious
+憎むべき
+邪悪な
+悪魔のごとき
+極悪な
+忌まわしい
+堕落した
+鬼のごとき
+穢れた
+非道な
+
+@@@ commonPhrases.oneStarryNight
+ある星降る夕べ
+満月の夜
+=spice:myth.mythicDays.!random=の夜明け
+甲虫の月が照らすある夜
+ある吉日
+大いなる戦いの記念日
+
+@@@ commonPhrases.onlooker
+# 「〜よ！」
+見守る者
+目にする者
+見物人
+証人
+
+@@@ commonPhrases.people
+人々
+民
+共同体
+同胞
+家族たち
+一族
+
+@@@ commonPhrases.plan
+計画
+策略
+着想
+計略
+謀
+詭計
+
+@@@ commonPhrases.practice
+実践
+技
+
+@@@ commonPhrases.prayer
+祈り
+祝福
+
+@@@ commonPhrases.pretender
+僭称者
+権利を主張する者
+野心家
+
+@@@ commonPhrases.prized
+大切な
+貴い
+愛された
+秘蔵の
+
+@@@ commonPhrases.profane
+# 「Xを〜者たち」
+冒涜する
+嘲る
+蔑む
+踏みにじる
+罵る
+
+@@@ commonPhrases.profanity
+冒涜
+猥褻
+瀆神
+不敬
+不遜
+
+@@@ commonPhrases.prohibited
+# 「Xを〜法」
+禁じる
+禁止する
+違法とする
+
+@@@ commonPhrases.protection
+# 「Xを〜法」
+保護する
+支援する
+奨励する
+推進する
+後援する
+
+@@@ commonPhrases.ravaged
+# 「Xを〜。」
+蹂躙した
+荒らし回った
+略奪した
+奪い尽くした
+荒廃させた
+焦土と化した
+
+@@@ commonPhrases.remember
+# 「〜、Xを。」「Xを〜！」
+思い出せ
+忘れるな
+
+@@@ commonPhrases.reputable
+名声ある
+高名な
+尊敬される
+名高い
+著名な
+名の知れた
+注目すべき
+
+@@@ commonPhrases.rescued
+救い出された
+回収された
+取り戻された
+引き出された
+
+@@@ commonPhrases.restore
+取り戻す
+立て直す
+救う
+よみがえらせる
+贖う
+若返らせる
+取り返す
+
+@@@ commonPhrases.reverence
+崇敬
+畏敬
+崇拝
+敬慕
+献身
+敬虔な祈り
+讃仰
+愛
+敬意
+
+@@@ commonPhrases.rife
+# 「Xが〜年」
+はびこった
+蔓延した
+広まった
+支配した
+横行した
+
+@@@ commonPhrases.rogue
+無法の
+悪辣な
+山賊の
+ペテン師の
+悪党の
+
+@@@ commonPhrases.ruins
+荒野
+廃墟
+朽ち地
+荒れ地
+不毛の地
+平原
+悪地
+砂丘
+残骸
+沼
+湿地
+荒れ野
+虚空
+泥沼
+
+@@@ commonPhrases.sacked
+# 「Xに〜。」（受け身）
+略奪された
+滅ぼされた
+蹂躙された
+荒らされた
+焼き払われた
+
+@@@ commonPhrases.sacred
+神聖なる
+聖なる
+神の
+清められた
+天使のごとき
+聖別された
+敬虔なる
+清らかなる
+聖化された
+尊き
+
+@@@ commonPhrases.sanctity
+尊さ
+神性
+清らかさ
+善
+=^:wisdom.!random=
+徳
+
+@@@ commonPhrases.savior
+救世主
+解放者
+守護者
+
+@@@ commonPhrases.scion
+子
+子羊
+世継ぎ
+末裔
+種
+血族
+赤子
+継嗣
+落とし子
+若芽
+
+@@@ commonPhrases.scourge
+災い
+恐怖
+禍
+厄介者
+悲嘆
+嘆き
+
+@@@ commonPhrases.settle
+# 「この地に〜ことなかれ」
+住みつく
+訪れる
+住まう
+宿る
+根を下ろす
+居を構える
+
+@@@ commonPhrases.settled
+# 「Xに〜。」
+住みついた
+身を寄せた
+逗留した
+暮らした
+居を構えた
+
+@@@ commonPhrases.ship
+船
+舟
+方舟
+運搬船
+艀
+飛行船
+
+@@@ commonPhrases.shire
+郷
+果て
+生垣
+畝
+炉辺
+砦
+辺地
+
+@@@ commonPhrases.shortHearth
+郷
+中洲
+
+@@@ commonPhrases.shrine
+聖遺物
+祠
+祭壇
+
+@@@ commonPhrases.slaughtered
+虐殺した
+迫害した
+
+@@@ commonPhrases.society
+社会
+文化
+市民生活
+社会秩序
+
+@@@ commonPhrases.spouse
+伴侶
+相方
+連れ
+つがい
+
+@@@ commonPhrases.spouseByGender.female
+妻
+
+@@@ commonPhrases.spouseByGender.male
+夫
+
+@@@ commonPhrases.stamped
+型押しされた
+描かれた
+彫られた
+浮き彫りにされた
+刻まれた
+飾られた
+彫刻された
+
+@@@ commonPhrases.strange
+奇妙な
+不可思議な
+珍しい
+まれなる
+驚くべき
+不気味な
+
+@@@ commonPhrases.stretches
+広がる
+
+@@@ commonPhrases.sultanClone
+=spice.entity:name=の複製
+=spice.entity:name=の写し身
+=spice.entity:name=の双子
+
+@@@ commonPhrases.supports
+# 「Xを〜者」
+支持する
+守る
+広める
+擁護する
+応援する
+
+@@@ commonPhrases.tamed
+手なずけた
+鎮めた
+従わせた
+馴らした
+服従させた
+
+@@@ commonPhrases.thankful
+# 「Xは〜、」
+深く感謝し
+恩に感じ
+大いにかたじけなく思い
+
+@@@ commonPhrases.traveling
+旅の
+来訪した
+放浪の
+
+@@@ commonPhrases.treating
+# 「Xと〜のち」
+交渉した
+取引をまとめた
+協議した
+
+@@@ commonPhrases.trekked
+# 「遠い地へと〜。」
+旅立った
+歩みを進めた
+旅した
+船出した
+
+@@@ commonPhrases.vanquished
+打ち負かした
+征服した
+敗走させた
+屈服させた
+打ち破った
+
+@@@ commonPhrases.voice
+捧げよ
+唱えよ
+口にせよ
+響かせよ
+
+@@@ commonPhrases.wagon
+荷車
+辻馬車
+馬車
+戦車
+
+@@@ commonPhrases.warning
+警告
+教訓
+戒め
+見せしめ
+警鐘
+
+@@@ commonPhrases.whileExploringRegion
+=region=の奥深くで
+=region=をさまよっていたとき
+=region=の荒野の奥深くで
+
+@@@ commonPhrases.wild
+野生の
+荒々しい
+獰猛な
+野蛮な
+未開の
+
+@@@ commonPhrases.wisdom
+知恵
+知識
+悟り
+
+@@@ commonPhrases.woe
+悲嘆
+悲惨
+憂い
+苦悶
+苦痛
+悲しみ
+恥
+苦しみ
+
+@@@ commonPhrases.wonder
+驚嘆
+驚き
+畏怖
+崇敬
+
+@@@ commonPhrases.worship
+崇拝
+偶像崇拝
+儀式
+愛
+
+@@@ commonPhrases.wrapped
+包まれた
+覆われた
+巻かれた
+くるまれた
+
+@@@ commonPhrases.yard
+庭
+囲い
+中庭
+広場
+方庭
+
+@@@ commonPhrases.yearsAgo
+何年も前
+時の淵を越えた昔
+ムサの実がいつも熟していたころ
+最初の=spice:personNouns.!random=がクッドをさまようより前
+レシェフの治世が終わってまもないころ
+遠い昔
+最初の=^:larvae.!random=が=spice:placeNouns.!random=から這い出したころ

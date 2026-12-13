@@ -1,0 +1,552 @@
+# history.*（福音書の言い回し・地域・遺物の名）
+# Eaters＝喰らう者、trash sea＝ごみの海、slipstream＝スリップストリーム、crysteel＝クリスティール
+
+@@@ history.gospels.Celebration.EarlySultanate
+# 「人々は〜。」の過去形
+クリスティールの溶鉱炉によじ登った
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=に触れた
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=によじ登った
+スリップストリームを泳いだ
+
+@@@ history.gospels.Celebration.LateSultanate
+燃える鐘楼によじ登った
+=spice:objectNouns.!random=をごみの海に投げ込んだ
+頁岩に倒れた尖塔の境の層から財宝をもぎ取った
+パーチの水槽を叩き割った
+ウル繊維を身にまとった
+尖塔の火をともした
+
+@@@ history.gospels.CivilizationActivity.EarlySultanate
+# 動詞の終止形の句（「〜べきか」「〜ことを」「〜のに忙しい」に続く）
+難解な定理を証明する
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random=を=spice:randomGerund.!random=
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random=を=spice:randomGerund.!random=
+スリップストリームの流れを逆転させる
+
+@@@ history.gospels.CivilizationActivity.LateSultanate
+ごみの海を網でさらう
+頁岩に倒れた尖塔から戦利品をもぎ取る
+尖塔の火をともす
+=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=を=spice:randomGerund.!random=
+=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=を=spice:randomGerund.!random=
+=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=を=spice:randomGerund.!random=
+
+@@@ randomGerund
+建造する
+建てる
+崇拝する
+破壊する
+崇める
+発見する
+修復する
+解体する
+
+@@@ history.gospels.CommittedWrongAgainstSultan.EarlySultanate
+# 過去形。「彼らは〜のだ」と、「〜=EnemyHostName=を打ち負かした」の連体の両方
+=spice.entity:name=の=spice:history.gospels.EarlySultanate.vehicle.!random=を=spice:commonPhrases.commandeered.!random=
+=spice.entity:name=の=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=から=spice:elements.entity@elements[random].materials.!random=を盗んだ
+=spice:instancesOf.seceded.!random=のち、=spice:placeNouns.!random=の=spice:history.gospels.EarlySultanate.location.!random=を打ち立てた
+
+@@@ history.gospels.CommittedWrongAgainstSultan.LateSultanate
+=spice.entity:name=の=spice:history.gospels.LateSultanate.vehicle.!random=を=spice:commonPhrases.commandeered.!random=
+=spice.entity:name=の=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=から=spice:elements.entity@elements[random].materials.!random=を盗んだ
+=spice:instancesOf.seceded.!random=のち、=spice:placeNouns.!random=の=spice:history.regions.government.city-states.name.!random=を打ち立てた
+
+@@@ history.gospels.CrashedVehicle.EarlySultanate
+# 「〜を御しきれず、〜」
+=spice:history.gospels.EarlySultanate.location.!random=に突っ込んだ
+
+@@@ history.gospels.CrashedVehicle.LateSultanate
+=spice:history.gospels.LateSultanate.location.!random=に突っ込んだ
+
+@@@ history.gospels.EarlySultanate.adjective
+# 名詞の前に付く形
+星の
+宇宙の
+時の
+時間の
+空間の
+宇宙的な
+天上の
+エーテルの
+代数の
+星界の
+光り輝く
+星々の
+高き
+
+@@@ history.gospels.EarlySultanate.vehicle
+星の飛行船
+星の=spice:3Dshapes.!random=
+=spice:geometricPatterns.!random=の=spice:commonPhrases.ship.!random=
+
+@@@ history.gospels.LateSultanate.vehicle
+=spice:instancesOf.sandOrSalt.!random=の=spice:3Dshapes.!random=
+=spice:geometricPatterns.!random=の=spice:commonPhrases.wagon.!random=
+
+@@@ history.gospels.LateSultanate.adjective
+砂の
+塩の
+塵の
+大地の
+魚の
+ガラスの
+低き
+鉱滓の
+海の
+燃えさしの
+
+@@@ history.gospels.EnemyHostName.EarlySultanate
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:commonPhrases.cult.!random=
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random=の=spice:commonPhrases.cult.!random=
+
+@@@ history.gospels.EnemyHostName.LateSultanate
+=spice:history.gospels.LateSultanate.adjective.!random==spice:commonPhrases.cult.!random=
+=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=の=spice:commonPhrases.cult.!random=
+
+@@@ history.gospels.ImmoralPractice.EarlySultanate
+=spice:history.gospels.EarlySultanate.worshipObject.!random=の=spice:commonPhrases.worship.!random=
+
+@@@ history.gospels.ImmoralPractice.LateSultanate
+=spice:history.gospels.LateSultanate.worshipObject.!random=の=spice:commonPhrases.worship.!random=
+
+@@@ history.gospels.HumblePractice.EarlySultanate
+=spice:history.gospels.EarlySultanate.objectNoun.!random=を=spice:instancesOf.careFor.!random=
+
+@@@ history.gospels.HumblePractice.LateSultanate
+=spice:history.gospels.LateSultanate.objectNoun.!random=を=spice:instancesOf.careFor.!random=
+
+@@@ history.gospels.RitualName.EarlySultanate
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.worshipObject.!random=
+
+@@@ history.gospels.RitualName.LateSultanate
+=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.worshipObject.!random=
+
+@@@ history.gospels.LostItem.EarlySultanate
+# 「まさにその地で、=name=は〜のだ。」
+大切にしていた=item=を盗人の=spice:history.gospels.EnemyHostName.EarlySultanate.!random=に盗まれた
+盗賊たちが=spice:history.gospels.CommittedWrongAgainstSultan.EarlySultanate.!random=とき、大切にしていた=item=を失った
+=spice:history.gospels.RitualName.EarlySultanate.!random=の儀式のさなかに、大切にしていた=item=を失った
+町の人々が=spice:history.gospels.CivilizationActivity.EarlySultanate.!random=のに忙しいあいだに、大切にしていた=item=を失った
+=spice:history.gospels.Celebration.EarlySultanate.!random=あとで、大切にしていた=item=を失った
+
+@@@ history.gospels.LostItem.LateSultanate
+大切にしていた=item=を盗人の=spice:history.gospels.EnemyHostName.LateSultanate.!random=に盗まれた
+盗賊たちが=spice:history.gospels.CommittedWrongAgainstSultan.LateSultanate.!random=とき、大切にしていた=item=を失った
+=spice:history.gospels.RitualName.LateSultanate.!random=の儀式のさなかに、大切にしていた=item=を失った
+町の人々が=spice:history.gospels.CivilizationActivity.LateSultanate.!random=のに忙しいあいだに、大切にしていた=item=を失った
+=spice:history.gospels.Celebration.LateSultanate.!random=あとで、大切にしていた=item=を失った
+
+@@@ history.gospels.MarriageAllianceResult.EarlySultanate
+# 「その婚姻の同盟は〜。」
+=group=が=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の中に=hall=を=spice:instancesOf.build.!random=ことを許した
+=spice:history.gospels.EnemyHostName.EarlySultanate.!random=と、その=spice:commonPhrases.despicable.!random==spice:history.gospels.ImmoralPractice.EarlySultanate.!random=の習わしを打ち砕いた
+=group=が=spice:history.gospels.CivilizationActivity.EarlySultanate.!random=ことを可能にした
+
+@@@ history.gospels.MarriageAllianceResult.LateSultanate
+=group=が=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=の中に=hall=を=spice:instancesOf.build.!random=ことを許した
+=spice:history.gospels.EnemyHostName.LateSultanate.!random=と、その=spice:commonPhrases.despicable.!random==spice:history.gospels.ImmoralPractice.LateSultanate.!random=の習わしを打ち砕いた
+=group=が=spice:history.gospels.CivilizationActivity.LateSultanate.!random=ことを可能にした
+
+@@@ history.gospels.ObjectFoundBy.EarlySultanate
+# 「〜大切な=item=に心を動かされ」の連体
+クリスティールの溶鉱炉から=spice:commonPhrases.rescued.!random=
+エメラルドのやっとこでこじ取られた
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の中で=spice:commonPhrases.found.!random=
+=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の中で=spice:commonPhrases.found.!random=
+スリップストリームから網ですくわれた
+初期宇宙の虚空の峰で冷やされた
+
+@@@ history.gospels.ObjectFoundBy.LateSultanate
+鉱石漁師たちの手でごみの海から=spice:commonPhrases.rescued.!random=
+ウウフラックスに=spice:commonPhrases.wrapped.!random=
+頁岩に倒れた尖塔の境の層からもぎ取られた
+パーチの水槽から=spice:commonPhrases.rescued.!random=
+町の旋盤で磨かれた
+ウル繊維に=spice:commonPhrases.wrapped.!random=
+尖塔の火の中から=spice:commonPhrases.rescued.!random=
+
+@@@ history.gospels.VehicularSabotage.EarlySultanate
+# 「=name=の=vehicle=に〜、=result=」
+手を加えて=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=を損ない
+=spice:instancesOf.explosives.!random=を仕掛け
+手を加えて=spice:history.gospels.EarlySultanate.adjective.!random==spice:history.gospels.EarlySultanate.location.!random=の配線をつなぎ替え
+
+@@@ history.gospels.VehicularSabotage.LateSultanate
+手を加えて=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=を損ない
+=spice:instancesOf.explosives.!random=を仕掛け
+手を加えて=spice:history.gospels.LateSultanate.adjective.!random==spice:history.gospels.LateSultanate.location.!random=の配線をつなぎ替え
+
+@@@ history.gospels.VehicularSabotageResult.EarlySultanate
+# 過去形。あとに「とき、」が続くこともある
+内側へ崩れ落ちさせた
+爆発させた
+存在の位相の外へ消し去った
+=spice:history.gospels.EarlySultanate.location.!random=に激突させた
+蒸発させた
+粉々に分解させた
+
+@@@ history.gospels.VehicularSabotageResult.LateSultanate
+内側へ崩れ落ちさせた
+爆発させた
+存在の位相の外へ消し去った
+=spice:history.gospels.LateSultanate.location.!random=に激突させた
+蒸発させた
+粉々に分解させた
+
+@@@ history.regions.government.city-states.name
+専制国
+共和国
+都市国家
+王国
+貴族国
+寡頭国
+民主国
+神権国
+
+@@@ history.regions.government.districts.name
+地区
+
+@@@ history.regions.government.precincts.name
+管区
+
+@@@ history.regions.government.provinces.name
+州
+
+@@@ history.regions.government.quarters.name
+街区
+
+@@@ history.regions.namesWithFlair
+=basename=尖塔
+=basename=の小村
+=basename=の祠
+=basename=鐘楼
+=basename=網
+新=basename=
+旧=basename=
+=basename=岩屋
+=basename=洞窟
+=basename=の巣穴
+=basename=窪
+=basename=砂丘
+=basename=の藪
+=basename=沼
+=basename=の結び目
+
+# --- 地域の役割（functionType / wealthType）と、そこで行われていたこと（過去の節。「かつてここで〜。」と「〜古の=国=」の連体の両方）
+
+@@@ history.regions.organizingPrinciple.function.barracks.thingsTheyDid
+兵士たちが倒れた者たちへの哀歌に合わせて行進した
+
+@@@ history.regions.organizingPrinciple.function.barracks.titles
+兵舎
+駐屯地
+
+@@@ history.regions.organizingPrinciple.function.college.thingsTheyDid
+喰らう者たちが謎めいた研究を進めた
+
+@@@ history.regions.organizingPrinciple.function.college.titles
+学寮
+学園
+神学校
+
+@@@ history.regions.organizingPrinciple.function.consulate.thingsTheyDid
+喰らう者たちが自分たちよりもさらに奇妙な文化と交わった
+
+@@@ history.regions.organizingPrinciple.function.consulate.titles
+領事館
+大使館
+
+@@@ history.regions.organizingPrinciple.function.food storage.thingsTheyDid
+小麦がゆっくりとしおれていった
+
+@@@ history.regions.organizingPrinciple.function.food storage.titles
+穀倉
+サイロ
+
+@@@ history.regions.organizingPrinciple.function.forums.thingsTheyDid
+論争や言葉の競い合いが繰り広げられた
+
+@@@ history.regions.organizingPrinciple.function.forums.titles
+討論広場
+
+@@@ history.regions.organizingPrinciple.function.gardens.thingsTheyDid
+喰らう者たちが奇妙な草花をめでた
+
+@@@ history.regions.organizingPrinciple.function.gardens.titles
+庭園
+樹木園
+果樹園
+
+@@@ history.regions.organizingPrinciple.function.market.thingsTheyDid
+骨董品が手袋をはめた手から手へと渡った
+
+@@@ history.regions.organizingPrinciple.function.market.titles
+市場
+
+@@@ history.regions.organizingPrinciple.function.museums.thingsTheyDid
+芸術品が集められ、大切にされた
+
+@@@ history.regions.organizingPrinciple.function.museums.titles
+博物館
+図書館
+
+@@@ history.regions.organizingPrinciple.function.pipe hub.thingsTheyDid
+迷宮のような配管が喰らう者たちの財貨を運んだ
+
+@@@ history.regions.organizingPrinciple.function.pipe hub.titles
+配管
+水道
+水路
+
+@@@ history.regions.organizingPrinciple.function.pools.thingsTheyDid
+静かな池が喰らう者たちの心を鎮めた
+
+@@@ history.regions.organizingPrinciple.function.pools.titles
+湖
+泉
+池
+
+@@@ history.regions.organizingPrinciple.function.prison.thingsTheyDid
+不運な者たちが追いやられ、忘れ去られた
+
+@@@ history.regions.organizingPrinciple.function.prison.titles
+牢獄
+
+@@@ history.regions.organizingPrinciple.function.residential.thingsTheyDid
+喰らう者たちが住まい、夢を見た
+
+@@@ history.regions.organizingPrinciple.function.residential.titles
+家
+住居
+
+@@@ history.regions.organizingPrinciple.function.tavern.thingsTheyDid
+さいころが振られ、鼻であしらう仕草が交わされた
+
+@@@ history.regions.organizingPrinciple.function.tavern.titles
+酒場
+居酒屋
+倶楽部
+
+@@@ history.regions.organizingPrinciple.function.temple.thingsTheyDid
+喰らう者たちが奇妙な神々に供物を捧げた
+
+@@@ history.regions.organizingPrinciple.function.temple.titles
+神殿
+祠
+幕屋
+
+@@@ history.regions.organizingPrinciple.function.theaters.thingsTheyDid
+役者たちが宇宙の台本を演じた
+
+@@@ history.regions.organizingPrinciple.function.theaters.titles
+劇場
+競馬場
+音楽堂
+円形闘技場
+体育場
+
+@@@ history.regions.organizingPrinciple.function.waste.thingsTheyDid
+ごみが蓄えられ、圧し固められ、原子にまで分解された
+
+@@@ history.regions.organizingPrinciple.function.waste.titles
+廃物
+ごみ
+滓
+
+@@@ history.regions.organizingPrinciple.profession.generic.thingsTheyDid
+=spice:professions.entity@organizingPrincipleType.plural=がひっそりと技を磨いた
+=spice:professions.entity@organizingPrincipleType.plural=が集い、その技を振るった
+
+@@@ history.regions.organizingPrinciple.religion.generic.thingsTheyDid
+喰らう者たちが=spice.entity:orgPrincipleStash=を聖別した
+喰らう者たちが=spice.entity:orgPrincipleStash=の神性をたたえた
+
+@@@ history.regions.organizingPrinciple.religion.godless.thingsTheyDid
+喰らう者たちが神々の祠に唾を吐いた
+
+@@@ history.regions.organizingPrinciple.religion.sultans.nouns
+スルタン
+
+@@@ history.regions.organizingPrinciple.religion.sultans.thingsTheyDid
+喰らう者たちが歴代のスルタンを聖人に列し、その賛歌を歌った
+
+@@@ history.regions.organizingPrinciple.wealth.middle-class.thingsTheyDid
+中流の人々が散歩しては冷笑した
+通りが直角に交わっていた
+
+@@@ history.regions.organizingPrinciple.wealth.middle-class.titles
+屋敷
+ねぐら
+住宅街
+
+@@@ history.regions.organizingPrinciple.wealth.poor.thingsTheyDid
+貧しい者たちが身を寄せ合って夢を見た
+貧しい者たちを雨露から守るため、柱に薄い金属板が張られた
+
+@@@ history.regions.organizingPrinciple.wealth.poor.titles
+貧民街
+隔離街
+下町
+
+@@@ history.regions.organizingPrinciple.wealth.rich.thingsTheyDid
+富める者たちが高い塔に閉じこもった
+富める者たちが自らをたたえる豪奢な記念碑を建てた
+
+@@@ history.regions.organizingPrinciple.wealth.rich.titles
+邸宅
+館
+宮殿
+荘園
+城
+
+# --- 地形の描写（「〜、」の前に置く副詞の句）
+
+@@@ history.regions.terrain.BananaGrove.over
+川の奔流に洗われて
+塩水に朽ちて
+巨人たちのクロムの骸の下で
+
+@@@ history.regions.terrain.BaroqueRuins.over
+クリスティールの欄干の下で
+星蘭のコーニスの上で
+謎めいたフリーズの陰で
+回路の石棺に葬られて
+
+@@@ history.regions.terrain.DeepJungle.over
+息詰まる林冠に隠れて
+根の迷路に巻きついて
+うつろになったニンバスビームの内で
+
+@@@ history.regions.terrain.DesertCanyon.over
+大地の裂け目の奥深くで
+迷宮のような陰の下で
+崩れゆく頁岩に抱かれて
+
+@@@ history.regions.terrain.DesertCanyon.pluralRegionName
+砂漠の峡谷
+
+@@@ history.regions.terrain.DesertCanyon.regionCrop
+スターアップルの木
+
+@@@ history.regions.terrain.Flowerfields.over
+虹色の壌土の上で
+スイカズラの草原で
+花びらの散り敷く草原を抜けて
+
+@@@ history.regions.terrain.Fungal.over
+胞子の星雲の中で
+原始のスープの小川を抜けて
+茸の万華鏡の下で
+
+@@@ history.regions.terrain.Hills.over
+塩きらめく丘のあいだに抱かれて
+裂けた谷間で
+高く昇る塩の太陽に照らされて
+
+@@@ history.regions.terrain.Hills.pluralRegionName
+丘陵
+
+@@@ history.regions.terrain.Hills.regionCrop
+スターアップルの木
+
+@@@ history.regions.terrain.Jungle.over
+息詰まる林冠に隠れて
+根に絡めとられて地に伏し
+そのクロムの壁に猿の叫びをこだまさせて
+
+@@@ history.regions.terrain.LakeHinnom.over
+藻の花が咲くなかで
+珊瑚の指に縫いとられて
+海綿の穴だらけの床を抜けて
+
+@@@ history.regions.terrain.MoonStair.over
+水晶の迷宮を抜けて
+生ぬるい静電気の池に囲まれて
+黒い大理石の空き地で
+うなりに包まれて
+
+@@@ history.regions.terrain.MountainStream.over
+沖積の奔流に洗われて
+塩水に朽ちて
+巨人たちのクロムの骸の下で
+
+@@@ history.regions.terrain.Mountains.over
+高き砦の上で
+毒の密林を見下ろして
+石灰岩に刻まれて
+
+@@@ history.regions.terrain.OpalDuskwaters.over
+オパール川の奔流に洗われて
+塩水に朽ちて
+巨人たちのクロムの骸の下で
+
+@@@ history.regions.terrain.PalladiumReef.over
+ポリプの散る格子の下で
+珊瑚の指に縫いとられて
+珊瑚の迷宮に襞をなして
+
+@@@ history.regions.terrain.RiverOpal.over
+オパール川の奔流に洗われて
+塩水に朽ちて
+巨人たちのクロムの骸の下で
+
+@@@ history.regions.terrain.RiverSvy.over
+スヴィ川の奔流に洗われて
+塩水に朽ちて
+巨人たちのクロムの骸の下で
+
+@@@ history.regions.terrain.RiverYonth.over
+ヨンス川の奔流に洗われて
+塩水に朽ちて
+巨人たちのクロムの骸の下で
+
+@@@ history.regions.terrain.Ruins.over
+クロムのアーチの下で
+編まれた錆の結び目を抜けて
+回路の石棺に葬られて
+
+@@@ history.regions.terrain.RustWell.over
+クロムのアーチの下で
+編まれた錆の結び目を抜けて
+回路の石棺に葬られて
+
+@@@ history.regions.terrain.Saltdunes.over
+塩の平原の上で
+毒を含んだ塩の突風の下で
+三日月形の砂丘の下に埋もれて
+
+@@@ history.regions.terrain.Saltmarsh.over
+蛍の光の粒に包まれて
+塩水草に絡まれて
+静かな沼の水の中で
+
+@@@ history.regions.terrain.Saltmarsh.pluralRegionName
+湿地
+
+@@@ history.regions.terrain.Saltmarsh.regionCrop
+ウォーターヴァイン
+
+@@@ history.regions.terrain.Tremblezone.over
+塩の平原の上で
+毒を含んだ塩の突風の下で
+三日月形の砂丘の下に埋もれて
+
+@@@ history.regions.terrain.Water.over
+川の奔流に洗われて
+塩水に朽ちて
+巨人たちのクロムの骸の下で
+
+@@@ history.regions.terrain.Watervine.over
+蛍の光の粒に包まれて
+塩水草に絡まれて
+静かな沼の水の中で
+
+@@@ history.relics.names
+=spice:adjectives.!random==spice:elements.$element.nouns.!random=の=spice:itemTypes.$itemType.!random=
+=spice:elements.$element.adjectives.!random==spice:nouns.!random=の=spice:itemTypes.$itemType.!random=
+=spice:adjectives.!random==spice:elements.$element.nounsPlural.!random=の=spice:itemTypes.$itemType.!random=
+=creature.a.name's==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=
+=creature.a.name's|strip==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=
+=creature.a.name's|strip==spice:itemTypes.$itemType.!random=
+=spice:nouns.!random=・=spice:nouns.!random=

@@ -1,0 +1,446 @@
+# 職業の語。形の決まり（雛形での使われ方）:
+#   singular・plural・guildhall・training・items: 名詞（plural は「〜たち」）
+#   forged: 「=item=を〜」の過去形 / forge: 「=item=を〜よう依頼した」の終止形
+#   actions: 文末に置ける過去形（「〜と親交を結び、=action=。」）
+#   studying: 「=nounsPlural=〜ための」。前の名詞に付く助詞から書く（「を研究する」）
+#   foundingVerbTombInscription: 「そこでは=faction=が〜。」の終止形。=var= は領域の名詞、=activity= は動詞の終止形の句
+#   items は遺物の種類の判定にも使う（RelicTypes.ja.xml）。英語と同じ数・同じ順で書く
+
+@@@ professions.astrologist.actions
+星占いをしてみせた
+@@@ professions.astrologist.forge (文字列)
+こしらえる
+@@@ professions.astrologist.forged (文字列)
+こしらえた
+@@@ professions.astrologist.foundingVerbTombInscription
+=var=を用いて、いかにして=activity=べきかを占う
+@@@ professions.astrologist.guildhall (文字列)
+天文台
+@@@ professions.astrologist.items
+星占いの書
+@@@ professions.astrologist.plural (文字列)
+占星術師たち
+@@@ professions.astrologist.singular (文字列)
+占星術師
+@@@ professions.astrologist.studying (文字列)
+の形に星々をなぞらえる
+@@@ professions.astrologist.training (文字列)
+見習い
+
+@@@ professions.astronomer.actions
+近くの星までの距離を計算した
+@@@ professions.astronomer.forge (文字列)
+考案する
+@@@ professions.astronomer.forged (文字列)
+考案した
+@@@ professions.astronomer.foundingVerbTombInscription
+=var=を用いて、宇宙からいかにして=activity=べきかを探る
+@@@ professions.astronomer.guildhall (文字列)
+天文台
+@@@ professions.astronomer.items
+星の道具
+@@@ professions.astronomer.plural (文字列)
+天文学者たち
+@@@ professions.astronomer.singular (文字列)
+天文学者
+@@@ professions.astronomer.studying (文字列)
+の形に星々をなぞらえる
+@@@ professions.astronomer.training (文字列)
+見習い
+
+@@@ professions.cook.actions
+満足のいく食事をこしらえた
+@@@ professions.cook.forge (文字列)
+料理する
+@@@ professions.cook.forged (文字列)
+料理した
+@@@ professions.cook.foundingVerbTombInscription
+=var=と、=activity=ことから着想を得た料理を作る
+@@@ professions.cook.guildhall (文字列)
+酒場
+@@@ professions.cook.items
+ごちそう
+食事
+@@@ professions.cook.plural (文字列)
+料理人たち
+@@@ professions.cook.singular (文字列)
+料理人
+@@@ professions.cook.studying (文字列)
+から着想を得た料理を作る
+@@@ professions.cook.training (文字列)
+下働きの料理人
+
+@@@ professions.electrician.actions
+=spice:elements.circuitry.nounsPlural.!random=をはんだ付けしてつないだ
+@@@ professions.electrician.forge (文字列)
+はんだ付けする
+@@@ professions.electrician.forged (文字列)
+はんだ付けした
+@@@ professions.electrician.foundingVerbTombInscription
+=activity=ために=var=をはんだ付けしてつなぐ
+@@@ professions.electrician.guildhall (文字列)
+工房
+@@@ professions.electrician.items
+遺物
+@@@ professions.electrician.plural (文字列)
+電気技師たち
+@@@ professions.electrician.singular (文字列)
+電気技師
+@@@ professions.electrician.studying (文字列)
+に電力を送る配線をはんだ付けする
+@@@ professions.electrician.training (文字列)
+弟子
+
+@@@ professions.explorer.actions
+聖なる=spice:elements.!random.nouns.!random=を探す冒険に旅立った
+@@@ professions.explorer.forge (文字列)
+見つける
+@@@ professions.explorer.forged (文字列)
+見つけた
+@@@ professions.explorer.foundingVerbTombInscription
+=activity=ために=var=を探してさすらう
+@@@ professions.explorer.guildhall (文字列)
+酒場
+@@@ professions.explorer.items
+遺物
+@@@ professions.explorer.plural (文字列)
+探検家たち
+@@@ professions.explorer.singular (文字列)
+探検家
+@@@ professions.explorer.studying (文字列)
+を探してさすらう
+@@@ professions.explorer.training (文字列)
+さすらい人
+
+@@@ professions.gambler.actions
+夜通し運任せの勝負に興じた
+@@@ professions.gambler.forge (文字列)
+賭けで手に入れる
+@@@ professions.gambler.forged (文字列)
+賭けで勝ち取った
+@@@ professions.gambler.foundingVerbTombInscription
+=activity=ために=var=をでたらめに使う
+@@@ professions.gambler.guildhall (文字列)
+賭博場
+@@@ professions.gambler.items
+硬貨
+=spice:numbers.!random=面のさいころ
+@@@ professions.gambler.plural (文字列)
+賭博師たち
+@@@ professions.gambler.singular (文字列)
+賭博師
+@@@ professions.gambler.studying (文字列)
+をでたらめに選んで物事を決める
+@@@ professions.gambler.training (文字列)
+カモ
+
+@@@ professions.geologist.actions
+大地の地層を掘り進めた
+@@@ professions.geologist.forge (文字列)
+掘り出す
+@@@ professions.geologist.forged (文字列)
+掘り出した
+@@@ professions.geologist.foundingVerbTombInscription
+かつて=activity=ために使われた古代の=var=を発掘する
+@@@ professions.geologist.guildhall (文字列)
+発掘現場
+@@@ professions.geologist.items
+遺物
+@@@ professions.geologist.plural (文字列)
+地質学者たち
+@@@ professions.geologist.singular (文字列)
+地質学者
+@@@ professions.geologist.studying (文字列)
+の古代の遺物を発掘する
+@@@ professions.geologist.training (文字列)
+見習い
+
+@@@ professions.gladiator.actions
+永遠の栄光を求めて戦った
+@@@ professions.gladiator.forge (文字列)
+盗み出す
+@@@ professions.gladiator.forged (文字列)
+贈られた
+@@@ professions.gladiator.foundingVerbTombInscription
+=var=と、=activity=ことをめぐる儀式の戦いに身を投じる
+@@@ professions.gladiator.guildhall (文字列)
+闘技場
+@@@ professions.gladiator.plural (文字列)
+剣闘士たち
+@@@ professions.gladiator.singular (文字列)
+剣闘士
+@@@ professions.gladiator.studying (文字列)
+を褒美として儀式の戦いに身を投じる
+@@@ professions.gladiator.training (文字列)
+奴隷
+
+@@@ professions.glassblower.actions
+ガラスのあずまやを建てた
+@@@ professions.glassblower.forge (文字列)
+吹いて作る
+@@@ professions.glassblower.forged (文字列)
+吹いて作った
+@@@ professions.glassblower.foundingVerbTombInscription
+=activity=ためにガラスの=var=を吹いて作る
+@@@ professions.glassblower.guildhall (文字列)
+工房
+@@@ professions.glassblower.items
+短剣
+@@@ professions.glassblower.plural (文字列)
+ガラス吹きたち
+@@@ professions.glassblower.singular (文字列)
+ガラス吹き
+@@@ professions.glassblower.studying (文字列)
+をガラスで吹いて作る
+@@@ professions.glassblower.training (文字列)
+弟子
+
+@@@ professions.historian.actions
+歴史の記録を書きつづった
+@@@ professions.historian.forge (文字列)
+著す
+@@@ professions.historian.forged (文字列)
+著した
+@@@ professions.historian.foundingVerbTombInscription
+=var=と、=activity=ことの歴史を読み解く
+@@@ professions.historian.guildhall (文字列)
+学寮
+@@@ professions.historian.items
+記録
+@@@ professions.historian.plural (文字列)
+歴史家たち
+@@@ professions.historian.singular (文字列)
+歴史家
+@@@ professions.historian.studying (文字列)
+の歴史を読み解く
+@@@ professions.historian.training (文字列)
+学生
+
+@@@ professions.jeweler.actions
+=spice:elements.jewels.adjectives.!random==spice:elements.jewels.nouns.!random=を、打ち上げたばかりの=spice:jewelry.!random=にはめ込んだ
+@@@ professions.jeweler.forge (文字列)
+打ち出す
+@@@ professions.jeweler.forged (文字列)
+打ち出した
+@@@ professions.jeweler.foundingVerbTombInscription
+=var=と、=activity=ことから着想を得た装身具を作る
+@@@ professions.jeweler.guildhall (文字列)
+工房
+@@@ professions.jeweler.items
+腕輪
+@@@ professions.jeweler.plural (文字列)
+宝石職人たち
+@@@ professions.jeweler.singular (文字列)
+宝石職人
+@@@ professions.jeweler.studying (文字列)
+から着想を得た装身具を作る
+@@@ professions.jeweler.training (文字列)
+弟子
+
+@@@ professions.nomad.actions
+新たな住みかを見つけた
+@@@ professions.nomad.forge (文字列)
+見つける
+@@@ professions.nomad.forged (文字列)
+見つけた
+@@@ professions.nomad.foundingVerbTombInscription
+=activity=ために=var=を探してさすらう
+@@@ professions.nomad.guildhall (文字列)
+ユルト
+@@@ professions.nomad.items
+遺物
+@@@ professions.nomad.plural (文字列)
+遊牧民たち
+@@@ professions.nomad.singular (文字列)
+遊牧民
+@@@ professions.nomad.studying (文字列)
+を探し求める
+@@@ professions.nomad.training (文字列)
+流れ者
+
+@@@ professions.philosopher.actions
+その体験の意味に思いをめぐらせた
+@@@ professions.philosopher.forge (文字列)
+打ち立てる
+@@@ professions.philosopher.forged (文字列)
+打ち立てた
+@@@ professions.philosopher.foundingVerbTombInscription
+=var=と、=activity=こととの意味のつながりを読み解く
+@@@ professions.philosopher.guildhall (文字列)
+学寮
+@@@ professions.philosopher.items
+哲学
+@@@ professions.philosopher.plural (文字列)
+哲学者たち
+@@@ professions.philosopher.singular (文字列)
+哲学者
+@@@ professions.philosopher.studying (文字列)
+の意味を読み解く
+@@@ professions.philosopher.training (文字列)
+学生
+
+@@@ professions.scholar.actions
+論文を書き上げた
+@@@ professions.scholar.forge (文字列)
+書き上げる
+@@@ professions.scholar.forged (文字列)
+書き上げた
+@@@ professions.scholar.foundingVerbTombInscription
+=var=をどうすれば=activity=ことに役立てられるかを研究する
+@@@ professions.scholar.guildhall (文字列)
+学院
+@@@ professions.scholar.items
+論文
+@@@ professions.scholar.plural (文字列)
+学者たち
+@@@ professions.scholar.singular (文字列)
+学者
+@@@ professions.scholar.studying (文字列)
+を研究する
+@@@ professions.scholar.training (文字列)
+学生
+
+@@@ professions.scientist.actions
+その出来事について仮説を立てた
+@@@ professions.scientist.forge (文字列)
+打ち立てる
+@@@ professions.scientist.forged (文字列)
+打ち立てた
+@@@ professions.scientist.foundingVerbTombInscription
+=var=をどうすれば=activity=ことに使えるかを実験する
+@@@ professions.scientist.guildhall (文字列)
+研究所
+@@@ professions.scientist.items
+仮説
+@@@ professions.scientist.plural (文字列)
+科学者たち
+@@@ professions.scientist.singular (文字列)
+科学者
+@@@ professions.scientist.studying (文字列)
+を測定する
+@@@ professions.scientist.training (文字列)
+学生
+
+@@@ professions.scribe.actions
+生涯の最後の一年の出来事を書き記した
+@@@ professions.scribe.forge (文字列)
+書き記す
+@@@ professions.scribe.forged (文字列)
+書き記した
+@@@ professions.scribe.foundingVerbTombInscription
+=var=がいかに=activity=ことに使われるかを年代記に記す
+@@@ professions.scribe.guildhall (文字列)
+写字室
+@@@ professions.scribe.items
+年代記
+@@@ professions.scribe.plural (文字列)
+書記たち
+@@@ professions.scribe.singular (文字列)
+書記
+@@@ professions.scribe.studying (文字列)
+の年代記を書く
+@@@ professions.scribe.training (文字列)
+書記見習い
+
+@@@ professions.soldier.actions
+村の略奪に加わり、家々を焼き払った
+@@@ professions.soldier.forge (文字列)
+略奪する
+@@@ professions.soldier.forged (文字列)
+略奪した
+@@@ professions.soldier.foundingVerbTombInscription
+=activity=ために奪い返した=var=を蓄える
+@@@ professions.soldier.guildhall (文字列)
+砦
+@@@ professions.soldier.plural (文字列)
+兵士たち
+@@@ professions.soldier.singular (文字列)
+兵士
+@@@ professions.soldier.studying (文字列)
+の略奪品を蓄える
+@@@ professions.soldier.training (文字列)
+新兵
+
+@@@ professions.stargazer.actions
+燃える太陽を戴く獣や怪物の絵を描いた
+@@@ professions.stargazer.forge (文字列)
+目覚めさせる
+@@@ professions.stargazer.forged (文字列)
+目覚めさせた
+@@@ professions.stargazer.foundingVerbTombInscription
+=var=を用いて、宇宙からいかにして=activity=べきかを探る
+@@@ professions.stargazer.guildhall (文字列)
+祈りのユルト
+@@@ professions.stargazer.items
+寓話
+@@@ professions.stargazer.plural (文字列)
+星読みたち
+@@@ professions.stargazer.singular (文字列)
+星読み
+@@@ professions.stargazer.studying (文字列)
+を異星の者たちがどう使うのかに思いをめぐらす
+@@@ professions.stargazer.training (文字列)
+修練者
+
+@@@ professions.tinker.actions
+新しいからくりを組み立てた
+@@@ professions.tinker.forge (文字列)
+組み立てる
+@@@ professions.tinker.forged (文字列)
+組み立てた
+@@@ professions.tinker.foundingVerbTombInscription
+=activity=ために=var=を組み合わせてからくりを作る
+@@@ professions.tinker.guildhall (文字列)
+工房
+@@@ professions.tinker.items
+遺物
+@@@ professions.tinker.plural (文字列)
+細工師たち
+@@@ professions.tinker.singular (文字列)
+細工師
+@@@ professions.tinker.studying (文字列)
+をもとにからくりを組み立てる
+@@@ professions.tinker.training (文字列)
+弟子
+
+@@@ professions.window maker.actions
+ガラス窓を色で染めた
+@@@ professions.window maker.forge (文字列)
+吹いて作る
+@@@ professions.window maker.forged (文字列)
+吹いて作った
+@@@ professions.window maker.foundingVerbTombInscription
+=activity=ためにガラスの=var=を吹いて作る
+@@@ professions.window maker.guildhall (文字列)
+工房
+@@@ professions.window maker.items
+盾
+@@@ professions.window maker.plural (文字列)
+窓職人たち
+@@@ professions.window maker.singular (文字列)
+窓職人
+@@@ professions.window maker.studying (文字列)
+をガラスで吹いて作る
+@@@ professions.window maker.training (文字列)
+弟子
+
+@@@ professions.winter eremite.actions
+高い代償と引き換えに知恵を授けた
+@@@ professions.winter eremite.forge (文字列)
+明かす
+@@@ professions.winter eremite.forged (文字列)
+明かした
+@@@ professions.winter eremite.foundingVerbTombInscription
+=activity=ために=var=を用いることを讃えて詠唱する
+@@@ professions.winter eremite.guildhall (文字列)
+庵
+@@@ professions.winter eremite.items
+冬の真理
+@@@ professions.winter eremite.plural (文字列)
+冬の隠者たち
+@@@ professions.winter eremite.singular (文字列)
+冬の隠者
+@@@ professions.winter eremite.studying (文字列)
+を讃えて詠唱する
+@@@ professions.winter eremite.training (文字列)
+世捨て人

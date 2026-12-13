@@ -1,0 +1,480 @@
+# instancesOf と temperaments
+
+@@@ instancesOf.aCurseUpon
+# 「Xに〜！」
+=spice:commonPhrases.curse.!random=あれ
+=spice:commonPhrases.curse.!random=が降りかかれ
+=spice:commonPhrases.woe.!random=あれ
+=spice:commonPhrases.woe.!random=あれ
+
+@@@ instancesOf.abdicate
+# 「〜よう進言した」
+退位する
+摂政に統治を任せる
+長い休暇を取る
+身を引く
+
+@@@ instancesOf.abdicated
+# 「クッドのスルタンは〜。」
+退位した
+謎めいた状況で世を去った
+姿を消した
+暗殺された
+
+@@@ instancesOf.afterTumultuousYears
+激動の数年を経て
+=^:illness.!random=をわずらったのち
+=spice:professions.!random.plural=の一団を敵に回したのち
+人望ある好敵手を=spice:elements.!random.murdermethods.!random=殺したのち
+
+@@@ instancesOf.ascensionReasons_VAR
+# 「〜、=name=が後継者に選ばれた。」 var は「Xの」、var2 は sultanKnownFor
+=var==var2=ゆえに
+=spice.entity:name=自身がそれを求めたため
+=var==var2=を買われて
+
+@@@ instancesOf.backToLife
+# 「〜ことが明らかになった」
+=spice.entity:name=が=^:fakedDeath.!random=死を偽っていた
+=spice:commonPhrases.sultanClone.!random=こそが死んだ者であった
+=spice.entity:name=の命がひそかに=^:lifeSaveReasons.!random=救われていた
+
+@@@ instancesOf.bless
+# 「Xに〜！」
+祝福あれ
+感謝せよ
+栄光あれ
+感謝を捧げよ
+賛美を捧げよ
+敬意を表せ
+
+@@@ instancesOf.bodyPartMaimed
+損なわれた
+切り刻まれた
+押しつぶされた
+平たくつぶれた
+切断された
+穴の開いた
+
+@@@ instancesOf.brokeFaithWith
+# 「Xを〜。」
+裏切った
+欺いた
+売り渡した
+謀った
+たばかった
+
+@@@ instancesOf.build
+建てる
+移す
+顕現させる
+
+@@@ instancesOf.careFor
+世話する
+面倒を見る
+洗う
+手入れする
+いたわる
+守る
+掃除する
+磨く
+直す
+修理する
+修復する
+
+@@@ instancesOf.chantedOrSang
+# 「名を〜、」
+唱え
+歌い
+叫び
+口ずさみ
+高らかに歌い上げ
+轟かせ
+
+@@@ instancesOf.commonFolk
+庶民
+民草
+平民
+下々の者
+群衆
+大衆
+
+@@@ instancesOf.countered
+諫めた者たちをひとり残らず=spice:elements.entity@elements[random].murdermethods.!random=殺した
+その日は=spice:elements.entity@elements[random].practices.!random=ことに費やし、何事もなかったかのように統治を続けた
+なぜ同意しないのかを=spice:commonPhrases.calmly.!random=説き、顧問たちを安心させた
+
+@@@ instancesOf.criedOut
+叫んだ
+声を張り上げた
+叫び声を上げた
+
+@@@ instancesOf.deadlyLiquids
+溶岩
+酸
+中性子束
+溶岩
+酸
+黒い軟泥
+緑のねばねば
+茶色のヘドロ
+アスファルト
+溶岩
+酸
+溶けた蝋
+
+@@@ instancesOf.dearOnes
+友
+恋人たち
+子どもたち
+仲間
+戦友
+
+@@@ instancesOf.disparaged
+# 「Xが〜さま」
+崖から突き落とされる
+宴の席で辱められる
+軌道へと打ち上げられる
+=spice:elements.!random.nounsPlural.!random=に閉じ込められる
+
+@@@ temperaments.Angry.action
+# 「その者を〜。」
+崖から突き落とした
+宴の席で辱めた
+軌道へと打ち上げた
+=spice:elements.!random.nounsPlural.!random=に閉じ込めた
+
+@@@ temperaments.Angry.synonym
+怒り
+憤怒
+
+@@@ instancesOf.divineFeeling
+知恵
+思慮
+分別
+愛
+神聖
+神性
+
+@@@ instancesOf.dwellOrWork
+# 「庶民に交じって〜、」
+暮らし
+住み
+働き
+汗を流し
+労働に励み
+
+@@@ instancesOf.explosives
+爆薬
+内破薬
+弾薬
+中性子束
+
+@@@ instancesOf.fakedDeath
+農民に=spice.entity:name=のふりをさせて
+双子と入れ替わって
+本物そっくりのホログラムを巧みに用いて
+
+@@@ instancesOf.flockedTo
+# 「Xの村に〜。」
+押し寄せた
+大挙して集まった
+群がり集まった
+群れをなして押しかけた
+
+@@@ instancesOf.forAllTime
+未来永劫
+永遠に
+二度と
+金輪際
+
+@@@ instancesOf.illness
+鬱
+痛風
+肺病
+脳の錆病
+アイアンシャンク
+壊血病
+脳ダニ
+重い皮膚病
+実存的絶望
+
+@@@ instancesOf.inYear
+# openingTime の「=year=年〜」に続く
+のこと
+の初め
+の終わり
+のいつか
+
+@@@ instancesOf.openingTime
+=year=年=^:inYear.!random=
+=spice:commonPhrases.oneStarryNight.!random=
+
+@@@ instancesOf.justice
+正義
+愛
+真理
+平等
+公平
+信仰
+恩寵
+美徳
+名誉
+慈善
+
+@@@ instancesOf.kindred
+血族
+きょうだい
+いとこ
+一族の男
+一族の女
+同族
+はらから
+兄弟
+姉妹
+
+@@@ instancesOf.letItAlwaysBeSo
+常にかくあれかし
+それが変わることのなきように
+=spice:commonPhrases.forever.!random=かくあれ
+
+@@@ instancesOf.lifeSaveReasons
+サイバネティック手術によって
+幽体離脱によって
+極めてエントロピーの高い存在との契約によって
+
+@@@ instancesOf.lostFaithIn
+# 「Xを〜。」
+信じなくなった
+=spice:commonPhrases.abhor.!random=ようになった
+
+@@@ instancesOf.lostInterestIn
+# 「Xを〜。」
+顧みなくなった
+軽んじるようになった
+捨て去った
+拒んだ
+
+@@@ instancesOf.marriageBlessing
+=spice:commonPhrases.betrothed.!random=ふたりに=spice:commonPhrases.prayer.!random=あれ
+=spice:commonPhrases.lovers.!random=のために=spice:commonPhrases.prayer.!random=を=spice:commonPhrases.voice.!random=
+
+@@@ commonPhrases.lovers
+恋人たち
+=^:betrothed.!random=ふたり
+
+@@@ instancesOf.murderedVerb
+# 「Xを〜。」
+刺し殺した
+刃で突き殺した
+撃ち殺した
+毒殺した
+崖から突き落とした
+だまして=^:deadlyLiquids.!random=の池に飛び込ませた
+=^:deadlyLiquids.!random=の湖に沈めた
+=^:deadlyLiquids.!random=の池に投げ込んだ
+生きたまま食らった
+暗殺した
+煮て食糧にした
+細切れに刻んだ
+=^:deadlyLiquids.!random=まみれにした
+
+@@@ instancesOf.observeInWonder
+# 「Xを〜！」
+=spice:commonPhrases.wonder.!random=をもって=spice:commonPhrases.observe.!random=
+仰ぎ見て=spice:commonPhrases.marvel.!random=
+
+@@@ instancesOf.ofCourse
+言うまでもなく
+当然ながら
+疑いなく
+明らかに
+まことに
+
+@@@ instancesOf.overTime
+時とともに
+年月を経て
+年が過ぎるにつれ
+やがて
+いつしか
+
+@@@ instancesOf.priest
+司祭
+異端者
+教皇
+修道士
+聖職者
+異教徒
+隠者
+女司祭
+背教者
+
+@@@ instancesOf.priestAdj
+敬虔な
+信心深い
+異端の
+神々しい
+道徳堅固な
+聖者のごとき
+分派の
+異を唱えた
+
+@@@ instancesOf.profaneFeeling
+冒涜
+残酷さ
+瀆神
+汚穢
+醜悪さ
+下劣さ
+
+@@@ instancesOf.reemerged
+# 「Xに〜。」
+再び姿を現した
+新たに現れた
+再び現れた
+舞い戻った
+
+@@@ instancesOf.rejoicedAt
+# 「Xを〜。」
+祝った
+喜び祝った
+祝い騒いだ
+祝った
+
+@@@ instancesOf.royalAdj
+神聖なる
+皇帝の
+至高の
+聖なる
+神のごとき
+王たる
+女王たる
+養子の
+
+@@@ instancesOf.sandOrSalt
+砂
+塩
+芝土
+壌土
+大地
+土
+
+@@@ instancesOf.seceded
+離反した
+袂を分かった
+自らを隔てた
+孤立した
+閉じこもった
+去った
+
+@@@ instancesOf.specialPlace
+金庫室
+地下聖堂
+神殿
+祠
+聖所
+反応炉
+中核
+
+@@@ instancesOf.stamped_VAR
+# 「それには〜。」
+=var=の小さな絵で=spice:commonPhrases.stamped.!random=装飾が施されている
+=var=を空想ゆたかに描いた図で=spice:commonPhrases.stamped.!random=装飾が施されている
+美しい=var=で=spice:commonPhrases.stamped.!random=装飾が施されている
+
+@@@ instancesOf.stepDown
+# 「〜よう求めた」
+身を引く
+退位する
+権力を手放す
+
+@@@ instancesOf.sultanKnownFor
+# 「〜で知られていた」「Xの〜ゆえに」
+=spice:elements.entity@elements[random].quality.!random=
+=spice:elements.entity@elements[random].practices.!random=という評判
+
+@@@ instancesOf.tinyBodyPart
+髪
+爪
+指
+皮膚
+
+@@@ instancesOf.tutor
+家庭教師
+詭弁家
+師
+講師
+学者
+卜占官
+科学者
+哲学者
+賢者
+偶像破壊者
+歴史家
+書記
+
+@@@ instancesOf.tutorAdj
+賢明な
+抜け目ない
+学識ある
+博識な
+物議を醸した
+理知的な
+深遠な
+几帳面な
+
+@@@ instancesOf.twoToTen
+二
+三
+四
+五
+六
+七
+八
+九
+十
+
+@@@ instancesOf.unseated
+# 「Xを〜。」
+失脚させた
+追放した
+廃した
+王座から引きずり下ろした
+=^:murderedVerb.!random=
+
+@@@ instancesOf.venerated
+# 「Xが〜さま」
+椅子ごと担ぎ上げられる
+喜びのあまり宙に放り上げられる
+偶像として崇められる
+楽しい宴でもてなされる
+
+@@@ instancesOf.warrior
+戦士
+剣闘士
+勇者
+傭兵
+決闘者
+剣の民
+斧の民
+短剣の民
+銃の民
+鎚矛の民
+=spice:personNouns.!random=
+
+@@@ instancesOf.warriorAdj
+高潔な
+誉れ高い
+恐るべき
+好戦的な
+騎士のごとき
+無慈悲な
+猛々しい
+粗暴な
+
+@@@ instancesOf.yeGodless
+# 「〜よ、」
+神なき者ども
+異教徒ども
+疑り深き者ども
+疑う者ども
