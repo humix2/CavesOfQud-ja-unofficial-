@@ -138,16 +138,16 @@
   <string Context="RocketSkates RulesPostfix 1 (Sprint)" ID="Replaces Sprint with Power Skate (unlimited duration).">スプリントがパワースケート（時間無制限）に置き換わる。</string>
   <string Context="RocketSkates RulesPostfix 2 (Fire)" ID="Emits plumes of fire when the wearer moves while power skating.">パワースケート中に移動すると炎を噴き出す。</string>
   <string Context="Rules Strings WoundLevel no hp stat" ID="Undamaged">無傷</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{G|Fine}}">{{G|良好}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{G|Fine}}">{{G|良好}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{R|Wounded}}">{{R|負傷}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{W|Injured}}">{{W|軽傷}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{Y|Perfect}}">{{Y|完全}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{R|Damaged}}">{{R|損傷}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{Y|Perfect}}">{{Y|完全}}</string>
-  <string Context="Rules Strings WoundLevel creature" ID="{{r|Badly Wounded}}">{{r|重傷}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{r|Badly Damaged}}">{{r|大破}}</string>
-  <string Context="Rules Strings WoundLevel nonorganic" ID="{{W|Lightly Damaged}}">{{W|軽度の損傷}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{G|Fine}}">{{G|軽傷}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{G|Fine}}">{{G|小破}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{R|Wounded}}">{{R|重傷}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{W|Injured}}">{{W|負傷}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{Y|Perfect}}">{{Y|無傷}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{R|Damaged}}">{{R|大破}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{Y|Perfect}}">{{Y|無傷}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{r|Badly Wounded}}">{{r|瀕死}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{r|Badly Damaged}}">{{r|全壊寸前}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{W|Lightly Damaged}}">{{W|中破}}</string>
   <string Context="Run Indefinite Duration" ID="Indefinite duration.">持続時間無制限。</string>
   <string Context="Run Reduced Hit" ID="-10 to hit in melee combat.">近接戦闘で命中 -10。</string>
   <string Context="Run Reduced Accuracy" ID="Reduced accuracy with missile weapons.">射撃武器の命中精度が下がる。</string>
