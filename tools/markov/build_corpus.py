@@ -1,12 +1,13 @@
 """ランダムに作られる本・落書き・刺青・墓碑の文のもとにする、日本語のコーパスを自作訳から作る。
 
-  python -I tools/markov/build_corpus.py
+  python tools/markov/build_corpus.py      （janome を --user で入れているので -I は付けない）
 
 ゲームは LibraryCorpus.json（英文）を空白で語に分け、2 語ずつのマルコフ連鎖で文をつなぐ。
 日本語のときは QudJPLang/MarkovJapanese.cs が代わりにこのファイルを読む。
 材料は tools/data/ の説明文・本の自作訳（QudJP の訳は使わない）。
-分かち書きは辞書を使わない簡単な規則: ひらがなの後に漢字・カタカナ・英数字が来たところで切る
-（「顔から」「走査して」のような文節に近いまとまりになる）。読点はその前の語に付ける。
+分かち書きは janome（pip install --user janome）の品詞で文節にまとめる: 自立語から始め、助詞・助動詞・
+接尾辞・非自立語・記号は前に付ける（「顔から」「走査して」）。janome が無ければ、ひらがなの後に漢字・カタカナが
+来たところで切る簡単な規則で代える。読点はその前の語に付ける。
 文末の語は「。.」のように「.」を付ける（ゲームは「.」を含む語で文を終える。表示の前に取り除く）。
 
 出力: QudJPLang/Data/LibraryCorpus.ja.json  {"order": 2, "sentences": ["語 語 語。.", ...]}
@@ -99,7 +100,56 @@ def tokenize(sent):
     return out
 
 
+try:
+    from janome.tokenizer import Tokenizer
+    JANOME = Tokenizer()
+except ImportError:
+    JANOME = None
+
+
+def attaches(pos, prev_pos):
+    """この形態素を前の文節に付けるか"""
+    p = pos.split(",")
+    if p[0] in ("助詞", "助動詞", "記号"):
+        return True
+    if p[1] in ("非自立", "接尾"):
+        return True
+    if prev_pos and prev_pos.startswith("接頭詞"):
+        return True
+    # 「〜して」「〜てしまう」の動詞の連なり（する・いる・ある等の非自立は上で拾う）
+    return False
+
+
+def tokenize_janome(sent):
+    tokens = []
+    prev = None
+    for m in JANOME.tokenize(sent):
+        s = m.surface
+        if not s.strip():
+            prev = None
+            if tokens and tokens[-1]:
+                tokens.append("")
+            continue
+        if tokens and tokens[-1] and attaches(m.part_of_speech, prev):
+            tokens[-1] += s
+        else:
+            tokens.append(s)
+        prev = m.part_of_speech
+    out = []
+    for t in tokens:
+        if not t:
+            continue
+        if out and not CONTENT.search(t) and not HIRA.search(t):
+            out[-1] += t
+        else:
+            out.append(t)
+    return out
+
+
 def main():
+    if JANOME is None:
+        print("janome が無いので、簡単な規則で分かち書きします（pip install --user janome）")
+    split = tokenize_janome if JANOME else tokenize
     seen = set()
     result = []
     for name in SOURCES:
@@ -115,7 +165,7 @@ def main():
                         continue
                     if not (8 <= len(s) <= 120) or s in seen:
                         continue
-                    toks = tokenize(s)
+                    toks = split(s)
                     if len(toks) < 4:
                         continue
                     seen.add(s)
