@@ -1,5 +1,5 @@
 # 文字列テーブルの手訳 02: 自動行動・休息・キャラ作成・セーブ・取引・方向など
-=immigrant.FormalAddressTerm=, why did you come to this village?	=immigrant.FormalAddressTerm=、なぜこの村に来たのだ？
+=immigrant.FormalAddressTerm=, why did you come to this village?	なぜこの村に来たのだ？
 =immigrant.basename|strip= set up a shop for their trade	=immigrant.basename|strip=が商いの店を開いた
 Why are there =pet.plural= here?	なぜここに=pet.plural=がいるのだ？
 Why =pet.is= there =pet.a.name= here?	なぜここに=pet.a.name=がいるのだ？

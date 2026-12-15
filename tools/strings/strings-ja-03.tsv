@@ -25,19 +25,19 @@ You mod =oldname= to be =modtype|color:C=.	=oldname=を=modtype|color:C=に改�
 You don't have the required skill: =skill=!	必要なスキルを持っていない: =skill=！
 The location of =note.text|lowerArticles=	=note.text|lowerArticles=の場所
 Last visited on =time.day= of =time.month=	最後に訪れた日: =time.month= =time.day=
-You note the location of =note.text= in the {{W|=locationPath= > Artifacts}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > アーティファクト}}に記録した。
-You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Historic Sites}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|=locationPath= > 史跡}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Lairs}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 巣穴}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Merchants}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 商人}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Natural Features}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 自然の地形}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Oddities}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 奇妙なもの}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Baetyls}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > ベテル}}に記録した。
-You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|=locationPath= > 遺跡}}に記録した。
-You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|=locationPath= > 遺跡}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Settlements}} section of your journal.	=note.text=の場所をジャーナルの{{W|=locationPath= > 集落}}に記録した。
-You note the location of =note.text.plain= in the {{W|=locationPath= > Named Locations}} section of your journal.	=note.text.plain=の場所をジャーナルの{{W|=locationPath= > 名のある場所}}に記録した。
-You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|=locationPath= > 生成の小部屋のある遺跡}}に記録した。
-You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|=locationPath= > 生成の小部屋のある遺跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Artifacts}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > アーティファクト}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Historic Sites}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|場所 > 史跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Lairs}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 巣穴}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Merchants}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 商人}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Natural Features}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 自然の地形}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Oddities}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 奇妙なもの}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Baetyls}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > ベテル}}に記録した。
+You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|場所 > 遺跡}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|場所 > 遺跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Settlements}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 集落}}に記録した。
+You note the location of =note.text.plain= in the {{W|=locationPath= > Named Locations}} section of your journal.	=note.text.plain=の場所をジャーナルの{{W|場所 > 名のある場所}}に記録した。
+You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|場所 > 生成の小部屋のある遺跡}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|場所 > 生成の小部屋のある遺跡}}に記録した。
 While on fire, =text|initLower=	燃えている間、=text|initLower=
 While frozen solid, =text|initLower=	凍りついている間、=text|initLower=
 Total size: =size=mb	合計サイズ: =size=MB
@@ -47,8 +47,8 @@ Level =level= =subtype= =gamemode=	レベル=level= =subtype= =gamemode=
 Directory: =path=	フォルダ: =path=
 Caves of Qud will exit now since we cannot save games. Please check your directory's permissions.	ゲームを保存できないため、Caves of Qud を終了します。フォルダのアクセス権を確認してください。
 They are disciples of Barathrum. Mostly they are Urshiib, like their mentor. Mutant albino cave bears. With quills to boot! A thousand years ago Barathrum and his kin crossed the Homs Delta into the heart of Qud. He has spent centuries fiddling with the tokens of antiquity in his underground workshops.	バラサラムの弟子たちだ。多くは師と同じアーシーブ、つまり白子の変異した洞窟熊だよ。しかも針毛つきだ！ 千年前、バラサラムと一族はホムス・デルタを越えて Qud の中心へやって来た。それから何世紀も、地下の工房で古代の遺物をいじり続けている。
-Are you seeking more work, =player.formalAddressTerm=? Recently we came into possession of a data disk bearing a peculiar stamp and encoded with a strange signal. The signal means nothing to us, but there's a sect of tinkers called the Barathrumites who might be interested in it. They are friends to our village and often trade for the scrap we tow out of the earth. Would you carry the disk to their enclave at Grit Gate, along the western rim of the jungle? In exchange for the delivery, you might seek an apprenticeship with them.\n\nIf you are interested, take the disk now, and travel safely.	もっと仕事を探しているのか、=player.formalAddressTerm=？ 最近、妙な刻印があって奇妙な信号が記録されたデータディスクが手に入った。我々には何の意味もないが、バラサラム派という職人の一派なら興味を持つかもしれない。彼らはこの村の友人で、我々が地中から掘り出すくず鉄をよく買っていく。ジャングルの西の縁にある彼らの拠点、グリット・ゲートまでディスクを届けてくれないか？ 届けた見返りに、弟子入りを頼めるかもしれない。\n\nその気があるなら、ディスクを持っていってくれ。道中気をつけてな。
-My thanks, =pronouns.formalAddressTerm=.	ありがとう、=pronouns.formalAddressTerm=。
+Are you seeking more work, =player.formalAddressTerm=? Recently we came into possession of a data disk bearing a peculiar stamp and encoded with a strange signal. The signal means nothing to us, but there's a sect of tinkers called the Barathrumites who might be interested in it. They are friends to our village and often trade for the scrap we tow out of the earth. Would you carry the disk to their enclave at Grit Gate, along the western rim of the jungle? In exchange for the delivery, you might seek an apprenticeship with them.\n\nIf you are interested, take the disk now, and travel safely.	まだ仕事を探しているのか、旅の方？ 最近、妙な刻印があって奇妙な信号が記録されたデータディスクが手に入った。我々には何の意味もないが、バラサラム派という職人の一派なら興味を持つかもしれない。彼らはこの村の友人で、我々が地中から掘り出すくず鉄をよく買っていく。ジャングルの西の縁にある彼らの拠点、グリット・ゲートまでディスクを届けてくれないか？ 届けた見返りに、弟子入りを頼めるかもしれない。\n\nその気があるなら、ディスクを持っていってくれ。道中気をつけてな。
+My thanks, =pronouns.formalAddressTerm=.	ありがとう、友よ。
 You located =sitename=.	=sitename=を見つけた。
 Yes. I will locate =targetLocation.text|colorSafe= as you ask.	わかった。言われた通り=targetLocation.text|colorSafe=を探し出そう。
 I already know where =targetLocation.text|colorSafe= is.	=targetLocation.text|colorSafe=の場所なら、もう知っている。

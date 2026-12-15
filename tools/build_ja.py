@@ -478,6 +478,9 @@ def convert_element(ex, q, stats, owner=None):
         if is_tr(v):
             stats[1] += 1
             qv = HAND.get(strip_mark(v))
+            if qv is None and MARK in strip_mark(v):
+                # 「~」区切りの会話（SimpleConversation）は区切りごとに ▶ が付く。手訳の見出しは印なしで書く
+                qv = HAND.get(strip_mark(v).replace(MARK, ""))
             if hand_ok(strip_mark(v), qv) and vars_ok(strip_mark(v), qv, f"{ex.tag} {k}"):
                 out.set(k, qv)
                 stats[0] += 1

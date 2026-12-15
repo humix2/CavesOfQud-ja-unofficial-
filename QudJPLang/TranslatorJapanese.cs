@@ -327,11 +327,32 @@ namespace QudJPLang
     // どちらも日本語の文字なら空白を入れない。色指定（{{x|...}}・&x・^x）は飛ばして見る
     public class JapaneseDescriptionBuilder : DescriptionBuilder
     {
+        // 肩書き・敬称・異名は英語の型で保存されているので、ここで日本語にする（TitleJapanese.cs）
+        public override void AddTitle(string Title, int OrderAdjust = 0)
+        {
+            base.AddTitle(JapaneseTitles.Translate(Title), OrderAdjust);
+        }
+
+        public override void AddHonorific(string Honorific, int OrderAdjust = 0)
+        {
+            base.AddHonorific(JapaneseTitles.Translate(Honorific), OrderAdjust);
+        }
+
+        public override void AddEpithet(string Epithet, int OrderAdjust = 0)
+        {
+            base.AddEpithet(JapaneseTitles.Translate(Epithet), OrderAdjust);
+        }
+
         protected override bool ShouldAddSpaceBetween(ReadOnlySpan<char> Building, string Adding)
         {
             char last = LastVisible(Building);
             char first = FirstVisible(Adding);
             if (last != '\0' && first != '\0' && TranslatorJapanese.IsCJK(last) && TranslatorJapanese.IsCJK(first))
+            {
+                return false;
+            }
+            // 「Simir、村の細工師」: 読点・閉じかっこの前と、開きかっこ・読点の後には空白を入れない
+            if (first == '、' || first == '。' || first == '」' || first == '）' || last == '、' || last == '「' || last == '（')
             {
                 return false;
             }

@@ -92,7 +92,7 @@ The First Council of Omonporch has begun. Choose how to appease Asphodel.	第一
 Choose a faction to share the burden. [-{{C|100}} reputation]	負担を分け合う勢力を選んでください。[評判 -{{C|100}}]
 Choose a faction to betray. [-{{C|800}} reputation]	裏切る勢力を選んでください。[評判 -{{C|800}}]
 Choose a faction to spare from obligation to Asphodel. [+{{C|200}} reputation and a faction heirloom]	アスフォデルへの義務から救う勢力を選んでください。[評判 +{{C|200}}と勢力の家宝]
-The delegate for =faction.formattedName= says, 'Live and drink, =player.formalAddressTerm=. We won't forget this.'	=faction.formattedName=の代表が言った。「生きて飲め、=player.formalAddressTerm=。このことは忘れない」
+The delegate for =faction.formattedName= says, 'Live and drink, =player.formalAddressTerm=. We won't forget this.'	=faction.formattedName=の代表が言った。「生きて飲め、友よ。このことは忘れない」
 The delegate for =faction.formattedName= gives you =object.a.name=!	=faction.formattedName=の代表から=object.a.name=を贈られた！
 The delegate for =faction.formattedName= says, 'Betrayer! May you choke on your own spittle! We won't forget this.'	=faction.formattedName=の代表が言った。「裏切り者め！ 己の唾で喉を詰まらせるがいい！ このことは忘れない」
 You yell, 'I cannot believe =faction1.formattedName|color:C= don't despise =faction2.getFormattedName|color:C= for =hateReason=.	あなたは叫んだ。「=faction1.formattedName|color:C=が=hateReason=ゆえに=faction2.getFormattedName|color:C=を憎んでいないなんて信じられない！」

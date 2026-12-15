@@ -1320,14 +1320,14 @@ I found a set of foreign leatherworking tools on the village paths. A kendren cr
 Loading BuildingTiles.txt	BuildingTiles.txt を読み込み中
 You restored functionality to one of the four strange entities in the Tomb.	あなたは、墓所にいる4体の奇妙な存在のひとつを再び動けるようにした。
 putrid	腐った
-Live and drink, =pronouns.formalAddressTerm=.	生きて飲め、=pronouns.formalAddressTerm=。
+Live and drink, =pronouns.formalAddressTerm=.	生きて飲め、友よ。
 Welcome, =player.species=. What do you desire?	ようこそ、=player.species=。何がほしい？
-Come. Browse my wares, =player.formalAddressTerm=.	さあ、品物を見ていってくれ、=player.formalAddressTerm=。
+Come. Browse my wares, =player.formalAddressTerm=.	さあ、旅の方、品物を見ていってくれ。
 I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートと蜂蜜をとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。
-I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートと蜂蜜をとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。~トニックをお探しかい、=player.formalAddressTerm=？ 今水を払うか、あとで血を払うか、好きなほうを選びな。~プリックリーブーンとヤックウィート、取引するよ。~へりくだりのパイが目当てなら、心を狩る連中を連れてきてないだろうね。~トニックは足りてるかい？
-Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?	機械の修理か鑑定が要るかい、=player.formalAddressTerm=？ それとも、あんた自身が細工師なら、うちの設計図を見ていくかい？
+I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートと蜂蜜をとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。~トニックをお探しかい、旅の方？ 今水を払うか、あとで血を払うか、好きなほうを選びな。~プリックリーブーンとヤックウィート、取引するよ。~へりくだりのパイが目当てなら、心を狩る連中を連れてきてないだろうね。~トニックは足りてるかい？
+Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?	機械の修理か鑑定が要るかい、旅の方？ それとも、あんた自身が細工師なら、うちの設計図を見ていくかい？
 Live and drink, tinker.	生きて飲め、細工師よ。
-Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.	月と太陽。知恵と意志。~この季節、大地が実りを与えてくれますように。~平安を、=player.formalAddressTerm=。
+Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.	月と太陽。知恵と意志。~この季節、大地が実りを与えてくれますように。~あなたに平安を。
 *does not react*	*反応しない*
 I know a lot about the town!	この町のことならよく知ってるよ！
 Tzimtzlum	ツィムツルム
