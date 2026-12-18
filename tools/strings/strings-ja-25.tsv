@@ -1,0 +1,117 @@
+# 文字列テーブルの手訳 25: 2026-12-18 のパッチで増えた・変わった文（装備セット・評判の変化・椅子と寝台・図書館員への本の寄贈・グリッチ・新しい敵の技・歴史文の型の書き換え）
+# 歴史文（地域・遺物の名前）は strings-ja-23 と同じく文脈つき。評判の段階の語は ui-overrides.tsv（敬愛・好意的・無関心・嫌悪・敵視）にそろえる
+#
+# ---- チュートリアル・装備セット
+Sprinting doubles your move speed but ends if you make an attack. Let's sprint back down the corridor to put some distance between us and the bear.	疾走すると移動速度が2倍になりますが、攻撃すると終わります。通路を疾走で引き返して、熊との距離をとりましょう。
+Equipment Sets: =modes.textSelector:W#selected=	装備セット: =modes.textSelector:W#selected=
+Current Equipment Set	現在の装備セット
+Equipment sets let you switch between multiple pieces of gear rapidly, for example swapping out multiple weapons or pieces of armor all at the same time.\n\nShift+Click equipped slots to add/remove from a set.\nAlt+Click an equipped slot to start a new set.\n	装備セットを使うと、複数の装備をすばやく切り替えられる。たとえば、複数の武器や防具をまとめて一度に入れ替えられる。\n\n装備中の部位を Shift+クリックすると、セットに加える／外す。\n装備中の部位を Alt+クリックすると、新しいセットを作る。\n
+@InventoryAndEquipmentStatusScreen equipment sets setting enabled	Enabled	有効
+{{W|Equipment Sets}}: You can create sets of equipment and switch between them rapidly, for example swapping between multiple weapons and pieces of armor all at once. A new activated ability lets you do the switching while adventuring, or you can use the widget at the lower left of the Equipment and Inventory screen.\n\nYou can quickly edit your current equipment set with {{W|Shift+Click}} on pieces of equipment, or you can {{W|Alt+Click}} on equipment to start a new set.	{{W|装備セット}}: 装備のセットを作って、すばやく切り替えられます。たとえば、複数の武器や防具をまとめて一度に入れ替えられます。冒険中は新しい発動型能力で切り替えられるほか、装備・所持品画面の左下のウィジェットも使えます。\n\n装備品を{{W|Shift+クリック}}すると今の装備セットをすばやく編集でき、{{W|Alt+クリック}}すると新しいセットを作れます。
+Create a new equipment set	新しい装備セットを作る
+[{{W|=commandKey:CmdOptions=}}] All Parts	[{{W|=commandKey:CmdOptions=}}] すべての部位
+{{C|Equipment sets can also be easily edited on main Equipment/Inventory screen by Shift+Clicking body parts to toggle them in/out of the current set.}}	{{C|装備セットは、装備・所持品のメイン画面で体の部位を Shift+クリックし、今のセットに出し入れすることでも簡単に編集できます。}}
+#
+# ---- 歴史文（地域の名前・遺物の名前・彫刻）。12-18 のパッチで文脈名と |title などの付け方が変わった
+@HistoricEvent InitializeRegion function-based newName 40%	the =functionType|title= of =generatedName|title=	=generatedName=の=functionType=
+@HistoricEvent InitializeRegion profession-based name	the =spice:professions.$organizingPrincipleType.plural|title|'s= =governmentType|title= of =generatedName=	=generatedName=の=spice:professions.$organizingPrincipleType.singular==governmentType=
+@HistoricEvent InitializeRegion profession-based newName 30%	=generatedName=, =spice:commonPhrases.bygone.!random|title= =spice:commonPhrases.hearth.!random|title= of =spice:professions.$organizingPrincipleType.plural|title=	=spice:professions.$organizingPrincipleType.plural=の=spice:commonPhrases.bygone.!random==spice:commonPhrases.hearth.!random=、=generatedName=
+@HistoricEvent InitializeRegion godless religion-based name	the godless =governmentType|title= of =generatedName=	=generatedName=の神なき=governmentType=
+@HistoricEvent InitializeRegion religion-based name	the =idol|randomMeaningfulWord=-worshipping =governmentType|title= of =generatedName=	=idol=を崇める=generatedName=の=governmentType=
+@HistoricEvent InitializeRegion religion-based newName 75%	the =generatedName= =idol|randomMeaningfulWord|title==spice:commonPhrases.yard.!random|title|initLower=	=generatedName=の=idol=の=spice:commonPhrases.yard.!random=
+@ItemNaming RelicStyleName with Zone	The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =zone.relic.name|titleCaseWithArticle=	=zone.relic.name=の=spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=
+@RandomAltarBaetyl Bestowal Item Name (namedRuin)	The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =ruins.text=	=ruins.text=の=spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=
+@RelicGenerator Name By Region	The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =spice.entity:newName|title=	=spice.entity:newName=の=spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=
+@RelicGenerator Liked Factions	There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=.	=faction.factionName=が=spice:instancesOf.venerated.!random=さまを描いた彫刻がある。
+@RelicGenerator Loved Factions Description	 There's an engraving of =factionId.factionName= being =spice:instancesOf.venerated.!random=.	=factionId.factionName=が=spice:instancesOf.venerated.!random=さまを描いた彫刻がある。
+@RelicGenerator Hated Factions Description	 There's an engraving of =factionId.factionName= being =spice:instancesOf.disparaged.!random=.	=factionId.factionName=が=spice:instancesOf.disparaged.!random=さまを描いた彫刻がある。
+#
+# ---- 勢力・評判
+You hold the =faction.rankTerm= of =faction.rank#rank= among them.	あなたは彼らの中で=faction.rank#rank=の=faction.rankTerm=にある。
+Because they =becauseVerb= =object.refname:long:withTitles:withIndefiniteArticle|strip=, your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.	彼らは=object.refname:long:withTitles:withIndefiniteArticle|strip=を=becauseVerb=ので、=faction.the.name|color:C=からの評判が=amount.abs|color.sign#amount==amount.sign:下がり:上がり=、=newRep|color#repColor=になった。
+Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.	=faction.the.name|color:C=からの評判が=amount.abs|color.sign#amount==amount.sign:下がり:上がり=、=newRep|color#repColor=になった。
+You are now {{=repColor=|loved}} by =faction.the.name|color:C=.	=faction.the.name|color:C=から{{=repColor=|敬愛}}されるようになった。
+You are now {{=repColor=|favored}} by =faction.the.name|color:C=.	=faction.the.name|color:C=から{{=repColor=|好意的}}に見られるようになった。
+=faction.The.name= =faction.ifPlural:are:is= now {{=repColor=|indifferent}} to you.	=faction.the.name|color:C=はあなたに{{=repColor=|無関心}}になった。
+You are now {{=repColor=|disliked}} by =faction.the.name|color:C=.	=faction.the.name|color:C=から{{=repColor=|嫌悪}}されるようになった。
+You are now {{=repColor=|despised}} by =faction.the.name|color:C=.	=faction.the.name|color:C=から{{=repColor=|敵視}}されるようになった。
+# 上の「彼らは〇〇を =becauseVerb= ので」に入る動詞
+@WaterRitual BecauseVerb fragment	admire	敬っている
+@WaterRitual BecauseVerb fragment	dislike	嫌っている
+@WaterRitual BecauseVerb fragment	despise	憎んでいる
+While wandering around =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets.	=player.zone.prosaic=をさまよっていた=name=は、秘密の儀式を行う=faction.the.name=の一族に出くわした。=name=の=spice:elements.$domain.quality.!random=ゆえに、彼らは=name=を受け入れ、その秘密を授けた。
+Deep in the wilds of =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets.	=player.zone.prosaic=の荒野の奥深くで、=name=は秘密の儀式を行う=faction.the.name=の一族に出くわした。=name=の=spice:elements.$domain.quality.!random=ゆえに、彼らは=name=を受け入れ、その秘密を授けた。
+#
+# ---- 図書館員（シェバ・ハガディアス）への本の寄贈
+{{g|[Give Books]}}	{{g|[本を渡す]}}
+ [=xpAmount|color:C= XP]	 [経験値 =xpAmount|color:C=]
+You only have books you've marked important. Unmark any you wish to donate.	重要の印を付けた本しか持っていない。寄贈したい本は印を外してください。
+You have no books to give.	渡せる本を持っていない。
+Choose books to give.	渡す本を選んでください。
+Remember the kindness of =name=, who patiently taught =object.name:single:withTitles|strip= to =subject.their= simple pupil, =pupil.a.name:noConfusion:baseOnly|strip=.	素朴な弟子=pupil.a.name:noConfusion:baseOnly|strip=に=object.name:single:withTitles|strip=を辛抱強く教えた、=name=の優しさを忘れるな。
+At a remote library near the Six Day Stilt, =name= met with the =pupil.creatureType= librarian Sheba Hagadias and together they wrote an exegesis on the book =object.name:single:withTitles|strip=.	シックスデイ・スティルトの近くの人里離れた図書館で、=name=は=pupil.creatureType=の司書シェバ・ハガディアスと会い、ともに本『=object.name:single:withTitles|strip=』の注解書を書いた。
+=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:provide= some insightful commentary on =listed.makeAndList=.	=subject.The.name:noConfusion:baseOnly|strip=は=listed.makeAndList=について鋭い解説を加えた。
+#
+# ---- 現実安定化・グリッチ
+You feel a psychic whiff as something pushes past resistance in the structure of spacetime.	何かが時空の構造の抵抗を押し通り、サイキックのかすかな気配が伝わってきた。
+=subject.The.name= {{electrical|=subject.verb:spark= and =subject.verb:buzz=}} for a moment, but nothing else happens.	=subject.The.name=は一瞬{{electrical|火花を散らしてうなった}}が、それ以上は何も起こらない。
+=subject.The.name= {{C|=subject.verb:shift= and =subject.verb:waver=}} for a moment, but nothing else happens.	=subject.The.name=は一瞬{{C|ずれて揺らいだ}}が、それ以上は何も起こらない。
+=object.The.name's:withTitles= knowledge of {{rules|=part1.name=}} distorts into knowledge of {{rules|=part2.name=}}.	=object.The.name:withTitles=の{{rules|=part1.name=}}の知識が歪み、{{rules|=part2.name=}}の知識に変わった。
+=object.The.name's:withTitles= genome fluctuates and genes start turning on and off at random.	=object.The.name:withTitles=のゲノムが揺らぎ、遺伝子がでたらめにオンとオフを繰り返し始めた。
+=object.The.name's:withTitles= mutation {{rules|=part1.name=}} transmutes into the mutation {{rules|=part2.name=}}.	=object.The.name:withTitles=の変異{{rules|=part1.name=}}が、変異{{rules|=part2.name=}}に変質した。
+=subject.The.name= =subject.verb:glitch= into =object.a.name=.	=subject.The.name=はグリッチして=object.a.name=になった。
+=subject.Does:start= to glitch.	=subject.T=はグリッチし始めた。
+The liquid mixture inside =subject.the.name= starts to glitch.	=subject.the.name=の中の混合液がグリッチし始めた。
+=subject.Does:feel= a bit glitchy.	=subject.T=は少しグリッチしたような感じがした。
+#
+# ---- 寝台・椅子
+You cannot sleep on =subject.itself=.	自分の上では眠れない。
+=object.The.name= must be laid out before you can do that.	それをするには、まず=object.the.name=を置いて広げる必要がある。
+=object.Itis= broken.	=object.the.name=は壊れている。
+=object.Does:don't= seem to be working.	=object.the.name=は動いていないようだ。
+=object.The.name= must be hung up before you can do that.	それをするには、まず=object.the.name=を吊るす必要がある。
+You are out of phase with =object.the.name=.	あなたは=object.the.name=と位相がずれている。
+You cannot sit on =subject.itself=.	自分の上には座れない。
+=subject.Itis= broken.	=subject.T=は壊れている。
+=subject.Does:don't= seem to be working.	=subject.T=は動いていないようだ。
+You cannot unequip =object.the.name=.	=object.the.name=は外せない。
+You cannot set =object.the.name= down!	=object.the.name=を下ろせない！
+=subject.Does:sit= down on =object.the.name=.	=subject.T=は=object.the.name=に座った。
+It is not =object.the.name= that you are sitting on.	あなたが座っているのは=object.the.name=ではない。
+=subject.Does:stand= up.	=subject.T=は立ち上がった。
+#
+# ---- その他（場所・アイテム・功績の文）
+The gates are secured shut until the threat to Omonporch is eliminated.	オモンポーチへの脅威が取り除かれるまで、門は固く閉ざされている。
+=subject.long=] Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)	=subject.long=] オブジェクトを落とせなかったため、墓場ゾーンへ移す！ (Inventory.cs:CommandEquipObject)
+Atop an overgrown recoming pad deep in the wilds of the Palladium Reef, =name= met with an artisan plant and commissioned a token that looked like an asterisk of =points.cardinal= points. They called it =object.the.name:asIfKnown|strip=.	パラジウム礁の奥地、草に覆われた再臨のパッドの上で、=name=は職人の植物と会い、=points=本の尖りを持つアスタリスクのような徽章を作らせた。それは=object.the.name:asIfKnown|strip=と呼ばれた。
+When powered, =subject.indicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.	電力があるとき、この=subject.descriptiveCategory:matchPlurality=はクリーチャーを貫通する。
+=subject.IndicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.	この=subject.descriptiveCategory:matchPlurality=はクリーチャーを貫通する。
+=subject.The.name's:withTitles= padding softened the blow.	=subject.The.name:withTitles=の詰め物が衝撃をやわらげた。
+You fail to outshine the current object of =object.the.name's:withTitles= affection.	=object.the.name:withTitles=の今の想い人より輝くことはできなかった。
+Psionic Hands Autoattack	サイオニックの手で自動攻撃
+#
+# ---- 生き物の技（吐き出し・脱炭素器の分子砲・光線の屈折・虹彩二重光線・突進・悪臭腺・にらみ）
+@Belcher Verb (default)	belch	吐き出す
+@Belcher Ability Name (default)	Belch	吐き出す
+=subject.Does#verb= forth =belched.aggregatedAndList=!	=subject.T=は=belched.aggregatedAndList=を吐き出した！
+=subject.Does#verb= forth =belched.aggregatedAndList=.	=subject.T=は=belched.aggregatedAndList=を吐き出した。
+=subject.The.name's:withTitles= molecular cannon goes offline.	=subject.The.name:withTitles=の分子砲が停止した。
+you are in the path of a decarbonizer's molecular cannon	脱炭素器の分子砲の射線上にいる
+=subject.Does:spin= up =subject.its= molecular cannon!	=subject.T=は分子砲を始動させた！
+=subject.Does:fire= =subject.its= molecular cannon!	=subject.T=は分子砲を発射した！
+you see a decarbonizer targeting beam	脱炭素器の照準光線が見える
+@IDelayedLineMutation Refract Verb (default)	refract	屈折させる
+=subject.Does#verb= =object.the.name=!	=subject.T=は=object.the.name=を屈折させた！
+you are in the path of =object.the.name's:withTitles= =projectile.shortname|strip=	=object.the.name:withTitles=の=projectile.shortname|strip=の射線上にいる
+=subject.Does:focus= =subject.directionIfAny= =subject.its.item#object=.	=subject.T=は=subject.directionIfAny==subject.its.item#object=の焦点を合わせた。
+=subject.Does:take= damage from =object.its.item#projectile=.	=subject.T=は=object.its.item#projectile=からダメージを受けた。
+=subject.Does:refract= =object.the.name=!	=subject.T=は=object.the.name=を屈折させた！
+=subject.Does:start= to shine over the full spectrum!	=subject.T=は全スペクトルにわたって輝き始めた！
+you are in the path of =object.the.name's:withTitles= irisdual beam	=object.the.name:withTitles=の虹彩二重光線の射線上にいる
+=subject.Does:charge=!	=subject.T=は突進した！
+=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!	=subject.T=は=object.the.name=に行く手を阻まれた！
+=subject.Does:are= shoved by =object.the.name's= charge!	=subject.T=は=object.the.name=の突進に押しのけられた！
+=subject.Does:stomp= with bestial fury!	=subject.T=は獣の怒りで足を踏み鳴らした！
+=subject.Does:spew= a pool of stinking liquid!	=subject.T=は悪臭を放つ液体の水たまりを吐き出した！
+=subject.Does:stare= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly.	=subject.T=は=targets.andList:withTitles:definiteArticles:reflexive=を威圧するようににらみつけた。
+=subject.Does:stare= at =targets.andList:withTitles:definiteArticles= menacingly.	=subject.T=は=targets.andList:withTitles:definiteArticles=を威圧するようににらみつけた。

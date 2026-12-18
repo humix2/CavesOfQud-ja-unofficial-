@@ -1,15 +1,4 @@
 # Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
-Tutorial FightBear info	Sprinting doubles your move speed but ends if you make an attack. Let's sprint back down the corridor to put some distance between us and the bear.
-InventoryAndEquipmentStatusScreen equipment sets setting	Equipment Sets: =modes.textSelector:W#selected=
-InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Title	Current Equipment Set
-InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Main Description	Equipment sets let you switch between multiple pieces of gear rapidly, for example swapping out multiple weapons or pieces of armor all at the same time.\n\nShift+Click equipped slots to add/remove from a set.\nAlt+Click an equipped slot to start a new set.\n
-InventoryAndEquipmentStatusScreen equipment sets setting enabled	Enabled
-HistoricEvent InitializeRegion function-based newName 40%	the =functionType|title= of =generatedName|title=
-HistoricEvent InitializeRegion profession-based name	the =spice:professions.$organizingPrincipleType.plural|title|'s= =governmentType|title= of =generatedName=
-HistoricEvent InitializeRegion profession-based newName 30%	=generatedName=, =spice:commonPhrases.bygone.!random|title= =spice:commonPhrases.hearth.!random|title= of =spice:professions.$organizingPrincipleType.plural|title=
-HistoricEvent InitializeRegion godless religion-based name	the godless =governmentType|title= of =generatedName=
-HistoricEvent InitializeRegion religion-based name	the =idol|randomMeaningfulWord=-worshipping =governmentType|title= of =generatedName=
-HistoricEvent InitializeRegion religion-based newName 75%	the =generatedName= =idol|randomMeaningfulWord|title==spice:commonPhrases.yard.!random|title|initLower=
 HistoricEvent FakedDeath gospel search for e'ntropic'	ntropic
 QudHistoryFactory article chance	the
 MakeAndList Final And	and
@@ -45,61 +34,24 @@ InteractWithAnObjectDynamicQuestTemplate quest name (50/50)	=subject.basename's|
 InteractWithAnObjectDynamicQuestTemplate quest intro	=spice:quests.InteractWithAnObject.strangeplan.intro.!random=\n\n=spice:quests.InteractWithAnObject.strangeplan.comeClose.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.myPlan.!random|capitalize=. =spice:quests.InteractWithAnObject.strangeplan.goTo.!random|capitalize=. No, I cannot tell you why. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.IRewardYou.!random|capitalize=.\n\n=spice:quests.InteractWithAnObject.strangeplan.byThe_TellNoOne.!random|capitalize=.
 InteractWithAnObjectDynamicQuestTemplate incomplete option	I haven't =verb.pastParticiple= =item.the.basename|strip= yet.
 hostile perception verb	perceive
-Faction Rank Text	You hold the =faction.rankTerm= of =faction.rank#rank= among them.
 Faction Heirloom Article	the
-Reputation Modify WithBecauseTarget	Because they =becauseVerb= =object.refname:long:withTitles:withIndefiniteArticle|strip=, your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.
-Reputation Modify NoBecauseTarget	Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.
-Reputation Modify BecameLoved	You are now {{=repColor=|loved}} by =faction.the.name|color:C=.
-Reputation Modify BecameLiked	You are now {{=repColor=|favored}} by =faction.the.name|color:C=.
-Reputation Modify BecameIndifferent	=faction.The.name= =faction.ifPlural:are:is= now {{=repColor=|indifferent}} to you.
-Reputation Modify BecameDisliked	You are now {{=repColor=|disliked}} by =faction.the.name|color:C=.
-Reputation Modify BecameHated	You are now {{=repColor=|despised}} by =faction.the.name|color:C=.
-Reputation Modify BecameLoved Accomplishment Mural	While wandering around =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets.
-Reputation Modify BecameLoved Accomplishment Gospel	Deep in the wilds of =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets.
-ItemNaming RelicStyleName with Zone	The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =zone.relic.name|titleCaseWithArticle=
 KithAndKin Thief Name - conversations =thiefName=	a kendren
 KithAndKin Thief Name - conversations =thiefName=	Eskhind
 KithAndKin Thief Name - conversations =thiefName=	Kesehind
 KithAndKin Thief Name - conversations =thiefName=	Keh
-LibrarianGiveBook Event Tag	{{g|[Give Books]}}
-LibrarianGiveBook XP Text	 [=xpAmount|color:C= XP]
-LibrarianGiveBook Only Important Books	You only have books you've marked important. Unmark any you wish to donate.
-LibrarianGiveBook No Books	You have no books to give.
-LibrarianGiveBook Popup	Choose books to give.
-LibrarianGiveBook Mural	Remember the kindness of =name=, who patiently taught =object.name:single:withTitles|strip= to =subject.their= simple pupil, =pupil.a.name:noConfusion:baseOnly|strip=.
-LibrarianGiveBook Gospel	At a remote library near the Six Day Stilt, =name= met with the =pupil.creatureType= librarian Sheba Hagadias and together they wrote an exegesis on the book =object.name:single:withTitles|strip=.
-LibrarianGiveBook Popup	=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:provide= some insightful commentary on =listed.makeAndList=.
-WaterRitual BecauseVerb fragment	admire
-WaterRitual BecauseVerb fragment	dislike
-WaterRitual BecauseVerb fragment	despise
 CookingDomainDensity_UnitPermanentAV Accomplishment	Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.
 CookingDomainSpecial_UnitSlogTransform gospelText	Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.
 CookingDomainSpecial_UnitCrystalTransform muralText	=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.
 Hooked Effect Break Free Message	=subject.Does:break= free from =object.the.name:withTitles=!
-RealityStabilized Contested - Player Witnessing, not identified	You feel a psychic whiff as something pushes past resistance in the structure of spacetime.
 RealityStabilized ShortCircuitDevice, other user	=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.
-RealityStabilized blocked by solid, metal	=subject.The.name= {{electrical|=subject.verb:spark= and =subject.verb:buzz=}} for a moment, but nothing else happens.
-RealityStabilized blocked by solid	=subject.The.name= {{C|=subject.verb:shift= and =subject.verb:waver=}} for a moment, but nothing else happens.
 CellTeleport default arriveVerb	appear
 CellTeleport default LeaveVerb	disappear
 TeleportTo default leaveVerb	disappear
 TeleportTo default arriveVerb	appear
 GameObject ConfirmUseImportant DefaultVerb	use
-BaseGlitchPart Skill Glitch Message	=object.The.name's:withTitles= knowledge of {{rules|=part1.name=}} distorts into knowledge of {{rules|=part2.name=}}.
-BaseGlitchPart Gene Fluctuation Message	=object.The.name's:withTitles= genome fluctuates and genes start turning on and off at random.
-BaseGlitchPart Mutation Glitch Message	=object.The.name's:withTitles= mutation {{rules|=part1.name=}} transmutes into the mutation {{rules|=part2.name=}}.
-BaseGlitchPart GlitchObject Default Message String	=subject.The.name= =subject.verb:glitch= into =object.a.name=.
-BaseGlitchPart Start Glitching Message, Open Liquid	=subject.Does:start= to glitch.
-BaseGlitchPart Start Glitching Message	The liquid mixture inside =subject.the.name= starts to glitch.
-BaseGlitchPart Random Effect Message	=subject.Does:feel= a bit glitchy.
-RandomAltarBaetyl Bestowal Item Name (namedRuin)	The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =ruins.text=
 Joppa Zealot Yell	=subject.Does:yell:withTitles=, {{W|'=message='}}
 treasure grass grabbed	grabbed
 treasure grass by	by
-EquipmentLoadoutManager introduction popup body	{{W|Equipment Sets}}: You can create sets of equipment and switch between them rapidly, for example swapping between multiple weapons and pieces of armor all at once. A new activated ability lets you do the switching while adventuring, or you can use the widget at the lower left of the Equipment and Inventory screen.\n\nYou can quickly edit your current equipment set with {{W|Shift+Click}} on pieces of equipment, or you can {{W|Alt+Click}} on equipment to start a new set.
-EquipmentLoadoutSystem create a new loadout create	Create a new equipment set
-EquipmentLoadoutSystem EditLoadout All Parts Hotkey	[{{W|=commandKey:CmdOptions=}}] All Parts
-EquipmentLoadoutSystem edit loadout intro	{{C|Equipment sets can also be easily edited on main Equipment/Inventory screen by Shift+Clicking body parts to toggle them in/out of the current set.}}
 FabricateFromSelf Default FabricateVerb	fabricate
 FabricateFromSelf Ability DisplayName	Fabricate =sample.name:asIfKnown|pluralize=
 FabricateFromSelf MessageLog	=subject.Does#fabricateVerb= =number.a.or.cardinal.names#object= from =source=.
@@ -108,26 +60,9 @@ Grabber Default StuckPreposition	by
 hostile perception verb	detect
 CyberneticsSocialCoprocessor Tech-Scanning Status Name	SocialCoprocessor
 Examiner Partial Success snapshotDoesSeem	=item.It.does:seem=
-Bed AttemptSleep Fail Reflexive	You cannot sleep on =subject.itself=.
-Bed AttemptSleep Fail Not On Map	=object.The.name= must be laid out before you can do that.
-Bed AttemptSleep Fail Broken	=object.Itis= broken.
-Bed AttemptSleep Fail Not Working	=object.Does:don't= seem to be working.
-Bed AttemptSleep Must Be Hung Up First	=object.The.name= must be hung up before you can do that.
-Bed AttemptSleep OutOfPhase	You are out of phase with =object.the.name=.
-Chair SitDown Fail Yourself	You cannot sit on =subject.itself=.
-Chair SitDown Fail Broken	=subject.Itis= broken.
-Chair Sitdown Fail Not Working	=subject.Does:don't= seem to be working.
-Chair SitDown Fail Out of Phase	You are out of phase with =object.the.name=.
-Chair SitDown Fail Unequip	You cannot unequip =object.the.name=.
-Chair SitDown Fail Can't Set Down	You cannot set =object.the.name= down!
-Chair SitDown Success	=subject.Does:sit= down on =object.the.name=.
-Chair StandUp FromWrongChair	It is not =object.the.name= that you are sitting on.
-Chair StandUp Success	=subject.Does:stand= up.
-LifeGate Failure ReclamationQuest	The gates are secured shut until the threat to Omonporch is eliminated.
 Rebekahs tombstone engraving	=spice:tombstones.intro.!random=\n\n=name=\n\nSuccumbed to glotrot.\n\n=stringgamestate:MarkOfDeath=
 TeleportGate DisplayName Base	secant
 TeleportGate DisplayName Base	=n=-ring
-Inventory CommandEquipObject Error	=subject.long=] Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)
 AccelerativeTeleporter Techscan Failure	NoGroundContact
 BootSequence Default VerbOnBootInitialized	beep
 BootSequence Default VerbOnBootDone	click
@@ -145,7 +80,6 @@ ITeleporter FailureDescription FAIL_PROTOCOL	ProtocolMismatch
 MultiIntPropertyChanger NameForStatus TechScanning	ActiveSystems
 PartsGas NameForStatus Techscanning	GasDispersal
 PointDefense NameForStatus TechScanning	PointDefenseTracking
-PointedAsteriskBuilder Accomplishment GospelText	Atop an overgrown recoming pad deep in the wilds of the Palladium Reef, =name= met with an artisan plant and commissioned a token that looked like an asterisk of =points.cardinal= points. They called it =object.the.name:asIfKnown|strip=.
 PoweredFloating NameForStatus TechScanning	HoverSystems
 RecoilOnDeath NameForStatus TechScanning	EmergencyMedEvac
 ReflectProjectiles DefaultVerb	reflect
@@ -159,8 +93,6 @@ ElectricalDischargeLoader NameForStatus TechScanning	ElectricalDischargeSystem
 EnergyAmmoLoader NameForStatus TechScanning	EnergyWeaponSystem
 LiquidAmmoLoader NameForStatus TechScanning	LiquidProjector
 MagazineAmmoLoader NameForStatus TechScanning	FiringMechanism
-MissilePerformance RulesPostfix PenetrateCreatures Powered	When powered, =subject.indicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.
-MissilePerformance RulesPostfix PenetrateCreatures	=subject.IndicativeProximal= =subject.descriptiveCategory:matchPlurality= =subject.verb:penetrate= creatures.
 PoweredMissilePerformance Techscanning NameForStatus	PerformanceEnhancementSystems
 Projectile Default PassByVerb	whiz
 Smartgun Local Failure Status	DataProviderNotFound
@@ -187,7 +119,6 @@ ModMetered Techscanning NameForStatus	ChargeMeter
 ModMorphogenetic Techscanning NameForStatus	MorphogeneticResonator
 ModOverloaded Techscanning NameForStatus	PowerRegulator
 ModPadded Techscanning NameForStatus	Padding
-ModPadded Soften Message	=subject.The.name's:withTitles= padding softened the blow.
 ModPhaseHarmonic Techscanning NameForStatus	PhaseRegulator
 ModQuantumReverb Techscanning NameForStatus	QuantumReverb
 ModRelicFreezing Techscanning NameForStatus	HeatPump
@@ -200,42 +131,13 @@ ModTerrifyingVisage Techscanning NameForStatus	TerrifyingVisage
 ModVisor Techscanning NameForStatus	Visor
 ModWired Techscanning NameForStatus	Wiring
 ModImprovedBlock Techscanning NameForStatus	ImprovedBlock
-Beguiling failure lost contest	You fail to outshine the current object of =object.the.name's:withTitles= affection.
 Confusion Resist MessageLog	=subject.Does:resist:withTitles= being confused.
-PsionicHands toggle ability name	Psionic Hands Autoattack
 SensePsychic hostile perception verb	sense
-Belcher Verb (default)	belch
-Belcher Ability Name (default)	Belch
-Belcher Message (hostile)	=subject.Does#verb= forth =belched.aggregatedAndList=!
-Belcher Message (non-hostile)	=subject.Does#verb= forth =belched.aggregatedAndList=.
-Decarbonizer Shuts Down	=subject.The.name's:withTitles= molecular cannon goes offline.
-Decarbonizer AutoAct Interrupt 'because' (cannon)	you are in the path of a decarbonizer's molecular cannon
-Decarbonizer Spinup	=subject.Does:spin= up =subject.its= molecular cannon!
-Decarbonizer Fire	=subject.Does:fire= =subject.its= molecular cannon!
-Decarbonizer AutoAct Interrupt 'because' (beam)	you see a decarbonizer targeting beam
-IDelayedLineMutation Refract Verb (default)	refract
-IDelayedLineMutation Refract	=subject.Does#verb= =object.the.name=!
-IDelayedLineMutation AutoAct Interrupt 'because'	you are in the path of =object.the.name's:withTitles= =projectile.shortname|strip=
-IDelayedLineMutation Focus	=subject.Does:focus= =subject.directionIfAny= =subject.its.item#object=.
-IrisdualBeam Take Inflicted Damage	=subject.Does:take= damage from =object.its.item#projectile=.
-IrisdualBeam Refract	=subject.Does:refract= =object.the.name=!
-IrisdualBeam Start	=subject.Does:start= to shine over the full spectrum!
-IrisdualBeam AutoAct Interrupt 'because'	you are in the path of =object.the.name's:withTitles= irisdual beam
-MultiHorns Charge	=subject.Does:charge=!
-MultiHorns Charge Stopped (by robot stopper)	=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!
-MultiHorns Charge Stopped (by wall)	=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!
-MultiHorns Charge Stopped (by combatant)	=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!
-MultiHorns Charge Stopped (by physics object)	=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!
-MultiHorns Charge Shove	=subject.Does:are= shoved by =object.the.name's= charge!
-MultiHorns Charge Warmup	=subject.Does:stomp= with bestial fury!
-SlogGlands Spew	=subject.Does:spew= a pool of stinking liquid!
 HeightenedHearing hostile perception verb	hear
 HeightenedSmell hostile perception verb	smell
 shock damage message (TODO)	from %t electrical discharge!
 RefractLight default verb	refract
 Campfire CookFromIngredients Inspired Recipe GospelText	At a remote tavern near =landmark.nearest=, =player.name= met with a group of kippers and, divinely inspired by =spice:elements.$domain.practices.!random=, invented the dish called =recipe.name=.
-MenacingStare Message with reflexive	=subject.Does:stare= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly.
-MenacingStare Message	=subject.Does:stare= at =targets.andList:withTitles:definiteArticles= menacingly.
 Proselytize Fail no tongue, telepathy failed	Without a tongue, you cannot proselytize =object.the.name=, as you cannot make telepathic contact with =object.them=.
 Proselytize Fail no tongue	Without a tongue, you cannot proselytize =object.the.name=.
 Proselytize Fail Frozen	Frozen solid, you cannot proselytize =object.the.name=.
@@ -243,10 +145,6 @@ Spear Primary Missing	You must have a spear equipped in your primary hand to use
 StiltWell Verb ConfirmUseImportant	throw
 Vehicle NameForStatus	PrimeMover
 VehicleIntercom NameForStatus	Intercom
-RelicGenerator Name By Region	The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =spice.entity:newName|title=
-RelicGenerator Liked Factions	There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=.
-RelicGenerator Loved Factions Description	 There's an engraving of =factionId.factionName= being =spice:instancesOf.venerated.!random=.
-RelicGenerator Hated Factions Description	 There's an engraving of =factionId.factionName= being =spice:instancesOf.disparaged.!random=.
 Golem Quest Mount Build Key	Backspace
 Settlements Generate Farm Name fallback nameRoot	Urist
 Settlements pig farm name 15%	=spice:commonPhrases.secluded.!random|Article= pig farm
