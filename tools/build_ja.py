@@ -629,6 +629,8 @@ DLC_EXTRA_SCHEMA = [
     ("genotypes", ("genotype", "subtypes", "subtype"), {"Name"}, {"DisplayName"}),
     # 分類の DisplayName は DLC の XML に無く Name（Mutated Animal）がそのまま出るので、Name から作る
     ("genotypes", ("category",), {"Name"}, {"DisplayName", "GenotypeDisplayName", "GenotypeNoun"}),
+    # 職能クラスの DisplayName も無いと ID（Animal Callings）が出る（人型の職能の一覧から戻る項目の名前）
+    ("subtypes", ("class",), {"ID"}, {"DisplayName"}),
     ("subtypes", ("class", "subtype"), {"Name"}, {"DisplayName", "CombinedName"}),
     ("subtypes", ("class", "category", "subtype"), {"Name"}, {"DisplayName"}),
 ]
@@ -721,6 +723,8 @@ def make_dlc_examples(game, out_dir):
                         (el.tag in NAME_AS_DISPLAY and src.tag != "genotypes")
                         or (el.tag == "category" and src.tag == "genotypes")):
                     v = el.get("Name")  # ゲームの雛形も Name を表示名として出している
+                if v is None and k == "DisplayName" and el.tag == "class" and src.tag == "subtypes":
+                    v = el.get("ID") or el.get("Name")
                 if v:
                     out.set(k, MARK + v)
                     has = True

@@ -154,4 +154,10 @@
   <string Context="subtype.Wild Plant.extrainfo" ID="Must start in the wilds" Value="荒野から始める必要がある" />
   <string Context="subtype.Man of Kelp.extrainfo" ID="Algae colony symbiote occupies back" Value="共生する藻の群体が背中を占める" />
   <string Context="subtype.Man of Kelp.extrainfo" ID="Algae colony can puff sea breath and absorb melee attacks" Value="藻の群体は海の息吹を放ち、近接攻撃を吸収できる" />
+  <!-- 12-18 のパッチで DLC 側に MutatedHuman.xml / TrueKin.xml ができ、説明行が <extra> で置き換えられた -->
+  <string Context="genotype.Mutated Human.extrainfo" ID="Mutations + 12 mutation points" Value="突然変異あり＋変異ポイント 12" />
+  <string Context="genotype.Mutated Human.extrainfo" ID="Balanced attribute progression" Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.Mutated Human.extrainfo" ID="Hands make it easy to wield guns" Value="手があるので銃を扱いやすい" />
+  <string Context="genotype.True Kin.extrainfo" ID="Balanced attribute progression" Value="バランスの取れた能力値の成長" />
+  <string Context="genotype.True Kin.extrainfo" ID="Hands make it easy to wield guns" Value="手があるので銃を扱いやすい" />
 </strings>
