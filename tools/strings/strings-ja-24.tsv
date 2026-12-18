@@ -1,0 +1,7 @@
+# 文字列テーブルの手訳 24: 2026-12-18 のパッチで増えた蜘蛛（Mutated Spider）と変異「毒牙」（Fangs）。訳語は本編の毒針（Stinger）にそろえる
+You don't have fangs.	毒牙がない。
+There is no one there to bite.	そこには噛みつく相手がいない。
+@Fangs Target Picker Label	Envenom	毒を注ぐ
+@Fangs Activated Ability Name	Envenom	毒を注ぐ
+=subject.Does:sink= =subject.their= =fangs.name= into =object.aForNPCSubject.name=!	=subject.T=は=object.aForNPCSubject.name=に=fangs.name=を突き立てた！
+{{Y|webwalking}}	{{Y|クモの巣歩き}}

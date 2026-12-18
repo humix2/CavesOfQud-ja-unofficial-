@@ -627,7 +627,8 @@ NAME_AS_DISPLAY = {"mutation", "subtype"}
 DLC_EXTRA_SCHEMA = [
     ("genotypes", ("genotype", "subtypes"), {"Name"}, {"Title"}),
     ("genotypes", ("genotype", "subtypes", "subtype"), {"Name"}, {"DisplayName"}),
-    ("genotypes", ("category",), {"Name"}, {"GenotypeDisplayName", "GenotypeNoun"}),
+    # 分類の DisplayName は DLC の XML に無く Name（Mutated Animal）がそのまま出るので、Name から作る
+    ("genotypes", ("category",), {"Name"}, {"DisplayName", "GenotypeDisplayName", "GenotypeNoun"}),
     ("subtypes", ("class", "subtype"), {"Name"}, {"DisplayName", "CombinedName"}),
     ("subtypes", ("class", "category", "subtype"), {"Name"}, {"DisplayName"}),
 ]
@@ -699,6 +700,10 @@ def make_dlc_examples(game, out_dir):
             for k in e["keys"]:
                 if el.get(k) is not None:
                     out.set(k, el.get(k))
+                elif k == "ID" and el.tag == "pregen" and el.get("Name"):
+                    # プリセットは「ID、無ければ Name」で照合される（QudPregenModule）。DLC のものは ID が無いので
+                    # Name を ID として残す（でないと訳した Name が別のプリセットとして増える）
+                    out.set("ID", el.get("Name"))
             if e["load"] is not None:
                 out.set("Load", e["load"])
             disp = e["disp"]
@@ -712,7 +717,9 @@ def make_dlc_examples(game, out_dir):
                         if isinstance(c.tag, str) and c.tag.lower() == k.lower() and not len(c):
                             v = (c.text or "").strip()
                 # 遺伝型の中の subtype は職能そのものの表示名を受け継ぐので、明示されたものだけを訳す
-                if v is None and k == "DisplayName" and el.tag in NAME_AS_DISPLAY and src.tag != "genotypes":
+                if v is None and k == "DisplayName" and (
+                        (el.tag in NAME_AS_DISPLAY and src.tag != "genotypes")
+                        or (el.tag == "category" and src.tag == "genotypes")):
                     v = el.get("Name")  # ゲームの雛形も Name を表示名として出している
                 if v:
                     out.set(k, MARK + v)

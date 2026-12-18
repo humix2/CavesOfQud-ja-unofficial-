@@ -23,6 +23,9 @@
   <string Context="genotypeCategory.Mutated Plant.description" ID="Slanted attribute progression based on plant stock" Value="植物の系統に応じて偏った能力値の成長" />
   <string Context="genotypeCategory.Mutated Plant.description" ID="Puts out new limb growth every 6 levels" Value="6レベルごとに新しい肢が伸びる" />
   <string Context="genotypeCategory.Mutated Plant.description" ID="Bonus reputation with species faction and Consortium of Phyta" Value="同じ種の勢力とフィタ・コンソーシアムとの評判にボーナス" />
+  <!-- 2026-12-18 のパッチで "and" が "&&" に変わった（&& は & そのものを表す書き方） -->
+  <string Context="genotypeCategory.Mutated Plant.description" ID="Bonus reputation with species faction &amp;&amp; Consortium of Phyta" Value="同じ種の勢力とフィタ・コンソーシアムとの評判にボーナス" />
+  <string Context="genotypeCategory.Mutated Plant.description" ID="-600 reputation with {{C|the Putus Templar}}" Value="{{C|プトゥス聖堂騎士団}}との評判 -600" />
 
   <!-- 動物の遺伝型 -->
   <string Context="genotype.Mutated Ape.extrainfo" ID="Species trait: Broad Fists rank 2 with fast progression." Value="種族特性: 幅広の拳（ランク2、成長速い）" />
@@ -100,6 +103,15 @@
   <string Context="genotype.Mutated Frog.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Greatly reduced Jump cooldown and can jump over creatures." Value="ジャンプのクールダウンが大きく短く、クリーチャーを跳び越えられる" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="+2 Jump range and additional +1 every 8 levels." Value="ジャンプの射程 +2、さらに8レベルごとに +1" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="Species trait: Spinnerets rank 4 with fast progression." Value="種族特性: 出糸突起（ランク4、成長速い）" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="Species trait: Venomous fangs rank 2 with fast progression." Value="種族特性: 毒牙（ランク2、成長速い）" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="Species traits: Night Vision and Carnivorous." Value="種族特性: 暗視、肉食" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="6 mutation points" Value="変異ポイント 6" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="+1 Agility" Value="敏捷 +1" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="Agility-tilted attribute progression." Value="敏捷寄りの能力値の成長" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="-25 Heat and Cold Resistance" Value="熱耐性・冷気耐性 -25" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="+15 move speed while walking on webs" Value="クモの巣の上を歩くとき移動速度 +15" />
+  <string Context="genotype.Mutated Spider.extrainfo" ID="Splaylegged: Armor worn on feet rounds up instead of down when averaging its AV and DV." Value="開き脚: 足の防具の AV と DV を平均するとき、端数を切り捨てずに切り上げる" />
 
   <!-- 植物の遺伝型 -->
   <string Context="genotype.Mutated Bush.extrainfo" ID="Species trait: Photosynthesis rank 2 with slow progression." Value="種族特性: 光合成（ランク2、成長遅い）" />

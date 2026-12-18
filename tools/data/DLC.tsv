@@ -26,6 +26,9 @@
 <p>Pounce to an empty space or onto a creature.</p><br /><statline Name="Cooldown" />	<p>空いたマスかクリーチャーへ飛びかかる。</p><br /><statline Name="Cooldown" />
 <p>Playfully pounce to an empty space or onto a creature.</p><br /><statline Name="Cooldown" />	<p>空いたマスかクリーチャーへじゃれるように飛びかかる。</p><br /><statline Name="Cooldown" />
 <p>While wielding a polearm, you can attack creatures two spaces away.</p>	<p>長柄武器を持っている間、2マス先のクリーチャーを攻撃できる。</p>
+<p>Your psionic hands make secondary autoattacks.</p><statline Name="Cooldown" />	<p>サイオニックの手が追加の自動攻撃を行う。</p><statline Name="Cooldown" />
+<p>You camouflage yourself to fit in with your surroundings.</p><p>When toggled on, most creatures do not notice you unless you are adjacent to them.</p><p>Creatures with heightened hearing or heightened smell may detect you.</p>	<p>周囲に溶け込んで身を隠す。</p><p>オンにすると、ほとんどのクリーチャーは隣にいないかぎりあなたに気づかない。</p><p>聴覚や嗅覚の鋭いクリーチャーには見つかることがある。</p>
+<p>You bite with your fangs, automatically hitting, penetrating at least once, and applying your <stat Name="VenomType" /> venom.</p><br /><statline Name="Damage" DisplayName="Fangs damage" /><switch Name="VenomType"><case Value="paralyzing"><p>Venom paralyzes opponents for <stat Name="Duration" />.</p></case><case Value="confusing"><p>Venom confuses opponents for <stat Name="Duration" />.</p></case><case Value="poisonous"><p>Venom poisons opponents for <stat Name="Duration" />.</p></case></switch><statline Name="Cooldown" />	<p>毒牙で噛みつく。必ず命中して少なくとも1回貫通し、<stat Name="VenomType" />毒を注ぎ込む。</p><br /><statline Name="Damage" DisplayName="毒牙のダメージ" /><switch Name="VenomType"><case Value="paralyzing"><p>毒は相手を<stat Name="Duration" />のあいだ麻痺させる。</p></case><case Value="confusing"><p>毒は相手を<stat Name="Duration" />のあいだ混乱させる。</p></case><case Value="poisonous"><p>毒は相手を<stat Name="Duration" />のあいだ毒に冒す。</p></case></switch><statline Name="Cooldown" />
 #
 # ---- 遺伝型（Genotypes）と職能（Subtypes）
 Mutated Ape	突然変異した類人猿
@@ -42,6 +45,9 @@ Mutated Flower	突然変異した花
 Mutated Frog	突然変異した蛙
 Mutated Tree	突然変異した樹木
 Mutated Vine	突然変異した蔓
+Mutated Spider	突然変異した蜘蛛
+Mutated Animal	突然変異した動物
+Mutated Plant	突然変異した植物
 Animal Stock	動物の系統
 Plant Stock	植物の系統
 stock	系統
@@ -71,11 +77,31 @@ caste	カースト
 choose caste	カーストを選択
 {{B|The Great Rondures on the Ocean of Iber}}	{{B|イベルの大洋に浮かぶ大ロンデュール}}
 #
+# ---- プリセット（Embark/EmbarkModules。本編のプリセットの訳し方は EmbarkModules.tsv）
+Pregens	プリセット
+:choose preset:	:プリセットを選択:
+Undine	ウンディーネ
+Bears Repeating	くり返す熊
+Slinx	スリンクス
+Smoke Crow	煙の鴉
+Seed-Spitting Vine	種吐きの蔓
+Ol' Popper	はじけ爺さん
+{{c|∙}} Agility-based melee fighter {{c|∙}} Attacks at distance 2 using spears {{c|∙}} {{W|Highly survivable}} starting build	\n{{c|∙}} 敏捷を軸にした近接戦闘型\n{{c|∙}} 槍で2マス先を攻撃する\n{{c|∙}} {{W|かなり生き残りやすい}}初期ビルド\n
+{{c|∙}} Powerful melee fighter {{c|∙}} Roars at enemies to knock them prone {{c|∙}} Creates copies of self as allies {{c|∙}} {{W|Highly survivable}} starting build	\n{{c|∙}} 強力な近接戦闘型\n{{c|∙}} 咆哮で敵を転倒させる\n{{c|∙}} 自分の複製を味方として生み出す\n{{c|∙}} {{W|かなり生き残りやすい}}初期ビルド\n
+{{c|∙}} Stealth-based hybrid {{c|∙}} Avoids detection with camouflage {{c|∙}} Phases through walls {{c|∙}} {{W|Medium survivable}} starting build	\n{{c|∙}} 隠密を軸にした複合型\n{{c|∙}} 周囲に溶け込んで見つかりにくい\n{{c|∙}} 壁をすり抜ける\n{{c|∙}} {{W|ほどほどに生き残りやすい}}初期ビルド\n
+{{c|∙}} Fire-based ranged caster {{c|∙}} Avoids overland enemies with perfect flight {{c|∙}} Starts in the wilds {{c|∙}} {{W|Challenging}} starting build	\n{{c|∙}} 火を使う遠隔の術者\n{{c|∙}} 完全な飛行でワールドマップの敵を避ける\n{{c|∙}} 荒野から始まる\n{{c|∙}} {{W|手ごわい}}初期ビルド\n
+{{c|∙}} Primarily ranged fighter {{c|∙}} Spits seeds at enemies {{c|∙}} Can climb on walls {{c|∙}} {{W|Highly survivable}} starting build	\n{{c|∙}} 遠隔中心の戦闘型\n{{c|∙}} 敵に種を吐きかける\n{{c|∙}} 壁を登れる\n{{c|∙}} {{W|かなり生き残りやすい}}初期ビルド\n
+{{c|∙}} Hybrid melee and ranged fighter and caster {{c|∙}} Highly-armored with copious hit points {{c|∙}} Tosses explosive berries {{c|∙}} Moves slowly {{c|∙}} Starts in the wilds {{c|∙}} {{W|Challenging}} starting build	\n{{c|∙}} 近接・遠隔・術を兼ねる型\n{{c|∙}} 重装甲で HP がとても多い\n{{c|∙}} 爆裂ベリーを投げる\n{{c|∙}} 動きが遅い\n{{c|∙}} 荒野から始まる\n{{c|∙}} {{W|手ごわい}}初期ビルド\n
+#
 # ---- 変異（Mutations）
 those with muzzles	鼻づらを持つ者
 Muzzle	鼻づら
 <p>Your face bears a muzzle.</p>	<p>顔に鼻づらがある。</p>
 <statline Name="Damage" DisplayName="Damage increment" />	<statline Name="Damage" DisplayName="ダメージ増分" />
+the venomously fanged	毒牙を持つ者
+Fangs	毒牙
+<p>You bear fangs that deliver <stat Name="VenomType" /> venom to your enemies.</p>	<p>敵に<stat Name="VenomType" />毒を注ぎ込む毒牙を持つ。</p>
+<statline Name="Damage" DisplayName="Damage increment" /><p>Fangs are short blades.</p><p>20% chance on melee penetration to apply venom.</p><p>May use Envenom activated ability to bite with your fangs and automatically hit, penetrate, and apply venom.</p><statline Name="Cooldown" DisplayName="Envenom cooldown" /><switch Name="VenomType"><case Value="confusing"><p>Venom confuses opponents for <stat Name="Duration" /></p></case><case Value="paralyzing"><p>Venom paralyzes opponents for <stat Name="Duration" /></p></case><case Value="poisonous"><p>Venom poisons opponents for <stat Name="Duration" /> (damage increment <stat Name="PoisonDamage" />)</p></case></switch>	<statline Name="Damage" DisplayName="ダメージ増分" /><p>毒牙は短刀扱い。</p><p>近接攻撃で貫通すると 20% の確率で毒が入る。</p><p>アビリティ「毒を注ぐ」で毒牙を使い、必ず命中・貫通させて毒を入れられる。</p><statline Name="Cooldown" DisplayName="「毒を注ぐ」のクールダウン" /><switch Name="VenomType"><case Value="confusing"><p>毒は相手を <stat Name="Duration" />の間混乱させる</p></case><case Value="paralyzing"><p>毒は相手を <stat Name="Duration" />の間麻痺させる</p></case><case Value="poisonous"><p>毒は相手を <stat Name="Duration" />の間毒に冒す（ダメージ増分 <stat Name="PoisonDamage" />）</p></case></switch>
 those with broad paws	幅広の前足を持つ者
 Broad Paws	幅広の前足
 <p>Your paws are broad, clawed, and effective beaters.</p><p>Can be switched to attack as a Cudgel or Short Blade.</p>	<p>前足は幅広で爪があり、打撃に向いている。</p><p>棍棒か短刀として攻撃するよう切り替えられる。</p>
@@ -182,6 +208,16 @@ A spear tip of considerable length runs through a strange pole arm.	かなりの
 # ---- アイテム（Objects/Items）
 [Augment]	[増強具]
 Weapon mods on this item transfer to the natural weapon its equipped on. Maximum number of weapon mods: 2	このアイテムの武器の改造は、装着した生まれつきの武器に引き継がれる。武器の改造の最大数: 2
+Weapon mods on this item transfer to the natural weapon it's equipped on. Maximum number of weapon mods: 2	このアイテムの武器の改造は、装着した生まれつきの武器に引き継がれる。\n武器の改造の最大数: 2
++2 to hit Weapon mods on this item transfer to the natural weapon it's equipped on. Maximum number of weapon mods: 2 For weapon mods that scale with tier, this item is considered low tier.	命中 +2\nこのアイテムの武器の改造は、装着した生まれつきの武器に引き継がれる。\n武器の改造の最大数: 2\nティアで効果が変わる武器の改造では、このアイテムは下位のものとして扱う。
++3 to hit Weapon mods on this item transfer to the natural weapon it's equipped on. Maximum number of weapon mods: 2 For weapon mods that scale with tier, this item is considered low-mid tier.	命中 +3\nこのアイテムの武器の改造は、装着した生まれつきの武器に引き継がれる。\n武器の改造の最大数: 2\nティアで効果が変わる武器の改造では、このアイテムは中下位のものとして扱う。
++4 to hit Weapon mods on this item transfer to the natural weapon it's equipped on. Maximum number of weapon mods: 2 For weapon mods that scale with tier, this item is considered high-mid tier.	命中 +4\nこのアイテムの武器の改造は、装着した生まれつきの武器に引き継がれる。\n武器の改造の最大数: 2\nティアで効果が変わる武器の改造では、このアイテムは中上位のものとして扱う。
++5 to hit Weapon mods on this item transfer to the natural weapon it's equipped on. Maximum number of weapon mods: 2 For weapon mods that scale with tier, this item is considered high tier.	命中 +5\nこのアイテムの武器の改造は、装着した生まれつきの武器に引き継がれる。\n武器の改造の最大数: 2\nティアで効果が変わる武器の改造では、このアイテムは上位のものとして扱う。
+digging maw	穴掘りの顎具
+Its teeth are shards of grinded metal. Dust is stuck in its hairline nicks and shines across the opalescent spectrum of rock possibility.	歯は削り出した金属の破片でできている。髪の毛ほどの細かな刃こぼれに塵が詰まり、岩のありとあらゆる可能性を映す乳白色の虹にきらめいている。
+digging claw	穴掘りの鉤爪具
+Its nails are shards of grinded metal. Dust is stuck in its hairline nicks and shines across the opalescent spectrum of rock possibility.	爪は削り出した金属の破片でできている。髪の毛ほどの細かな刃こぼれに塵が詰まり、岩のありとあらゆる可能性を映す乳白色の虹にきらめいている。
+Digs through up to 15 walls in a line.	一直線に最大15枚の壁を掘り抜く。
 {{y|iron}} maw	{{y|鉄}}の顎具
 Iron jaws for outfitting a muzzle are joined at the hinge point.	鼻づらに着ける鉄の顎が、蝶番でつながれている。
 {{b|carbide}} maw	{{b|カーバイド}}の顎具
@@ -286,6 +322,10 @@ Burrowing Talons	穴掘りの鉤爪
 giant claw	巨大なはさみ
 tail	尾
 tactile pad	触覚のパッド
+fangs	牙
+Fangs (Confusing Venom)	毒牙（混乱毒）
+Fangs (Paralyzing Venom)	毒牙（麻痺毒）
+Fangs (Poisoning Venom)	毒牙（中毒毒）
 thick bark	厚い樹皮
 Bark, thick	厚い樹皮
 seed spitter	種吐き
