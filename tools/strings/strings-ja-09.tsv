@@ -48,7 +48,7 @@ radius =radius|color:C=	半径 =radius|color:C=
 =subject.The.name's= irritable genome acts up.	=subject.T=の過敏なゲノムが暴れだした。
 =subject.Does:gain= gain =mutation.name=!	=subject.T=は=mutation.name=を得た！
 OK	OK
-Are you sure you want to spend =cost= mutation points to buy a new =subject.mutationTerm=?	変異ポイントを=cost=使って、新しい=subject.mutationTerm=を得ますか？
+Are you sure you want to spend =cost= mutation points to buy a new =subject.mutationTerm=?	突然変異ポイントを=cost=使って、新しい=subject.mutationTerm=を得ますか？
 While exploring =player.zone.name=, =player.name= recovered the fabled artifact called =item.refname:withDefiniteArticle=.	=player.zone.name=を探索中、=player.name=は=item.refname:withDefiniteArticle=と呼ばれる伝説の遺物を取り戻した。
 You cannot go to the world map while you are on fire.	燃えている間はワールドマップに出られない。
 Time in =locale= has altered =pronouns.possessive= features -- =fragments.commaList= -- and given them =cast=.	=locale=で過ごした時がその姿を変えた――=fragments.commaList=――そして=cast=を帯びさせた。

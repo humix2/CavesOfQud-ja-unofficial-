@@ -40,17 +40,17 @@
 ^Choose a physical mutation to rapidly advance\.$	急成長させる身体変異を選ぶ。
 ^Choose a mental mutation to rapidly advance\.$	急成長させる精神変異を選ぶ。
 ^Your genome enters an excited state!$	ゲノムが励起状態に入った！
-^Your genome enters an excited state! Would you like to spend (?:\{\{\w+\|)?(\d+)(?:\}\})? mutation points to buy an? mutation before rapidly mutating\?$	ゲノムが励起状態に入った！ 急成長の前に、変異ポイントを{{rules|{0}}}使って変異を1つ買う？
-^Your genome enters an excited state! Would you like to spend (?:\{\{\w+\|)?(\d+)(?:\}\})? mutation points to buy (?:an? )?(.+?) before rapidly mutating\?$	ゲノムが励起状態に入った！ 急成長の前に、変異ポイントを{{rules|{0}}}使って{1}を1つ買う？
+^Your genome enters an excited state! Would you like to spend (?:\{\{\w+\|)?(\d+)(?:\}\})? mutation points to buy an? mutation before rapidly mutating\?$	ゲノムが励起状態に入った！ 急成長の前に、突然変異ポイントを{{rules|{0}}}使って変異を1つ買う？
+^Your genome enters an excited state! Would you like to spend (?:\{\{\w+\|)?(\d+)(?:\}\})? mutation points to buy (?:an? )?(.+?) before rapidly mutating\?$	ゲノムが励起状態に入った！ 急成長の前に、突然変異ポイントを{{rules|{0}}}使って{1}を1つ買う？
 ^You have no physical mutations to rapidly advance!$	急成長させられる身体変異がない！
 ^Your genome destabilizes and you gain a new mutation:$	ゲノムが不安定になり、新しい変異が発現した:
 ^Your genome destabilizes and you gain a new defect:$	ゲノムが不安定になり、新しい欠陥が発現した:
-^Your genome destabilizes and you gain one mutation point\.$	ゲノムが不安定になり、変異ポイントを1獲得した。
-^Your genome destabilizes and you gain two mutation points\.$	ゲノムが不安定になり、変異ポイントを2獲得した。
-^Your genome destabilizes and you gain three mutation points\.$	ゲノムが不安定になり、変異ポイントを3獲得した。
-^Your genome destabilizes and you gain four mutation points\.$	ゲノムが不安定になり、変異ポイントを4獲得した。
-^Your genome destabilizes and you gain (\w+) mutation points?\.$	ゲノムが不安定になり、変異ポイントを獲得した（{0}）。
-^You gain (\d+) mutation points?!$	変異ポイントを{0}獲得した！
+^Your genome destabilizes and you gain one mutation point\.$	ゲノムが不安定になり、突然変異ポイントを1獲得した。
+^Your genome destabilizes and you gain two mutation points\.$	ゲノムが不安定になり、突然変異ポイントを2獲得した。
+^Your genome destabilizes and you gain three mutation points\.$	ゲノムが不安定になり、突然変異ポイントを3獲得した。
+^Your genome destabilizes and you gain four mutation points\.$	ゲノムが不安定になり、突然変異ポイントを4獲得した。
+^Your genome destabilizes and you gain (\w+) mutation points?\.$	ゲノムが不安定になり、突然変異ポイントを獲得した（{0}）。
+^You gain (\d+) mutation points?!$	突然変異ポイントを{0}獲得した！
 ^Base demeanor: \{\{r\|aggressive\}\}$	基本態度: {{r|攻撃的}}
 ^Base demeanor: \{\{g\|docile\}\}$	基本態度: {{g|温和}}
 ^Engagement style: \{\{r\|aggressive\}\}$	交戦方針: {{r|積極的}}
@@ -68,7 +68,7 @@
 ^You have gained a level! You are now level (?:\{\{\w+\|)?(\d+)(?:\}\})?!$	レベルが上がった！ レベル{0}になった！
 ^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? hitpoints?$	HPが{0}増えた
 ^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? Skill Points?$	スキルポイントを{0}獲得した
-^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? Mutation Points?$	変異ポイントを{0}獲得した
+^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? Mutation Points?$	突然変異ポイントを{0}獲得した
 ^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? Attribute Points?$	能力値ポイントを{0}獲得した
 ^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? XP[!.]$	経験値を{0}獲得した！
 ^Cooldown reduced by (\d+%?) due to high Willpower\.$	意志力が高いため、クールダウンが{0}短縮されている。
@@ -77,7 +77,7 @@
 ^Cooldown increased by (\d+%?) due to (.+?)\.$	{1}により、クールダウンが{0}延長されている。
 ^Cooldown is not affected by Willpower\.$	クールダウンは意志力の影響を受けない。
 ^(.+?), surface( \(.\))?$	{0}、地上{1}
-^It will cost \{\{C\|(\d+)\}\} mutation points? to increase (.+?)'s rank by (\d+)\.$	変異ポイントを{{C|{0}}}使って、{1}のランクを{2}上げる。
+^It will cost \{\{C\|(\d+)\}\} mutation points? to increase (.+?)'s rank by (\d+)\.$	突然変異ポイントを{{C|{0}}}使って、{1}のランクを{2}上げる。
 ^Do you wish to increase this mutation's rank\?$	この変異のランクを上げますか？
 ^It will cost \{\{C\|(\d+)\}\} attribute points? to increase (.+?) by (\d+)\.$	能力値ポイントを{{C|{0}}}使って、{1}を{2}上げる。
 ^Do you wish to increase this attribute\?$	この能力値を上げますか？

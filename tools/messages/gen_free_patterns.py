@@ -368,7 +368,7 @@ PATTERNS = [
     # 急速変異
     # 「a mutation」の mutation は訳されて来る（「突然変異」。日本語の Grammar.A は冠詞を付けない）
     (r"Your genome enters an excited state! Would you like to spend \{\{rules\|4\}\} mutation points to buy (?:an? )?(.+?) before rapidly mutating\?",
-     "ゲノムが励起状態に入った！ 急速変異の前に、変異ポイントを{{rules|4}}使って{0}を1つ得ますか？"),
+     "ゲノムが励起状態に入った！ 急速変異の前に、突然変異ポイントを{{rules|4}}使って{0}を1つ得ますか？"),
     (r"Choose a physical mutation to rapidly advance\.", "急速に上げる身体の変異を選んでください。"),
     (r"You have rapidly advanced (.+?) by (?:.+?) ranks to rank \{\{C\|<N>\}\}!",
      "{0}を急速に上げ、ランク{{C|{1}}}になった！"),

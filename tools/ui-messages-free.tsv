@@ -261,7 +261,7 @@
 ^Choose a species trait to advance by an additional rank:$	さらに1ランク上げる種族特性を選んでください:
 ^(.+?)\{\{G\| \+ grow a new body part\}\}$	{0}{{G| + 新しい体の部位が生える}}
 ^You have advanced (.+?) by one additional rank to rank \{\{C\|(\d+)\}\}!$	{0}をさらに1ランク上げ、ランク{{C|{1}}}になった！
-^Your genome enters an excited state! Would you like to spend \{\{rules\|4\}\} mutation points to buy (?:an? )?(.+?) before rapidly mutating\?$	ゲノムが励起状態に入った！ 急速変異の前に、変異ポイントを{{rules|4}}使って{0}を1つ得ますか？
+^Your genome enters an excited state! Would you like to spend \{\{rules\|4\}\} mutation points to buy (?:an? )?(.+?) before rapidly mutating\?$	ゲノムが励起状態に入った！ 急速変異の前に、突然変異ポイントを{{rules|4}}使って{0}を1つ得ますか？
 ^Choose a physical mutation to rapidly advance\.$	急速に上げる身体の変異を選んでください。
 ^You have rapidly advanced (.+?) by (?:.+?) ranks to rank \{\{C\|(\d+)\}\}!$	{0}を急速に上げ、ランク{{C|{1}}}になった！
 ^You have no physical mutations to rapidly advance!$	急速に上げられる身体の変異が無い！

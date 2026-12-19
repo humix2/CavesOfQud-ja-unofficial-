@@ -151,7 +151,7 @@ Autoget	自動で拾う
 Store an Item	アイテムをしまう
 Game Deleted!	ゲームを削除しました！
 Attributes	能力値
-Attributes && Powers	能力値と力
+Attributes && Powers	能力値と特性
 Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.	{{W|計算力（CP）}}は、計算力を使う一部のアイテムやサイバネティクスの効果を強めます。基本の計算力は 0 です。
 Show Effects	効果を表示
 ATTRIBUTES	能力値
@@ -1121,7 +1121,7 @@ You ponder how best to sow chaos with your words.	言葉でどう混乱の種を
 Asphodel yells, '{{R|You ruined the First Council of Omonporch, you barbaric lout!}}'	アスフォデルが叫んだ。「{{R|オモンポーチの第一回評議会を台なしにしおって、この野蛮な無作法者め！}}」
 You don't have enough allied factions. Come back when you're favored by {{C|4}} or more factions.	味方の勢力が足りない。{{C|4}}つ以上の勢力に好かれてから、また来なさい。
 Shields only grant their AV when you successfully block an attack.	盾の AV は、攻撃を防いだときにだけ効く。
-Axe (cleaves armor on critical hit)	斧（会心の一撃で装甲を裂く）
+Axe (cleaves armor on critical hit)	斧（クリティカル時にアーマーを切り裂く）
 Decapitate	斬首
 Dismember	四肢切断
 There's nothing there you can dismember.	そこには切断できるものがない。
@@ -1165,7 +1165,7 @@ Submerge	潜水
 You must have a cudgel equipped in your primary hand to conk.	脳天打ちをするには、利き手に棍棒を装備している必要がある。
 Conk	脳天打ち
 There's nothing there you can conk.	そこには脳天打ちできるものがない。
-Cudgel (dazes on critical hit)	棍棒（会心の一撃で朦朧とさせる）
+Cudgel (dazes on critical hit)	棍棒（クリティカル時に朦朧とさせる）
 Slam what?	何を叩きつける？
 Slam	叩きつけ
 demolishing	粉砕中
@@ -1212,7 +1212,7 @@ Shank	刺し込み
 There's nothing there you can shank.	そこには刺し込める相手がいない。
 There's nothing there to shank.	そこには刺し込む相手がいない。
 You must have a short blade equipped to shank.	刺し込みをするには短剣を装備している必要がある。
-Short Blades (causes bleeding on critical hit)	短剣（会心の一撃で出血させる）
+Short Blades (causes bleeding on critical hit)	短剣（クリティカル時に出血させる）
 Single Weapon Fighting	単一武器戦闘
 cudgel	棍棒
 axe	斧

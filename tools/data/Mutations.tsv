@@ -255,7 +255,7 @@ Electromagnetic Impulse	電磁衝動
 Hooks for Feet	鉤の足
 <p>You have <stat Name="BlueprintName" /> for feet.</p><br /><p>You cannot wear shoes.</p>	<p>足が<stat Name="BlueprintName" />になっている。</p><br /><p>靴を履けない。</p>
 Irritable Genome	気まぐれなゲノム
-<p>Your genome is irritable and unpredictable.</p><br /><p>Whenever you spend a mutation point, the next mutation point you gain will be spent randomly.</p><p>Whenever you buy a new mutation, you get a random one instead of a choice of three.</p>	<p>ゲノムが過敏で予測できない。</p><br /><p>変異ポイントを使うたび、次に得る変異ポイントはランダムに使われる。</p><p>新しい変異を買うと、3つから選ぶのではなく、ランダムな変異を1つ得る。</p>
+<p>Your genome is irritable and unpredictable.</p><br /><p>Whenever you spend a mutation point, the next mutation point you gain will be spent randomly.</p><p>Whenever you buy a new mutation, you get a random one instead of a choice of three.</p>	<p>ゲノムが過敏で予測できない。</p><br /><p>突然変異ポイントを使うたび、次に得る突然変異ポイントはランダムに使われる。</p><p>新しい変異を買うと、3つから選ぶのではなく、ランダムな変異を1つ得る。</p>
 Myopic	近視
 <p>You are nearsighted.</p><br /><p>You can only see up to a radius of 10.</p>	<p>近眼だ。</p><br /><p>半径10までしか見えない。</p>
 Spontaneous Combustion	自然発火

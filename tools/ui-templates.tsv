@@ -16,8 +16,8 @@ RESISTANCES	耐性
 ATTRIBUTES	能力値
 Attribute Points: {{G|<#0>}}	能力値ポイント: {{G|<#0>}}
 Attribute Points: {{K|<#0>}}	能力値ポイント: {{K|<#0>}}
-Mutation Points: {{G|<#0>}}	変異ポイント: {{G|<#0>}}
-Mutation Points: {{K|<#0>}}	変異ポイント: {{K|<#0>}}
+Mutation Points: {{G|<#0>}}	突然変異ポイント: {{G|<#0>}}
+Mutation Points: {{K|<#0>}}	突然変異ポイント: {{K|<#0>}}
 {{G|RANK <#0>/<#1>}}	{{G|ランク <#0>/<#1>}}
 {{c|[Physical Mutation]}}	{{c|[身体変異]}}
 {{c|[Mental Mutation]}}	{{c|[精神変異]}}

@@ -207,3 +207,9 @@ themselves	自分たち
 themself	自分
 hirself	自分
 yourself	自分
+# 能力値の短い名前。能力値画面の小さな枠と上部の状態表示に収める（耐性は「耐性」の見出しの下に並ぶ）
+QN	QN
+AR	酸
+CR	冷気
+ER	電気
+HR	熱

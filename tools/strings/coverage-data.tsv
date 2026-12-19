@@ -29,7 +29,7 @@ PropertyDescriptions.example.xml	16	16
 Quests.example.xml	218	256
 Skills.example.xml	432	432
 SparkingBaetyls.example.xml	8	8
-Statistics.example.xml	152	198
+Statistics.example.xml	150	198
 Subtypes.example.xml	31	31
 Templates.example.xml	2	2
 TutorialStaging.example.xml	1	1
@@ -71,6 +71,6 @@ DLC.Skills.Polearm.example.xml	4	4
 DLC.Skills.Pounce.example.xml	2	2
 DLC.Skills.Scrounge.example.xml	2	2
 DLC.Skills.Spear.example.xml	30	30
-DLC.Subtypes.AnimalCallings.example.xml	6	6
-DLC.Subtypes.PlantCallings.example.xml	6	6
-DLC.Subtypes.TrueKin.example.xml	7	7
+DLC.Subtypes.AnimalCallings.example.xml	7	7
+DLC.Subtypes.PlantCallings.example.xml	7	7
+DLC.Subtypes.TrueKin.example.xml	8	8
