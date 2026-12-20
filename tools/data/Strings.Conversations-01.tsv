@@ -98,3 +98,16 @@ GyreWightAgolgot.Start.Text.Text8	ギルシュ・アゴルゴット！ 爪には
 GyreWightAgolgot.Start.Text.Text9	世界は煮え、滴定される
 GyreWightAgolgot.Start.Text.Text10	おお、体の中を駆けめぐる変化のなんという快感。心臓が脈打つたび、もっと深く入り込む。ひと息ごとに、新しい命の息。
 GyreWightAgolgot.Start.Text.Text11	私とともに逆巻き、あふれ出せ。己を超えようではないか！
+Barathrum.TombBody3	そう言ってくれると思っておったよ、=name=。念のため、信号を記録したこのディスクを持っていきなさい。それと、死の印を見つけたときのために、このチゼルもだ。つるはしか、岩を掘り抜く道具も持っていくといい。そして気をつけるのだ。墓所は広大で古く、多くの者にとって聖なる場所だ。そこでお前が何を見るかは、私にも分からん。
+Barathrum.TombExplain3	死の印を見つけたら、渡したチゼルを使いなさい。つるはしか、岩を掘り抜く道具も持っていくといい。そして気をつけるのだ。墓所は広大で古く、多くの者にとって聖なる場所だ。そこでお前が何を見るかは、私にも分からん。
+# 短い返事のうち、共通の訳では前の文と合わないもの
+BaseSlynthMayor.SlynthRequest.SlynthRequestAcceptChoice.Text	ああ、そのつもりだ。
+Tam.AboutTheDromad.AboutTheDromad2Choice.Text	知っている。
+MechanimistLibrarian.SlynthRequest.SlynthRequestAcceptChoice.Text	そう思う。
+Q Girl.Start2.EndChoice.Text	ああ、行こう。
+Gritgate Intercom.Start2.RepairedWaydroidChoice.Text	済んだ。
+Lulihart.Start2.Job seekerChoice.Text	探している。
+Zothom.ZothomTomb.ZothomUnjustChoice.Text	いや。
+Zothom.ZothomHelp.Text	いや。
+Tzedech.What.AcceptChoice.Text	受け入れる。
+Kesehind.Start2.Who are you?Choice.Text	あなたは何者だ？

@@ -1351,3 +1351,8 @@ Starts with random junk and artifacts	ランダムながらくたと遺物を持
 Starts with a {{B|recycling suit}}	{{B|再循環スーツ}}を持って始まる
 Begins with a number of random artifacts and scrap	ランダムな遺物とくずをいくつか持って始まる
 Allowed entrance to many settlements for purposes of trade	多くの集落に交易のため入ることを許されている
+# 「血縁と同族」の告発の会話に入る犯人の名前（=thiefName=）
+a kendren	ケンドレン
+Eskhind	エスキンド
+Kesehind	ケセヒンド
+Keh	ケー

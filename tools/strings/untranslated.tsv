@@ -35,10 +35,6 @@ InteractWithAnObjectDynamicQuestTemplate quest intro	=spice:quests.InteractWithA
 InteractWithAnObjectDynamicQuestTemplate incomplete option	I haven't =verb.pastParticiple= =item.the.basename|strip= yet.
 hostile perception verb	perceive
 Faction Heirloom Article	the
-KithAndKin Thief Name - conversations =thiefName=	a kendren
-KithAndKin Thief Name - conversations =thiefName=	Eskhind
-KithAndKin Thief Name - conversations =thiefName=	Kesehind
-KithAndKin Thief Name - conversations =thiefName=	Keh
 CookingDomainDensity_UnitPermanentAV Accomplishment	Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.
 CookingDomainSpecial_UnitSlogTransform gospelText	Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.
 CookingDomainSpecial_UnitCrystalTransform muralText	=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.

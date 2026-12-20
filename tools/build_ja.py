@@ -269,6 +269,7 @@ def add_conv_overrides(conv_map, convdir):
     英文と訳を「~」で分けて1案ずつ入れ、照合は空白の違いを無視する"""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import conv_tool
+    votes = {}
     by_ws = {}
     for k in conv_map:
         by_ws.setdefault(collapse_ws(k), []).append(k)
@@ -283,12 +284,41 @@ def add_conv_overrides(conv_map, convdir):
             for e, j in zip(ens, jas):
                 e, j = norm_lines(e), norm_lines(j)
                 if e and has_ja(j) and vars_ok(e, j, k):
-                    conv_map[e] = j
-                    for other in by_ws.get(collapse_ws(e), ()):
-                        conv_map[other] = j
+                    votes.setdefault(e, []).append(j)
                     n += 1
+    # 同じ英文に場面ごとの訳があるときは、いちばん多いもの（同数なら先のもの）を共通の訳にする。
+    # 場面ごとの訳は conv_by_context が別に当てる
+    for e, js in votes.items():
+        j = max(js, key=js.count)
+        conv_map[e] = j
+        for other in by_ws.get(collapse_ws(e), ()):
+            conv_map[other] = j
     EXTRA_WS[id(conv_map)] = {collapse_ws(k): v for k, v in conv_map.items()}
     return n
+
+
+def conv_by_context(convdir):
+    """会話の自作訳を場面ごとに引く表 {(文脈, 英文の空白をそろえたもの): 訳} を作る。
+    「Yes.」のような短い返事は場面で訳が変わるので、英文だけでは引けない。
+    文脈は雛形の Context と同じ形（会話ID.節ID.Text、会話ID.節ID.選択肢ID.Text。選択肢に ID が無ければ 行き先+Choice）"""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import conv_tool
+    table = {}
+    for f in sorted(glob.glob(os.path.join(convdir, "*.txt"))):
+        for k, (en, ja) in conv_tool.read_blocks(f).items():
+            if not en or not has_ja(ja) or not vars_ok(en, ja, k):
+                continue
+            conv, path, _ = k.split(" | ")
+            names = [conv.partition("#")[0]]
+            for seg in path.split(" / ") if path != "-" else ():
+                tag, _, name = seg.rpartition("#")[0].partition(":")
+                if name.startswith(">"):
+                    name = name[1:] + "Choice"
+                names.append(name)
+            if all(names):
+                ctx = "Conversation " + ".".join(names) + ".Text"
+                table.setdefault((ctx, collapse_ws(en)), ja)
+    return table
 
 
 def lookup_qudjp(sid, qdict, qnorm, extra):
@@ -799,6 +829,11 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
     # 会話の手訳（tools/data/Strings.Conversations*.tsv、「文脈<TAB>訳」）は何より優先する。
     # 文脈は雛形の Context から先頭の "Conversation " を除いたもの（例: Nuntu.Work.Text）
     conv_ex = load_xml(os.path.join(example, "Strings.Conversations.example.xml"))
+    by_ctx = conv_by_context(os.path.join(os.path.dirname(os.path.abspath(__file__)), "conv"))
+    for s in conv_ex.iter("string"):
+        ja = by_ctx.get((s.get("Context"), collapse_ws(norm_lines(s.get("ID") or ""))))
+        if ja:
+            overrides[0][(s.get("Context"), s.get("ID"))] = ja
     ctx_to_id = {(s.get("Context") or "").replace("Conversation ", "", 1): s for s in conv_ex.iter("string")}
     for path in sorted(glob.glob(os.path.join(DATA_DIR, "Strings.Conversations*.tsv"))):
         for ctx, ja in load_hand(os.path.basename(path)[:-4]).items():

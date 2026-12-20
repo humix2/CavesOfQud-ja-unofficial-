@@ -339,8 +339,8 @@
 まだ確信が持てない。もう少し考えさせてくれ。
 
 ### Neelahind | node:KithAndKinExclusion#0 | text#0
-> I'm afraid that well is poisoned due to your false accusation: =thief.name|strip= isn't the culprit.
-悪いけど、前に見当違いの告発をしたせいで、その線はもう信用できないんだ。=thief.name|strip=は犯人じゃない。
+> I'm afraid that well is poisoned due to your false accusation: =thiefName= isn't the culprit.
+悪いけど、前に見当違いの告発をしたせいで、その線はもう信用できないんだ。=thiefName=は犯人じゃない。
 
 ### Neelahind | node:KithAndKinExclusion#0 | text#1
 > Hmm. But the only fur there was from a hindren's pelt, and kendren warriors fight to the death. With no corpse and no other fur, it seems unlikely that a hindren fought an outsider.
@@ -427,16 +427,16 @@
 あ。
 
 ### Neelahind | node:KithAndKinAccusation#0 | text#0
-> Oh. Yes, this does indicate that some kind of =motive.influence= transpired, and =thief.name|strip= was trying to hide it.
+> Oh. Yes, this does indicate that some kind of =motiveInfluence= transpired, and =thiefName= was trying to hide it.
 >
 > So what you're saying is....
-ああ。たしかに、何らかの=motive.influence=があって、=thief.name|strip=がそれを隠そうとしていた、ということになるね。
+ああ。たしかに、何らかの=motiveInfluence=があって、=thiefName=がそれを隠そうとしていた、ということになるね。
 
 つまり、あなたが言いたいのは……。
 
 ### Neelahind | node:KithAndKinAccusation#0 / choice:>KithAndKinFinale#0 | direct
-> That's right. By concealing =all.influence=, it was =thief.name|strip= who stole Kindrish!
-そのとおり。=all.influence=を隠していた=thief.name|strip=こそ、キンドリッシュを盗んだ犯人だ！
+> That's right. By concealing =allInfluence=, it was =thiefName= who stole Kindrish!
+そのとおり。=allInfluence=を隠していた=thiefName=こそ、キンドリッシュを盗んだ犯人だ！
 
 ### Neelahind | node:KithAndKinAccusation#0 / choice:>End#0 | direct
 > I'm still not completely certain. Let me ponder it more.
