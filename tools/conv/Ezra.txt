@@ -1,0 +1,821 @@
+### YlaHaj | node:Start#0 | text#0
+> Traveler. Put down your mangled trinkets and I'll repair them.
+旅の者。壊れた小物をそこに置きなさい。直してあげる。
+
+### YlaHaj | node:Start#0 / choice:GreetChoice#0 | direct
+> Who are you?
+あなたは？
+
+### YlaHaj | node:Start#0 / choice:EzraChoice#0 | direct
+> Tell me about this ancient village.
+この古い村のことを聞かせてくれ。
+
+### YlaHaj | node:Start#0 / choice:ZothomChoice#0 | direct
+> Who is the man camped near the graveyard?
+墓地のそばで野営している男は誰だ？
+
+### YlaHaj | node:Start#0 / choice:SixshrewChoice#0 | direct
+> What do you think of the plant you share this building with?
+同じ建物にいる植物のことは、どう思っている？
+
+### YlaHaj | node:Start#0 / choice:EndChoice#0 | direct
+> Live and drink, tinker.
+生きて飲め、職人。
+
+### YlaHaj | node:Greet#0 | text#0
+> {{emote|*She gives you a hard stare.*}}
+>
+> I am a Daughter of Exile, but you should call me Yla Haj.
+{{emote|*彼女はこちらをじっとにらむ。*}}
+
+私は追放の娘のひとり。でも、イラ・ハジと呼んでくれればいい。
+
+### YlaHaj | node:Greet#0 / choice:DaughterChoice#0 | direct
+> Daughter of Exile?
+追放の娘？
+
+### YlaHaj | node:Daughter#0 | text#0
+> Tinker-nuns. The world sees fit to call us that, my sisters and me.
+>
+> Do you know the story told of Rebekah the Exile? She was a teacher to Resheph, but he excommunicated her from the sultanate and banished her from the realm.
+>
+> To know her, I've chosen a life of unbelonging. And among my sisters, I have the honor of permanent residence by her gravesite.
+>
+> I'll tell you this, traveler: the shape of a society is visible only from the outside, and there is peace beyond a boundary.
+職人の尼僧。世の人は、私と姉妹たちをそう呼ぶ。
+
+追放者レベッカの話は知っている？ 彼女はレシェフの師だった。けれどレシェフは彼女をスルタン国から破門し、国の外へ追いやった。
+
+彼女を知るために、私はどこにも属さない生き方を選んだ。そして姉妹たちのなかで、私は彼女の墓のそばにずっと住むという誉れを授かっている。
+
+ひとつ教えてあげる、旅の者。社会の形は、外からしか見えない。そして境の向こうには、安らぎがある。
+
+### YlaHaj | node:Daughter#0 / choice:RebekahChoice#0 | direct
+> Wasn't Rebekah a healer? Why are you an order of tinkers?
+レベッカは癒し手だったはずだ。なのに、なぜ職人の修道会なんだ？
+
+### YlaHaj | node:Rebekah#0 | text#0
+> {{emote|*Yla Haj pauses.*}}
+>
+> You presume too narrow a meaning of "health".
+{{emote|*イラ・ハジは少し黙る。*}}
+
+あなたは「癒す」という言葉を、狭く考えすぎている。
+
+### YlaHaj | node:Ezra#0 | text#0
+> Ezra sits in the shadow of history, where small things grow. It's the moss beneath the statue, quite literally. For centuries monarchs concerned themselves with felling trees, and now of the Covenate only Ezra remains.
+>
+> It's home to Rebekah's gravesite, so for the Daughters, it is a sacred place. You may notice more of us on pilgrimage.
+エズラは歴史の陰にある。小さなものが育つ場所よ。文字どおり、像の足もとに生える苔。何百年ものあいだ、王たちは木を切り倒すことに夢中だった。そして今、盟約の国々のうちで残っているのはエズラだけ。
+
+ここにはレベッカの墓がある。だから追放の娘たちにとっては聖地なの。巡礼に来た姉妹たちを、ほかにも見かけるかもしれない。
+
+### YlaHaj | node:Zothom#0 | text#0
+> Zothom. I don't see utility in unkindness, but he's a fool. Were it that proximity to meekness made one meek...
+>
+> I have no use for a man who seeks salvation in the body of a dead woman.
+ゾトム。意地悪を言っても仕方ないけれど、あれは愚か者よ。柔和な者のそばにいれば柔和になれる、というのなら話は別だけれど……。
+
+死んだ女の亡骸に救いを求める男に、用はないわ。
+
+### YlaHaj | node:Sixshrew#0 | text#0
+> I don't.
+何も。
+
+### Zothom | node:Start#0 | text#0
+> Live and drink, wayfarer.
+>
+> Cause no strife here and we will have no quarrel.
+生きて飲め、旅の人。
+
+ここで争いを起こさないなら、私たちがもめることもない。
+
+### Zothom | node:Start#0 / choice:>ZothomGreets#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Zothom | node:Start#0 / choice:>ZothomWarden#0 | direct
+> You speak like a Warden.
+監視官のような口ぶりだな。
+
+### Zothom | node:Start#0 / choice:>ZothomWhat#0 | direct
+> What are you doing here?
+ここで何をしている？
+
+### Zothom | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Zothom | node:ZothomGreets#0 | text#0
+> I am no one of any importance.
+>
+> But my name is Zothom, and some call me the Penitent.
+私はとるに足らない者だ。
+
+だが名はゾトム。悔悟者と呼ぶ者もいる。
+
+### Zothom | node:ZothomGreets#0 / choice:>ZothomThePenitent#0 | direct
+> Penitent?
+悔悟者？
+
+### Zothom | node:ZothomGreets#0 / choice:>ZothomWarden#0 | direct
+> You speak like a Warden.
+監視官のような口ぶりだな。
+
+### Zothom | node:ZothomGreets#0 / choice:>ZothomWhat#0 | direct
+> What are you doing here?
+ここで何をしている？
+
+### Zothom | node:ZothomGreets#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Zothom | node:ZothomWarden#0 | text#0
+> I am no Warden. My only fellowship is with my own shame.
+監視官などではない。私の連れは、己の恥だけだ。
+
+### Zothom | node:ZothomWarden#0 / choice:>ZothomThePenitent#0 | direct
+> Why are you ashamed?
+何を恥じている？
+
+### Zothom | node:ZothomWarden#0 / choice:>ZothomGreets#0 | direct
+> My name is =name=. What is yours?
+私は=name=。あなたの名は？
+
+### Zothom | node:ZothomWarden#0 / choice:>ZothomWhat#0 | direct
+> What are you doing here?
+ここで何をしている？
+
+### Zothom | node:ZothomWarden#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Zothom | node:ZothomWhat#0 | text#0
+> I watch over the Grave of Rebekah to atone for my deeds, and to find my credo.
+レベッカの墓を見守っている。己の行いを償い、己の信条を見つけるために。
+
+### Zothom | node:ZothomWhat#0 / choice:>ZothomKnowsRebekah#0 | direct
+> Who is Rebekah?
+レベッカとは？
+
+### Zothom | node:ZothomWhat#0 / choice:>ZothomThePenitent#0 | direct
+> Your deeds?
+行い？
+
+### Zothom | node:ZothomWhat#0 / choice:>ZothomCredo#0 | direct
+> Your credo?
+信条？
+
+### Zothom | node:ZothomWhat#0 / choice:>ZothomWarden#0 | direct
+> Are you a Warden?
+監視官なのか？
+
+### Zothom | node:ZothomWhat#0 / choice:>ZothomGreets#0 | direct
+> Who are you?
+あなたは誰だ？
+
+### Zothom | node:ZothomWhat#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Zothom | node:ZothomThePenitent#0 | text#0
+> I was once a vile graverobber, the lowest of the low. Years ago I sought to plunder the Tomb of the Eaters, and set off to do so with a pair of confederates. I watched both of them die, slain by ancient artifice and entombed with the ancient dead.
+>
+> I would have shared their fate, but for a coterie of mopango nesting in the catacombs. They kept me safe and fed me while I treated my wounds. It is in their honor that I seek a credo now.
+私はかつて、卑しい墓荒らしだった。最低の、そのまた下の人間だ。何年も前、喰らう者の墓所を荒らそうと、仲間ふたりと出かけた。ふたりとも、いにしえのからくりに殺され、いにしえの死者とともに葬られるのを、私はこの目で見た。
+
+私も同じ運命をたどるはずだった。地下墓地に住むモパンゴの一団がいなければ。彼らは私を守り、傷の手当てをするあいだ食べ物をくれた。今、私が信条を求めているのは、彼らに報いるためだ。
+
+### Zothom | node:ZothomThePenitent#0 / choice:>ZothomLovesMopango#0 | direct
+> Mopango?
+モパンゴ？
+
+### Zothom | node:ZothomThePenitent#0 / choice:>ZothomCredo#0 | direct
+> Credo?
+信条？
+
+### Zothom | node:ZothomThePenitent#0 / choice:>ZothomTomb#0 | direct
+> I need to enter the Tomb of the Eaters.
+喰らう者の墓所に入らなければならない。
+
+### Zothom | node:ZothomThePenitent#0 / choice:>End#0 | direct
+> Live and drink, Penitent One.
+生きて飲め、悔悟者よ。
+
+### Zothom | node:ZothomTomb#0 | text#0
+> Is your motivation just?
+その理由は正しいものか？
+
+### Zothom | node:ZothomTomb#0 / choice:>ZothomJust#0 | direct
+> Yes.
+ああ。
+
+### Zothom | node:ZothomTomb#0 / choice:>ZothomUnjust#0 | direct
+> No.
+いや。
+
+### Zothom | node:ZothomJust#0 | text#0
+> Only those who pay their respects to the Grave of Rebekah will know the way into the tomb.
+>
+> If you make it inside, the mopango will offer you solace and knowledge, and can tell you more about the Tomb's contents.
+墓所への道を知るのは、レベッカの墓に敬意を払った者だけだ。
+
+中に入れたなら、モパンゴが慰めと知恵を与えてくれる。墓所に何があるのかも、詳しく教えてくれるだろう。
+
+### Zothom | node:ZothomJust#0 / choice:>ZothomKnowsRebekah#0 | direct
+> Who is Rebekah?
+レベッカとは？
+
+### Zothom | node:ZothomJust#0 / choice:>ZothomLovesMopango#0 | direct
+> The mopango?
+モパンゴ？
+
+### Zothom | node:ZothomJust#0 / choice:>ZothomHelp#0 | direct
+> Can't you tell me anything else?
+ほかに教えてもらえることはないのか？
+
+### Zothom | node:ZothomJust#0 / choice:>End#0 | direct
+> I will. Live and drink.
+そうする。生きて飲め。
+
+### Zothom | node:ZothomUnjust#0 | text#0
+> May you share my fate, then.
+ならば、私と同じ運命をたどるがいい。
+
+### Zothom | node:ZothomUnjust#0 / choice:>ZothomHelp#0 | direct
+> Tell me how to get in anyway.
+それでも入り方を教えてくれ。
+
+### Zothom | node:ZothomUnjust#0 / choice:>End#0 | direct
+> We'll see. Live and drink.
+どうなるかな。生きて飲め。
+
+### Zothom | node:ZothomHelp#0 | text#0
+> No.
+いや。
+
+### Zothom | node:ZothomHelp#0 / choice:>ZothomLovesMopango#0 | direct
+> Tell me about the mopango, then.
+なら、モパンゴのことを教えてくれ。
+
+### Zothom | node:ZothomHelp#0 / choice:>End#0 | direct
+> Fine.
+分かった。
+
+### Zothom | node:ZothomCredo#0 | text#0
+> Yes. It is a rite of passage for the mopango people: a statement that inspires contemplation, discussion, and thought. An ideal credo has no single explanation or interpretation and is meant to inspire contemplation in those who hear it. For this reason, it is considered rude among mopango to ask the meaning of a credo.
+>
+> Someday I will find mine.
+そうだ。モパンゴの民にとっての通過儀礼でな。思索と、語らいと、考えを呼び起こすひと言のことだ。理想の信条には、ただひとつの説明も解釈もない。聞いた者に思索をうながすためのものなのだ。だからモパンゴのあいだでは、信条の意味を尋ねるのは無作法とされている。
+
+いつか、私も自分の信条を見つけたい。
+
+### Zothom | node:ZothomCredo#0 / choice:>ZothomLovesMopango#0 | direct
+> Who are the mopango?
+モパンゴとは？
+
+### Zothom | node:ZothomCredo#0 / choice:>ZothomTomb#0 | direct
+> I need to enter the Tomb of the Eaters.
+喰らう者の墓所に入らなければならない。
+
+### Zothom | node:ZothomCredo#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Zothom | node:ZothomLovesMopango#0 | text#0
+> Mopango are plated, digging creatures whose armor scales glow a pale white. They are contemplative, sociable, and mostly peaceful. They commune with ancient objects, which is why a coterie of their kind lives in the Tomb of the Eaters.
+>
+> They are patient even with rough-hewn wanderers such as we, but it's still not best to ask one to explain eir credo.
+モパンゴは、甲羅に覆われた、穴を掘る生き物だ。鎧のような鱗が青白く光っている。思索を好み、人づきあいがよく、たいていは穏やかだ。いにしえの品々と語らうので、その一団が喰らう者の墓所に住んでいる。
+
+私たちのような粗野な流れ者にも辛抱強く接してくれる。だが、それでも信条の意味を尋ねるのはやめておいたほうがいい。
+
+### Zothom | node:ZothomLovesMopango#0 / choice:>PangoQuest#0 | direct
+> I'd like to meet these mopango.
+そのモパンゴに会ってみたい。
+
+### Zothom | node:ZothomLovesMopango#0 / choice:>ZothomCredo#0 | direct
+> Credo?
+信条？
+
+### Zothom | node:ZothomLovesMopango#0 / choice:>ZothomTomb#0 | direct
+> I need to enter the Tomb of the Eaters.
+喰らう者の墓所に入らなければならない。
+
+### Zothom | node:ZothomLovesMopango#0 / choice:>End#0 | direct
+> Live and drink, Penitent One.
+生きて飲め、悔悟者よ。
+
+### Zothom | node:PangoQuest#0 | text#0
+> If you do find =player.reflexive= in the Tomb, the mopango settlement is nestled in the wall of the Northwest Catacombs. The entrance is guarded by a chain turret named Vivira, brightly-painted to distinguish em from eir brethren.
+>
+> Resist your reflexive urge to fight or flee, as Vivira is friendly and open to parley. If you meet, tell em I sent you.
+もし墓所に入ることがあれば、モパンゴの集落は北西の地下墓地の壁の中にある。入り口を守っているのは、ヴィヴィラという名の連射砲台だ。仲間と見分けがつくよう、明るい色に塗られている。
+
+思わず戦ったり逃げたりしたくなるだろうが、こらえてくれ。ヴィヴィラは人なつこく、話も聞いてくれる。会ったら、私の使いだと伝えるといい。
+
+### Zothom | node:PangoQuest#0 / choice:>End#0 | direct
+> Speak to a... turret? I suppose I will; live and drink.
+砲台と……話す？ まあ、やってみよう。生きて飲め。
+
+### Zothom | node:PangoQuest#0 / choice:>End#1 | direct
+> Speak to a... turret? No thank you; live and drink.
+砲台と……話す？ 遠慮しておく。生きて飲め。
+
+### Zothom | node:ZothomKnowsRebekah#0 | text#0
+> Rebekah was a physician, and an advisor to Resheph until she lost his favor. When, after years of exile, she lost her voice and her life, she was buried here, an outsider unfit to be interred with the honored dead. So she rests here.
+>
+> I believe her proximity will help me find my credo.
+レベッカは医者で、寵愛を失うまではレシェフの相談役だった。長い追放の末に声も命も失ったとき、誉れある死者とともに葬るにはふさわしくないよそ者として、ここに埋められた。だから彼女はここに眠っている。
+
+彼女のそばにいれば、信条を見つけられると信じている。
+
+### Zothom | node:ZothomKnowsRebekah#0 / choice:>ZothomCredo#0 | direct
+> Credo?
+信条？
+
+### Zothom | node:ZothomKnowsRebekah#0 / choice:>ZothomTomb#0 | direct
+> I need to enter the Tomb of the Eaters.
+喰らう者の墓所に入らなければならない。
+
+### Zothom | node:ZothomKnowsRebekah#0 / choice:>End#0 | direct
+> Live and drink, Penitent One.
+生きて飲め、悔悟者よ。
+
+### Haddas | node:Start#0 | text#0
+> You are welcome in the village of Ezra, seedling. Sit with me and watch the sun breathe shadows over the day.
+エズラの村によう来た、苗木よ。わしの隣に座って、太陽が一日に影を吹きかけるさまを眺めるがよい。
+
+### Haddas | node:Start#0 / choice:TreeChoice#0 | direct
+> You're a tree.
+あなたは木だな。
+
+### Haddas | node:Start#0 / choice:ReliefsChoice#0 | direct
+> The carved reliefs here are Eater-ancient. What is the history of this place?
+ここの浮き彫りは、喰らう者の時代のものだ。この場所にはどんな歴史がある？
+
+### Haddas | node:Start#0 / choice:WardenChoice#0 | direct
+> Who is Ezra's warden?
+エズラの監視官は誰だ？
+
+### Haddas | node:Start#0 / choice:MerchantsChoice#0 | direct
+> Point me toward your merchants.
+商人のいる場所を教えてくれ。
+
+### Haddas | node:Start#0 / choice:WorkChoice#0 | direct
+> I'm looking for work.
+仕事を探している。
+
+### Haddas | node:Start#0 / choice:EndChoice#0 | direct
+> Live and drink, tall friend.
+生きて飲め、背の高い友よ。
+
+### Haddas | node:SlynthRequest#0 | text#0
+> HA. You would fain plant them here, to joggle their fingers at the salt sky alongside the musa?
+ハッ。その者らをここに植えて、バナナの木と並んで塩の空に指をゆらゆらさせたいと申すか？
+
+### Haddas | node:SlynthRequest#0 / choice:@SlynthRequestAccept#0 | direct
+> I would.
+そうだ。
+
+### Haddas | node:SlynthRequestAccept#0 | text#0
+> Lilypad-folk, you say. The slynth, you say. HA..... HA HA HA! Yes! I never thought to see yet fresher thought-sprouts take seed here in Ezra, but our sun is theirs, and the sky below it, and the thickening air down to the ground. Bring them to hear the songs of our musa-herders, and hope that they survive.
+スイレンの葉の民、と申すか。スリンス、と申すか。ハッ……ハッ、ハッ、ハッ！ よかろう！ このエズラに、さらに若い思いの芽が根づくのを見ようとは思わなんだ。だが、わしらの太陽はその者らのものでもある。その下の空も、地面までの濃くなる大気もな。連れてきて、バナナ番たちの歌を聞かせてやるがよい。そして、生き延びることを祈るのだ。
+
+### Haddas | node:SlynthRequestAccept#0 / choice:@End#0 | direct
+> You have my thanks, mayor.
+感謝する、村長。
+
+### Haddas | node:SlynthArrived#0 | text#0
+> It is the good wind that brought the slynth to Ezra.
+>
+> HA HA HA.
+>
+> I will watch as these seedlings wilt or thrive.
+スリンスをエズラへ運んできたのは、よい風じゃ。
+
+ハッ、ハッ、ハッ。
+
+この苗木たちがしおれるか、茂るか、見届けるとしよう。
+
+### Haddas | node:SlynthArrived#0 / choice:>Start#0 | direct
+> My thanks, Mayor.
+感謝する、村長。
+
+### Haddas | node:SlynthSettled#0 | text#0
+> Returning so soon to check on our seedlings?
+>
+> HA. They grow, eat, sing, and joggle their curious little fingers at the salt sky. See for yourself.
+もう苗木たちの様子を見に戻ってきたのか？
+
+ハッ。育ち、食べ、歌い、ふしぎな小さい指を塩の空へゆらゆらさせておる。自分の目で見てみるがよい。
+
+### Haddas | node:SlynthSettled#0 / choice:>End#0 | direct
+> My thanks again, Mayor.
+重ねて感謝する、村長。
+
+### Haddas | node:Tree#0 | text#0
+> HA.......
+>
+> HA HA HA. So I am. I split stone and joggle my fingers at the salt sky. So I do today, so I did yesterday.
+ハッ……。
+
+ハッ、ハッ、ハッ。いかにも。わしは石を割り、塩の空に指をゆらゆらさせておる。今日もそうしておるし、昨日もそうしておった。
+
+### Haddas | node:Tree#0 / choice:HaddasOldChoice#0 | direct
+> How old are you?
+いくつなんだ？
+
+### Haddas | node:Tree#0 / choice:MayorChoice#0 | direct
+> How did you become mayor of this village?
+どうしてこの村の村長になった？
+
+### Haddas | node:Tree#0 / choice:HaddasQuestionsChoice#0 | direct
+> I'd like to ask you something else.
+ほかに聞きたいことがある。
+
+### Haddas | node:Old#0 | text#0
+> I tally so many autumns, but until I am black with rot, I cannot be ring-right. The etching on my undertrunk places my seed-date to the reign of =sultan:4=, so I am told.
+秋はずいぶんと数えた。だが、腐って黒くなるまでは、年輪を正しく読むことはできぬ。幹の根元に刻まれた印によれば、わしが種から芽吹いたのは=sultan:4=の治世だそうじゃ。
+
+### Haddas | node:Old#0 / choice:EaterChoice#0 | direct
+> Technically, that makes you an Eater, doesn't it?
+それなら、厳密には、あなたも喰らう者ということにならないか？
+
+### Haddas | node:Eater#0 | text#0
+> HA HA HA. I suppose so.
+ハッ、ハッ、ハッ。そうなるかのう。
+
+### Haddas | node:Mayor#0 | text#0
+> HA. I stood long enough. I joggled my fingers at the salt sky, and I watched thy seedlings sprout and wither, and I watched thou place stones in straight lines like the bees and their nests of wax. I stood until the stones were nigh by me. The people followed the stones.
+ハッ。長く立っておったからよ。塩の空に指をゆらゆらさせ、おまえたちの苗木が芽吹いてはしおれるのを眺め、おまえたちが蜂の蝋の巣のように石をまっすぐに並べるのを眺めておった。石がわしのそばまで来るまで、立っておった。人は石についてきたのじゃ。
+
+### Haddas | node:Reliefs#0 | text#0
+> Ezra is more than tree-old. It's stone-old. Seedlings have lived here since our roots dreamed of joggling their fingers at the salt sky.
+>
+> They ate earth and belched freight at the stars, and this place was their stomach.
+>
+> Later, as the Star-Tree died and they buried their dead under its roots, this was their funerary place.
+>
+> Now, we nurse electric milk from the old and aching temple to turn our wheels and grind our seeds and grains. Now we are they.
+エズラは木よりも古い。石ほどに古いのじゃ。わしらの根が、塩の空に指をゆらゆらさせる夢を見ておったころから、ここには苗木たちが住んでおった。
+
+その者らは土を喰らい、星へと荷を吐き出した。ここはその胃袋だったのじゃ。
+
+のちに星の木が枯れ、その者らが根の下に死者を葬るようになると、ここは弔いの場所になった。
+
+今、わしらは古く痛む神殿から電気の乳を吸い、車を回し、種や穀物をひいておる。今は、わしらがその者らなのじゃ。
+
+### Haddas | node:Reliefs#0 / choice:StarTreeChoice#0 | direct
+> Star-Tree?
+星の木？
+
+### Haddas | node:StarTree#0 | text#0
+> Aye, the Blue Mother who breaks the sky. Those who Eat called her Gjaus, and those who Wake call her Spindle.
+うむ、空を割る青き母よ。喰らう者たちはギャウスと呼び、目覚める者たちはスピンドルと呼ぶ。
+
+### Haddas | node:Warden#0 | text#0
+> One called 1-FF, who wandered in errancy out from the Tomb and was reprogrammed by the Daughter who lived and died in the rot-black box, nine Daughters ago.
+1-FFという者じゃ。墓所から迷い出てきたのを、腐って黒ずんだ箱で暮らし、そこで死んだ娘が組み直した。九代前の娘じゃな。
+
+### Haddas | node:Merchants#0 | text#0
+> To the northwest seek the rot-black box. There a plant and Daughter live. There cats of chrome purr at tiny suns.
+北西の、腐って黒ずんだ箱を探すがよい。そこには植物と娘が住んでおる。クロームの猫が小さな太陽に向かってのどを鳴らしておる。
+
+### Haddas | node:Work#0 | text#0
+> Ezra is old and has long since cut a groove into the world and resides there in stillness and harmony. But Zothom the Penitent One is a seedling, new to the world, and he quakes at all the tensing the world does. Perhaps you can share in his angst.
+>
+> Go find him by the headstones for the dead.
+エズラは古い。とうの昔に世界に溝を刻み、そこで静けさと調和のうちに暮らしておる。だが悔悟者ゾトムは苗木じゃ。世に出たばかりで、世界がこわばるたびに震えておる。おまえなら、あの者の苦しみを分かち合えるかもしれん。
+
+死者の墓石のそばで探すがよい。
+
+### Sixshrew | node:Start#0 | text#0
+> Oh joy, another meat-being. Please tell me you're here to buy something.
+あら、うれしい。また肉の生き物。お願いだから、買い物に来たって言って。
+
+### Sixshrew | node:Start#0 / choice:Greet#0 | direct
+> I am =name=. You are?
+私は=name=。あなたは？
+
+### Sixshrew | node:Start#0 / choice:Rude#0 | direct
+> You're being a bit rude.
+ちょっと失礼じゃないか。
+
+### Sixshrew | node:Start#0 / choice:Ask#0 | direct
+> Is something the matter?
+何かあったのか？
+
+### Sixshrew | node:Start#0 / choice:>End#0 | direct
+> I suppose I'll be leaving, then.
+なら、失礼するよ。
+
+### Sixshrew | node:Introduction#0 | text#0
+> I am Sixshrew, a merchant from the Consortium of Phyta disinclined to waste xyr time on talkative strangers.
+>
+> I sell things, and you can buy them. I would in fact strongly encourage you to buy them, or be on your way.
+シックスシュルー。フィタ・コンソーシアムの商人で、おしゃべりなよそ者に時間を使う気はないの。
+
+私は物を売る。あなたはそれを買える。というか、ぜひ買ってほしいわね。でなければ、さっさと行って。
+
+### Sixshrew | node:Introduction#0 / choice:>Name#0 | direct
+> Why are you called Sixshrew?
+どうしてシックスシュルーという名前なんだ？
+
+### Sixshrew | node:Introduction#0 / choice:>End#0 | direct
+> I'll be on my way. Live and drink.
+行くとするよ。生きて飲め。
+
+### Sixshrew | node:Name#0 | text#0
+> Why are you called pest?
+あなたはどうして厄介者って名前なの？
+
+### Sixshrew | node:Name#0 / choice:>NotPest#0 | direct
+> I'm not...
+そんな名前じゃ……。
+
+### Sixshrew | node:Name#0 / choice:>Pest#0 | direct
+> Because I am a pest?
+厄介者だから？
+
+### Sixshrew | node:NotPest#0 | text#0
+> You are now.
+>
+> Are you going to buy something, pest?
+今そうなったの。
+
+で、何か買うの、厄介者さん？
+
+### Sixshrew | node:NotPest#0 / choice:>End#0 | direct
+> I'm all set. Live and drink, rude one.
+間に合ってる。生きて飲め、失礼なやつ。
+
+### Sixshrew | node:Pest#0 | text#0
+> Just so.
+>
+> Would you like to buy something, pest?
+そのとおり。
+
+何か買っていく、厄介者さん？
+
+### Sixshrew | node:Pest#0 / choice:>End#0 | direct
+> I'm all set. Live and drink, rude one.
+間に合ってる。生きて飲め、失礼なやつ。
+
+### Sixshrew | node:Impolite#0 | text#0
+> You're being a bit annoying, so I suppose both of us have our burdens to bear.
+>
+> Perhaps we should do some trading and move on with our lives, hmm?
+あなたもちょっと鬱陶しいわよ。だから、お互いさまってことね。
+
+さっさと取引して、それぞれの暮らしに戻りましょ。ね？
+
+### Sixshrew | node:Impolite#0 / choice:>End#0 | direct
+> I'll skip to the last part. Live and drink, rude one.
+最後のところだけにしておく。生きて飲め、失礼なやつ。
+
+### Sixshrew | node:CrankyPlant#0 | text#0
+> Oh, I'm fine, fine.
+>
+> I simply adore being assigned this stinking backwater musa grove after decades of service, unceremoniously dumped in an office next to a fleshy tinker who works day and night, making all manner of racket through the thinnest, most conductive walls ever crafted.
+>
+> What is it humans say? "Living the dreen?" Yes, I am living the dreen.
+あら、平気よ、平気。
+
+何十年も勤め上げたあげく、こんな臭い田舎のバナナ林に回されて、ろくな挨拶もなく事務所に放りこまれて。隣には昼も夜も働きづめの肉の職人がいて、これまで作られたなかでいちばん薄くて、いちばん音の通る壁ごしに、ありとあらゆる騒音を立ててくれる。もう大好き。
+
+人間はなんて言うんだっけ？「夢みたいな暮らし」？ そう、私は今、夢みたいな暮らしをしてるのよ。
+
+### Sixshrew | node:CrankyPlant#0 / choice:>End#0 | direct
+> I'll be on my way. Live and drink.
+行くとするよ。生きて飲め。
+
+### MopangoStranger | node:Start#0 | text#0
+> Oh. Hm?~
+> An =ifplayerplural:ye are:thou'rt= ready.~
+> An =ifplayerplural:ye will:thou wilt=.~
+> Peace, =player.formalAddressTerm=.~
+> By Her Light.~
+> Her Light shine on you.~
+> =ifplayerplural:Have ye:Hast thou= business with me?~
+> Humble before Her we walk.~
+> =ifplayerplural:Will ye:Wilt thou=, =player.formalAddressTerm=?~
+> May Her Light guide =ifplayerplural:your:thy= steps, =player.formalAddressTerm=.~
+> Live and drink by Her Light.
+おや。ふむ？~
+用意ができたならば。~
+そなたが望むならば。~
+安らかに、旅の者よ。~
+かの御光にかけて。~
+かの御光がそなたを照らさんことを。~
+我に用向きがあるか？~
+かの御方の前に、我らはへりくだって歩む。~
+そなた、いかがする？~
+かの御光が、そなたの歩みを導かんことを。~
+かの御光のもとに、生きて飲め。
+
+### MopangoStranger | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Vivira | node:Start#0 | text#0
+> {{emote|*BEEP* *crackle*}}
+>
+> By Her Light, =player.formalAddressTerm=.
+>
+> An =ifplayerplural:ye would:thou wouldst= rest peaceably, =ifplayerplural:ye are:thou'rt= welcome here.
+{{emote|*ピッ* *パチパチ*}}
+
+かの御光にかけて、旅の者よ。
+
+穏やかに休むつもりならば、そなたを歓迎しよう。
+
+### Vivira | node:Start#0 / choice:>ViviQuest#0 | direct
+> Are you Vivira? Zothom sent me.
+ヴィヴィラか？ ゾトムに言われて来た。
+
+### Vivira | node:Start#0 / choice:>ViviFriendly#0 | direct
+> You are friendlier than most turrets.
+たいていの砲台より、ずいぶん人なつこいな。
+
+### Vivira | node:Start#0 / choice:>ViviWelcome#0 | direct
+> What is this place?
+ここはどういう場所だ？
+
+### Vivira | node:Start#0 / choice:>End#0 | direct
+> Farewell, Lightspitter.
+さらばだ、光を吐く者よ。
+
+### Vivira | node:ViviQuest#0 | text#0
+> {{emote|*crackle, crackle*}}-othom? My sympathies.
+>
+> =ifplayerplural:Ye are:Thou art= of course welcome here, wayfarer. Speak to Agyra an =ifplayerplural:ye need:thou needest= aught, as ey delighteth in hospitality.
+{{emote|*パチパチ、パチパチ*}}……トム？ お悔やみ申し上げる。
+
+もちろん、そなたはここで歓迎される、旅の者よ。何か要るならばアギラと話すがよい。かの者はもてなしを喜びとするゆえ。
+
+### Vivira | node:ViviQuest#0 / choice:>ViviZothom#0 | direct
+> Why are you offering me sympathies?
+どうしてお悔やみなんだ？
+
+### Vivira | node:ViviQuest#0 / choice:>ViviWelcome#0 | direct
+> What is "here"?
+「ここ」とは？
+
+### Vivira | node:ViviQuest#0 / choice:>ViviFriendly#0 | direct
+> You're much nicer than most turrets I meet.
+今まで会った砲台より、ずっと感じがいいな。
+
+### Vivira | node:ViviQuest#0 / choice:>End#0 | direct
+> I see. Farewell.
+なるほど。さらばだ。
+
+### Vivira | node:ViviZothom#0 | text#0
+> {{emote|*crackle-sigh*}}
+>
+> I was being petty. The little time Zothom spent here felt like weeks, so conceited and aggressive was his grief. But Agyra would chide me for saying so. I have a long road to true self-realization, I realize.
+>
+> But if you ask me, Zothom's road is far longer. {{emote|*BEEP*}}
+{{emote|*パチパチ……ため息*}}
+
+狭量であった。ゾトムがここにいたのはわずかなあいだであったが、幾週にも感じられた。それほどに、かの者の嘆きはうぬぼれて刺々しかったのだ。だが、こう言えばアギラにたしなめられよう。まことの悟りへの道は、我にはまだ遠い。それは分かっておる。
+
+されど、我に言わせれば、ゾトムの道ははるかに遠い。{{emote|*ピッ*}}
+
+### Vivira | node:ViviZothom#0 / choice:>ViviFriendly#0 | direct
+> You're rather civil for a turret.
+砲台にしては、ずいぶん礼儀正しいんだな。
+
+### Vivira | node:ViviZothom#0 / choice:>ViviWelcome#0 | direct
+> What is this place?
+ここはどういう場所だ？
+
+### Vivira | node:ViviZothom#0 / choice:>End#0 | direct
+> Live and remain rustless, Vivira.
+生きて、錆びずにあれ、ヴィヴィラ。
+
+### Vivira | node:ViviFriendly#0 | text#0
+> So I am told. I have never had the pleasure nor displeasure to meet another turret. I know only my friends here, who uplifted me by chance and cared for me by choice.
+>
+> Wer't not for my shape, I wouldst be little different from other mopango.
+そう言われる。ほかの砲台に会う喜びも、不快も、我は味わったことがない。知っているのは、ここの友らだけだ。たまたま我を目覚めさせ、自ら望んで我を世話してくれた者たちよ。
+
+この形でなければ、我はほかのモパンゴとほとんど変わらぬであろう。
+
+### Vivira | node:ViviFriendly#0 / choice:>ViviWelcome#0 | direct
+> What is "here"?
+「ここ」とは？
+
+### Vivira | node:ViviFriendly#0 / choice:>ViviMopango#0 | direct
+> What are mopango?
+モパンゴとは？
+
+### Vivira | node:ViviFriendly#0 / choice:>End#0 | direct
+> I see. Farewell.
+なるほど。さらばだ。
+
+### Vivira | node:ViviWelcome#0 | text#0
+> =ifplayerplural:Ye know:Thou knowest= surely that this is the Tomb of the Eaters, but behind me lieth nestled a settlement occupied by the watchers of the tomb, a small coterie of mopango.
+>
+> An =ifplayerplural:ye would:thou wouldst= know more of the settlement, =ifplayerplural:ye:thou= must ask the watcher named Agyra residing within. Ey loveth the sharing of knowledge.
+ここが喰らう者の墓所であることは、そなたも存じておろう。だが我の後ろには、墓所の見守り手たちの集落がひっそりとある。モパンゴの小さな一団だ。
+
+集落のことをもっと知りたいならば、中に住むアギラという見守り手に尋ねるがよい。かの者は知恵を分かち合うのを好むゆえ。
+
+### Vivira | node:ViviWelcome#0 / choice:>ViviFriendly#0 | direct
+> You're much nicer than most turrets I meet.
+今まで会った砲台より、ずっと感じがいいな。
+
+### Vivira | node:ViviWelcome#0 / choice:>ViviMopango#0 | direct
+> What are mopango?
+モパンゴとは？
+
+### Vivira | node:ViviWelcome#0 / choice:>End#0 | direct
+> I see. Farewell.
+なるほど。さらばだ。
+
+### Vivira | node:ViviMopango#0 | text#0
+> Mopango are witnesses of the past and shepherds of the future. We seek peace and harmony through understanding the Kasaphescence and Her many children. We nonetheless eschew conformity, and each of us seeketh a personal credo by which we livest our lives.
+>
+> But I am a poor teacher. Speak to Agyra, and =ifplayerplural:ye shall:thou shalt= gain better understanding.
+モパンゴは過去の証人にして、未来の導き手。カサフェセンスとその多くの子らを知ることで、安らぎと調和を求めている。とはいえ皆が同じであることは好まず、ひとりひとりが、己の生きるよりどころとなる信条を探しておる。
+
+だが、我は教えるのが下手だ。アギラと話すがよい。そのほうがよく分かるであろう。
+
+### Vivira | node:ViviMopango#0 / choice:>ViviCredo#0 | direct
+> Do you have a personal credo?
+あなたにも信条はあるのか？
+
+### Vivira | node:ViviMopango#0 / choice:>End#0 | direct
+> I thank you. Farewell.
+ありがとう。さらばだ。
+
+### Vivira | node:ViviCredo#0 | text#0
+> I do.
+>
+> "Form needeth not follow function."
+ある。
+
+「形は、働きに従うを要せず」
+
+### Vivira | node:ViviCredo#0 / choice:>ViviTaboo#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### Vivira | node:ViviCredo#0 / choice:>ViviWelcome#0 | direct
+> What is this place?
+ここはどういう場所だ？
+
+### Vivira | node:ViviCredo#0 / choice:>ViviFriendly#0 | direct
+> You're very thoughtful, as turrets go.
+砲台にしては、ずいぶん思慮深いんだな。
+
+### Vivira | node:ViviCredo#0 / choice:>End#0 | direct
+> Live and remain rustless, Vivira.
+生きて、錆びずにあれ、ヴィヴィラ。
+
+### Vivira | node:ViviTaboo#0 | text#0
+> {{emote|*BEEP*}}
+>
+> Credos hath no inherent meaning that one may so simply define. So =ifplayerplural:ye know:thou knowest=: asking the meaning of a credo is considered impolite among mopango.
+{{emote|*ピッ*}}
+
+信条には、たやすく言い表せるような生来の意味などない。ゆえに心得ておくがよい。モパンゴのあいだでは、信条の意味を問うのは無作法とされているのだ。
+
+### Vivira | node:ViviTaboo#0 / choice:>ViviSorry#0 | direct
+> I apologize.
+すまなかった。
+
+### Vivira | node:ViviTaboo#0 / choice:>ViviRude#0 | direct
+> That's ridiculous.
+ばかばかしい。
+
+### Vivira | node:ViviRude#0 | text#0
+> {{emote|*BEEP*}}
+> Better ridiculous than rude, which =ifplayerplural:ye plainly are:thou plainly art=.
+>
+> {{emote|*crackle*}} =ifplayerplural:Speak ye:Speakest thou= to Agyra. Ey hast more patience for rudeness than I.
+{{emote|*ピッ*}}
+無作法よりは滑稽のほうがまし。そなたは明らかに無作法であるが。
+
+{{emote|*パチパチ*}} アギラと話すがよい。かの者は我より無作法に寛容ゆえ。
+
+### Vivira | node:ViviRude#0 / choice:>End#0 | direct
+> Very well.
+分かった。
+
+### Vivira | node:ViviSorry#0 | text#0
+> All is forgiven, =player.formalAddressTerm=. I am not wroth with =ifplayerplural:ye:thee=.
+すべて許そう、旅の者よ。そなたに腹を立ててはおらぬ。
+
+### Vivira | node:ViviSorry#0 / choice:>ViviFriendly#0 | direct
+> You're rather civil for a turret.
+砲台にしては、ずいぶん礼儀正しいんだな。
+
+### Vivira | node:ViviSorry#0 / choice:>ViviWelcome#0 | direct
+> What is this place?
+ここはどういう場所だ？
+
+### Vivira | node:ViviSorry#0 / choice:>End#0 | direct
+> Live and remain rustless, Vivira.
+生きて、錆びずにあれ、ヴィヴィラ。

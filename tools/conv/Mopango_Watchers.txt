@@ -1,0 +1,879 @@
+### Doyoba | node:Start#0 | text#0
+> I'm so excited.
+>
+> Many thanks for releasing Nacham, =factionaddress:Mopango=. I believe that its presence here will provide a great mutual boon.
+胸が高鳴ってならぬ。
+
+ナカムを解き放ってくれて、まことに感謝する、モパンゴの友よ。かの者がここにいることは、互いにとって大きな恵みとなろう。
+
+### Doyoba | node:Start#0 / choice:>End#0 | direct
+> You're welcome. Live and drink.
+どういたしまして。生きて飲め。
+
+### Doyoba | node:Start#1 | text#0
+> =factionaddress:Mopango|capitalize=, I hear that =ifplayerplural:ye have:thou hast= freed one of the children! I cannot wait to speak to it, but for now I must observe Nacham to see if this event hath affected it. =ifplayerplural:Ye are:Thou art= welcome to watch too.
+モパンゴの友よ、子らのひとりを解き放ったと聞いたぞ！ 早く話してみたいが、今はナカムを見守り、この出来事がかの者に何か影響を与えたかを確かめねばならぬ。そなたも見ていくがよい。
+
+### Doyoba | node:Start#1 / choice:>End#0 | direct
+> Live and drink, Doyoba.
+生きて飲め、ドヨバ。
+
+### Doyoba | node:Start#2 | text#0
+> Welcome, =factionaddress:Mopango=. Live and drink. =ifplayerplural:Need ye:Needest thou= a place to rest and sup? =ifplayerplural:Would ye:Wouldst= trade?
+ようこそ、モパンゴの友よ。生きて飲め。休んで食事をとる場所が要るか？ 取引をするか？
+
+### Doyoba | node:Start#2 / choice:>Device#0 | direct
+> I seek a use for this repulsive device.
+このおぞましい装置の使い道を探している。
+
+### Doyoba | node:Start#2 / choice:Who#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Doyoba | node:Start#2 / choice:Why#0 | direct
+> Why are you here?
+なぜここにいる？
+
+### Doyoba | node:Start#2 / choice:Credo#0 | direct
+> Have you a credo?
+信条はあるか？
+
+### Doyoba | node:Start#2 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Doyoba | node:WhoAreYou#0 | text#0
+> I am Doyoba, proud watcher of the children of the tomb. One child in particular. Of course =ifplayerplural:ye:thou= must comprehend, 'child' is but a fabricated epithet, as they are far older than we. The children are, that is.
+我はドヨバ。墓所の子らの、誇り高き見守り手だ。とりわけ、ひとりの子のな。もちろん心得ておいてほしいが、「子」というのはこしらえた呼び名にすぎぬ。あの者らは我らよりはるかに年上なのだ。子らのほうが、という意味だぞ。
+
+### Doyoba | node:WhoAreYou#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Doyoba | node:WhyAreYouHere#0 | text#0
+> We mopango watch the past, each of us a different facet. My charge is named Nacham, that which watcheth and understandeth not, that which speaketh and cannot be understood. Information floweth through Nacham as water through a sieve, mixed together beyond ken.
+我らモパンゴは過去を見守る。ひとりひとりが、その別々の面をな。我が受け持ちはナカムという。見ても解さず、語っても解されぬ者よ。ナカムの中を、知らせはざるを抜ける水のように流れてゆく。混じり合って、もはや見分けもつかぬ。
+
+### Doyoba | node:WhyAreYouHere#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Doyoba | node:YourCredo#0 | text#0
+> I do.
+>
+> "Suffering breedeth in still water."
+ある。
+
+「苦しみは、よどんだ水に湧く」
+
+### Doyoba | node:YourCredo#0 / choice:>Meaning#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### Doyoba | node:YourCredo#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Doyoba | node:Meaning#0 | text#0
+> ...?
+>
+> =ifplayerplural:Ye ask:Thou askest= after the meaning of my credo. Wouldst I shall chew =ifplayerplural:your:thy= food for =ifplayerplural:ye:thee= as well?
+……？
+
+我の信条の意味を尋ねるのか。ならば、そなたの食べ物も我が噛んでやろうか？
+
+### Doyoba | node:Meaning#0 / choice:>Apologize#0 | direct
+> I apologize for my rudeness.
+失礼なことを聞いた。すまない。
+
+### Doyoba | node:Meaning#0 / choice:>End#0 | direct
+> I am leaving.
+もう行く。
+
+### Doyoba | node:Apologize#0 | text#0
+> No, no, =ifplayerplural:ye know:thou knowest= not our ways and I was too harsh. I apologize, and I am not wroth with =ifplayerplural:ye:thee=.
+いや、いや。そなたは我らのならわしを知らぬのだ。我が厳しすぎた。すまなかった。そなたに腹を立ててはおらぬ。
+
+### Doyoba | node:Apologize#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Doyoba | node:Device#0 | text#0
+> By Her Light, it's ghastly. May I touch it?
+かの御光にかけて、なんとおぞましい。触れてもよいか？
+
+### Doyoba | node:Device#0 / choice:>Commune#0 | direct
+> You may.
+いいとも。
+
+### Doyoba | node:Device#0 / choice:>Deny#0 | direct
+> You may not.
+だめだ。
+
+### Doyoba | node:Deny#0 | text#0
+> Oh.
+>
+> Well then, I suppose I have no insight for =ifplayerplural:ye:thee=.
+おや。
+
+ならば、そなたに授けられる知恵はないな。
+
+### Doyoba | node:Deny#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Doyoba | node:Commune#0 | text#0
+> {{emote|*Doyoba's face scrunches in pain as ey communes with the device, before finally pushing it back into your grasp*}}
+>
+> By her light, that was unpleasant. How it twisted and turned, leading me to visions of Nacham's past, scraps and flashes. I can discern only glimpses of significance. Once a creator, an innovator. Can these parts of itself return intact, under the device's influence? An thou sendest void away, hast thou lost a part of thee?
+{{emote|*装置と語らうあいだ、ドヨバの顔は苦痛にゆがむ。やがて、かの者は装置をこちらの手に押し戻した*}}
+
+かの御光にかけて、なんと不快な。よじれ、ねじれて、我をナカムの過去の幻へといざなった。切れ端と、ひらめきと。意味のあるものは、わずかに垣間見えるだけだ。かつては作り手、新しきものを生む者であった。装置の力で、かの者のそうした部分は損なわれずに戻るのか？ 虚ろを追い払えば、己の一部を失うことにならぬか？
+
+### Doyoba | node:Commune#0 / choice:>End#0 | direct
+> Perhaps we will find out. Live and drink.
+いずれ分かるだろう。生きて飲め。
+
+### Dadogom | node:Start#0 | text#0
+> Va'am is released. =ifplayerplural:Ye have:Thou hast= done something great, for good or ill.
+>
+> I thank =ifplayerplural:ye:thee= for this new future.
+ヴァアムは解き放たれた。そなたは大きなことを成した。善きにせよ、悪しきにせよ。
+
+この新しい行く末に、感謝する。
+
+### Dadogom | node:Start#0 / choice:>End#0 | direct
+> You're welcome. Live and drink.
+どういたしまして。生きて飲め。
+
+### Dadogom | node:Start#1 | text#0
+> =factionaddress:Mopango|capitalize=. =ifplayerplural:Ye did:Thou didst= rouse a child. Well done.
+モパンゴの友よ。そなたは子をひとり目覚めさせた。見事である。
+
+### Dadogom | node:Start#1 / choice:>End#0 | direct
+> Thank you. Live and drink, Dadogom.
+ありがとう。生きて飲め、ダドゴム。
+
+### Dadogom | node:Start#2 | text#0
+> Live and drink.
+生きて飲め。
+
+### Dadogom | node:Start#2 / choice:>Device#0 | direct
+> I seek a use for this repulsive device.
+このおぞましい装置の使い道を探している。
+
+### Dadogom | node:Start#2 / choice:Who#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Dadogom | node:Start#2 / choice:Why#0 | direct
+> Why are you here?
+なぜここにいる？
+
+### Dadogom | node:Start#2 / choice:Credo#0 | direct
+> Have you a credo?
+信条はあるか？
+
+### Dadogom | node:Start#2 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Dadogom | node:WhoAreYou#0 | text#0
+> I am Dadogom.
+我はダドゴム。
+
+### Dadogom | node:WhoAreYou#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Dadogom | node:WhyAreYouHere#0 | text#0
+> I watch over Va'am. It watcheth over me. Together, we watch.
+>
+> =ifplayerplural:Ye should:Thou shouldst= as well, =factionaddress:Mopango=. Sit. Watch. Consider how =ifplayerplural:ye would:thou wouldst= fare under a dome of adamant carapace.
+>
+> Safe, undying, alone.
+我はヴァアムを見守る。ヴァアムは我を見守る。ともに、我らは見守る。
+
+そなたもそうするがよい、モパンゴの友よ。座れ。見よ。堅牢な甲殻の丸天井の下で、自分ならどう過ごすかを思うがよい。
+
+安全で、死なず、孤独に。
+
+### Dadogom | node:WhyAreYouHere#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Dadogom | node:YourCredo#0 | text#0
+> "Be still and know."
+「静まりて、知れ」
+
+### Dadogom | node:YourCredo#0 / choice:>Meaning#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### Dadogom | node:YourCredo#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Dadogom | node:Meaning#0 | text#0
+> I cannot think on =ifplayerplural:your:thy= behalf.
+そなたの代わりに考えることはできぬ。
+
+### Dadogom | node:Meaning#0 / choice:>Apologize#0 | direct
+> I apologize for my rudeness.
+失礼なことを聞いた。すまない。
+
+### Dadogom | node:Meaning#0 / choice:>End#0 | direct
+> Very well.
+分かった。
+
+### Dadogom | node:Apologize#0 | text#0
+> Consider =ifplayerplural:your:thy= words ere =ifplayerplural:ye say:thou sayest= them, and =ifplayerplural:ye will:thou wilt= issue fewer apologies.
+口にする前に言葉をよく考えよ。さすれば詫びることも減ろう。
+
+### Dadogom | node:Apologize#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Dadogom | node:Device#0 | text#0
+> Ah. May I?
+ああ。よいか？
+
+### Dadogom | node:Device#0 / choice:>Commune#0 | direct
+> You may.
+いいとも。
+
+### Dadogom | node:Device#0 / choice:>Deny#0 | direct
+> You may not.
+だめだ。
+
+### Dadogom | node:Deny#0 | text#0
+> Ah, pity.
+ああ、残念だ。
+
+### Dadogom | node:Deny#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Dadogom | node:Commune#0 | text#0
+> {{emote|*Dadogom is still for a while, and you can see no expression on eir face. At last, ey returns the device.*}}
+>
+> Unique. Puzzling, but clear. Painfully illuminating.
+>
+> Grant this to Va'am and it shall become as 'twere once: still stalwart, but confined to a crawl no longer. At least, so I believe. Communion and certainty share no blood.
+{{emote|*ダドゴムはしばらくじっとしている。その顔には何の表情も見えない。やがて、かの者は装置を返してきた。*}}
+
+類のないものだ。不可解だが、明らかだ。痛いほどに、照らし出す。
+
+これをヴァアムに授ければ、かつての姿に戻ろう。堅固なまま、それでいて、もう這うことに縛られはせぬ。少なくとも、我はそう信じる。語らいと確かさとは、血を分けた間柄ではないがな。
+
+### Dadogom | node:Commune#0 / choice:>End#0 | direct
+> Perhaps we will find out. Live and drink.
+いずれ分かるだろう。生きて飲め。
+
+### Gyamyo | node:Start#0 | text#0
+> I hope =ifplayerplural:ye are:thou art= confident in =ifplayerplural:your:thy= choice, =factionaddress:Mopango=. I am happy with it, to be sure.
+>
+> Kah is free. It heals my heart to see it at rest. =ifplayerplural:Ye have:Thou hast= my thanks.
+そなたが自分の選んだ道に自信を持っているとよいのだが、モパンゴの友よ。我はもちろん、うれしく思っておる。
+
+カーは自由になった。休むその姿を見ると、心が癒やされる。感謝するぞ。
+
+### Gyamyo | node:Start#0 / choice:>End#0 | direct
+> You're welcome, Gyamyo. Live and drink.
+どういたしまして、ギャミョ。生きて飲め。
+
+### Gyamyo | node:Start#1 | text#0
+> =ifplayerplural:Did ye:Didst thou= truly free one of the children? I see =ifplayerplural:ye did:thou didst=. Congratulations.
+>
+> Wouldst fain see Kah free, one day. I shall have to live a while and find a way.
+まことに子らのひとりを解き放ったのか？ そのようだな。祝着である。
+
+いつの日か、カーも自由になる姿を見たいものだ。しばらく生きて、手立てを探さねばなるまい。
+
+### Gyamyo | node:Start#1 / choice:>End#0 | direct
+> Live and drink, Gyamyo.
+生きて飲め、ギャミョ。
+
+### Gyamyo | node:Start#2 | text#0
+> =factionaddress:Mopango|capitalize=, welcome. =ifplayerplural:Ye have:Thou hast= done well to survive so long in this peculiar place.
+モパンゴの友よ、ようこそ。この奇妙な場所で、よくぞここまで生き延びたものだ。
+
+### Gyamyo | node:Start#2 / choice:>Device#0 | direct
+> I seek a use for this repulsive device.
+このおぞましい装置の使い道を探している。
+
+### Gyamyo | node:Start#2 / choice:Who#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Gyamyo | node:Start#2 / choice:Why#0 | direct
+> Why are you here?
+なぜここにいる？
+
+### Gyamyo | node:Start#2 / choice:Credo#0 | direct
+> Have you a credo?
+信条はあるか？
+
+### Gyamyo | node:Start#2 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Gyamyo | node:WhoAreYou#0 | text#0
+> My name is Gyamyo. I am pleased to meet =ifplayerplural:ye:thee=, =name=. =ifplayerplural:Have ye:Hast thou= spoken to the other watchers? How fare they?
+>
+> Well, I hope.
+我が名はギャミョ。会えてうれしいぞ、=name=。ほかの見守り手たちとは話したか？ 皆、どうしておる？
+
+元気だとよいのだが。
+
+### Gyamyo | node:WhoAreYou#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Gyamyo | node:WhyAreYouHere#0 | text#0
+> I have volunteered to monitor an ancient machine-creature called Kah. Perhaps =ifplayerplural:ye have:thou hast= seen it, skipping hither and yon on strange limbs.
+>
+> Often I wonder if Kah knoweth aught else but fear.
+我は、カーという古の機械生物を見守る役を買って出たのだ。奇妙な脚であちこち跳ね回っているのを、そなたも見たかもしれぬ。
+
+カーは恐れ以外の何かを知っているのだろうかと、よく考える。
+
+### Gyamyo | node:WhyAreYouHere#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Gyamyo | node:YourCredo#0 | text#0
+> I do, and I thank =ifplayerplural:ye:thee= for asking after it.
+>
+> My credo is "Reconciliation without understanding is a salt poultice."
+ある。尋ねてくれて、ありがとう。
+
+我の信条は「理解なき和解は、塩の湿布」だ。
+
+### Gyamyo | node:YourCredo#0 / choice:>Meaning#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### Gyamyo | node:YourCredo#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Gyamyo | node:Meaning#0 | text#0
+> Oh dear.
+>
+> This is the credo by which I live my life, and =ifplayerplural:ye ask:thou asketh= "what does that mean?"
+>
+> I cannot summarize such a thing for =ifplayerplural:ye:thee=. It is too great, too multifaceted.
+おやおや。
+
+これは我が生きるよりどころの信条だというのに、そなたは「どういう意味だ？」と尋ねるのか。
+
+そのようなものを、そなたのためにまとめてやることはできぬ。大きすぎるし、面が多すぎる。
+
+### Gyamyo | node:Meaning#0 / choice:>Apologize#0 | direct
+> I apologize for my rudeness.
+失礼なことを聞いた。すまない。
+
+### Gyamyo | node:Meaning#0 / choice:>End#0 | direct
+> I am leaving.
+もう行く。
+
+### Gyamyo | node:Apologize#0 | text#0
+> May the future bear out =ifplayerplural:your:thy= promises.
+その言葉が、この先の行いで確かめられんことを。
+
+### Gyamyo | node:Apologize#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Gyamyo | node:Device#0 | text#0
+> =ifplayerplural:Ye have:Thou hast= an object of great interest.
+>
+> An =ifplayerplural:ye would:thou wouldst= allow, I'd fain commune with it.
+そなたは実に興味深いものを持っておるな。
+
+許してもらえるなら、それと語らってみたいのだが。
+
+### Gyamyo | node:Device#0 / choice:>Commune#0 | direct
+> I wouldst.
+許そうぞ。
+
+### Gyamyo | node:Device#0 / choice:>Deny#0 | direct
+> I wouldstn't.
+許さぬぞ。
+
+### Gyamyo | node:Deny#0 | text#0
+> Hm. I wonder at =ifplayerplural:your:thy= decision.
+ふむ。そなたの決めたことが、我には不思議だ。
+
+### Gyamyo | node:Deny#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Gyamyo | node:Commune#0 | text#0
+> {{emote|*Gyamyo moves little during communion, but shivers and twitches from time to time. After a minute or so, ey returns the device to you.*}}
+>
+> I am shaken. No doubt my journey wast shallow compared to Lebah's dive. But now, by my troth I say: Kah hath ever been a being of motion. Swift, kinetic, and elegant. No doubt 'twould be so if freed by yon device.
+{{emote|*語らうあいだ、ギャミョはほとんど動かないが、ときおり身を震わせ、ぴくりと引きつる。1分ほどして、かの者は装置をこちらに返した。*}}
+
+心が揺さぶられた。我のたどった道など、レバーの潜った深みに比べれば浅いものだったろう。だが今、誓って言おう。カーはずっと、動きそのものの存在だった。すばやく、躍動し、優雅な。あの装置で解き放たれれば、きっとそうなるであろう。
+
+### Gyamyo | node:Commune#0 / choice:>End#0 | direct
+> We'll see. Live and drink.
+どうなるかな。生きて飲め。
+
+### Yona | node:Start#0 | text#0
+> =factionaddress:Mopango|capitalize=, =ifplayerplural:ye have:thou hast= done a momentous thing.
+>
+> I feel the stored energy of Her Light. Dagasha shall shepherd us to our uplifting. =ifplayerplural:Ye should:Thou shouldst= be proud.
+モパンゴの友よ、そなたは大いなることを成し遂げた。
+
+かの御光の蓄えられた力を感じる。ダガシャが我らを高みへと導くであろう。誇るがよい。
+
+### Yona | node:Start#0 / choice:>End#0 | direct
+> Thank you, Yona. Live and drink.
+ありがとう、ヨナ。生きて飲め。
+
+### Yona | node:Start#1 | text#0
+> Ah, =factionaddress:Mopango=, =ifplayerplural:ye are:thou'rt= a bittersweet sight. Would fain =ifplayerplural:ye had:thou hadst= chosen Dagasha, but my Light shineth elsewhere.
+>
+> Still, I hope to see more of =ifplayerplural:ye:thee= in my future. =ifplayerplural:Ye are:Thou'rt= welcome back, an =ifplayerplural:ye survive:thou surviveth=.
+ああ、モパンゴの友よ。そなたの姿は、うれしくもあり、ほろ苦くもある。ダガシャを選んでくれればよかったのだが、我の光はほかで輝いておる。
+
+それでも、この先もそなたに会えることを願っておる。生き延びたならば、また来るがよい。
+
+### Yona | node:Start#1 / choice:>End#0 | direct
+> Live and drink, Yona.
+生きて飲め、ヨナ。
+
+### Yona | node:Start#2 | text#0
+> What have we here? Approach, =player.formalAddressTerm=, and be known.
+これは何者か？ 近う寄れ、旅の者よ。名を明かすがよい。
+
+### Yona | node:Start#2 / choice:>Device#0 | direct
+> I seek a use for this repulsive device.
+このおぞましい装置の使い道を探している。
+
+### Yona | node:Start#2 / choice:Who#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Yona | node:Start#2 / choice:Why#0 | direct
+> Why are you here?
+なぜここにいる？
+
+### Yona | node:Start#2 / choice:Credo#0 | direct
+> Have you a credo?
+信条はあるか？
+
+### Yona | node:Start#2 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Yona | node:WhoAreYou#0 | text#0
+> =name=. Greetings. I am called Yona. =ifplayerplural:Ye seem:Thou seemest= unlike most other climbers. I wonder why.
+=name=か。ようこそ。我はヨナと呼ばれている。そなたはほかの登る者たちとはどこか違って見える。なぜであろうな。
+
+### Yona | node:WhoAreYou#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Yona | node:WhyAreYouHere#0 | text#0
+> =ifplayerplural:Have ye:Hast thou= seen it, out there? The spiny, eel-like creature. That is Dagasha, angry one, lost child. =ifplayerplural:Ye can:Thou canst= feel the hostility pour from it in waves.
+>
+> Yet, it attacketh not.
+外にいるのを見たか？ あのとげだらけの、ウナギのような生き物を。あれがダガシャ、怒れる者、迷い子だ。あれからは敵意が波のように押し寄せてくるのが分かるであろう。
+
+だが、襲ってはこぬのだ。
+
+### Yona | node:WhyAreYouHere#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Yona | node:YourCredo#0 | text#0
+> Yes. "Anyone may strike a slumberling once."
+ある。「眠る者を打つのは、誰にでも一度はできる」
+
+### Yona | node:YourCredo#0 / choice:>Meaning#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### Yona | node:YourCredo#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Yona | node:Meaning#0 | text#0
+> Only a fool asketh after the meaning of a credo.
+信条の意味を尋ねるのは、愚か者だけだ。
+
+### Yona | node:Meaning#0 / choice:>Apologize#0 | direct
+> I apologize for my rudeness.
+失礼なことを聞いた。すまない。
+
+### Yona | node:Meaning#0 / choice:>End#0 | direct
+> I am leaving.
+もう行く。
+
+### Yona | node:Apologize#0 | text#0
+> I am not offended, simply making =ifplayerplural:ye:thee= aware of =ifplayerplural:your:thy= foolishness.
+気を悪くしてはおらぬ。そなたの愚かさを、そなたに気づかせてやっただけだ。
+
+### Yona | node:Apologize#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Yona | node:Device#0 | text#0
+> I am consumed by curiosity. How it resembleth the children in make!
+>
+> May I hold the device in communion?
+好奇心で胸がいっぱいだ。なんと子らと似た作りであることか！
+
+その装置を手に取って、語らってもよいか？
+
+### Yona | node:Device#0 / choice:>Commune#0 | direct
+> You may.
+いいとも。
+
+### Yona | node:Device#0 / choice:>Deny#0 | direct
+> You may not.
+だめだ。
+
+### Yona | node:Deny#0 | text#0
+> Ahh.
+>
+> Stranger, =ifplayerplural:ye are:thou art= cruel to withhold this experience, but I shall abide.
+ああ……。
+
+よそ者よ、この経験を独り占めするとはむごいことだ。だが、従おう。
+
+### Yona | node:Deny#0 / choice:>End#0 | direct
+> Live and drink, watcher.
+生きて飲め、見守り手よ。
+
+### Yona | node:Commune#0 | text#0
+> {{emote|*Yona gasps upon touching the repulsive device, and eir eyes go wide. Ey is silent and still for nearly a minute, until the repulsive device tumbles from eir claws and you catch it.*}}
+>
+> What was that? I need to know more. I know I cannot. Key to a lock of self? I feel great intellect and charisma bound up in Dagasha's prison-body, the mind of a leader, or a tyrant. Too much to know, too much unknown.
+>
+> =ifplayerplural:Your:Thy= will hath great weight, wanderer. =ifplayerplural:Will ye:Wilt thou= free Dagasha?
+{{emote|*おぞましい装置に触れたとたん、ヨナは息をのみ、目を見開く。1分近く黙ったまま動かずにいたが、やがて装置がかの者の爪からこぼれ落ち、こちらが受け止めた。*}}
+
+今のは何だ？ もっと知らねば。知ることはできぬと分かっていても。己という錠の鍵か？ ダガシャの牢獄の体に、大いなる知性と人を惹きつける力が縛られているのを感じる。導く者の、あるいは暴君の心だ。知るべきことが多すぎる。知らぬことが多すぎる。
+
+そなたの意思は重いぞ、さすらう者よ。ダガシャを解き放つか？
+
+### Yona | node:Commune#0 / choice:>End#0 | direct
+> We'll see. Live and drink.
+どうなるかな。生きて飲め。
+
+### Nacham | node:Start#0 | text#0
+> Learn well, =factionaddress:Mopango=. I would fain see =ifplayerplural:ye:thee= succeed in =ifplayerplural:your:thine= task.
+よく学べ、モパンゴの友よ。そなたが務めを果たすのを、見たいものだ。
+
+### Nacham | node:Start#0 / choice:>End#0 | direct
+> Live and learn, Nacham.
+生きて学べ、ナカム。
+
+### Nacham | node:Start#1 | text#0
+> {{emote|*Every surface of the strange entity vibrates with the sound of a hundred dry lectures by long-dead scholars, teaching a volume of knowledge so dense and overlapping that the end result is incomprehensible.*}}
+{{emote|*その奇妙な存在の表面という表面が、とうに死んだ学者たちの百もの退屈な講義の声で震えている。あまりに濃く、重なり合った知識を教えているので、結局は何ひとつ聞き取れない。*}}
+
+### Nacham | node:Start#1 / choice:>ConfirmRepairNacham#0 | direct
+> I offer you this repulsive device, unique one.
+このおぞましい装置を差し出そう、比類なき者よ。
+
+### Nacham | node:Start#1 / choice:>End#0 | direct
+> Live and... do as you please.
+生きて……好きにするといい。
+
+### Nacham | node:ConfirmRepairNacham#0 | text#0
+> {{emote|*Swimming in sound, Nacham stares at you and looks away simultaneously, giving no indication of understanding.*}}
+{{emote|*音の中を泳ぎながら、ナカムはこちらを見つめると同時に目をそらす。分かったそぶりは少しもない。*}}
+
+### Nacham | node:ConfirmRepairNacham#0 / choice:>RepairNacham#0 | direct
+> Here. Take it.
+さあ。受け取ってくれ。
+
+### Nacham | node:ConfirmRepairNacham#0 / choice:>End#0 | direct
+> I am not yet ready. I may return.
+まだ心が決まらない。また来るかもしれない。
+
+### Nacham | node:RepairNacham#0 | text#0
+> {{emote|*You offer the repulsive device. As it nears the shining, dark surface of Nacham's shell, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Nacham reacts with a violent spasm, cable-limbs flailing as the entity staggers back.*}}
+>
+> {{emote|*For a time, Nacham is still, but then it speaks, a chorus of voices finally speaking in unison:*}}
+>
+> It ceases. At last it ceases.
+{{emote|*おぞましい装置を差し出す。ナカムの殻の暗く輝く表面に近づいたとたん、装置はにわかに猛り立ち、身をよじってこちらの手から抜け出すと、口のような突起の鉤状の歯でかの者に食らいついた。ナカムは激しく痙攣し、ケーブルの手足を振り回しながら後ずさる。*}}
+
+{{emote|*しばらくのあいだ、ナカムは動かない。だがやがて口を開く。いくつもの声が、ついにひとつにそろって語る。*}}
+
+やんだ。ついに、やんだ。
+
+### Nacham | node:RepairNacham#0 / choice:>NachamResponds#0 | direct
+> Are you all right?
+大丈夫か？
+
+### Nacham | node:NachamResponds#0 | text#0
+> Yes. =ifplayerplural:Ye have:Thou hast= quelled the mania.
+>
+> I can focus. I can render sensible the things I have seen and heard now, though I remember little of my time before the mania. Was I artisan? Teacher? I possessed great knowledge that this shell twisted into a prison. I thank =ifplayerplural:ye:thee= for the gift of =ifplayerplural:your:thy= untwisting.
+ああ。そなたが狂乱を鎮めてくれた。
+
+心を定められる。見聞きしてきたことを、今は筋道立てて理解できる。狂乱より前のことは、ほとんど覚えておらぬが。我は職人であったか？ 教師であったか？ 大いなる知識を持っていたが、この殻がそれをねじ曲げ、牢獄に変えてしまったのだ。そのねじれをほどいてくれたことに、感謝する。
+
+### Nacham | node:NachamResponds#0 / choice:>NachamFuture#0 | direct
+> What will you do now?
+これからどうする？
+
+### Nacham | node:NachamFuture#0 | text#0
+> The mopango have cared for me whilst I could not care for myself, giving me the only name I now know. I will stay to help them. This chassis is a prison no longer, and perhaps deeper truths may yet be found within it.
+>
+> To =ifplayerplural:ye:thee=, new friend, I offer a piece of this former prison that =ifplayerplural:ye may:thou mayest= find useful, along with my thanks.
+我が己を世話できぬあいだ、モパンゴたちが世話をしてくれた。今の我が知る唯一の名も、かの者たちがくれたものだ。ここに留まって、かの者たちを助けよう。この体はもう牢獄ではない。その内に、より深い真実がまだ見つかるやもしれぬ。
+
+新しき友よ、そなたには、このかつての牢獄のひとかけらを贈ろう。何かの役に立つかもしれぬ。感謝とともに受け取ってくれ。
+
+### Nacham | node:NachamFuture#0 / choice:>End#0 | direct
+> Live and remain free, Nacham.
+生きて、自由であれ、ナカム。
+
+### Nacham | node:NachamFuture#0 / choice:>End#1 | direct
+> Live and remain free, Nacham.
+生きて、自由であれ、ナカム。
+
+### Dagasha | node:Start#0 | text#0
+> Take care, =factionaddress:Mopango=. Let not complacency end =ifplayerplural:ye:thee=, and I shall anticipate further news of =ifplayerplural:your:thy= exploits.
+気をつけよ、モパンゴの友よ。油断に命を取られるな。そなたの手柄の知らせを、また楽しみにしておる。
+
+### Dagasha | node:Start#0 / choice:>End#0 | direct
+> Live and lead, Dagasha.
+生きて、導け、ダガシャ。
+
+### Dagasha | node:Start#1 | text#0
+> {{emote|*The jagged, serpentine entity stares you down, twitching with feigned half-strikes in your direction as if goading an aggressive response from you. Though it has no mouth, it is not silent: piercing the air is a strange, external tinnitus, the whine of an ancient viewscreen.*}}
+{{emote|*ぎざぎざの、蛇のような存在が、こちらをにらみつけている。こちらから手を出させようと挑発するかのように、打ちかかるふりをしてはぴくりと動く。口はないが、静かではない。耳鳴りのような奇妙な音が、外から空気を貫いている。いにしえの映像板が鳴らす、かん高い唸りだ。*}}
+
+### Dagasha | node:Start#1 / choice:>ConfirmRepairDagasha#0 | direct
+> I offer you this repulsive device, unique one.
+このおぞましい装置を差し出そう、比類なき者よ。
+
+### Dagasha | node:Start#1 / choice:>End#0 | direct
+> Live and... do as you please.
+生きて……好きにするといい。
+
+### Dagasha | node:ConfirmRepairDagasha#0 | text#0
+> {{emote|*Dagasha tilts its head, staring you down. It twitches, but makes no move to strike as you approach.*}}
+{{emote|*ダガシャは首をかしげ、こちらをにらみつける。ぴくりと動くが、近づいても打ちかかってはこない。*}}
+
+### Dagasha | node:ConfirmRepairDagasha#0 / choice:>RepairDagasha#0 | direct
+> Here. Take it.
+さあ。受け取ってくれ。
+
+### Dagasha | node:ConfirmRepairDagasha#0 / choice:>End#0 | direct
+> I am not yet ready. I may return.
+まだ心が決まらない。また来るかもしれない。
+
+### Dagasha | node:RepairDagasha#0 | text#0
+> {{emote|*You offer the repulsive device. As it nears the shining, dark surface of Dagasha's serpentine body, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Dagasha rears back at once, its serpentine body twisting into thorny knots.*}}
+>
+> {{emote|*For a time, it is still. Then it uncoils, slowly, and whispers:*}}
+>
+> I... am mine. Once again I am mine.
+{{emote|*おぞましい装置を差し出す。ダガシャの蛇のような体の暗く輝く表面に近づいたとたん、装置はにわかに猛り立ち、身をよじってこちらの手から抜け出すと、口のような突起の鉤状の歯でかの者に食らいついた。ダガシャはすぐさまのけぞり、蛇の体をとげだらけの結び目によじらせる。*}}
+
+{{emote|*しばらくのあいだ、それは動かない。やがてゆっくりととぐろをほどき、ささやく。*}}
+
+我は……我のものだ。ふたたび、我は我のものだ。
+
+### Dagasha | node:RepairDagasha#0 / choice:>DagashaResponds#0 | direct
+> Are you all right?
+大丈夫か？
+
+### Dagasha | node:DagashaResponds#0 | text#0
+> Though I be a pale shadow of the self I once was, yes. My condition and outlook are both substantially improved.
+>
+> I recall few details of my life before. I was influential, one whose words stirred hearts to action. For so long I had no means to speak, trapped in my own moods. =ifplayerplural:Ye have:Thou hast= freed me from a dire fate.
+かつての我の淡い影にすぎぬが、そうだ。具合も見通しも、ずいぶんと良くなった。
+
+以前の暮らしはほとんど覚えておらぬ。我は影響力のある者で、その言葉は人々の心を行動へと駆り立てた。長いあいだ、我には語る手立てがなく、己の気分の中に囚われていた。そなたは我を恐ろしい運命から救い出してくれたのだ。
+
+### Dagasha | node:DagashaResponds#0 / choice:>DagashaFuture#0 | direct
+> What will you do now?
+これからどうする？
+
+### Dagasha | node:DagashaFuture#0 | text#0
+> I know not. Perhaps I can lead again. These creatures that looked after me, named me, kept me safe. The mopango.
+>
+> They are kind, but weak. Perhaps I can teach them. Spur them to be greater.
+>
+> But for =ifplayerplural:ye:thee=, I must even our score. Take this piece of my chassis. Wear it with confidence. Command in my name.
+分からぬ。また導くことができるやもしれぬ。我を見守り、名をつけ、守ってくれたこの生き物たち。モパンゴを。
+
+やさしいが、弱い。我が教えてやれるやもしれぬ。より大いなる者となるよう、駆り立ててやれるやもしれぬ。
+
+だが、そなたには借りを返さねばならぬ。我が体のこのかけらを受け取れ。胸を張って身につけよ。我が名のもとに命じるがよい。
+
+### Dagasha | node:DagashaFuture#0 / choice:>End#0 | direct
+> Live and remain free, Dagasha.
+生きて、自由であれ、ダガシャ。
+
+### Dagasha | node:DagashaFuture#0 / choice:>End#1 | direct
+> Live and remain free, Dagasha.
+生きて、自由であれ、ダガシャ。
+
+### Vaam | node:Start#0 | text#0
+> Stay safe.
+無事であれ。
+
+### Vaam | node:Start#0 / choice:>End#0 | direct
+> Live and remain stalwart, Va'am.
+生きて、堅固であれ、ヴァアム。
+
+### Vaam | node:Start#1 | text#0
+> {{emote|*The hardened shell-thing traces a path around you slowly, its strange brush-feet scrabbling at the floor, a pace unaffected by your presence and movement. Behind the hissing of those feet on the ground is the strains of a faint voice, someone speaking from inside a distant cave. Audible, but not understandable.*}}
+{{emote|*硬い殻の何かが、奇妙な刷毛のような足で床をかきながら、こちらのまわりをゆっくりとめぐっている。こちらがいても、動いても、その歩みは変わらない。足が地面をこするしゅうしゅうという音の向こうに、かすかな声が聞こえる。遠い洞窟の中で誰かが話しているような声だ。聞こえはするが、聞き取れない。*}}
+
+### Vaam | node:Start#1 / choice:>ConfirmRepairVaam#0 | direct
+> I offer you this repulsive device, unique one.
+このおぞましい装置を差し出そう、比類なき者よ。
+
+### Vaam | node:Start#1 / choice:>End#0 | direct
+> Live and... do as you please.
+生きて……好きにするといい。
+
+### Vaam | node:ConfirmRepairVaam#0 | text#0
+> {{emote|*Vaam seems oblivious to your words, but does slow its patrol as it nears you.*}}
+{{emote|*ヴァアムはこちらの言葉に気づいていないようだが、近くまで来ると見回りの足をゆるめる。*}}
+
+### Vaam | node:ConfirmRepairVaam#0 / choice:>RepairVaam#0 | direct
+> Here. Take it.
+さあ。受け取ってくれ。
+
+### Vaam | node:ConfirmRepairVaam#0 / choice:>End#0 | direct
+> I am not yet ready. I may return.
+まだ心が決まらない。また来るかもしれない。
+
+### Vaam | node:RepairVaam#0 | text#0
+> {{emote|*You offer the repulsive device. As it nears the shining, dark surface of Va'am's thick carapace, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Va'am shudders with such violence that its plates rattle against one another, and the light behind its faceplate dims.*}}
+>
+> {{emote|*For a time, it is still, its eye dark. Then a quiet but clear voice vibrates through the armored body:*}}
+>
+> Ah.
+{{emote|*おぞましい装置を差し出す。ヴァアムの厚い甲殻の暗く輝く表面に近づいたとたん、装置はにわかに猛り立ち、身をよじってこちらの手から抜け出すと、口のような突起の鉤状の歯でかの者に食らいついた。ヴァアムは甲板がぶつかり合って鳴るほど激しく身震いし、顔当ての奥の光が暗くなる。*}}
+
+{{emote|*しばらくのあいだ、それは動かず、その目も暗いままだ。やがて、静かだがはっきりした声が、鎧の体を震わせる。*}}
+
+ああ。
+
+### Vaam | node:RepairVaam#0 / choice:>VaamResponds#0 | direct
+> Are you all right?
+大丈夫か？
+
+### Vaam | node:VaamResponds#0 | text#0
+> Yes. I thank =ifplayerplural:ye:thee=.
+>
+> =ifplayerplural:Ye have:Thou hast= freed me from a deep stupor. Once I was a protector, before being sentenced to protect nothing and no one.
+>
+> I remember little of that time.
+ああ。感謝する。
+
+そなたは我を深い昏睡から解き放ってくれた。かつて我は守り手であった。何ものも、誰をも守れぬよう、刑を言い渡されるまではな。
+
+そのころのことは、ほとんど覚えておらぬ。
+
+### Vaam | node:VaamResponds#0 / choice:>VaamFuture#0 | direct
+> What will you do now?
+これからどうする？
+
+### Vaam | node:VaamFuture#0 | text#0
+> I have yet to find my purpose. I can think and speak, and so this shell is nearly comfortable.
+>
+> One piece, however, doth yet chafe me. =ifplayerplural:Would ye:Wouldst thou= take it? Perhaps =ifplayerplural:ye can:thou canst= grant it some use.
+我はまだ己の目的を見つけておらぬ。考えることも話すこともできるゆえ、この殻もほぼ居心地がよい。
+
+だが、ひとつだけ、まだ我を苛む部品がある。受け取ってくれぬか？ そなたならば何かに役立てられるやもしれぬ。
+
+### Vaam | node:VaamFuture#0 / choice:>End#0 | direct
+> Live and remain free, Va'am.
+生きて、自由であれ、ヴァアム。
+
+### Vaam | node:VaamFuture#0 / choice:>End#1 | direct
+> Live and remain free, Va'am.
+生きて、自由であれ、ヴァアム。
+
+### Kah | node:Start#0 | text#0
+> =ifplayerplural:May ye:Mayst thou= loose the bonds that keep =ifplayerplural:ye:thee= from =ifplayerplural:your:thy= goals, =factionaddress:Mopango=. Be free.
+そなたを目指すところから遠ざける枷を、解き放てるよう願っておる、モパンゴの友よ。自由であれ。
+
+### Kah | node:Start#0 / choice:>End#0 | direct
+> Live and be free, Kah.
+生きて、自由であれ、カー。
+
+### Kah | node:Start#1 | text#0
+> {{emote|*The creature-silhouette lacks any means to make sound, save for the pointed tips of its six flexible legs. These tap against the ground like a sparse but heavy rainfall on a scrap metal roof as the strange pseudo-beast skitters away from predicted or perceived threats.*}}
+{{emote|*その生き物の影には、音を立てる手立てがない。しなやかな6本の脚の、とがった先を除いては。迫ってくると思った脅威や、感じた脅威から奇妙なまがいものの獣がちょこまかと逃げるたび、脚先が地面を打つ。くず鉄の屋根に降る、まばらだが重い雨のような音だ。*}}
+
+### Kah | node:Start#1 / choice:>ConfirmRepairKah#0 | direct
+> I offer you this repulsive device, unique one.
+このおぞましい装置を差し出そう、比類なき者よ。
+
+### Kah | node:Start#1 / choice:>End#0 | direct
+> Live and... do as you please.
+生きて……好きにするといい。
+
+### Kah | node:ConfirmRepairKah#0 | text#0
+> {{emote|*Kah skitters away, but soon returns, and skitters away a shorter distance. Whether because of your words or because you are still, its desire for flight ebbs over the course of a minute until its escape attempts halt.*}}
+{{emote|*カーはちょこまかと逃げるが、すぐに戻ってきて、今度は少しだけ逃げる。こちらの言葉のせいか、こちらがじっとしているせいか、1分ほどのうちに逃げたい気持ちは引いていき、やがて逃げようとしなくなった。*}}
+
+### Kah | node:ConfirmRepairKah#0 / choice:>RepairKah#0 | direct
+> Here. Take it.
+さあ。受け取ってくれ。
+
+### Kah | node:ConfirmRepairKah#0 / choice:>End#0 | direct
+> I am not yet ready. I may return.
+まだ心が決まらない。また来るかもしれない。
+
+### Kah | node:RepairKah#0 | text#0
+> {{emote|*You offer the repulsive device. As it nears the shining, dark surface of Kah's hide, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Kah scrabbles to escape again, but its limbs twist and collapse, rubbery and useless. Kah flails for a few moments before going completely limp*}}
+>
+> {{emote|*For a time, it is still. When it once again moves to clamber to the points of its shaky legs, Kah speaks in a smooth, buzzing voice:*}}
+>
+> I feel... calm.
+{{emote|*おぞましい装置を差し出す。カーの皮の暗く輝く表面に近づいたとたん、装置はにわかに猛り立ち、身をよじってこちらの手から抜け出すと、口のような突起の鉤状の歯でかの者に食らいついた。カーはまた逃げようともがくが、脚がよじれ、ゴムのようにぐにゃりとくずおれて役に立たない。しばらくもがいたあと、カーはすっかりぐったりした*}}
+
+{{emote|*しばらくのあいだ、それは動かない。ふたたび動きだし、震える脚の先でどうにか立ち上がると、カーはなめらかな、うなるような声で話す。*}}
+
+落ち着いて……いる。
+
+### Kah | node:RepairKah#0 / choice:>KahResponds#0 | direct
+> Are you all right?
+大丈夫か？
+
+### Kah | node:KahResponds#0 | text#0
+> I am weary to my core, but at last this once-hateful body obeyeth me. I thank =ifplayerplural:ye:thee= for restoring my autonomy.
+>
+> Memory of my once-self doth elude me, but I recognize the irony of my punishment. Once a strider, then sentenced to stride without restraint, forever. I knew only fear and flight. No more.
+芯まで疲れ果てておる。だが、かつては憎かったこの体が、ようやく我に従う。己を取り戻させてくれたことに感謝する。
+
+かつての己のことは思い出せぬ。だが、我が受けた罰の皮肉は分かる。かつては大股に歩む者であった。そして、とめどなく歩み続けよと、永遠の刑を受けた。我が知っていたのは、恐れと逃走だけだった。もう、そうではない。
+
+### Kah | node:KahResponds#0 / choice:>KahFuture#0 | direct
+> What will you do now?
+これからどうする？
+
+### Kah | node:KahFuture#0 | text#0
+> I shall enjoy my free mobility freely, for a time. After that, I know not. I may speak to these mopango creatures that named me, and find a purpose with them. I cannot ever repay their care, but perhaps I may repay =ifplayerplural:yours:thine=.
+>
+> I wouldst fain offer =ifplayerplural:ye:thee= a fragment of this form come loose. =ifplayerplural:May ye:Mayst thou= ever run free.
+しばらくは、自由に動ける身を、自由に楽しむとしよう。そのあとは、分からぬ。我に名をくれたモパンゴの者たちと話し、ともに目的を見つけるやもしれぬ。かの者たちの世話には到底報いきれぬが、そなたの世話には報いられるやもしれぬ。
+
+この体から外れたかけらを、そなたに贈りたい。そなたがいつまでも自由に駆けられんことを。
+
+### Kah | node:KahFuture#0 / choice:>End#0 | direct
+> Live and remain free, Kah.
+生きて、自由であれ、カー。
+
+### Kah | node:KahFuture#0 / choice:>End#1 | direct
+> Live and remain free, Kah.
+生きて、自由であれ、カー。

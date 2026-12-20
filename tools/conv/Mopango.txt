@@ -1,0 +1,715 @@
+### Agyra | node:Start#0 | text#0
+> =ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.
+>
+> If Nacham is as wise as Doyoba believes, we stand to learn much very soon. Perhaps our coterie will spread the knowledge we gain, and we become a step closer to the Kasaphescence.
+>
+> =ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.
+そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。
+
+ナカムがドヨバの信じるほど賢いのなら、我らはまもなく多くを学ぶことになろう。この仲間たちが得た知恵を広め、我らはカサフェセンスへ一歩近づくやもしれぬ。
+
+いつでも好きなときに訪れ、ここに留まるがよい。
+
+### Agyra | node:Start#0 / choice:>End#0 | direct
+> Thank you, Agyra. Live and drink.
+ありがとう、アギラ。生きて飲め。
+
+### Agyra | node:Start#1 | text#0
+> =ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.
+>
+> I cannot help but hold some fear toward Dagasha. However, an it means us no harm I am open to allying with it. No doubt the future of this coterie hath changed, mayhap for the better.
+>
+> =ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.
+そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。
+
+ダガシャには、いくらか恐れを抱かずにはいられぬ。だが、我らに害をなさぬのなら、手を結ぶこともいとわぬ。この仲間たちの行く末は確かに変わった。おそらくは、良いほうへ。
+
+いつでも好きなときに訪れ、ここに留まるがよい。
+
+### Agyra | node:Start#1 / choice:>End#0 | direct
+> Thank you, Agyra. Live and drink.
+ありがとう、アギラ。生きて飲め。
+
+### Agyra | node:Start#2 | text#0
+> =ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.
+>
+> That said, I am uncertain what changes to expect. Dost the ancient Va'am yet have the capacity to defend, or protect? Can we gift it with a better means for transportation? I'll speak to Dadogom of this, and time shall reveal all.
+>
+> =ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.
+そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。
+
+とはいえ、何が変わるのかは我にも分からぬ。いにしえのヴァアムに、まだ守り、庇う力はあるのか？ もっと良い移動の手立てを授けられるか？ このことはダドゴムと話してみよう。いずれ時がすべてを明かすであろう。
+
+いつでも好きなときに訪れ、ここに留まるがよい。
+
+### Agyra | node:Start#2 / choice:>End#0 | direct
+> Thank you, Agyra. Live and drink.
+ありがとう、アギラ。生きて飲め。
+
+### Agyra | node:Start#3 | text#0
+> =ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.
+>
+> I find myself amused at Kah's 'rest', for it appeareth as active as ever--far more so than I, ever. But running free and running unwillingly are certainly not the same. Perhaps, in time, it can learn a deeper rest from us.
+>
+> =ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.
+そなたは世界を変えたのだ、モパンゴの友よ。あの奇妙な者たちは何千年も閉じ込められていた。そなたはそのひとりに声を与えたのだ。
+
+カーの「休息」には笑ってしまう。相変わらず活発に見えるのだから――我などよりずっと。だが、自由に駆けるのと、望まずに駆けさせられるのとは、まるで違う。いずれ我らから、より深い休息を学べるやもしれぬ。
+
+いつでも好きなときに訪れ、ここに留まるがよい。
+
+### Agyra | node:Start#3 / choice:>End#0 | direct
+> Thank you, Agyra. Live and drink.
+ありがとう、アギラ。生きて飲め。
+
+### Agyra | node:Start#4 | text#0
+> Greetings, =player.formalAddressTerm=. =ifplayerplural:Ye are:Thou art= welcome here.
+>
+> An =ifplayerplural:ye have:thou hast= any questions, I would fain answer them.
+ようこそ、旅の者よ。そなたを歓迎する。
+
+問いがあるならば、喜んで答えよう。
+
+### Agyra | node:Start#4 / choice:>Agoninon#0 | direct
+> What can you tell me of k-Goninon?
+k-ゴニノンについて教えてくれないか？
+
+### Agyra | node:Start#4 / choice:>AgyraDevice#0 | direct
+> I have recovered a repulsive device.
+おぞましい装置を取り戻した。
+
+### Agyra | node:Start#4 / choice:>AgyraGreet#0 | direct
+> Greetings. I am =name=. Who are you?
+こんにちは。私は=name=。あなたは？
+
+### Agyra | node:Start#4 / choice:>AgyraLeader#0 | direct
+> Are you in charge here?
+ここをまとめているのはあなたか？
+
+### Agyra | node:Start#4 / choice:>AgyraWelcome#0 | direct
+> This settlement is... cozy.
+この集落は……居心地がいいな。
+
+### Agyra | node:Start#4 / choice:>AgyraTomb#0 | direct
+> What do you know about the Tomb?
+墓所について何を知っている？
+
+### Agyra | node:Start#4 / choice:>AgyraMopango#0 | direct
+> Tell me about your people.
+あなたたちの民のことを教えてくれ。
+
+### Agyra | node:Start#4 / choice:>End#0 | direct
+> Live and drink, plated one.
+生きて飲め、甲羅の者よ。
+
+### Agyra | node:SlynthRequest#0 | text#0
+> =ifplayerplural:Would ye:Wouldst thou= press these slynth into the fissures of historic stone where we reside, that they may observe what we do?
+そのスリンスたちを、我らの住まう歴史ある石の裂け目へ迎え入れ、我らの営みを見せてやれと言うのか？
+
+### Agyra | node:SlynthRequest#0 / choice:@SlynthRequestAccept#0 | direct
+> I would.
+そうだ。
+
+### Agyra | node:SlynthRequestAccept#0 | text#0
+> If these slynth wish to become mopango and =ifplayerplural:ye speak:thou speakest= for them, then we shall accept them. Let them gaze into the schematics that wrote history beside us if they so choose.
+そのスリンスたちがモパンゴとなることを望み、そなたが彼らの代わりに語るのなら、我らは受け入れよう。望むならば、我らとともに歴史を書いてきた設計図を、彼らにも見つめさせるがよい。
+
+### Agyra | node:SlynthRequestAccept#0 / choice:@End#0 | text#0
+> You have my thanks, Agyra.
+感謝する、アギラ。
+
+### Agyra | node:SlynthArrived#0 | text#0
+> The Kasaphescence shine upon =ifplayerplural:ye:thee=, =name=.
+>
+> Although the welcome of these slynth be not entirely without incident, I am yet hopeful that their curiosity and dedication to tasks will serve them well among us.
+カサフェセンスがそなたを照らさんことを、=name=。
+
+スリンスたちを迎えるにあたって、何事もなかったとは言えぬ。だが、あの者らの好奇心と、仕事への打ちこみようは、我らのあいだできっと役に立とう。我はそう願っておる。
+
+### Agyra | node:SlynthArrived#0 / choice:>Start#0 | direct
+> My thanks, Agyra.
+感謝する、アギラ。
+
+### Agyra | node:SlynthSettled#0 | text#0
+> These lilypad folk fascinate by their similarities and differences to us alike--we have much to explore, as individuals and together.
+>
+> The experiences and beings =ifplayerplural:ye herald:thou heraldest= overwhelm this humble pilgrim, =name=. May =ifplayerplural:ye:thou= bathe ever in Her light.
+このスイレンの葉の民は、我らに似たところも違うところも、どちらも興味深い。ひとりひとりでも、皆でも、探ることがたくさんある。
+
+そなたの運んでくる出来事や者たちには、このつましい巡礼者は圧倒されるばかりだ、=name=。そなたがいつまでも、かの御光を浴びんことを。
+
+### Agyra | node:SlynthSettled#0 / choice:>Start#0 | direct
+> My thanks again, Agyra.
+重ねて感謝する、アギラ。
+
+### Agyra | node:AgyraDevice#0 | text#0
+> Oh, so =ifplayerplural:ye have:thou hast=, and what a sight. Please forgive my distance, but I am loath to touch it.
+>
+> It appeareth of similar make to the children, and I believe its jaw seeketh them. Lebah claimeth that the device grants freedom, and I wonder what that freedom will look like. Perhaps =ifplayerplural:ye should:thou shouldst= speak to the watchers of the children for further insight.
+おお、まことに取り戻したのだな。なんという眺めか。離れたままで許してほしい。触れるのは気が進まぬのだ。
+
+子らと似た作りに見える。そのあごは子らを求めているのだと思う。レバーは、その装置が自由を与えると言う。その自由がどのような姿をしているのか、我は気になる。もっと知りたければ、子らの見守り手たちと話してみるとよい。
+
+### Agyra | node:AgyraDevice#0 / choice:>End#0 | direct
+> Understood. Live and drink, Agyra.
+分かった。生きて飲め、アギラ。
+
+### Agyra | node:Agoninon#0 | text#0
+> =ifplayerplural:Seek-ye:Seekest-thou= the repulsive device, then?
+>
+> k-Goninon, ancient and venerated gelatinous cupola, doth patrol the catacombs. Arrived centuries ere we discovered this place, k-Goninon hath hardened and eateth not through the floor, and yet it eateth prodigiously. Safe from the conservators, as k-Goninon long ago consumed the Mark of Death itself.
+>
+> Please be careful. k-Goninon hath devoured watchers and wouldst devour =ifplayerplural:ye:thee= as well.
+では、おぞましい装置を探しておるのか？
+
+k-ゴニノンは、古く、あがめられてきたゼラチン質の丸屋根でな。地下墓地を見回っておる。我らがこの場所を見つけるより何百年も前に来て、固くなり、もう床を喰い破ることはない。それでもたいそうよく喰らう。保存官に狙われることもない。k-ゴニノンは遠い昔に、死の印そのものを呑みこんでしまったからな。
+
+どうか気をつけてほしい。k-ゴニノンは見守り手たちを喰らってきた。そなたも喰らわれかねぬ。
+
+### Agyra | node:Agoninon#0 / choice:>End#0 | direct
+> I will be careful. Live and drink.
+気をつける。生きて飲め。
+
+### Agyra | node:AgyraGreet#0 | text#0
+> I am Agyra, a watcher of the tomb.
+我はアギラ。墓所の見守り手だ。
+
+### Agyra | node:AgyraGreet#0 / choice:>AgyraGender#0 | direct
+> May I call you man, woman, or something else?
+あなたのことは、男、女、それとも別の何かと呼べばいい？
+
+### Agyra | node:AgyraGreet#0 / choice:>AgyraLeader#0 | direct
+> Are you in charge here?
+ここをまとめているのはあなたか？
+
+### Agyra | node:AgyraGreet#0 / choice:>AgyraWelcome#0 | direct
+> It's a cozy home you have here.
+居心地のいい住まいだな。
+
+### Agyra | node:AgyraGreet#0 / choice:>AgyraTomb#0 | direct
+> What do you know about the Tomb?
+墓所について何を知っている？
+
+### Agyra | node:AgyraGreet#0 / choice:>AgyraMopango#0 | direct
+> Tell me about your people.
+あなたたちの民のことを教えてくれ。
+
+### Agyra | node:AgyraGreet#0 / choice:>End#0 | direct
+> Live and drink, Agyra.
+生きて飲め、アギラ。
+
+### Agyra | node:AgyraWelcome#0 | text#0
+> I hope it is not overly crowded for =ifplayerplural:ye:thee=. We mopango are most comfortable in close quarters, but I acknowledge that not all creatures adore the close embrace of the depths as we do.
+>
+> Regardless, =ifplayerplural:ye are:thou'rt= welcome to stay and sup, and ask of me any questions =ifplayerplural:ye may:thou mayest= have.
+窮屈すぎねばよいが。我らモパンゴは狭いところがいちばん落ち着くのだ。だが、我らのように地の底のきつい抱擁を好む生き物ばかりではないことも、分かっておる。
+
+ともあれ、ここに留まって食事をしていくがよい。問いがあれば、何なりと尋ねるがよい。
+
+### Agyra | node:AgyraWelcome#0 / choice:>AgyraGreet#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Agyra | node:AgyraWelcome#0 / choice:>AgyraLeader#0 | direct
+> Are you in charge here?
+ここをまとめているのはあなたか？
+
+### Agyra | node:AgyraWelcome#0 / choice:>AgyraWelcome#0 | direct
+> This settlement is... cozy.
+この集落は……居心地がいいな。
+
+### Agyra | node:AgyraWelcome#0 / choice:>AgyraTomb#0 | direct
+> What do you know about the Tomb?
+墓所について何を知っている？
+
+### Agyra | node:AgyraWelcome#0 / choice:>AgyraMopango#0 | direct
+> Tell me about your people.
+あなたたちの民のことを教えてくれ。
+
+### Agyra | node:AgyraWelcome#0 / choice:>End#0 | direct
+> Thank you. Live and drink.
+ありがとう。生きて飲め。
+
+### Agyra | node:AgyraLeader#0 | text#0
+> No one leadeth us. We mopango hold little regard for hierarchy, and our shared decisions are made through discussion, quiet consideration, and consensus.
+>
+> Shouldst be otherwise?
+我らを率いる者はおらぬ。我らモパンゴは上下の序列をほとんど気にかけぬ。皆にかかわることは、語らいと、静かな思案と、皆の合意で決めるのだ。
+
+そうであってはならぬか？
+
+### Agyra | node:AgyraLeader#0 / choice:>AgyraAssent#0 | direct
+> I suppose not.
+そんなことはないな。
+
+### Agyra | node:AgyraLeader#0 / choice:>AgyraWelcome#0 | direct
+> It's a cozy home you have here.
+居心地のいい住まいだな。
+
+### Agyra | node:AgyraLeader#0 / choice:>AgyraTomb#0 | direct
+> What do you know about the Tomb?
+墓所について何を知っている？
+
+### Agyra | node:AgyraLeader#0 / choice:>AgyraMopango#0 | direct
+> Tell me about your people.
+あなたたちの民のことを教えてくれ。
+
+### Agyra | node:AgyraLeader#0 / choice:>End#0 | direct
+> Live and drink, Agyra.
+生きて飲め、アギラ。
+
+### Agyra | node:AgyraAssent#0 | text#0
+> {{emote|*Agyra smiles at you, glowing softly.*}}
+{{emote|*アギラはやわらかく光りながら、こちらにほほえむ。*}}
+
+### Agyra | node:AgyraAssent#0 / choice:>AgyraWelcome#0 | direct
+> It's a cozy home you have here.
+居心地のいい住まいだな。
+
+### Agyra | node:AgyraAssent#0 / choice:>AgyraTomb#0 | direct
+> What do you know about the Tomb?
+墓所について何を知っている？
+
+### Agyra | node:AgyraAssent#0 / choice:>AgyraMopango#0 | direct
+> Tell me about your people.
+あなたたちの民のことを教えてくれ。
+
+### Agyra | node:AgyraAssent#0 / choice:>End#0 | direct
+> I should take my leave. Live and drink.
+そろそろ失礼する。生きて飲め。
+
+### Agyra | node:AgyraMopango#0 | text#0
+> We are mopango: witnesses of the past and shepherds of the future. The Sacred Light of the Kasaphescence shineth within us, and we commune with relics of antiquity to maintain our humility and grow our wisdom.
+>
+> We believe that one day, with enough knowledge, anyone who seeketh the Light shalt find it within emself. In the meantime, we work to become better and brighter as each one of us findeth a personal credo by which to live.
+我らはモパンゴ。過去の証人にして、未来の導き手。カサフェセンスの聖なる光が我らのうちに輝いておる。我らはいにしえの遺物と語らい、へりくだる心を保ち、知恵を育てるのだ。
+
+いつの日か、十分な知恵があれば、光を求める者は誰であれ、かの者自身のうちにそれを見いだすであろう。我らはそう信じておる。それまでは、ひとりひとりが生きるよりどころとなる信条を見つけながら、よりよく、より明るくなろうと努めておるのだ。
+
+### Agyra | node:AgyraMopango#0 / choice:>AgyraGender#0 | direct
+> Emself?
+「かの者自身」？
+
+### Agyra | node:AgyraMopango#0 / choice:>AgyraCredo#0 | direct
+> Credo?
+信条？
+
+### Agyra | node:AgyraMopango#0 / choice:>AgyraDialect#0 | direct
+> Why do you speak so strangely?
+どうしてそんな妙な話し方をするんだ？
+
+### Agyra | node:AgyraMopango#0 / choice:>AgyraWheels#0 | direct
+> Why do some of you have wheels?
+どうして車輪のついた者がいるんだ？
+
+### Agyra | node:AgyraMopango#0 / choice:>AgyraTomb#0 | direct
+> What do you know about the Tomb?
+墓所について何を知っている？
+
+### Agyra | node:AgyraMopango#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Agyra | node:AgyraGender#0 | text#0
+> Aye. Ey, em, eir, eirs, emself. Thusly do we call ourselves and one another.
+>
+> Sex is personal and mattereth not to a bare acquaintance. Gender is a societal relic in which we see no current utility.
+うむ。「かの者」。我らは自らも、互いも、そう呼ぶのだ。
+
+体の性は身の内のことで、ただの知り合いにはかかわりのないこと。社会の性別は世の遺物で、今の我らには役に立たぬ。
+
+### Agyra | node:AgyraGender#0 / choice:>AgyraQuestions#0 | direct
+> I see. I have further questions.
+なるほど。ほかにも聞きたいことがある。
+
+### Agyra | node:AgyraGender#0 / choice:>End#0 | direct
+> Oh. Live and drink.
+そうか。生きて飲め。
+
+### Agyra | node:AgyraTomb#0 | text#0
+> The Tomb of the Eaters consisteth of twelve strata, or ten, once =ifplayerplural:ye account:thou accounteth= for transitional levels: the Folk Catacombs (in which =ifplayerplural:ye currently stand:thou currently standeth=), the Crematory and Columbarium, the Two Crypts, and the Six Tombs of Qud's Sultans above.
+>
+> An =ifplayerplural:ye seek:thou seekest= fortune here, gird =ifplayerplural:thyselves:thyself= for disappointment. The tomb playeth host to objects wondrous and profane alike, but little of what surface-dwellers considereth treasure.
+喰らう者の墓所は十二の層から成る。つなぎの層を数えに入れねば十だ。民の地下墓地（今そなたが立っておるところだ）、火葬場と納骨堂、ふたつの地下霊廟、そしてその上に、Qudのスルタンたちの六つの墓。
+
+ここで富を探すのならば、がっかりする覚悟をしておくがよい。墓所には、驚くべきものも、汚らわしいものも眠っておる。だが、地上の者が宝と呼ぶものはほとんどない。
+
+### Agyra | node:AgyraTomb#0 / choice:>WondrousAndProfane#0 | direct
+> 'Wondrous and profane?' Now I'm curious.
+「驚くべきもの、汚らわしいもの」？ 気になるな。
+
+### Agyra | node:AgyraTomb#0 / choice:>AgyraQuestions#0 | direct
+> I see. I have further questions.
+なるほど。ほかにも聞きたいことがある。
+
+### Agyra | node:AgyraTomb#0 / choice:>End#0 | direct
+> I thank you. Live and drink.
+ありがとう。生きて飲め。
+
+### Agyra | node:AgyraCredo#0 | text#0
+> Aye. One's own credo shouldst inspire reflection and thought, with no clear-cut meaning but meaning nonetheless. Some of our coterie yet seeketh theirs, but an experienced watcher no doubt hath one. Any mopango who hath a credo wilt share it with =ifplayerplural:ye:thee=, an =ifplayerplural:ye request:thou requesteth= it.
+>
+> My credo is: "Malice alone staineth the sanctity of questioning."
+うむ。己の信条は、内省と思索を呼び起こすものであるべきだ。はっきりした意味はない。それでいて、意味はある。仲間のなかにはまだ探しておる者もおるが、年季の入った見守り手ならば、きっと持っておろう。信条を持つモパンゴは、そなたが求めれば、誰でも分かち合ってくれる。
+
+我の信条はこうだ。「問うことの聖さを汚すのは、悪意のみ」
+
+### Agyra | node:AgyraCredo#0 / choice:>AgyraTaboo#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### Agyra | node:AgyraCredo#0 / choice:>AgyraQuestions#0 | direct
+> I have further questions.
+ほかにも聞きたいことがある。
+
+### Agyra | node:AgyraCredo#0 / choice:>End#0 | direct
+> I will ponder this. Live and drink.
+考えてみる。生きて飲め。
+
+### Agyra | node:AgyraTaboo#0 | text#0
+> I cannot simply explain my credo to =ifplayerplural:ye:thee=. A credo informeth and confoundeth at once, and must be reflected upon by the listener.
+>
+> =ifplayerplural:Ye are:Thou art= inexperienced in our ways, so please bear my words in the kind spirit they are meant: to ask a mopango to explain eir credo is to commit one of our few taboo acts. Be advised.
+我の信条を、そなたにあっさり説くことはできぬ。信条は、教えると同時にまどわせるもの。聞いた者が自ら思いめぐらせねばならぬのだ。
+
+そなたは我らのならわしに不慣れゆえ、どうか善意の言葉として聞いてほしい。モパンゴに信条を説けと求めるのは、我らの数少ない禁忌のひとつを犯すことなのだ。心得ておくがよい。
+
+### Agyra | node:AgyraTaboo#0 / choice:>AgyraQuestions#0 | direct
+> Hmm. I have further questions.
+ふむ。ほかにも聞きたいことがある。
+
+### Agyra | node:AgyraTaboo#0 / choice:>End#0 | direct
+> Thank you. Live and drink.
+ありがとう。生きて飲め。
+
+### Agyra | node:AgyraDialect#0 | text#0
+> Why do we speak strangely? Why =ifplayerplural:do ye:dost thou= speak strangely?
+>
+> Is not all speech strange?
+なぜ我らの話し方が奇妙なのか、と？ ならば、なぜそなたの話し方は奇妙なのだ？
+
+あらゆる言葉は奇妙なものではないか？
+
+### Agyra | node:AgyraDialect#0 / choice:>AgyraQuestions#0 | direct
+> Hmm. I have further questions.
+ふむ。ほかにも聞きたいことがある。
+
+### Agyra | node:AgyraDialect#0 / choice:>End#0 | direct
+> I see. Live and drink.
+なるほど。生きて飲め。
+
+### Agyra | node:AgyraWheels#0 | text#0
+> Maladies of the bone are not uncommon in our people. We build devices to assist friends who wouldst otherwise struggle to walk.
+我らの民には、骨の病がめずらしくない。歩くのに難儀する友のために、助けとなる仕掛けを作るのだ。
+
+### Agyra | node:AgyraWheels#0 / choice:>AgyraQuestions#0 | direct
+> Ah. I have further questions.
+そうか。ほかにも聞きたいことがある。
+
+### Agyra | node:AgyraWheels#0 / choice:>End#0 | direct
+> I see. Live and drink.
+なるほど。生きて飲め。
+
+### Agyra | node:AgyraQuestions#0 | text#0
+> Answering =ifplayerplural:your:thy= questions giveth me satisfaction. Asketh an =ifplayerplural:ye will:thou wilt=.
+そなたの問いに答えるのは、我の喜びだ。何なりと尋ねるがよい。
+
+### Agyra | node:AgyraQuestions#0 / choice:>AgyraGreet#0 | direct
+> May I have your name?
+名前を聞いてもいいか？
+
+### Agyra | node:AgyraQuestions#0 / choice:>AgyraLeader#0 | direct
+> Are you in charge here?
+ここをまとめているのはあなたか？
+
+### Agyra | node:AgyraQuestions#0 / choice:>AgyraWelcome#0 | direct
+> Isn't this settlement a bit cramped?
+この集落、少し窮屈じゃないか？
+
+### Agyra | node:AgyraQuestions#0 / choice:>AgyraTomb#0 | direct
+> What do you know about the Tomb?
+墓所について何を知っている？
+
+### Agyra | node:AgyraQuestions#0 / choice:>AgyraMopango#0 | direct
+> May I know more about the mopango?
+モパンゴのことをもっと知りたい。
+
+### Agyra | node:AgyraQuestions#0 / choice:>End#0 | direct
+> Never mind. Live and drink.
+やっぱりいい。生きて飲め。
+
+### Agyra | node:WondrousAndProfane#0 | text#0
+> I admire =ifplayerplural:your:thy= curiosity and hope =ifplayerplural:your:thy= prudence informeth it.
+>
+> I have an example at hand. Mere days ago, one of our coterie named Lebah happened upon a repulsive device. Ey was so shaken after attempting communion with the object that ey hath spent less time away from eir nook than ever.
+そなたの好奇心はあっぱれだ。慎みがそれを導いてくれればよいが。
+
+ちょうど手近な例がある。ほんの数日前、レバーという仲間が、おぞましい装置に出くわした。その品と語らおうとして、ひどく動揺してしまってな。それからというもの、かの者は自分の寝床からほとんど離れぬようになった。
+
+### Agyra | node:WondrousAndProfane#0 / choice:>AskLebah#0 | direct
+> Where may I find Lebah? I wish to know more.
+レバーはどこにいる？ もっと知りたい。
+
+### Agyra | node:WondrousAndProfane#0 / choice:>AgyraQuestions#0 | direct
+> I see. May I ask about something else?
+なるほど。ほかのことを聞いてもいいか？
+
+### Agyra | node:AskLebah#0 | text#0
+> Our little sanctuary here hath a fissure in its inner walls. Find that gap and =ifplayerplural:ye will:thou wilt= find Lebah.
+>
+> Please be gentle. Ey hath ever been the most insightful reader among us, but beareth the weight of an anxious mind.
+この小さな聖域の内壁に、裂け目がある。そのすき間を見つければ、レバーが見つかる。
+
+どうかやさしくしてやってくれ。かの者は昔から、我らのなかでいちばん鋭い読み手なのだが、心配性という重荷を背負っておるのだ。
+
+### Agyra | node:AskLebah#0 / choice:>End#0 | direct
+> I will. Live and drink.
+そうする。生きて飲め。
+
+### Lebah | node:Start#0 | text#0
+> {{emote|*The little watcher stares at you.*}}
+{{emote|*小さな見守り手が、こちらをじっと見つめている。*}}
+
+### Lebah | node:Start#0 / choice:>LebahHides#0 | direct
+> Look, Lebah. I have recovered the repulsive device.
+見てくれ、レバー。おぞましい装置を取り戻した。
+
+### Lebah | node:Start#0 / choice:>HelloLebah#0 | direct
+> Hello?
+こんにちは？
+
+### Lebah | node:Start#0 / choice:>End#0 | direct
+> Live and drink, quiet one.
+生きて飲め、無口な者よ。
+
+### Lebah | node:HelloLebah#0 | text#0
+> ... aye.
+……うむ。
+
+### Lebah | node:HelloLebah#0 / choice:>LebahQuest#0 | direct
+> Agyra tells me you found some kind of repulsive device.
+アギラから、おぞましい装置のようなものを見つけたと聞いた。
+
+### Lebah | node:HelloLebah#0 / choice:>LebahReminder#0 | direct
+> Where is the repulsive device, again?
+おぞましい装置は、どこにあるんだったか？
+
+### Lebah | node:HelloLebah#0 / choice:>Freed#0 | direct
+> I have freed one of the children.
+子らのひとりを解き放った。
+
+### Lebah | node:HelloLebah#0 / choice:>LebahGreet#0 | direct
+> I am =name=. What is your name?
+私は=name=。あなたの名前は？
+
+### Lebah | node:HelloLebah#0 / choice:>LebahCredo#0 | direct
+> What is your credo?
+あなたの信条は？
+
+### Lebah | node:HelloLebah#0 / choice:>End#0 | direct
+> Live and drink, quiet one.
+生きて飲め、無口な者よ。
+
+### Lebah | node:Freed#0 | text#0
+> Ah.
+ああ。
+
+### Lebah | node:Freed#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Lebah | node:Freed#0 / choice:>Indignant#0 | direct
+> That's all you have to say?
+言うことはそれだけか？
+
+### Lebah | node:Indignant#0 | text#0
+> Yes?
+うむ？
+
+### Lebah | node:Indignant#0 / choice:>CheckinOut#0 | direct
+> I barely survived and all you can say is 'ah' and 'yes'?
+こっちは死ぬところだったのに、「ああ」と「うむ」だけか？
+
+### Lebah | node:Indignant#0 / choice:>End#0 | direct
+> Fair enough. Live and drink.
+まあ、いいさ。生きて飲め。
+
+### Lebah | node:CheckinOut#0 | text#0
+> {{emote|*Lebah curls into an armored ball and stops responding to your questions.*}}
+{{emote|*レバーは甲羅の玉になって丸まり、何を聞いても答えなくなった。*}}
+
+### Lebah | node:CheckinOut#0 / choice:>LebahPoke#0 | direct
+> Lebah, do not ignore me.
+レバー、無視しないでくれ。
+
+### Lebah | node:CheckinOut#0 / choice:>End#0 | direct
+> Fine. Live and drink.
+分かったよ。生きて飲め。
+
+### Lebah | node:LebahGreet#0 | text#0
+> Lebah.
+レバー。
+
+### Lebah | node:LebahGreet#0 / choice:>LebahCredo#0 | direct
+> What is your credo?
+あなたの信条は？
+
+### Lebah | node:LebahGreet#0 / choice:>End#0 | direct
+> Live and drink, Lebah.
+生きて飲め、レバー。
+
+### Lebah | node:LebahCredo#0 | text#0
+> "An thou art swallowed by the Gyre, sing thee to the last."
+「渦動に呑まれようとも、最後まで歌え」
+
+### Lebah | node:LebahCredo#0 / choice:>LebahMeaning#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### Lebah | node:LebahCredo#0 / choice:>LebahGreet#0 | direct
+> What is your name?
+あなたの名前は？
+
+### Lebah | node:LebahCredo#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Lebah | node:LebahMeaning#0 | text#0
+> The meaning is plain: An =ifplayerplural:ye are:thou'rt= swallowed by the Gyre, =ifplayerplural:ye should:thou shouldst= sing to the last.
+意味は明白だ。渦動に呑まれようとも、最後まで歌えということ。
+
+### Lebah | node:LebahMeaning#0 / choice:>LebahStare#0 | direct
+> I don't understand.
+分からない。
+
+### Lebah | node:LebahMeaning#0 / choice:>LebahStare#1 | direct
+> Can you explain further?
+もう少し説明してくれないか？
+
+### Lebah | node:LebahMeaning#0 / choice:>LebahStare#2 | direct
+> That was not so much an explanation as it was a rephrasing.
+それは説明というより、言い換えただけだろう。
+
+### Lebah | node:LebahMeaning#0 / choice:>End#0 | direct
+> I... see. Live and drink.
+そう……か。生きて飲め。
+
+### Lebah | node:LebahStare#0 | text#0
+> {{emote|*Lebah stares at you wordlessly.*}}
+{{emote|*レバーは何も言わずに、こちらをじっと見つめている。*}}
+
+### Lebah | node:LebahStare#0 / choice:>End#0 | direct
+> I should go.
+もう行くよ。
+
+### Lebah | node:LebahQuest#0 | text#0
+> Ah,
+>
+> aye.
+>
+> a most repulsive device. The mind-echoes of that communion yet haunteth me.
+ああ、
+
+うむ。
+
+なんともおぞましい装置だ。あの語らいの心のこだまが、いまだに我につきまとう。
+
+### Lebah | node:LebahQuest#0 / choice:>Repulsive#0 | direct
+> What was so bad about the device?
+その装置の何がそんなにひどかったんだ？
+
+### Lebah | node:LebahQuest#0 / choice:>End#0 | direct
+> I will trouble you no further, then.
+なら、これ以上は邪魔しない。
+
+### Lebah | node:Repulsive#0 | text#0
+> Not... the device. Repulsive as a key to a prison doth repulse. To know a key is to know of a prison.
+>
+> Our watched children are bound, and lock swalloweth key. An =ifplayerplural:ye free:thou freest= one, three remaineth forever.
+>
+> k-Goninon hath it now. An =ifplayerplural:ye seek:thou seekest=.
+装置が……ではない。牢の鍵がおぞましいように、おぞましいのだ。鍵を知ることは、牢を知ること。
+
+見守られし子らは縛られており、錠は鍵を呑む。ひとりを解き放てば、三人は永遠に残る。
+
+今はk-ゴニノンが持っておる。探すのならば。
+
+### Lebah | node:Repulsive#0 / choice:>LebahHides#0 | direct
+> Oh, do you mean this thing?
+ああ、これのことか？
+
+### Lebah | node:Repulsive#0 / choice:>Curl#0 | direct
+> I will seek to retrieve it, then.
+なら、取り戻しに行ってみる。
+
+### Lebah | node:Repulsive#0 / choice:>OozeThat#0 | direct
+> Who or what is k-Goninon?
+k-ゴニノンとは、誰、あるいは何だ？
+
+### Lebah | node:OozeThat#0 | text#0
+> An elder ooze. My communion so disturbed me that I allowed them too close.
+>
+> k-Goninon consumed the device, but I escaped.
+年老いた粘体だ。語らいにあまりに心を乱され、近づかれすぎてしまった。
+
+k-ゴニノンは装置を呑みこんだ。だが我は逃げのびた。
+
+### Lebah | node:OozeThat#0 / choice:>Curl#0 | direct
+> I will seek to retrieve it, then.
+なら、取り戻しに行ってみる。
+
+### Lebah | node:OozeThat#0 / choice:>WhatsGoninon#0 | direct
+> Tell me more about k-Goninon.
+k-ゴニノンのことをもっと教えてくれ。
+
+### Lebah | node:WhatsGoninon#0 | text#0
+> I concern myself little with oozes but to stay away.
+>
+> Please, no more. I tire. Talk to Agyra.
+粘体のことは、近づかぬようにする以外、ほとんど気にかけぬ。
+
+どうか、もう勘弁してくれ。疲れた。アギラと話せ。
+
+### Lebah | node:WhatsGoninon#0 / choice:>Curl#0 | direct
+> I thank you.
+ありがとう。
+
+### Lebah | node:LebahReminder#0 | text#0
+> k-Goninon hath it.
+>
+> Ask Agyra.
+k-ゴニノンが持っておる。
+
+アギラに聞け。
+
+### Lebah | node:LebahReminder#0 / choice:>Curl#0 | direct
+> Of course. k-Goninon.
+そうだった。k-ゴニノンだ。
+
+### Lebah | node:Curl#0 | text#0
+> {{emote|*Lebah nods to you, slowly curls into an armored ball, and speaks no further*}}
+{{emote|*レバーはこちらにうなずくと、ゆっくり甲羅の玉に丸まり、それきり口をきかなくなった*}}
+
+### Lebah | node:Curl#0 / choice:>End#0 | direct
+> Live and drink, little seer.
+生きて飲め、小さな見者よ。
+
+### Lebah | node:LebahHides#0 | text#0
+> {{emote|*Lebah yelps at the sight of the device, curling into an armored ball.*}}
+{{emote|*レバーは装置を見るなり悲鳴を上げ、甲羅の玉に丸まった。*}}
+
+### Lebah | node:LebahHides#0 / choice:>LebahPoke#0 | direct
+> Lebah?
+レバー？
+
+### Lebah | node:LebahHides#0 / choice:>End#0 | direct
+> Maybe I'll take this somewhere else.
+これはどこかよそへ持っていったほうがよさそうだ。
+
+### Lebah | node:LebahPoke#0 | text#0
+> {{emote|*you receive no reply*}}
+{{emote|*返事はない*}}
+
+### Lebah | node:LebahPoke#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
