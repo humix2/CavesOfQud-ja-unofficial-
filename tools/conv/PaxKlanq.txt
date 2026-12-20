@@ -1,0 +1,329 @@
+### PaxKlanq | start:Welcome#0 | text#0
+> Klanq puff at you?
+クランク、おまえにぷっとする？
+
+### PaxKlanq | start:Welcome#0 / choice:@Die#0 | direct
+> Didn't you die?
+死んだはずでは？
+
+### PaxKlanq | start:Welcome#0 / choice:@BarathrumStudy#0 | direct
+> Aren't you supposed to be helping Barathrum in his study?
+バラサラムの書斎で手伝いをしているはずじゃなかったのか？
+
+### PaxKlanq | start:Welcome#0 / choice:ChoiceWhat#0 | direct
+> Excuse me?
+何だって？
+
+### PaxKlanq | start:Welcome#0 / choice:ChoicePlace#0 | direct
+> Why are you the color of coral? And why did the brick road outside only appear after I ate the Eater's fleshcap?
+どうしてサンゴ色なんだ？ それに、外のレンガの道は、喰らう者の肉傘を食べてから急に現れた。なぜだ？
+
+### PaxKlanq | start:Welcome#0 / choice:ChoicePresume#0 | direct
+> I'm here to collect a debt for the Barathrumites.
+バラサラム派の貸しを取り立てに来た。
+
+### PaxKlanq | start:Welcome#0 / choice:>End#0 | text#0
+> Fine. Puff away.
+分かった。好きにぷっとしろ。
+
+### PaxKlanq | start:Welcome#0 / choice:>End#1 | direct
+> No, thanks. Live and drink.
+遠慮しておく。生きて飲め。
+
+### PaxKlanq | node:Die#0 | text#0
+> Klanq distribute! Cannot kill Klanq in a way that matters.
+クランク、ばらまかれてる！ だいじなところで、クランクは殺せない。
+
+### PaxKlanq | node:BarathrumStudy#0 | text#0
+> Klanq distribute! Here, there.
+クランク、ばらまかれてる！ ここにも、あそこにも。
+
+### PaxKlanq | node:What#0 | text#0
+> Klanq puff at you.
+クランク、おまえにぷっとする。
+
+### PaxKlanq | node:What#0 / choice:>End#0 | direct
+> Live and drink, mushroom.
+生きて飲め、キノコ。
+
+### PaxKlanq | node:Place#0 | text#0
+> Klanq want no visitors, so Klanq relocate workshop. Half dimension away. Tasties alter viewing plane.
+クランク、客いらない。だから工房ひっこした。半次元むこうへ。おいしいの食べると、見える面が変わる。
+
+### PaxKlanq | node:Place#0 / choice:>End#0 | direct
+> Live and drink, mushroom.
+生きて飲め、キノコ。
+
+### PaxKlanq | node:Presume#0 | text#0
+> Prickles? Klanq miss prickles.
+トゲトゲ？ クランク、トゲトゲさみしい。
+
+### PaxKlanq | node:Presume#0 / choice:ChoicePrickles#0 | direct
+> Why do you owe... "prickles"... a debt?
+どうして……「トゲトゲ」に……借りがあるんだ？
+
+### PaxKlanq | node:Presume#0 / choice:ChoiceQuest#0 | direct
+> Well, you can repay the debt now. Barathrum wants you to build something. A climber. He says only you can do it.
+なら、今その借りを返せる。バラサラムが作ってほしいものがあるそうだ。登攀機だ。作れるのはお前だけだと言っている。
+
+### PaxKlanq | node:Light#0 | text#0
+> Klanq puff on prickles during lecture on light refraction. Prickles angry.
+光の屈折の講義のとき、クランク、トゲトゲにぷっとした。トゲトゲ、おこった。
+
+### PaxKlanq | node:Quest#0 | text#0
+> Klanq care little for debt.
+クランク、借りとか、どうでもいい。
+
+### PaxKlanq | node:Quest#0 / choice:>Quest2#0 | direct
+> But you owe Barathrum. He needs your help.
+でも、バラサラムに借りがあるだろう。あの人には、お前の力が要るんだ。
+
+### PaxKlanq | node:Quest2#0 | text#0
+> Klanq puff on debt.
+クランク、借りにぷっとする。
+
+### PaxKlanq | node:Quest2#0 / choice:>Quest3#0 | direct
+> Is there anything I can do change your mind?
+気を変えてもらうために、何かできることはないか？
+
+### PaxKlanq | node:Quest3#0 | text#0
+> Klanq think...
+クランク、考える……。
+
+### PaxKlanq | node:Quest4#0 | text#0
+> Klanq got it! Klanq puff on you.
+クランク、ひらめいた！ クランク、おまえにぷっとする。
+
+### PaxKlanq | node:Quest4#0 / choice:>Quest5#0 | direct
+> Excuse me?
+何だって？
+
+### PaxKlanq | node:Quest4#0 / choice:>End#0 | direct
+> Puff on yourself, mushroom. I'm leaving.
+自分にぷっとしてろ、キノコ。帰る。
+
+### PaxKlanq | node:Quest5#0 | text#0
+> Klanq puff on you. You host Klanq. You spread Klanq for Klanq. Then your Klanq shrivels away.
+>
+> Klanq puff on you, then Klanq build jalopy.
+クランク、おまえにぷっとする。おまえ、クランクの宿になる。おまえ、クランクのためにクランクをひろめる。そのあと、おまえのクランク、しなびて消える。
+
+クランク、おまえにぷっとする。そしたらクランク、ポンコツ作る。
+
+### PaxKlanq | node:Quest5#0 / choice:>Quest6#0 | text#0
+> Fine. Puff away.
+分かった。好きにぷっとしろ。
+
+### PaxKlanq | node:Quest5#0 / choice:@End#0 | direct
+> Puff off. Bye.
+ぷっとしてろ。じゃあな。
+
+### PaxKlanq | node:Quest6#0 | text#0
+> Klanq puff on you! Klanq build jalopy.
+クランク、おまえにぷっとする！ クランク、ポンコツ作る。
+
+### PaxKlanq | node:Quest6#0 / choice:@End#0 | text#0
+> Ugh.
+うえっ。
+
+### PaxKlanq2 | start:Welcome#0 | text#0
+> Klanq puff on you...
+>
+>
+> ..later. Now, Klanq pause puff for prickles favor.
+クランク、おまえにぷっとする……
+
+
+……あとで。いまは、トゲトゲの頼みのため、ぷっとはお休み。
+
+### PaxKlanq2 | start:Welcome#0 / choice:@IsGolemReady#0 | text#0
+> Is the Creature ready?
+「生き物」はできたか？
+
+### PaxKlanq2 | start:Welcome#0 / choice:@BuildGolem#0 | text#0
+> I am ready for the Creature to be moulded and catalyzed.
+「生き物」を形づくって目覚めさせる準備ができた。
+
+### PaxKlanq2 | start:Welcome#0 / choice:@Die#0 | direct
+> Didn't you die?
+死んだはずでは？
+
+### PaxKlanq2 | start:Welcome#0 / choice:@GolemComponentQuestions#0 | direct
+> Can you tell me about the components I must gather?
+集めなければならない材料について教えてくれないか？
+
+### PaxKlanq2 | start:Welcome#0 / choice:@GolemOtherQuestions#0 | direct
+> What should I know about the Creature?
+「生き物」について知っておくべきことは？
+
+### PaxKlanq2 | start:Welcome#0 / choice:@BarathrumsStudy#0 | direct
+> Do you live in Grit Gate now?
+今はグリット・ゲートに住んでいるのか？
+
+### PaxKlanq2 | start:Welcome#0 / choice:@GolemOtherQuestions#1 | direct
+> I would like to ask some questions about the large creature.
+あの大きな生き物について、いくつか聞きたい。
+
+### PaxKlanq2 | start:Welcome#0 / choice:@End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### PaxKlanq2 | node:Die#0 | text#0
+> Klanq distribute! Cannot kill Klanq in a way that matters.
+クランク、ばらまかれてる！ だいじなところで、クランクは殺せない。
+
+### PaxKlanq2 | node:BuildGolem#0 | text#0
+> Materials ready? Circuits to solder. Klanq stir the soup?
+材料そろった？ 回路をはんだ付け。クランク、スープまぜる？
+
+### PaxKlanq2 | node:BuildGolem#0 / choice:@GolemThreeDays#0 | text#0
+> Yes.
+頼む。
+
+### PaxKlanq2 | node:BuildGolem#0 / choice:@Welcome#0 | text#0
+> Not yet.
+まだだ。
+
+### PaxKlanq2 | node:GolemThreeDays#0 | text#0
+> Klanq stir! Come back three days and Creature arrive. Now, take operating manual.
+クランク、まぜる！ 3日したら来い。「生き物」、できてる。ほら、取扱説明書もってけ。
+
+### PaxKlanq2 | node:GolemThreeDays#0 / choice:@End#0 | direct
+> I'll return in three days.
+3日後に戻る。
+
+### PaxKlanq2 | node:IsGolemReady#0 | text#0
+> No! Be back =mound.complete.days=.
+まだ！ =mound.complete.days=に来い。
+
+### PaxKlanq2 | node:IsGolemReady#0 / choice:@Welcome#0 | direct
+> OK.
+分かった。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 | text#0
+> Soup, body, catalyst, atzmus, armament, incantation, hamsa, power source, soup. Ask component!
+スープ、体、触媒、アツムス、武具、詠唱、ハムサ、動力源、スープ。材料きけ！
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Soup#0 | direct
+> Tell me about the soup.
+スープについて教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Body#0 | direct
+> Tell me about the body.
+体について教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Catalyst#0 | direct
+> Tell me about the catalyst.
+触媒について教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Atzmus#0 | direct
+> Tell me about the atzmus.
+アツムスについて教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Armament#0 | direct
+> Tell me about the armament.
+武具について教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Incantation#0 | direct
+> Tell me about the incantation.
+詠唱について教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Hamsa#0 | direct
+> Tell me about the hamsa.
+ハムサについて教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Power#0 | direct
+> Tell me about the power source.
+動力源について教えてくれ。
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Mound#0 | direct
+> Where do I place components once they are gathered?
+集めた材料はどこに置けばいい？
+
+### PaxKlanq2 | node:GolemComponentQuestions#0 / choice:@Welcome#0 | direct
+> I have something else to ask.
+ほかに聞きたいことがある。
+
+### PaxKlanq2 | node:Soup#0 | text#0
+> Primordial soup 20 drams. Act as Creature circulatory liquid. Catalyzed and boom! Animating substance. Electromagnets induce sinusoidal flow.
+原初のスープ20ドラム。「生き物」の体をめぐる液になる。触媒入れて、どかん！ 命を吹きこむ物質。電磁石で、波打つ流れを起こす。
+
+### PaxKlanq2 | node:Body#0 | text#0
+> Body of creature friend to form Creature after. Must follow you and be experience. No worry, friend not consumed in creation.
+「生き物」の形のもとにする、生き物の友だちの体。おまえについてきて、経験をつんだやつ。心配ない、作っても友だち、なくならない。
+
+### PaxKlanq2 | node:Catalyst#0 | text#0
+> Three dram of pure liquid to catalyze soup and circulate nutrient. Liquid choice alter sanguine mixture, change Creature.
+まじりけない液体3ドラム。スープを目覚めさせて、養分をめぐらせる。どの液体えらぶかで血のまぜ具合かわって、「生き物」もかわる。
+
+### PaxKlanq2 | node:Atzmus#0 | text#0
+> Atzmus transcendental imprint of being. Pattern trait after creature part, crossed with Body.
+アツムスは、存在の超越的な刻印。生き物の部位をもとに特性の型をとって、体とかけあわせる。
+
+### PaxKlanq2 | node:Armament#0 | text#0
+> Zetachrome weapon. Attune Creature to the martial art and shape metachrome fist-types in the fashion after.
+ゼータクロームの武器。「生き物」をその武術になじませて、それにならってメタクロームのこぶしの形をつくる。
+
+### PaxKlanq2 | node:Incantation#0 | text#0
+> Words spoken from your experience and inscribed to form being-bond. First sounds heard in Creature's early dreambrain.
+おまえの経験から語って、刻みこむことば。存在のきずなになる。「生き物」の、まだ夢見る脳が最初に聞く音。
+
+### PaxKlanq2 | node:Hamsa#0 | text#0
+> Chosen token to palm-solder and orient with object-meaning, 5 lbs. or less. Like others, choice alters Creature trait and behavior.
+てのひらにはんだ付けして、物の意味に向きをあわせる、えらんだしるし。5ポンドまで。ほかと同じで、えらび方で「生き物」の特性とふるまい、かわる。
+
+### PaxKlanq2 | node:Power#0 | text#0
+> Ascending Creature need mightful battery with rare electromagnet shielding. Purple prickles make neutron cell with 3 flux drams, or must find different source.
+昇る「生き物」、めずらしい電磁遮蔽のついた、つよい電池いる。紫トゲトゲ、中性子束3ドラムで中性子電池つくれる。でなきゃ、ほかの源さがせ。
+
+### PaxKlanq2 | node:Mound#0 | text#0
+> Interact with scrap-clay mound. Then chat Klanq to solder circuits and stir the soup.
+くず粘土の塚をいじれ。そのあとクランクとしゃべれ。回路はんだ付けして、スープまぜる。
+
+### PaxKlanq2 | node:GolemOtherQuestions#0 | text#0
+> What ask! Klanq say.
+なにきく！ クランク、こたえる。
+
+### PaxKlanq2 | node:GolemOtherQuestions#0 / choice:@Work#0 | direct
+> I will bond with the Creature. How does this work?
+「生き物」と結ばれるそうだが、どういう仕組みなんだ？
+
+### PaxKlanq2 | node:GolemOtherQuestions#0 / choice:@Work#1 | direct
+> I am bonded with the Creature. How does this work?
+「生き物」と結ばれたが、どういう仕組みなんだ？
+
+### PaxKlanq2 | node:GolemOtherQuestions#0 / choice:@Spindle#0 | direct
+> Barathrum and I will ascend the Spindle inside the Creature?
+バラサラムと私は、「生き物」の中に入ってスピンドルを昇るのか？
+
+### PaxKlanq2 | node:GolemOtherQuestions#0 / choice:@Equip#0 | direct
+> Can the Creature wear equipment?
+「生き物」に装備はつけられるか？
+
+### PaxKlanq2 | node:GolemOtherQuestions#0 / choice:@Damage#0 | direct
+> What if it's damaged or destroyed?
+傷ついたり、壊れたりしたら？
+
+### PaxKlanq2 | node:GolemOtherQuestions#0 / choice:@Welcome#0 | direct
+> I have something else to ask.
+ほかに聞きたいことがある。
+
+### PaxKlanq2 | node:Work#0 | text#0
+> Creature follow you like friend. Also, can enter Creature and take control. One friend fit inside with you.
+「生き物」、友だちみたいについてくる。それと、中に入って動かせる。おまえと一緒に、友だちひとり入れる。
+
+### PaxKlanq2 | node:Equip#0 | text#0
+> Creature is large creature, can only wear gigantic gear. Like kraken or saltback.
+「生き物」は大きい生き物。巨大な装備しかつけられない。クラーケンとかソルトバックみたいに。
+
+### PaxKlanq2 | node:Damage#0 | text#0
+> Prickles install reshaping nook in Court of Sultans at Omonporch. There, respackle Creature with one dram of sunslag. Or recall creature if lost.
+トゲトゲ、オモンポーチのスルタンの宮廷に、再成形の小部屋つけた。そこでサンスラグ1ドラム使って「生き物」をぬりなおせ。なくしたら、呼びもどせる。
+
+### PaxKlanq2 | node:Spindle#0 | text#0
+> Yes! But before then, can walk around with creature. Talk, fight, sleep... the normal. Friend.
+そう！ でもその前に、「生き物」と一緒に歩きまわれる。しゃべって、戦って、寝て……ふつうに。友だち。
+
+### PaxKlanq2 | node:BarathrumsStudy#0 | text#0
+> Klanq live! Tragedy of jalopy invite Klanq to dimcandlespace. Klanq soften stone floor with plushes, dust shelves of boring jars with happy and spores. Prickles look at it.
+クランク、住んでる！ ポンコツの悲劇で、クランク、うすぐらいろうそく部屋にまねかれた。クランク、石の床をふかふかでやわらかくして、つまらない瓶の棚に、しあわせと胞子をまぶした。トゲトゲ、それを見てる。
