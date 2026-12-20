@@ -27,7 +27,6 @@ Grabber Default StuckPreposition	by
 hostile perception verb	detect
 CyberneticsSocialCoprocessor Tech-Scanning Status Name	SocialCoprocessor
 Examiner Partial Success snapshotDoesSeem	=item.It.does:seem=
-Rebekahs tombstone engraving	=spice:tombstones.intro.!random=\n\n=name=\n\nSuccumbed to glotrot.\n\n=stringgamestate:MarkOfDeath=
 TeleportGate DisplayName Base	secant
 TeleportGate DisplayName Base	=n=-ring
 Inventory CommandEquipObject Error	Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)
@@ -35,8 +34,6 @@ AccelerativeTeleporter Techscan Failure	NoGroundContact
 BootSequence Default VerbOnBootInitialized	beep
 BootSequence Default VerbOnBootDone	click
 BootSequence Default VerbOnBootAborted	bloop
-DeployableInfrastructure Default Noun	tech
-DeployableInfrastructure Default Verb	deploy
 GasTumbler NameForStatus TechScanning	GasDensifier
 HologramProjector NameForStatus TechScanning	Holography
 ITeleporter FailureDescription FAIL_WORLD	RelativityCompensationFailure
@@ -65,10 +62,7 @@ Container part - default =preposition=	in
 StiltWell Verb ConfirmUseImportant	throw
 Golem Quest Mount Build Key	Backspace
 Settlements Generate Farm Name fallback nameRoot	Urist
-Settlements pig farm name 15%	=spice:commonPhrases.secluded.!random|Article= pig farm
-Settlements starapple farm name 15%	=spice:commonPhrases.secluded.!random|Article= starapple farm
 Settlements farm name random article prefix	the 
-Settlements Generate Farm Name TitleFinal chance	the =suffix|title= of =article|spaceAfter==prefix=
 keybind	{{W|Alt}}
 =intoWalls#totalWalls= replacer	into =totalWalls.a.or.cardinal.things:wall:walls|color#color=
 JoppaWorldBuilder ZoneName IndefiniteArticle - Village Outskirts	some

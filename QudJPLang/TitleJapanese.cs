@@ -171,6 +171,14 @@ namespace QudJPLang
             return result;
         }
 
+        private static readonly Regex PtohRank = new Regex("Osprey|Harrier|Owl|Condor|Strix|Eagle|Rukh", RegexOptions.CultureInvariant);
+
+        private static readonly Dictionary<string, string> PtohBirds = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "Osprey", "ミサゴ" }, { "Harrier", "チュウヒ" }, { "Owl", "フクロウ" }, { "Condor", "コンドル" },
+            { "Strix", "ストリクス" }, { "Eagle", "ワシ" }, { "Rukh", "ルフ" },
+        };
+
         private static string TranslateCore(string t)
         {
             if (Exact.TryGetValue(t, out string ja))
@@ -178,6 +186,11 @@ namespace QudJPLang
                 return ja;
             }
             Match m;
+            // プトーの僕（「プトーの真紅のOsprey」）: 鳥の階級だけが英語で入ってくる
+            if (t.StartsWith("プトーの", StringComparison.Ordinal) && (m = PtohRank.Match(t)).Success)
+            {
+                return t.Substring(0, m.Index) + PtohBirds[m.Value] + t.Substring(m.Index + m.Length);
+            }
             if ((m = Weaver.Match(t)).Success)
             {
                 return "伝説の" + m.Groups[1].Value + "にして名うての織り手";

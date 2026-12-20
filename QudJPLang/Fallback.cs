@@ -1113,6 +1113,15 @@ namespace QudJPLang
             depth++;
             try
             {
+                // 「〇〇 takes 5 damage from …」は原因の表で組み立てる（ほかの型に途中だけ当たるのを防ぐため先に試す）
+                if (line.IndexOf(" damage", StringComparison.Ordinal) > 0)
+                {
+                    string damage = DamageMessage.Translate(line, TranslateName);
+                    if (damage != null)
+                    {
+                        return damage;
+                    }
+                }
                 for (int i = 0; i < list.Count; i++)
                 {
                     Match m = list[i].Pattern.Match(line);

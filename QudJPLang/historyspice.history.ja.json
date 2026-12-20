@@ -1193,7 +1193,7 @@
     "何年も前",
     "時の淵を越えた昔",
     "ムサの実がいつも熟していたころ",
-    "最初の=spice:personNouns.!random=がクッドをさまようより前",
+    "最初の=spice:jaVillage.personNoun.!random=がクッドをさまようより前",
     "レシェフの治世が終わってまもないころ",
     "遠い昔",
     "最初の=^:larvae.!random=が=spice:placeNouns.!random=から這い出したころ"
@@ -2851,7 +2851,7 @@
     "短剣の民",
     "銃の民",
     "鎚矛の民",
-    "=spice:personNouns.!random="
+    "=spice:jaVillage.personNoun.!random="
    ],
    "warriorAdj=": [
     "高潔な",
@@ -3557,12 +3557,12 @@
    "relics": {
     "names=": [
      "=spice:adjectives.!random==spice:elements.$element.nouns.!random=の=spice:itemTypes.$itemType.!random=",
-     "=spice:elements.$element.adjectives.!random==spice:nouns.!random=の=spice:itemTypes.$itemType.!random=",
+     "=spice:elements.$element.adjectives.!random==spice:jaVillage.noun.!random=の=spice:itemTypes.$itemType.!random=",
      "=spice:adjectives.!random==spice:elements.$element.nounsPlural.!random=の=spice:itemTypes.$itemType.!random=",
      "=creature.a.name's==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=",
      "=creature.a.name's|strip==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=",
      "=creature.a.name's|strip==spice:itemTypes.$itemType.!random=",
-     "=spice:nouns.!random=・=spice:nouns.!random="
+     "=spice:jaVillage.noun.!random=・=spice:jaVillage.noun.!random="
     ]
    }
   },
@@ -3874,8 +3874,8 @@
   },
   "villages": {
    "festivalName=": [
-    "=spice:adjectives.!random==spice:nouns.!random=の=spice:commonPhrases.festival.!random=",
-    "=spice:adjectives.!random==spice:nouns.!random==spice:commonPhrases.festival.!random="
+    "=spice:adjectives.!random==spice:jaVillage.noun.!random=の=spice:commonPhrases.festival.!random=",
+    "=spice:adjectives.!random==spice:jaVillage.noun.!random==spice:commonPhrases.festival.!random="
    ],
    "food": {
     "specialDishNames=": [

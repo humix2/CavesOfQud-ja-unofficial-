@@ -1,0 +1,13 @@
+# 墓碑・既定の動詞・農場の名前（語句そのものは tools/gen_village_spice.py）
+# 英語のまま残すもの: 英文の型と照合したり、英語の文法で活用させたりする動詞（disappear / stuck / grabbed / whiz など）。
+# これらは ui-messages.tsv と StuckPatch.cs が、できあがった文を日本語にする
+@Rebekahs tombstone engraving	=spice:tombstones.intro.!random=\n\n=name=\n\nSuccumbed to glotrot.\n\n=stringgamestate:MarkOfDeath=	=spice:tombstones.intro.!random=\n\n=name=\n\nグロットロットに倒れる。\n\n=stringgamestate:MarkOfDeath=
+=subject.An= =subject.verb#ArriveVerb= =subject.to.the.direction=.	=subject.An=が=subject.to.the.direction=現れた。
+@DeployableInfrastructure Default Noun	tech	装置
+@DeployableInfrastructure Default Verb	deploy	設置
+@DeployableInfrastructure TargetPicker Label (with Noun)	=deployVerb|initUpper= =deployNoun|initUpper=	=deployNoun=を=deployVerb=
+@Cookbook Focus Name, not preserve or liquid	=spice:cooking.cookbooks.focalName.!random|plural=	=spice:cooking.cookbooks.focalName.!random=
+@Settlements pig farm name 15%	=spice:commonPhrases.secluded.!random|Article= pig farm	=spice:commonPhrases.secluded.!random=養豚場
+@Settlements starapple farm name 15%	=spice:commonPhrases.secluded.!random|Article= starapple farm	=spice:commonPhrases.secluded.!random=スターアップル農場
+@Settlements Generate Farm Name TitleFinal chance	=article|spaceAfter==prefix|title= =suffix|title=	=prefix==suffix=
+@Settlements Generate Farm Name TitleFinal chance	the =suffix|title= of =article|spaceAfter==prefix=	=prefix==suffix=

@@ -420,6 +420,39 @@
     "働きには報いる",
     "手間賃は払う",
     "骨折りには報いる"
+   ],
+   "rankNumber": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
    ]
   },
   "villages": {
@@ -1005,6 +1038,818 @@
       "この件は誰にも話すな",
       "この会話はなかったことにしてくれ"
      ]
+    }
+   }
+  },
+  "friendOrFoe": {
+   "default": {
+    "hateReasons=": [
+     "彼らの=spice:jaVillage.noun.!random=をあざけった",
+     "大切な家宝を盗んだ",
+     "彼らの指導者をひとり殺した",
+     "彼らの子をひとり食べた",
+     "彼らの信仰に疑いを投げかけた",
+     "彼らをだまして真水を分けさせた",
+     "誰も覚えていない何かをした",
+     "彼らの畑に塩をまいた",
+     "有名な定理を反証した",
+     "彼らの先祖の墓を掘り返した",
+     "彼らの村をひとつ焼き払った",
+     "サイコロ勝負で何度も彼らを打ち負かした",
+     "彼らの野営地に蛇を放った",
+     "有名な詩人をけなした",
+     "彼らの真水に毒を入れた",
+     "彼らの指導者になりすました",
+     "彼らの野営地への襲撃を率いた",
+     "彼らに腐った食事を作った",
+     "下品な冗談を言った",
+     "のろしを上げて彼らの敵に知らせた",
+     "彼らを地元の図書館に入れなかった",
+     "彼らの宝物庫の地図を冒険者に売った",
+     "彼らの果物を食べ尽くした",
+     "彼らの秘密の儀式を盗み聞きした",
+     "彼らのお気に入りのロボットを書き換えた",
+     "ウト・ヤラ・ウクスの祭りを台なしにした",
+     "彼らの指導者をかたどった人形を焼いた",
+     "彼らの仲間に縁起の悪い星占いをした",
+     "月の起源に疑問を投げかけた",
+     "きわめてエントロピックな存在を崇めた"
+    ],
+    "likeReasons=": [
+     "彼らの=spice:jaVillage.noun.!random=をほめたたえた",
+     "彼らに真水を分け与えた",
+     "晩餐の宴で彼らを温かくもてなした",
+     "溺れかけた彼らの子を救った",
+     "彼らの偶像のひとつに似ていた",
+     "埋葬の地の神聖さを敬った",
+     "同じ神々を崇めた",
+     "彼らの指導者の葬儀に参列した",
+     "彼らに対する陰謀を暴いた",
+     "心を打つ詩を書いた",
+     "下品な冗談を言った",
+     "彼らにすばらしい食事を作った",
+     "彼らの仲間に縁起のよい星占いをした",
+     "彼らの戯曲を忠実に翻案した",
+     "彼らの敵にアスファルトを浴びせた",
+     "クロマイク頌歌の意味を説き明かした",
+     "彼らが一番嫌っていたロボットを書き換えた",
+     "至日を熱烈に祝った",
+     "ガラス嵐のさなかに彼らをかくまった"
+    ]
+   },
+   "HEB": {
+    "hateReasons=": [
+     "無理数を発明した",
+     "=spice:adjectives.!random=数を滅ぼした",
+     "夢に見て=dimension=を生み出した",
+     "=spice:jaVillage.noun.!random=という概念を発明した",
+     "=spice:jaVillage.noun.!random=と=spice:jaVillage.noun.!random=の見え方を入れ替えた",
+     "時空の一角をねじ曲げて=spice:history.gospels.EarlySultanate.location.!random=に変えた"
+    ],
+    "likeReasons=": [
+     "無理数を発明した",
+     "=spice:adjectives.!random=数を滅ぼした",
+     "夢に見て=dimension=を生み出した",
+     "=spice:jaVillage.noun.!random=という概念を発明した",
+     "=spice:jaVillage.noun.!random=と=spice:jaVillage.noun.!random=の見え方を入れ替えた",
+     "時空の一角をねじ曲げて=spice:history.gospels.EarlySultanate.location.!random=に変えた"
+    ]
+   }
+  },
+  "tombstones": {
+   "intro=": [
+    "ここに眠る",
+    "安らかに眠れ",
+    "ここに憩う",
+    "亡骸ここに眠る",
+    "亡骸ここに憩う",
+    "追悼",
+    "愛をこめて偲ぶ"
+   ],
+   "genericUrnIntro=": [
+    "追悼",
+    "愛をこめて偲ぶ",
+    "安らかに夢を見よ",
+    "亡骸ここに眠る"
+   ],
+   "barathrumiteUrnIntro=": [
+    "追悼",
+    "愛をこめて偲ぶ",
+    "安らかに夢を見よ",
+    "亡骸ここに眠る"
+   ],
+   "ydFreeholderUrnIntro=": [
+    "友の光のなか、ここに憩う",
+    "友とともに眠れ",
+    "この礁の下に眠る",
+    "われらが自由領の光のもとで夢を見よ",
+    "=^:genericUrnIntro.!random=",
+    "=^:genericUrnIntro.!random=",
+    "=^:genericUrnIntro.!random=",
+    "=^:genericUrnIntro.!random="
+   ],
+   "eaterUrnIntro=": [
+    "ギャウスの光のなか、ここに憩う",
+    "ギャウスに護られ、ここに眠る",
+    "追悼",
+    "ギャウスの光のなかで眠れ",
+    "愛をこめて偲ぶ",
+    "安らかに夢を見よ",
+    "ギャウスの光のなかで夢を見よ"
+   ],
+   "cryptIntroSingular=": [
+    "=maybeFamilyCognomen=ここに憩う",
+    "=maybeFamilyCognomen=ここに眠る",
+    "=maybeFamilyCognomen=この内に眠る",
+    "=maybeFamilyCognomen=この内に憩う",
+    "=maybeFamilyCognomen=ギャウスに護られ、ここに眠る"
+   ],
+   "cryptIntroPlural=": [
+    "=maybeFamilyCognomen=ともにここに憩う",
+    "=maybeFamilyCognomen=ともにここに眠る",
+    "=maybeFamilyCognomen=ともにこの内に眠る",
+    "=maybeFamilyCognomen=ともにこの内に憩う",
+    "=maybeFamilyCognomen=ギャウスに護られ、ともに眠る"
+   ],
+   "cryptPlaque": {
+    "familyTitleSingular=": [
+     "=familyName=",
+     "=familyName=の=spice:commonPhrases.familySingular.!random=",
+     "=familyName=の=spice:commonPhrases.familySingular.!random=",
+     "=familyName=の家族",
+     "=familyName=家"
+    ],
+    "familyTitlePlural=": [
+     "=familyName=の=spice:commonPhrases.familyPlural.!random="
+    ],
+    "tutor": {
+     "cognomenNoun=": "=spice:instancesOf.tutor.!random=",
+     "familyCognomen=": [
+      "=^:cognomenNoun=たち、",
+      "=spice:instancesOf.tutorAdj.!random==^:cognomenNoun=たち、",
+      "=spice:instancesOf.tutorAdj.!random==spice:jaVillage.personNoun.!random=たち、",
+      "=spice:adjectives.!random==^:cognomenNoun=たち、"
+     ],
+     "familyWords=": [
+      "=spice:commonPhrases.wisdom.!random=を求めよ。=shortMarkov=",
+      "=spice:instancesOf.tutorAdj.!random=者だけが知っている。=shortMarkov=",
+      "=spice:commonPhrases.wisdom.!random=、=spice:elements.scholarship.nounsPlural.!random=、そして問い。=shortMarkov=",
+      "問え。=shortMarkov="
+     ]
+    },
+    "warrior": {
+     "cognomenNoun=": "=spice:instancesOf.warrior.!random=",
+     "familyCognomen=": [
+      "=^:cognomenNoun=たち、",
+      "=spice:instancesOf.warriorAdj.!random==^:cognomenNoun=たち、",
+      "=spice:instancesOf.warriorAdj.!random==spice:jaVillage.personNoun.!random=たち、",
+      "=spice:adjectives.!random==^:cognomenNoun=たち、"
+     ],
+     "familyWords=": [
+      "=spice:instancesOf.warriorIdeal.!random=こそすべて。=shortMarkov=",
+      "=spice:instancesOf.warriorFoe.!random==spice:instancesOf.approach.!random=。=shortMarkov=",
+      "=spice:instancesOf.trembleBefore.!random=。=shortMarkov=",
+      "=spice:instancesOf.warriorIdeal.!random=、=spice:elements.might.nounsPlural.!random=、そして勝利。=shortMarkov="
+     ]
+    },
+    "priest": {
+     "cognomenNoun=": "=spice:instancesOf.priest.!random=",
+     "familyCognomen=": [
+      "=^:cognomenNoun=たち、",
+      "=spice:instancesOf.priestAdj.!random==^:cognomenNoun=たち、",
+      "=spice:instancesOf.priestAdj.!random==spice:jaVillage.personNoun.!random=たち、",
+      "=spice:adjectives.!random==^:cognomenNoun=たち、"
+     ],
+     "familyWords=": [
+      "=spice:instancesOf.priestIdeal.!random=とともにあれ。=shortMarkov=",
+      "=spice:instancesOf.bless.!random=。=shortMarkov=",
+      "=spice:jaVillage.noun.!random=を=spice:commonPhrases.love.!random=。=shortMarkov=",
+      "=spice:commonPhrases.prayer.!random=を=spice:commonPhrases.voice.!random=。=shortMarkov="
+     ]
+    },
+    "royal": {
+     "cognomenNoun=": "=spice:instancesOf.kindred.!random=",
+     "familyCognomen=": [
+      "=^:cognomenNoun=たち、",
+      "=spice:instancesOf.royalAdj.!random==^:cognomenNoun=たち、",
+      "=spice:instancesOf.royalAdj.!random==spice:jaVillage.personNoun.!random=たち、",
+      "=spice:adjectives.!random==^:cognomenNoun=たち、"
+     ],
+     "familyWords=": [
+      "われらの=spice:jaVillage.noun.!random=。=shortMarkov=",
+      "われらはここにあり。=shortMarkov=",
+      "=spice:commonPhrases.hark.!random=！=shortMarkov="
+     ]
+    }
+   },
+   "generallyMurdered=": [
+    "=dude.a.name:withTitles|strip=に刺し殺される",
+    "=dude.a.name:withTitles|strip=に手製の刃物で刺される",
+    "=dude.a.name:withTitles|strip=に撃ち殺される",
+    "=dude.a.name:withTitles|strip=に毒を盛られる",
+    "=dude.a.name:withTitles|strip=に崖から突き落とされる",
+    "=dude.a.name:withTitles|strip=にだまされて溶岩の池に飛び込む",
+    "=dude.a.name:withTitles|strip=に湖で溺れさせられる",
+    "=dude.a.name:withTitles|strip=に酸の池へ投げ込まれる"
+   ],
+   "itemDeath1=": [
+    "=item.a.name|strip=をめぐる決闘で命を落とす",
+    "[x3]=item.a.name:asIfKnown|strip=をめぐる決闘で命を落とす",
+    "=item.a.name|strip=を失い、絶望に沈む",
+    "[x3]=item.a.name:asIfKnown|strip=を失い、絶望に沈む"
+   ],
+   "itemDeath2=": [
+    "落ちてきた=item.name:includeAdjunctNoun|strip=に押しつぶされる",
+    "[x3]落ちてきた=item.name:asIfKnown:includeAdjunctNoun|strip=に押しつぶされる",
+    "なくした=item.name:includeAdjunctNoun|strip=を取り戻そうとして崖から落ちる",
+    "[x3]なくした=item.name:asIfKnown:includeAdjunctNoun|strip=を取り戻そうとして崖から落ちる"
+   ],
+   "factionDeath=": [
+    "=faction.the.name=の手で、謎めいた状況のうちに殺される",
+    "=faction.the.name=に生きたまま食われる",
+    "=faction.the.name=に生け贄にされる",
+    "=faction.the.name=をけなしたのち、暗殺される",
+    "=faction.the.name=に腐った食事を作ったのち、殺される",
+    "=faction.the.name=に火あぶりにされる",
+    "=faction.the.name=に崖から投げ落とされる",
+    "=faction.the.name=に生き埋めにされる",
+    "=faction.the.name=から盗んだ報いに、頭を割られる",
+    "=faction.the.name=から盗んだ報いに、刺される",
+    "=faction.the.name=から盗んだ報いに、撃たれる",
+    "=faction.the.name=に料理され、糧となる",
+    "=faction.the.name=にミイラにされる",
+    "=faction.the.name=に細切れにされる",
+    "=faction.the.name=に溶けた蝋を浴びせられる",
+    "=faction.the.name=に八つ裂きにされる"
+   ],
+   "foodDeath=": [
+    "=food.a.name|strip=を喉に詰まらせる",
+    "=food.shortname|strip=を食べすぎる",
+    "=food.shortname|strip=ばかり食べ、栄養失調で死ぬ"
+   ],
+   "tonicDeath1=": [
+    "=tonic.a.name|strip=を飲み込む",
+    "[x3]=tonic.a.name:asIfKnown|strip=を飲み込む",
+    "=tonic.a.name|strip=を過剰に摂取する",
+    "[x3]=tonic.a.name:asIfKnown|strip=を過剰に摂取する",
+    "=tonic.a.name|strip=を誤って口にする",
+    "[x3]=tonic.a.name:asIfKnown|strip=を誤って口にする"
+   ],
+   "tonicDeath2=": [
+    "=tonic.name|strip=を1本打ちすぎる",
+    "[x3]=tonic.name:asIfKnown|strip=を1本打ちすぎる"
+   ],
+   "gasDeath=": [
+    "=gas.a.name|strip=を吸って窒息する",
+    "[x3]=gas.a.name:asIfKnown|strip=を吸って窒息する",
+    "=gas.name:includeAdjunctNoun|strip=のなかで息絶える",
+    "[x3]=gas.name:asIfKnown:includeAdjunctNoun|strip=のなかで息絶える",
+    "=gas.name:includeAdjunctNoun|strip=を吸いすぎる",
+    "[x3]=gas.name:asIfKnown:includeAdjunctNoun|strip=を吸いすぎる",
+    "=gas.name:includeAdjunctNoun|strip=の容器を開けてしまう",
+    "[x3]=gas.name:asIfKnown:includeAdjunctNoun|strip=の容器を開けてしまう"
+   ],
+   "grenadeDeath=": [
+    "=grenade.a.name|strip=の上に座る",
+    "[x3]=grenade.a.name:asIfKnown|strip=の上に座る",
+    "=grenade.a.name|strip=を飲み込む",
+    "[x3]=grenade.a.name:asIfKnown|strip=を飲み込む",
+    "=grenade.a.name|strip=のことを忘れる",
+    "[x3]=grenade.a.name:asIfKnown|strip=のことを忘れる",
+    "=grenade.a.name|strip=をひっくり返す",
+    "[x3]=grenade.a.name:asIfKnown|strip=をひっくり返す"
+   ],
+   "bookDeath1=": [
+    "『=book.name:asIfKnown|strip=』で頭を殴られる",
+    "『=book.name:asIfKnown|strip=』を広めた罪で火あぶりにされる"
+   ],
+   "bookDeath2=": [
+    "『=book.name:asIfKnown|strip=』に取りつかれ、食べることを忘れる"
+   ],
+   "lightDeath=": [
+    "=light.a.name|strip=で焼け死ぬ",
+    "[x3]=light.a.name:asIfKnown|strip=で焼け死ぬ",
+    "=light.a.name|strip=の炎に身を焼かれる",
+    "[x3]=light.a.name:asIfKnown|strip=の炎に身を焼かれる",
+    "=light.a.name|strip=の炎に包まれる",
+    "[x3]=light.a.name:asIfKnown|strip=の炎に包まれる",
+    "=light.a.name|strip=の上で眠り込む",
+    "[x3]=light.a.name:asIfKnown|strip=の上で眠り込む"
+   ],
+   "liquidDeath=": [
+    "毒の入った=liquid.name:includeAdjunctNoun|strip=から飲む",
+    "[x3]毒の入った=liquid.name:asIfKnown:includeAdjunctNoun|strip=から飲む"
+   ],
+   "apeDeath=": [
+    "=ape.a.name:withTitles|strip=の鳴きまねをしすぎる",
+    "[x3]=ape.a.name:withTitles:asIfKnown|strip=の鳴きまねをしすぎる"
+   ],
+   "naturalDeath=": [
+    "老いにより没す",
+    "天寿を全うす"
+   ],
+   "genericDeath=": [
+    "天寿を全うす",
+    "不自然な原因により没す",
+    "謎めいた原因により没す",
+    "形而上学的な原因により没す",
+    "数学的な原因により没す",
+    "化学的な原因により没す",
+    "儀式上の原因により没す",
+    "不明の原因により没す",
+    "マグマ的な原因により没す"
+   ]
+  },
+  "commonPhrases": {
+   "familySingular=": [
+    "一門",
+    "氏族",
+    "家族",
+    "部族"
+   ],
+   "familyPlural=": [
+    "子ら",
+    "民",
+    "親族",
+    "縁者",
+    "末裔"
+   ],
+   "cooking=": [
+    "焼き菓子",
+    "煮物",
+    "蒸し煮",
+    "醸造",
+    "直火焼き",
+    "料理",
+    "発酵食",
+    "揚げ物",
+    "網焼き",
+    "漬物",
+    "あぶり焼き",
+    "焼き物",
+    "蒸し物",
+    "煮込み"
+   ],
+   "recipes=": [
+    "ごちそう",
+    "料理",
+    "コース料理",
+    "郷土料理",
+    "皿",
+    "食べ物",
+    "献立",
+    "食事",
+    "飯",
+    "食卓",
+    "ごった煮",
+    "レシピ",
+    "一皿",
+    "軽食",
+    "食糧",
+    "糧食"
+   ],
+   "entropist=": [
+    "エントロピスト"
+   ],
+   "hunter=": [
+    "追跡者",
+    "暗殺者"
+   ],
+   "secluded=": [
+    "人里離れた",
+    "静かな",
+    "小さな",
+    "遠く離れた"
+   ],
+   "farm=": [
+    "農場",
+    "農園",
+    "屋敷",
+    "畑",
+    "耕地",
+    "地所"
+   ],
+   "starapplefarm=": [
+    "=^:farm.!random=",
+    "果樹園",
+    "木立"
+   ],
+   "pigfarm=": [
+    "=^:farm.!random=",
+    "牧場",
+    "牧草地"
+   ]
+  },
+  "instancesOf": {
+   "warriorIdeal=": [
+    "流血",
+    "勇敢さ",
+    "戦い",
+    "勇気",
+    "猛々しさ",
+    "名誉",
+    "力",
+    "守護",
+    "武勇",
+    "暴力",
+    "戦",
+    "守り手の務め"
+   ],
+   "warriorFoe=": [
+    "敵",
+    "戦い",
+    "死",
+    "死にゆくこと",
+    "仇敵",
+    "宿敵",
+    "不運",
+    "死の定め",
+    "虚空"
+   ],
+   "approach=": [
+    "に近づけ",
+    "に立ち向かえ",
+    "と向き合え",
+    "を迎え撃て",
+    "に挑め",
+    "を取り囲め",
+    "を脅かせ",
+    "に歩み寄れ"
+   ],
+   "trembleBefore=": [
+    "畏れよ",
+    "恐れよ",
+    "おののけ",
+    "身を震わせよ",
+    "遠ざかれ",
+    "ひれ伏せ"
+   ],
+   "priestIdeal=": [
+    "ギャウス",
+    "神性",
+    "信仰",
+    "神",
+    "敬神",
+    "聖性",
+    "敬虔",
+    "徳"
+   ],
+   "forestPlaces=": [
+    "茂み",
+    "谷",
+    "小谷",
+    "林間の空き地",
+    "峡谷",
+    "渓谷",
+    "木立",
+    "草地",
+    "根",
+    "谷間",
+    "森林",
+    "枝垂れ",
+    "森"
+   ],
+   "tar=": [
+    "タール",
+    "アスファルト",
+    "どろどろ",
+    "樹脂",
+    "膠",
+    "タール",
+    "タール"
+   ],
+   "farmyPrefixes=": [
+    "塩の",
+    "遠い",
+    "地の底の",
+    "狭い"
+   ],
+   "starapplefarmyPrefixes=": [
+    "果実の",
+    "リンゴの",
+    "赤い",
+    "甘い",
+    "=^:farmyPrefixes.!random=",
+    "=^:farmyPrefixes.!random=",
+    "=^:farmyPrefixes.!random="
+   ],
+   "pigfarmyPrefixes=": [
+    "泥の",
+    "豚の",
+    "豚鼻の",
+    "=^:farmyPrefixes.!random=",
+    "=^:farmyPrefixes.!random=",
+    "=^:farmyPrefixes.!random="
+   ]
+  },
+  "cooking": {
+   "cookbooks": {
+    "genericName=": [
+     "=spice:jaVillage.noun.!random=の=spice:commonPhrases.cooking.!random=",
+     "=spice:commonPhrases.cooking.!random=と=spice:jaVillage.noun.!random=",
+     "=MARKOVTITLE=",
+     "=^:cookingPrefix.!random==MARKOVTITLE=",
+     "=MARKOVTITLE=",
+     "=^:cookingPrefix.!random==MARKOVTITLE=",
+     "=spice:adjectives.!random==spice:commonPhrases.recipes.!random=",
+     "=spice:adjectives.!random==spice:commonPhrases.recipes.!random=と=spice:commonPhrases.cooking.!random="
+    ],
+    "focalName=": [
+     "=focus=：=spice:jaVillage.noun.!random=の=spice:commonPhrases.cooking.!random=",
+     "=focus=の=spice:jaVillage.noun.!random=",
+     "=focus=を使った=spice:commonPhrases.cooking.!random=",
+     "=focus=：=MARKOVTITLE=",
+     "=focus=：=MARKOVTITLE=",
+     "=focus=：=MARKOVTITLE=",
+     "=focus=を使った=spice:adjectives.!random==spice:commonPhrases.recipes.!random=",
+     "=focus=を使った=spice:adjectives.!random==spice:commonPhrases.recipes.!random=と=spice:commonPhrases.cooking.!random="
+    ],
+    "cookingPrefix=": [
+     "=spice:commonPhrases.cooking.!random=："
+    ]
+   }
+  },
+  "extradimensional": {
+   "cultForms=": [
+    "=cultSymbol=の=spice:commonPhrases.cult.!random="
+   ],
+   "dimensionNames=": [
+    "=spice:colors.!random==^:realm.!random=",
+    "=spice:metals.!random==^:realm.!random=",
+    "=spice:colors.!random==^:void.!random=",
+    "=spice:metals.!random==^:void.!random=",
+    "=dimensionSymbol=の=^:realm.!random=",
+    "=dimensionSymbol=の=^:void.!random=",
+    "=^:vacuous.!random==spice:geometricPatterns.!random=",
+    "=^:vacuous.!random==spice:2Dshapes.!random=",
+    "=^:vacuous.!random==spice:3Dshapes.!random=",
+    "=^:vacuous.!random==spice:geometricPatterns.!random=",
+    "=^:immense.!random==spice:geometricPatterns.!random=",
+    "=^:immense.!random==spice:2Dshapes.!random=",
+    "=^:immense.!random==spice:3Dshapes.!random=",
+    "=spice:bigNumbers.!random=",
+    "=spice:bigNumbers.!random=",
+    "=spice:bigNumbers.!random="
+   ],
+   "realm=": [
+    "領域",
+    "天球",
+    "地帯",
+    "領土",
+    "領国",
+    "軌道",
+    "平面",
+    "広がり",
+    "単位",
+    "量",
+    "半径",
+    "空間",
+    "度数",
+    "階層"
+   ],
+   "void=": [
+    "虚空",
+    "冥界",
+    "真空",
+    "虚無",
+    "零",
+    "深淵",
+    "裂け目",
+    "亀裂",
+    "湾",
+    "隙間",
+    "空隙",
+    "胎",
+    "無",
+    "分裂"
+   ],
+   "vacuous=": [
+    "うつろな",
+    "空いた",
+    "空洞の",
+    "不毛の",
+    "青ざめた",
+    "しみひとつない",
+    "白紙の",
+    "からっぽの",
+    "平凡な",
+    "わびしい",
+    "死んだ",
+    "平坦な",
+    "動かぬ",
+    "見捨てられた"
+   ],
+   "immense=": [
+    "巨大な",
+    "広大な",
+    "永遠の",
+    "果てしない",
+    "無限の"
+   ],
+   "Beguiling=": [
+    "魅惑の=cult=",
+    "愛の=cult="
+   ],
+   "Burgeoning=": [
+    "青々とした=cult=",
+    "植物の相の=cult="
+   ],
+   "Clairvoyance=": [
+    "すべてを見通す=cult=",
+    "眼の=cult="
+   ],
+   "Confusion=": [
+    "エントロピーの=cult=",
+    "混沌の=cult="
+   ],
+   "Cryokinesis=": [
+    "極寒の=cult=",
+    "冬の相の=cult="
+   ],
+   "Domination=": [
+    "専制の=cult="
+   ],
+   "Disintegration=": [
+    "=^:void.!random=の相の=cult="
+   ],
+   "Ego Projection=": [
+    "アストラルの=cult=",
+    "星幽体投射の=cult="
+   ],
+   "Force Bubble=": [
+    "隠された=cult=",
+    "失われた=cult="
+   ],
+   "Force Wall=": [
+    "ばらばらの=cult=",
+    "分かたれし=cult="
+   ],
+   "Light Manipulation=": [
+    "輝ける=cult=",
+    "光の=cult="
+   ],
+   "Mass Mind=": [
+    "統合された=cult=",
+    "一なる相の=cult="
+   ],
+   "Mental Mirror=": [
+    "二つの顔の=cult=",
+    "並行の=cult="
+   ],
+   "Precognition=": [
+    "以前の=cult=",
+    "神託の=cult="
+   ],
+   "Psychometry=": [
+    "クロームと真鍮の=cult=",
+    "回路の迷路の=cult="
+   ],
+   "Pyrokinesis=": [
+    "熱に浮かされた=cult=",
+    "炎の相の=cult="
+   ],
+   "Spacetime Vortex=": [
+    "旅する=cult=",
+    "宇宙の=cult=",
+    "扉の=cult="
+   ],
+   "Stunning Force=": [
+    "荒々しき=cult=",
+    "慣性の相の=cult="
+   ],
+   "Sunder Mind=": [
+    "大脳の=cult=",
+    "精神の=cult="
+   ],
+   "Syphon Vim=": [
+    "吸血の=cult=",
+    "夢魔の=cult="
+   ],
+   "Teleportation=": [
+    "ここでありそこである=cult=",
+    "もつれし=cult="
+   ],
+   "Teleport Other=": [
+    "移り気な=cult=",
+    "気まぐれな=cult="
+   ],
+   "Time Dilation=": [
+    "今とあの時の=cult=",
+    "不死の=cult="
+   ],
+   "Temporal Fugue=": [
+    "多なる=cult=",
+    "人気の=cult="
+   ]
+  },
+  "seekers": {
+   "title=": [
+    "=spice:colors.!random==rank=",
+    "=spice:colors.!random=衣の=rank=",
+    "=spice:metals.!random==rank=",
+    "第=spice:jaVillage.rankNumber.!random=階の=rank=",
+    "=spice:anatomicalLocation.!random==rank=",
+    "サイキックの=spice:2Dshapes.!random=の=rank=",
+    "サイキックの=spice:3Dshapes.!random=の=rank=",
+    "=spice:geometricPatterns.!random=の=rank=",
+    "=rank=にして=spice:commonPhrases.scion.!random=",
+    "=spice:metals.!random=板に=spice:commonPhrases.stamped.!random==rank=",
+    "=rank=にして=spice:commonPhrases.ghost.!random=",
+    "=rank=にして=spice:commonPhrases.spouse.!random=",
+    "=spice:commonPhrases.bodyOfWater.!random=の=rank=",
+    "=spice:instancesOf.illness.!random=をもたらす=rank=",
+    "=spice:instancesOf.forestPlaces.!random=の=rank="
+   ]
+  },
+  "advertisements": {
+   "merchants=": [
+    "来たれ！\n\n=mapnote.location=。",
+    "最高の品は=mapnote.text|initLower|colorSafe=にあり。\n\n行き先は=mapnote.location=。",
+    "最上の品をお求めなら、=mapnote.text|initLower|colorSafe=へ。\n\n場所は=mapnote.location=。"
+   ]
+  },
+  "satellitePower": {
+   "occlusionReasons=": [
+    "軌道上の残骸",
+    "ガラス嵐",
+    "鳥の群れ",
+    "酸性雨",
+    "漂流膜",
+    "正体不明の異常"
+   ]
+  },
+  "history": {
+   "regions": {
+    "terrain": {
+     "Hills": {
+      "creatureRegionAdjective=": [
+       "丘の",
+       "塚の",
+       "太陽の",
+       "石の",
+       "岩の",
+       "小山の"
+      ],
+      "creatureRegionNoun=": [
+       "石灰食らい",
+       "丘の住人",
+       "日に焼かれし者",
+       "石食らい",
+       "丘の子"
+      ],
+      "creatureAlteredLocale=": [
+       "丘陵"
+      ],
+      "creatureAlteredCast=": [
+       "石のような風合い"
+      ]
+     },
+     "DesertCanyon": {
+      "creatureRegionAdjective=": [
+       "峡谷の",
+       "海溝の",
+       "谷の",
+       "崖の",
+       "渓谷の"
+      ],
+      "creatureRegionNoun=": [
+       "渓谷の住人",
+       "頁岩食らい",
+       "崖の子",
+       "斜面の者",
+       "浸食者"
+      ],
+      "creatureAlteredLocale=": [
+       "峡谷"
+      ],
+      "creatureAlteredCast=": [
+       "頁岩のような風合い"
+      ]
+     },
+     "Saltmarsh": {
+      "creatureRegionAdjective=": [
+       "沼の",
+       "塩水の",
+       "睡蓮の",
+       "空き地の",
+       "泥の",
+       "塩の水の",
+       "菅の"
+      ],
+      "creatureRegionNoun=": [
+       "沼の住人",
+       "塩水に忍ぶ者",
+       "睡蓮食らい",
+       "沼食らい",
+       "泥食らい"
+      ],
+      "creatureAlteredLocale=": [
+       "沼地"
+      ],
+      "creatureAlteredCast=": [
+       "塩水めいた風合い"
+      ]
+     }
     }
    }
   }

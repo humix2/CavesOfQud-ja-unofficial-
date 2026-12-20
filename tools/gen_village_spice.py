@@ -286,6 +286,38 @@ FRAG = {
         "to slake my greed": "欲を満たすために",
         "to snarl at meaninglessly": "意味もなくうなりかけるために",
     },
+    # 子どもの生き物を真似た話し方（Lallated）で、せりふの前後に挟まる声。カンマ区切りは「どれか1つ」
+    "YounglingNoise": {
+        "*beep*": "*ピー*",
+        "*boop*": "*プー*",
+        "*bleat*": "*メェ*",
+        "*blub*": "*ブクブク*",
+        "*bthp*": "*ブブッ*",
+        "*bzzz*": "*ブーン*",
+        "*chirp*": "*ピヨピヨ*",
+        "*click*": "*カチッ*",
+        "*croak*": "*ゲロゲロ*",
+        "*growl*": "*ウゥー*",
+        "*heh*": "*ヘヘ*",
+        "*heheh*": "*ヘヘヘ*",
+        "*heheheh*": "*ヘヘヘヘ*",
+        "*hoot*": "*ホー*",
+        "*mew*": "*ミャー*",
+        "*prrrup*": "*プルルッ*",
+        "*rrrraaah*": "*ガアァァ*",
+        "*rrraah*": "*ガアァ*",
+        "*rrah*": "*ガァ*",
+        "*shloop*": "*ズルッ*",
+        "*slither*": "*ズルズル*",
+        "*squeak*": "*キーキー*",
+        "*squish*": "*グチュ*",
+        "*spurt*": "*ピュッ*",
+        "*ssss*": "*シューッ*",
+        "*sway*": "*ユラユラ*",
+        "*undulate*": "*うねうね*",
+        "*whine*": "*クーン*",
+        "*xxxff*": "*ズズッ*",
+    },
 }
 
 
@@ -687,6 +719,244 @@ QUESTS = {
 }
 
 
+# ---------------------------------------------------------------- 好かれる・嫌われる理由（friendOrFoe）
+# 「…（理由: 〇〇）」「…は〇〇ことにより、…に敬われる」の〇〇に入る。過去の出来事を「〜した」で書く
+#（生き物ごとの StaticLikeReason・StaticHateReason と同じ形）
+NOUN = j("noun")
+PNOUN = j("personNoun")
+ADJ = "=spice:adjectives.!random="
+MARKOV = "=shortMarkov="
+
+HATE = [
+    "彼らの%sをあざけった" % NOUN, "大切な家宝を盗んだ", "彼らの指導者をひとり殺した", "彼らの子をひとり食べた",
+    "彼らの信仰に疑いを投げかけた", "彼らをだまして真水を分けさせた", "誰も覚えていない何かをした", "彼らの畑に塩をまいた",
+    "有名な定理を反証した", "彼らの先祖の墓を掘り返した", "彼らの村をひとつ焼き払った", "サイコロ勝負で何度も彼らを打ち負かした",
+    "彼らの野営地に蛇を放った", "有名な詩人をけなした", "彼らの真水に毒を入れた", "彼らの指導者になりすました",
+    "彼らの野営地への襲撃を率いた", "彼らに腐った食事を作った", "下品な冗談を言った", "のろしを上げて彼らの敵に知らせた",
+    "彼らを地元の図書館に入れなかった", "彼らの宝物庫の地図を冒険者に売った", "彼らの果物を食べ尽くした",
+    "彼らの秘密の儀式を盗み聞きした", "彼らのお気に入りのロボットを書き換えた", "ウト・ヤラ・ウクスの祭りを台なしにした",
+    "彼らの指導者をかたどった人形を焼いた", "彼らの仲間に縁起の悪い星占いをした", "月の起源に疑問を投げかけた",
+    "きわめてエントロピックな存在を崇めた",
+]
+LIKE = [
+    "彼らの%sをほめたたえた" % NOUN, "彼らに真水を分け与えた", "晩餐の宴で彼らを温かくもてなした", "溺れかけた彼らの子を救った",
+    "彼らの偶像のひとつに似ていた", "埋葬の地の神聖さを敬った", "同じ神々を崇めた", "彼らの指導者の葬儀に参列した",
+    "彼らに対する陰謀を暴いた", "心を打つ詩を書いた", "下品な冗談を言った", "彼らにすばらしい食事を作った",
+    "彼らの仲間に縁起のよい星占いをした", "彼らの戯曲を忠実に翻案した", "彼らの敵にアスファルトを浴びせた",
+    "クロマイク頌歌の意味を説き明かした", "彼らが一番嫌っていたロボットを書き換えた", "至日を熱烈に祝った",
+    "ガラス嵐のさなかに彼らをかくまった",
+]
+HEB = [
+    "無理数を発明した", "%s数を滅ぼした" % ADJ, "夢に見て=dimension=を生み出した", "%sという概念を発明した" % NOUN,
+    "%sと%sの見え方を入れ替えた" % (NOUN, NOUN), "時空の一角をねじ曲げて=spice:history.gospels.EarlySultanate.location.!random=に変えた",
+]
+REASONS = {"default": {"hateReasons=": HATE, "likeReasons=": LIKE}, "HEB": {"hateReasons=": HEB, "likeReasons=": HEB}}
+
+# ---------------------------------------------------------------- 墓碑・骨壺・納骨堂の銘板（tombstones）
+# 墓碑は「前書き／名前／死因」の3段。前書きは名前の上に来るので、言い切りの形にする
+URN = ["追悼", "愛をこめて偲ぶ", "安らかに夢を見よ", "亡骸ここに眠る"]
+
+
+def known(name, texts):
+    """[x3] は3倍の重み。ゲームと同じく、正体の分かった名前（asIfKnown）のほうを出やすくする"""
+    out = []
+    for t in texts:
+        out.append(t % ("=%s=" % name[0]))
+        out.append("[x3]" + t % ("=%s=" % name[1]))
+    return out
+
+
+def article(key):
+    return ("%s.a.name|strip" % key, "%s.a.name:asIfKnown|strip" % key)
+
+
+def adjunct(key):
+    return ("%s.name:includeAdjunctNoun|strip" % key, "%s.name:asIfKnown:includeAdjunctNoun|strip" % key)
+
+
+def caste(noun, adj, words):
+    return {
+        "cognomenNoun=": "=spice:instancesOf.%s.!random=" % noun,
+        "familyCognomen=": ["=^:cognomenNoun=たち、", "=spice:instancesOf.%s.!random==^:cognomenNoun=たち、" % adj,
+                            "=spice:instancesOf.%s.!random=%sたち、" % (adj, PNOUN), "%s=^:cognomenNoun=たち、" % ADJ],
+        "familyWords=": [w + MARKOV for w in words],
+    }
+
+
+FACTION = "=faction.the.name="
+DUDE = "=dude.a.name:withTitles|strip="
+BOOK = "=book.name:asIfKnown|strip="
+TOMBSTONES = {
+    "intro=": ["ここに眠る", "安らかに眠れ", "ここに憩う", "亡骸ここに眠る", "亡骸ここに憩う", "追悼", "愛をこめて偲ぶ"],
+    "genericUrnIntro=": URN,
+    "barathrumiteUrnIntro=": URN,
+    "ydFreeholderUrnIntro=": ["友の光のなか、ここに憩う", "友とともに眠れ", "この礁の下に眠る", "われらが自由領の光のもとで夢を見よ"]
+                             + ["=^:genericUrnIntro.!random="] * 4,
+    "eaterUrnIntro=": ["ギャウスの光のなか、ここに憩う", "ギャウスに護られ、ここに眠る", "追悼", "ギャウスの光のなかで眠れ",
+                       "愛をこめて偲ぶ", "安らかに夢を見よ", "ギャウスの光のなかで夢を見よ"],
+    "cryptIntroSingular=": ["=maybeFamilyCognomen=ここに憩う", "=maybeFamilyCognomen=ここに眠る", "=maybeFamilyCognomen=この内に眠る",
+                            "=maybeFamilyCognomen=この内に憩う", "=maybeFamilyCognomen=ギャウスに護られ、ここに眠る"],
+    "cryptIntroPlural=": ["=maybeFamilyCognomen=ともにここに憩う", "=maybeFamilyCognomen=ともにここに眠る",
+                          "=maybeFamilyCognomen=ともにこの内に眠る", "=maybeFamilyCognomen=ともにこの内に憩う",
+                          "=maybeFamilyCognomen=ギャウスに護られ、ともに眠る"],
+    "cryptPlaque": {
+        "familyTitleSingular=": ["=familyName=", "=familyName=の=spice:commonPhrases.familySingular.!random=",
+                                 "=familyName=の=spice:commonPhrases.familySingular.!random=", "=familyName=の家族", "=familyName=家"],
+        "familyTitlePlural=": ["=familyName=の=spice:commonPhrases.familyPlural.!random="],
+        "tutor": caste("tutor", "tutorAdj", ["=spice:commonPhrases.wisdom.!random=を求めよ。", "=spice:instancesOf.tutorAdj.!random=者だけが知っている。",
+                       "=spice:commonPhrases.wisdom.!random=、=spice:elements.scholarship.nounsPlural.!random=、そして問い。", "問え。"]),
+        "warrior": caste("warrior", "warriorAdj", ["=spice:instancesOf.warriorIdeal.!random=こそすべて。",
+                         "=spice:instancesOf.warriorFoe.!random==spice:instancesOf.approach.!random=。",
+                         "=spice:instancesOf.trembleBefore.!random=。",
+                         "=spice:instancesOf.warriorIdeal.!random=、=spice:elements.might.nounsPlural.!random=、そして勝利。"]),
+        "priest": caste("priest", "priestAdj", ["=spice:instancesOf.priestIdeal.!random=とともにあれ。", "=spice:instancesOf.bless.!random=。",
+                        "%sを=spice:commonPhrases.love.!random=。" % NOUN,
+                        "=spice:commonPhrases.prayer.!random=を=spice:commonPhrases.voice.!random=。"]),
+        "royal": caste("kindred", "royalAdj", ["われらの%s。" % NOUN, "われらはここにあり。", "=spice:commonPhrases.hark.!random=！"]),
+    },
+    "generallyMurdered=": [DUDE + t for t in ("に刺し殺される", "に手製の刃物で刺される", "に撃ち殺される", "に毒を盛られる", "に崖から突き落とされる",
+                           "にだまされて溶岩の池に飛び込む", "に湖で溺れさせられる", "に酸の池へ投げ込まれる")],
+    "itemDeath1=": known(article("item"), ["%sをめぐる決闘で命を落とす", "%sを失い、絶望に沈む"]),
+    "itemDeath2=": known(adjunct("item"), ["落ちてきた%sに押しつぶされる", "なくした%sを取り戻そうとして崖から落ちる"]),
+    "factionDeath=": [FACTION + t for t in (
+        "の手で、謎めいた状況のうちに殺される", "に生きたまま食われる", "に生け贄にされる", "をけなしたのち、暗殺される",
+        "に腐った食事を作ったのち、殺される", "に火あぶりにされる", "に崖から投げ落とされる", "に生き埋めにされる",
+        "から盗んだ報いに、頭を割られる", "から盗んだ報いに、刺される", "から盗んだ報いに、撃たれる", "に料理され、糧となる",
+        "にミイラにされる", "に細切れにされる", "に溶けた蝋を浴びせられる", "に八つ裂きにされる")],
+    "foodDeath=": ["=food.a.name|strip=を喉に詰まらせる", "=food.shortname|strip=を食べすぎる", "=food.shortname|strip=ばかり食べ、栄養失調で死ぬ"],
+    "tonicDeath1=": known(article("tonic"), ["%sを飲み込む", "%sを過剰に摂取する", "%sを誤って口にする"]),
+    "tonicDeath2=": known(("tonic.name|strip", "tonic.name:asIfKnown|strip"), ["%sを1本打ちすぎる"]),
+    "gasDeath=": known(article("gas"), ["%sを吸って窒息する"])
+                 + known(adjunct("gas"), ["%sのなかで息絶える", "%sを吸いすぎる", "%sの容器を開けてしまう"]),
+    "grenadeDeath=": known(article("grenade"), ["%sの上に座る", "%sを飲み込む", "%sのことを忘れる", "%sをひっくり返す"]),
+    "bookDeath1=": ["『%s』で頭を殴られる" % BOOK, "『%s』を広めた罪で火あぶりにされる" % BOOK],
+    "bookDeath2=": ["『%s』に取りつかれ、食べることを忘れる" % BOOK],
+    "lightDeath=": known(article("light"), ["%sで焼け死ぬ", "%sの炎に身を焼かれる", "%sの炎に包まれる", "%sの上で眠り込む"]),
+    "liquidDeath=": known(adjunct("liquid"), ["毒の入った%sから飲む"]),
+    "apeDeath=": known(("ape.a.name:withTitles|strip", "ape.a.name:withTitles:asIfKnown|strip"), ["%sの鳴きまねをしすぎる"]),
+    "naturalDeath=": ["老いにより没す", "天寿を全うす"],
+    "genericDeath=": ["天寿を全うす"] + [t + "原因により没す" for t in ("不自然な", "謎めいた", "形而上学的な", "数学的な", "化学的な", "儀式上の", "不明の", "マグマ的な")],
+}
+
+# ---------------------------------------------------------------- 墓碑・料理書・農場の名前が引く共通の語句
+COMMON = {
+    "familySingular=": ["一門", "氏族", "家族", "部族"],
+    "familyPlural=": ["子ら", "民", "親族", "縁者", "末裔"],
+    "cooking=": ["焼き菓子", "煮物", "蒸し煮", "醸造", "直火焼き", "料理", "発酵食", "揚げ物", "網焼き", "漬物", "あぶり焼き", "焼き物", "蒸し物", "煮込み"],
+    "recipes=": ["ごちそう", "料理", "コース料理", "郷土料理", "皿", "食べ物", "献立", "食事", "飯", "食卓", "ごった煮", "レシピ", "一皿", "軽食", "食糧", "糧食"],
+    "entropist=": ["エントロピスト"],
+    "hunter=": ["追跡者", "暗殺者"],
+    "secluded=": ["人里離れた", "静かな", "小さな", "遠く離れた"],
+    "farm=": ["農場", "農園", "屋敷", "畑", "耕地", "地所"],
+    "starapplefarm=": ["=^:farm.!random=", "果樹園", "木立"],
+    "pigfarm=": ["=^:farm.!random=", "牧場", "牧草地"],
+}
+INSTANCES = {
+    "warriorIdeal=": ["流血", "勇敢さ", "戦い", "勇気", "猛々しさ", "名誉", "力", "守護", "武勇", "暴力", "戦", "守り手の務め"],
+    "warriorFoe=": ["敵", "戦い", "死", "死にゆくこと", "仇敵", "宿敵", "不運", "死の定め", "虚空"],
+    "approach=": ["に近づけ", "に立ち向かえ", "と向き合え", "を迎え撃て", "に挑め", "を取り囲め", "を脅かせ", "に歩み寄れ"],
+    "trembleBefore=": ["畏れよ", "恐れよ", "おののけ", "身を震わせよ", "遠ざかれ", "ひれ伏せ"],
+    "priestIdeal=": ["ギャウス", "神性", "信仰", "神", "敬神", "聖性", "敬虔", "徳"],
+    "forestPlaces=": ["茂み", "谷", "小谷", "林間の空き地", "峡谷", "渓谷", "木立", "草地", "根", "谷間", "森林", "枝垂れ", "森"],
+    "tar=": ["タール", "アスファルト", "どろどろ", "樹脂", "膠", "タール", "タール"],
+    "farmyPrefixes=": ["塩の", "遠い", "地の底の", "狭い"],
+    "starapplefarmyPrefixes=": ["果実の", "リンゴの", "赤い", "甘い"] + ["=^:farmyPrefixes.!random="] * 3,
+    "pigfarmyPrefixes=": ["泥の", "豚の", "豚鼻の"] + ["=^:farmyPrefixes.!random="] * 3,
+}
+
+# ---------------------------------------------------------------- 料理書の名前（cooking.cookbooks）
+COOKING = "=spice:commonPhrases.cooking.!random="
+RECIPES = "=spice:commonPhrases.recipes.!random="
+COOKBOOKS = {
+    "genericName=": ["%sの%s" % (NOUN, COOKING), "%sと%s" % (COOKING, NOUN)]
+                    + ["=MARKOVTITLE=", "=^:cookingPrefix.!random==MARKOVTITLE="] * 2
+                    + [ADJ + RECIPES, "%s%sと%s" % (ADJ, RECIPES, COOKING)],
+    "focalName=": ["=focus=：%sの%s" % (NOUN, COOKING), "=focus=の%s" % NOUN, "=focus=を使った" + COOKING] + ["=focus=：=MARKOVTITLE="] * 3
+                  + ["=focus=を使った" + ADJ + RECIPES, "=focus=を使った%s%sと%s" % (ADJ, RECIPES, COOKING)],
+    "cookingPrefix=": [COOKING + "："],
+}
+
+# ---------------------------------------------------------------- 別の次元と、その教団（extradimensional）
+CULT = "=cult="
+COLOR, METAL = "=spice:colors.!random=", "=spice:metals.!random="
+PLACES = ["=spice:geometricPatterns.!random=", "=spice:2Dshapes.!random=", "=spice:3Dshapes.!random="]
+EXTRADIMENSIONAL = {
+    "cultForms=": ["=cultSymbol=の=spice:commonPhrases.cult.!random="],
+    "dimensionNames=": [c + "=^:%s.!random=" % k for k in ("realm", "void") for c in (COLOR, METAL)]
+                       + ["=dimensionSymbol=の=^:%s.!random=" % k for k in ("realm", "void")]
+                       + ["=^:vacuous.!random=" + x for x in PLACES + PLACES[:1]] + ["=^:immense.!random=" + x for x in PLACES]
+                       + ["=spice:bigNumbers.!random="] * 3,
+    "realm=": ["領域", "天球", "地帯", "領土", "領国", "軌道", "平面", "広がり", "単位", "量", "半径", "空間", "度数", "階層"],
+    "void=": ["虚空", "冥界", "真空", "虚無", "零", "深淵", "裂け目", "亀裂", "湾", "隙間", "空隙", "胎", "無", "分裂"],
+    "vacuous=": ["うつろな", "空いた", "空洞の", "不毛の", "青ざめた", "しみひとつない", "白紙の", "からっぽの", "平凡な", "わびしい", "死んだ", "平坦な", "動かぬ", "見捨てられた"],
+    "immense=": ["巨大な", "広大な", "永遠の", "果てしない", "無限の"],
+}
+EXTRADIMENSIONAL.update({k + "=": [t.replace("X", CULT) for t in v] for k, v in {
+    "Beguiling": ["魅惑のX", "愛のX"], "Burgeoning": ["青々としたX", "植物の相のX"], "Clairvoyance": ["すべてを見通すX", "眼のX"],
+    "Confusion": ["エントロピーのX", "混沌のX"], "Cryokinesis": ["極寒のX", "冬の相のX"], "Domination": ["専制のX"],
+    "Disintegration": ["=^:void.!random=の相のX"], "Ego Projection": ["アストラルのX", "星幽体投射のX"], "Force Bubble": ["隠されたX", "失われたX"],
+    "Force Wall": ["ばらばらのX", "分かたれしX"], "Light Manipulation": ["輝けるX", "光のX"], "Mass Mind": ["統合されたX", "一なる相のX"],
+    "Mental Mirror": ["二つの顔のX", "並行のX"], "Precognition": ["以前のX", "神託のX"], "Psychometry": ["クロームと真鍮のX", "回路の迷路のX"],
+    "Pyrokinesis": ["熱に浮かされたX", "炎の相のX"], "Spacetime Vortex": ["旅するX", "宇宙のX", "扉のX"],
+    "Stunning Force": ["荒々しきX", "慣性の相のX"], "Sunder Mind": ["大脳のX", "精神のX"], "Syphon Vim": ["吸血のX", "夢魔のX"],
+    "Teleportation": ["ここでありそこであるX", "もつれしX"], "Teleport Other": ["移り気なX", "気まぐれなX"],
+    "Time Dilation": ["今とあの時のX", "不死のX"], "Temporal Fugue": ["多なるX", "人気のX"]}.items()})
+
+# ---------------------------------------------------------------- プトーの僕の肩書き（「プトーの」に続く）
+RANK = "=rank="
+SEEKERS = [
+    COLOR + RANK, COLOR + "衣の" + RANK, METAL + RANK, "第%s階の%s" % (j("rankNumber"), RANK), "=spice:anatomicalLocation.!random=" + RANK,
+    "サイキックの=spice:2Dshapes.!random=の" + RANK, "サイキックの=spice:3Dshapes.!random=の" + RANK, "=spice:geometricPatterns.!random=の" + RANK,
+    RANK + "にして=spice:commonPhrases.scion.!random=", METAL + "板に=spice:commonPhrases.stamped.!random=" + RANK,
+    RANK + "にして=spice:commonPhrases.ghost.!random=", RANK + "にして=spice:commonPhrases.spouse.!random=",
+    "=spice:commonPhrases.bodyOfWater.!random=の" + RANK, "=spice:instancesOf.illness.!random=をもたらす" + RANK,
+    "=spice:instancesOf.forestPlaces.!random=の" + RANK,
+]
+JA["rankNumber"] = [str(n) for n in range(0, 31)]
+
+# ---------------------------------------------------------------- 商人の広告・衛星電力が届かない理由・その土地の姿の生き物
+NOTE, AT = "=mapnote.text|initLower|colorSafe=", "=mapnote.location="
+ADS = ["来たれ！\n\n%s。" % AT, "最高の品は%sにあり。\n\n行き先は%s。" % (NOTE, AT), "最上の品をお求めなら、%sへ。\n\n場所は%s。" % (NOTE, AT)]
+OCCLUSION = ["軌道上の残骸", "ガラス嵐", "鳥の群れ", "酸性雨", "漂流膜", "正体不明の異常"]
+
+
+def region(adj, noun, locale, cast):
+    return {"creatureRegionAdjective=": adj, "creatureRegionNoun=": noun, "creatureAlteredLocale=": [locale], "creatureAlteredCast=": [cast]}
+
+
+REGIONS = {
+    "Hills": region(["丘の", "塚の", "太陽の", "石の", "岩の", "小山の"], ["石灰食らい", "丘の住人", "日に焼かれし者", "石食らい", "丘の子"], "丘陵", "石のような風合い"),
+    "DesertCanyon": region(["峡谷の", "海溝の", "谷の", "崖の", "渓谷の"], ["渓谷の住人", "頁岩食らい", "崖の子", "斜面の者", "浸食者"], "峡谷", "頁岩のような風合い"),
+    "Saltmarsh": region(["沼の", "塩水の", "睡蓮の", "空き地の", "泥の", "塩の水の", "菅の"], ["沼の住人", "塩水に忍ぶ者", "睡蓮食らい", "沼食らい", "泥食らい"], "沼地", "塩水めいた風合い"),
+}
+
+
+PHRASES = {
+    "friendOrFoe": REASONS,
+    "tombstones": TOMBSTONES,
+    "commonPhrases": COMMON,
+    "instancesOf": INSTANCES,
+    "cooking": {"cookbooks": COOKBOOKS},
+    "extradimensional": EXTRADIMENSIONAL,
+    "seekers": {"title=": SEEKERS},
+    "advertisements": {"merchants=": ADS},
+    "satellitePower": {"occlusionReasons=": OCCLUSION},
+    "history": {"regions": {"terrain": REGIONS}},
+}
+
+
+def check_keys(spice, over, path=""):
+    """上書きする語句の名前が、すべてゲームの HistorySpice.jsonc に実在するか（綴り違いを防ぐ）"""
+    bad = []
+    for k, v in over.items():
+        name = k.rstrip("=")
+        if name not in spice:
+            bad.append("ゲームに無い語句: %s.%s" % (path, name))
+        elif isinstance(v, dict) and not k.endswith("="):
+            bad += check_keys(spice[name], v, path + "." + name)
+    return bad
+
+
 def check_quests():
     """文字列テーブルの型（英文の ID と、日本語の訳）が引く quests の語句が、すべて日本語にあるか"""
     t = open(os.path.join(GAME, "Base", "ExampleLanguage", "Strings.example.xml"), encoding="utf-8").read()
@@ -714,7 +984,7 @@ def check_terrains(spice):
 def main():
     spice = load_spice()
     frags, missing = gen_fragments()
-    missing = sorted(missing) + check_terrains(spice) + check_quests()
+    missing = sorted(missing) + check_terrains(spice) + check_quests() + check_keys(spice, PHRASES)
     if missing:
         print("\n".join(missing))
         sys.exit(1)
@@ -727,6 +997,7 @@ def main():
             "proverbsCoda=": [PROVERBS[k] for k in CODA_KEYS],
             "gossip": GOSSIP,
             "quests": QUESTS,
+            **PHRASES,
         },
     }
     with open(OUT_JSON, "w", encoding="utf-8", newline="\n") as f:
