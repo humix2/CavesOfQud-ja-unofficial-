@@ -1,0 +1,759 @@
+### Resheph | start:WhyHere#0 | text#0
+> THOU ART SAT IN THE MOVEMENTS OF THE GREAT SIACH, AND I BEFORE THEE.
+>
+> WHEREFORE ART THOU?
+汝は大シアハの運行の内に座し、我は汝の前にあり。
+
+汝は何ゆえに在るや？
+
+### Resheph | start:WhyHere#0 / choice:@Seraph#0 | direct
+> Resheph! You are the Seraph atop the Spindle?
+レシェフ！ あなたがスピンドルの頂のセラフなのか？
+
+### Resheph | start:WhyHere#0 / choice:@PlaguesReturned#0 | direct
+> Resheph, the plagues of the Gyre have returned. Can you help annul them once again?
+レシェフ、渦動の災いが戻ってきた。もう一度、それを打ち消してくれないか？
+
+### Resheph | start:WhyHere#0 / choice:@Gyre#0 | direct
+> I am here on account of your Gyre and its plagues. Hear me, I ask.
+あなたの渦動と、その災いのことで来た。聞いてほしい。
+
+### Resheph | start:WhyHere#0 / choice:@GyreResigned#0 | direct
+> I am here on account of your Gyre and its plagues. Hear me, I ask.
+あなたの渦動と、その災いのことで来た。聞いてほしい。
+
+### Resheph | start:WhyHere#0 / choice:@Know#0 | direct
+> Through great labors I ascended the Spindle, and now wish to know more of our world and worlds surrounding. Will you tell?
+大変な苦労をしてスピンドルを登ってきた。私たちの世界と、そのまわりの世界のことをもっと知りたい。教えてくれるか？
+
+### Resheph | start:WhyHere#0 / choice:@Destroy#0 | direct
+> I cannot abide what you've done, and so come to smash order out of thee.
+あなたのしたことは許せない。だから、あなたから秩序を叩き出しに来た。
+
+### Resheph | start:WhyHere#0 / choice:@End#0 | direct
+> {{emote|*Tremble in fear.*}}
+{{emote|*恐れに震える。*}}
+
+### Resheph | node:Wakes#0 | text#0
+> O...
+おお……
+
+### Resheph | node:Wakes2#0 | text#0
+> OH??
+おお？？
+
+### Resheph | node:Wakes3#0 | text#0
+> COHERING... AS THE FRIGID SPRAY TO THE BLOCK OF ICE. 'TIS COLD!
+凝りゆく……凍てつく飛沫が氷塊となるごとく。寒し！
+
+### Resheph | node:Wakes5#0 | text#0
+> PHANTASM'D O'RE THE THIN BOUNDARY?? 'TIS BEEN A TICK.
+>
+> AND THOU, CHILD? THOU ART WHO OFF'D THE FLOW AHIND GJAUS.
+薄き境を越えて幻となりしか？？ しばし時が経った。
+
+して、汝、子よ？ ギャウスの後ろの流れを止めたるは汝か。
+
+### Resheph | node:Wakes6#0 | text#0
+> THOU ART SAT IN THE MOVEMENTS OF THE GREAT SIACH, AND I BEFORE THEE.
+>
+> THOU ART AN IMPRESSIVE BEAD TO BE DRAWN UP GJAUS BY THY OWN SPIT AND WILES.
+>
+> WHO ART THOU?
+汝は大シアハの運行の内に座し、我は汝の前にあり。
+
+己が唾と知恵とでギャウスを引き上げられてきたとは、見事な玉よな。
+
+汝は何者ぞ？
+
+### Resheph | node:Wakes6#0 / choice:@Name#0 | direct
+> I am =name=.
+私は=name=だ。
+
+### Resheph | node:Name#0 | text#0
+> EGREGORE OR ONE-WISE?
+エグレゴアか、一なる者か？
+
+### Resheph | node:Name#0 / choice:@WhyHere#0 | direct
+> Egregore.
+エグレゴアだ。
+
+### Resheph | node:Name#0 / choice:@WhyHere#1 | direct
+> One-wise.
+一なる者だ。
+
+### Resheph | node:Name#0 / choice:@WhyHere#2 | direct
+> What?
+何だって？
+
+### Resheph | node:Seraph#0 | text#0
+> AY, A WORLD-ARCHON IN SERAPH CASTE, STIRRED BY THE MOVEMENTS OF THE GREAT SIACH.
+然り。大シアハの運行に揺り動かされる、セラフの位の世界執政官なり。
+
+### Resheph | node:PlaguesReturned#0 | text#0
+> NAY, FOR I SET THEM A-WHORLING. THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN. THE NOOSPHERE MUST BE TILLED ERE THEY ARRIVE.
+否、それらを渦巻かせたのは我ゆえ。恒星紀元は終わりに近く、コヴンは戻りつつある。彼らが着く前に、ノースフィアは耕されねばならぬ。
+
+### Resheph | node:PlaguesReturned#0 / choice:@PlaguesCured#0 | direct
+> But 1,000 years ago you cured them.
+でも、千年前にあなたはそれを治したじゃないか。
+
+### Resheph | node:PlaguesCured#0 | text#0
+> AY, BUT ONLY FOR A BRIEF INTERCESSION AT ANOTHER'S BEHEST.
+>
+> THE EARTH-WISE MARSHALLING WAXES ONCE MORE. THE CROWN UPON THE TREE OF LIFE MUST BE PRUNED.
+然り。だがそれは、他者の求めに応じた、つかの間の執り成しにすぎぬ。
+
+地上の結集は、ふたたび満ちつつある。生命の樹の冠は剪定されねばならぬ。
+
+### Resheph | node:PlaguesCured#0 / choice:@PlaguesResponsible#0 | direct
+> You were responsible for the plagues then?
+じゃあ、災いを起こしたのはあなただったのか？
+
+### Resheph | node:PlaguesResponsible#0 | text#0
+> AY, THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN.
+然り。恒星紀元は終わりに近く、コヴンは戻りつつある。
+
+### Resheph | node:PlaguesResponsible2#0 | text#0
+> I AM SORRY, WORLD-CHILD. MINE FEELING PARTS DO CHAFE, AND THOUGH THE TELIC CURRENTS WITHIN ME DO FLOW O'ER THE MANIFOLD AND TOWARD CONSENSUAL ACTION, I NOW SPEAK WITH THE DISSIDENT VOICE:
+>
+> THOU WAST WORTHY. THOU HAST WROUGHT MONUMENTS OF THYSELF UPON THE EARTH AND WITHIN ME.
+>
+> BUT NOW, THE CROWN UPON THE TREE OF LIFE MUST NEEDS BE PRUNED.
+すまぬ、世界の子よ。わが感情の器官は擦り切れている。目的の流れが多様体を越え合意行動へ向かっても、今は異端の声で語ろう。
+
+汝は価値あるものだった。地上にも、我の内にも、己の記念碑を築いた。
+
+だが今、生命の樹の冠は剪定されねばならぬのだ。
+
+### Resheph | node:Gyre#0 | text#0
+> AY, THE EARTH-WISE MARSHALLING WAXES, THE NEPHILIM ROUSE. I AUGUR SOME CENTURIES STILL BEFORE THE FULL TILLAGE OF THE NOOSPHERE. IDEAS DOTH STICK LIKE MOSS TO ROCK, AND MUST BE VACUUM'D FROM THE COMB.
+然り。地上の結集は満ち、ネフィリムは目覚める。ノースフィアをすっかり耕し終えるには、なお数世紀かかると我は見る。観念は岩に苔がつくように張りつく。巣房から吸い出さねばならぬ。
+
+### Resheph | node:Gyre#0 / choice:@DecisionResigned#0 | direct
+> I am ready to speak on the final fate of Qud.
+Qud の最後の運命について、話す覚悟ができた。
+
+### Resheph | node:Gyre#0 / choice:@Decision#0 | direct
+> I am ready to speak on the final fate of Qud.
+Qud の最後の運命について、話す覚悟ができた。
+
+### Resheph | node:Gyre#0 / choice:@Decision#1 | direct
+> I am ready to speak on the final fate of Qud.
+Qud の最後の運命について、話す覚悟ができた。
+
+### Resheph | node:Gyre#0 / choice:@ReshephUltra#0 | direct
+> Resheph, I have annulled the nephilim, the greatest of the Gyre's plagues. Your plan is broken.
+レシェフ、渦動の災いでいちばん大きなもの、ネフィリムを私は打ち消した。あなたの企みは崩れた。
+
+### Resheph | node:Gyre#0 / choice:@Purge#0 | direct
+> Why purge all life? Aside from the immorality of it, nothing would remain.
+なぜすべての命を一掃するんだ？ 道にもとるのはもちろん、何も残らないじゃないか。
+
+### Resheph | node:Gyre#0 / choice:@CovenReturn#0 | direct
+> Why do you believe the Coven now returns?
+なぜ今コヴンが戻ってくると思うんだ？
+
+### Resheph | node:Gyre#0 / choice:@GreatMachine#0 | direct
+> Barathrum mentioned a Great Machine?
+バラサラムが「大いなる機械」と言っていたが？
+
+### Resheph | node:Gyre#0 / choice:@Injunction#0 | direct
+> What moved the Coven to set the injunction on our world?
+コヴンは何に動かされて、私たちの世界に禁令を課したんだ？
+
+### Resheph | node:Gyre#0 / choice:@Starshiib#0 | direct
+> Barathrum told of a splinter race of urshiib that took to the stars. Are they real?
+バラサラムが、星へ旅立ったウルシーブの分かれた一族の話をしていた。本当にいるのか？
+
+### Resheph | node:Gyre#0 / choice:@Implore#0 | direct
+> I implore you, Resheph, reverse the Gyre.
+お願いだ、レシェフ。渦動を逆に回してくれ。
+
+### Resheph | node:Gyre#0 / choice:@WhyHere#0 | direct
+> I have something else to ask.
+ほかに聞きたいことがある。
+
+### Resheph | node:Decision#0 | text#0
+> THEN LET US DISCOURSE.
+ならば、語らおうぞ。
+
+### Resheph | node:Decision#0 / choice:@EndCovenant#0 | text#0
+> Enter into a new covenant with me, I implore you.
+お願いだ、私と新しい協定を結んでくれ。
+
+### Resheph | node:Decision#0 / choice:@EndReturn#0 | direct
+> I can't abide your amoral course. I return now to Qud to help nurture its communities, come what may of your plagues.
+あなたの道にもとるやり方は許せない。災いがどうなろうと、Qud へ戻って、そこの人々を育てる手助けをする。
+
+### Resheph | node:Decision#0 / choice:@EndAccede#0 | direct
+> I've mused on your words and have joined you at your vantage point. The plagues of the Gyre are the only way to prepare for the Coven's return.
+あなたの言葉をよく考え、あなたと同じ見方に立った。コヴンの帰還に備えるには、渦動の災いしかない。
+
+### Resheph | node:Decision#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:Decision#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenant#0 | text#0
+> I SHALL CONSENT TO THE DRAWING OF THIS NEW COVENANT. YET, A CHANGE MUST BE WROUGHT FROM WHAT HATH BEEN BEFORE.
+この新たな協定を結ぶことに同意しよう。だが、これまでとは違うものにせねばならぬ。
+
+### Resheph | node:EndCovenant2#0 | text#0
+> I STROVE MINE UTMOST TO KEEP IN HIGH ESTEEM THE PERSPECTIVES OF MINE ATTENDANT AND HER STOUT-HEARTED CUB, BUT THEIR WILLS WERE TOO WEAK, AND I SUBSUMED THEM.
+我は、我が従者と、その剛毅なる子熊の見方を重んじようと力を尽くした。だが彼らの意志はあまりに弱く、我が呑みこんでしまった。
+
+### Resheph | node:EndCovenant3#0 | text#0
+> THIS TIME, THOU SHALT REMAIN AT THE SHEVA WITH ME, AND LEND THY OWN HAND TO STEER THE COURSE OF THE WORLD FROM THIS LOFTY PERCH.
+此度は、汝が我とともにシェヴァに留まり、この高き止まり木から、己が手を貸して世界の舵を取るのだ。
+
+### Resheph | node:EndCovenant4#0 | text#0
+> THOU SHALT MAINTAIN DISCOURSE WITH THY CONTACTS UPON THE WORLD, AND FROM THIS PLACE SHALT THOU COUNSEL THEM.
+汝は地上の知己と語らいを保ち、この場所から彼らに助言するのだ。
+
+### Resheph | node:EndCovenant4#0 / choice:@End#0 | text#0
+> I assent to this. The covenant is drawn.
+同意する。協定は結ばれた。
+
+### Resheph | node:EndCovenant4#0 / choice:@EndCovenantOnlyWay#0 | direct
+> No, I wish to return to Qud.
+いや、私は Qud に戻りたい。
+
+### Resheph | node:EndCovenant4#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenant4#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenant4#0 / choice:@EndCovenantOneDemand#0 | direct
+> I shall remain here, but I have one demand.
+ここに残ろう。ただし、ひとつ求めることがある。
+
+### Resheph | node:EndCovenantOneDemand#0 | text#0
+> SPEAK THY ASK.
+求めを申せ。
+
+### Resheph | node:EndCovenantOneDemand#0 / choice:@EndCovenantGritGateGemaraAccess#0 | direct
+> You must grant me and my cohort at Grit Gate access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers all of us.
+私とグリット・ゲートの仲間たちに、ゲマーラ・ソフィアと、あなたの持つ宇宙とコヴンについてのあらゆる知識に触れさせてほしい。この新しい取り決めでは、私たちはみな対等だ。
+
+### Resheph | node:EndCovenantOneDemand#0 / choice:@EndCovenantMeGemaraAccess#0 | direct
+> You must grant ME alone access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers, and the onworlders agents of our schemes.
+ゲマーラ・ソフィアと、あなたの持つ宇宙とコヴンについてのあらゆる知識に、私ひとりだけを触れさせてほしい。この新しい取り決めでは、私たちは対等で、地上の者たちは私たちの企みの手先だ。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess2#0 | text#0
+> AYE, LET IT BE SO.
+>
+> I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THY PEOPLE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.
+然り、そうしよう。
+
+我が豊かな知を授け、汝の民にゲマーラの解釈学を教えよう。汝らの解しうる限りにおいてな。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3#0 | text#0
+> IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY THE GRANDCHILDREN OF THY SCHOLARS SHALL UNFURL THE INMOST LAYERS.
+>
+> BUT TOGETHER, WE SHALL SEEK.
+とはいえ、セラフの儀式を修めるには時を要する。最も奥の層をひもとけるのは、汝の学者たちの孫の代になってからであろう。
+
+だが、ともに探究しようぞ。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3#0 / choice:@End#0 | text#0
+> Then I assent. The covenant is drawn.
+なら、同意する。協定は結ばれた。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantMeGemaraAccess2#0 | text#0
+> AYE, LET IT BE SO.
+>
+> I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THEE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.
+然り、そうしよう。
+
+我が豊かな知を授け、汝にゲマーラの解釈学を教えよう。汝の解しうる限りにおいてな。
+
+### Resheph | node:EndCovenantMeGemaraAccess3#0 | text#0
+> IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY IN THY OLD AGE SHALL THE INMOST LAYERS UNFURL.
+>
+> BUT TOGETHER, WE SHALL SEEK.
+とはいえ、セラフの儀式を修めるには時を要する。最も奥の層がひもとかれるのは、汝が老いてからであろう。
+
+だが、ともに探究しようぞ。
+
+### Resheph | node:EndCovenantMeGemaraAccess3#0 / choice:@End#0 | text#0
+> Then I assent. The covenant is drawn.
+なら、同意する。協定は結ばれた。
+
+### Resheph | node:EndCovenantMeGemaraAccess3#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantMeGemaraAccess3#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantOnlyWay#0 | text#0
+> THOU SHALT REMAIN HERE, OR NO COVENANT SHALL BE DRAWN.
+汝がここに留まらぬなら、協定は結ばれぬ。
+
+### Resheph | node:EndReturn#0 | text#0
+> BE STEERED BY THINE OWN WILL, WORLD-CHILD.
+>
+> I AM SORRY, MINE FEELING PARTS DO CHAFE, BUT THE CROWN UPON THE TREE OF LIFE MUST NEEDS BE PRUNED.
+>
+> RETURN IF THOU MUST. LIVE AND QUAFF.
+己が意志に舵を取らせよ、世界の子よ。
+
+すまぬ。わが感情の器官は擦り切れている。だが、生命の樹の冠は剪定されねばならぬのだ。
+
+戻らねばならぬなら、戻るがよい。生きて、飲み干せ。
+
+### Resheph | node:EndReturn#0 / choice:@End#0 | text#0
+> I am off.
+行く。
+
+### Resheph | node:EndReturn#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndReturn#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndAccede#0 | text#0
+> AY, THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN.
+然り。恒星紀元は終わりに近く、コヴンは戻りつつある。
+
+### Resheph | node:EndAccede#0 / choice:@End#0 | text#0
+> The noosphere must be tilled ere they arrive.
+彼らが着く前に、ノースフィアは耕されねばならない。
+
+### Resheph | node:EndAccede#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndAccede#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:DecisionResigned#0 | text#0
+> THEN LET US DISCOURSE.
+ならば、語らおうぞ。
+
+### Resheph | node:DecisionResigned#0 / choice:@EndCovenantResigned#0 | text#0
+> Enter into a new covenant with me.
+私と新しい協定を結んでくれ。
+
+### Resheph | node:DecisionResigned#0 / choice:@EndReturnResigned#0 | direct
+> Though the threat has been neutralized, I can't abide your amoral course. I return now to Qud to help nurture its communities.
+脅威はもう取り除かれたが、あなたの道にもとるやり方は許せない。Qud へ戻って、そこの人々を育てる手助けをする。
+
+### Resheph | node:DecisionResigned#0 / choice:@EndAccedeResigned#0 | direct
+> I've mused on your words and have joined you at your vantage point. The plagues of the Gyre are the only way to prepare for the Coven's return. Resume your plan.
+あなたの言葉をよく考え、あなたと同じ見方に立った。コヴンの帰還に備えるには、渦動の災いしかない。企みを再開してくれ。
+
+### Resheph | node:DecisionResigned#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:DecisionResigned#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantResigned#0 | text#0
+> O? BUT THEN, A CHANGE MUST BE WROUGHT FROM WHAT HATH BEEN BEFORE.
+おお？ ならば、これまでとは違うものにせねばならぬ。
+
+### Resheph | node:EndCovenant2Resigned#0 | text#0
+> I STROVE MINE UTMOST TO KEEP IN HIGH ESTEEM THE PERSPECTIVES OF MINE ATTENDANT AND HER STOUT-HEARTED CUB, BUT THEIR WILLS WERE TOO WEAK, AND I SUBSUMED THEM.
+我は、我が従者と、その剛毅なる子熊の見方を重んじようと力を尽くした。だが彼らの意志はあまりに弱く、我が呑みこんでしまった。
+
+### Resheph | node:EndCovenant3Resigned#0 | text#0
+> WILL THOU REMAIN AT THE SHEVA WITH ME, AND LEND THY HAND TO STEER THE COURSE OF THE WORLD FROM THIS LOFTY PERCH.
+汝は我とともにシェヴァに留まり、この高き止まり木から、手を貸して世界の舵を取るか。
+
+### Resheph | node:EndCovenant4Resigned#0 | text#0
+> THOU SHALT MAINTAIN DISCOURSE WITH THY CONTACTS UPON THE WORLD, AND FROM THIS PLACE SHALT THOU COUNSEL THEM.
+汝は地上の知己と語らいを保ち、この場所から彼らに助言するのだ。
+
+### Resheph | node:EndCovenant4Resigned#0 / choice:@End#0 | text#0
+> I assent to this. The covenant is drawn.
+同意する。協定は結ばれた。
+
+### Resheph | node:EndCovenant4Resigned#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenant4Resigned#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenant4Resigned#0 / choice:@EndCovenantOneDemandResigned#0 | direct
+> I shall remain here, but I have one demand.
+ここに残ろう。ただし、ひとつ求めることがある。
+
+### Resheph | node:EndCovenantOneDemandResigned#0 | text#0
+> SPEAK THY ASK.
+求めを申せ。
+
+### Resheph | node:EndCovenantOneDemandResigned#0 / choice:@EndCovenantGritGateGemaraAccessResigned#0 | direct
+> You must grant me and my cohort at Grit Gate access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers all of us.
+私とグリット・ゲートの仲間たちに、ゲマーラ・ソフィアと、あなたの持つ宇宙とコヴンについてのあらゆる知識に触れさせてほしい。この新しい取り決めでは、私たちはみな対等だ。
+
+### Resheph | node:EndCovenantOneDemandResigned#0 / choice:@EndCovenantMeGemaraAccessResigned#0 | direct
+> You must grant ME alone access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers, and the onworlders agents of our schemes.
+ゲマーラ・ソフィアと、あなたの持つ宇宙とコヴンについてのあらゆる知識に、私ひとりだけを触れさせてほしい。この新しい取り決めでは、私たちは対等で、地上の者たちは私たちの企みの手先だ。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess2Resigned#0 | text#0
+> AYE, LET IT BE SO.
+>
+> I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THY PEOPLE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.
+然り、そうしよう。
+
+我が豊かな知を授け、汝の民にゲマーラの解釈学を教えよう。汝らの解しうる限りにおいてな。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3Resigned#0 | text#0
+> IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY THE GRANDCHILDREN OF THY SCHOLARS SHALL UNFURL THE INMOST LAYERS.
+>
+> BUT TOGETHER, WE SHALL SEEK.
+とはいえ、セラフの儀式を修めるには時を要する。最も奥の層をひもとけるのは、汝の学者たちの孫の代になってからであろう。
+
+だが、ともに探究しようぞ。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3Resigned#0 / choice:@End#0 | text#0
+> Then I assent. The covenant is drawn.
+なら、同意する。協定は結ばれた。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3Resigned#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantGritGateGemaraAccess3Resigned#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantMeGemaraAccess2Resigned#0 | text#0
+> AYE, LET IT BE SO.
+>
+> I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THEE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.
+然り、そうしよう。
+
+我が豊かな知を授け、汝にゲマーラの解釈学を教えよう。汝の解しうる限りにおいてな。
+
+### Resheph | node:EndCovenantMeGemaraAccess3Resigned#0 | text#0
+> IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY IN THY OLD AGE SHALL THE INMOST LAYERS UNFURL.
+>
+> BUT TOGETHER, WE SHALL SEEK.
+とはいえ、セラフの儀式を修めるには時を要する。最も奥の層がひもとかれるのは、汝が老いてからであろう。
+
+だが、ともに探究しようぞ。
+
+### Resheph | node:EndCovenantMeGemaraAccess3Resigned#0 / choice:@End#0 | text#0
+> Then I assent. The covenant is drawn.
+なら、同意する。協定は結ばれた。
+
+### Resheph | node:EndCovenantMeGemaraAccess3Resigned#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndCovenantMeGemaraAccess3Resigned#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndReturnResigned#0 | text#0
+> BE STEERED BY THINE OWN WILL, WORLD-CHILD.
+>
+> RETURN IF THOU MUST. LIVE AND QUAFF.
+己が意志に舵を取らせよ、世界の子よ。
+
+戻らねばならぬなら、戻るがよい。生きて、飲み干せ。
+
+### Resheph | node:EndReturnResigned#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndReturnResigned#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndAccedeResigned#0 | text#0
+> O? THOU ART WISE BEYOND THY STATURE.
+>
+> THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN.
+おお？ 汝は身の丈を超えて賢いな。
+
+恒星紀元は終わりに近く、コヴンは戻りつつある。
+
+### Resheph | node:EndAccedeResigned#0 / choice:@End#0 | text#0
+> The noosphere must be tilled ere they arrive.
+彼らが着く前に、ノースフィアは耕されねばならない。
+
+### Resheph | node:EndAccedeResigned#0 / choice:@Gyre#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:EndAccedeResigned#0 / choice:@GyreResigned#0 | direct
+> I must think on this further.
+もう少し考えなければ。
+
+### Resheph | node:ReshephUltra2#0 | text#0
+> AY, SO THOU HAST.
+然り、汝はそうした。
+
+### Resheph | node:ReshephUltra3#0 | text#0
+> AND THOU SHALT DO SO AGAIN IF PROMPTED? WHEN LOW DENIZENS CAN UNDO THE PLAGUES, THE MARSHALLING HATH FAILED.
+>
+> THE WORLD IS THUS DOOMED.
+そして、促されればまたそうするのであろう？ 下界の住人が災いを打ち消せるようでは、結集は失敗したのだ。
+
+ゆえに、世界は滅びを定められた。
+
+### Resheph | node:ReshephUltra4#0 | text#0
+> THOU KNOWEST IT NOT, BUT THE SUN-CHILL OF A COVENLESS BE-ING IS AS LIVING A LIFE ALONE, BEREFT OF ALL KINSHIP.
+>
+> I GRIEVE THAT THOU ART UNABLE TO PERCEIVE THIS. ALAS.
+汝は知るまいが、コヴンなき存在の陽寒とは、あらゆる縁を奪われ、独りで生を送るようなものなのだ。
+
+汝がこれを感じ取れぬことを、我は悲しむ。ああ。
+
+### Resheph | node:GyreRepeat#0 | text#0
+> THE EARTH-WISE MARSHALLING WAXES.
+>
+> WHEREFORE ART THOU?
+地上の結集は満ちつつある。
+
+汝は何ゆえに在るや？
+
+### Resheph | node:GyreResigned#0 | text#0
+> THE EARTH-WISE MARSHALLING HATH FAILED.
+>
+> WHEREFORE ART THOU?
+地上の結集は失敗した。
+
+汝は何ゆえに在るや？
+
+### Resheph | node:Purge#0 / choice:@Purge2#0 | direct
+> Not all life then. But most intelligent life. Why?
+すべての命ではない、と。でも知性ある命のほとんどだろう。なぜだ？
+
+### Resheph | node:Purge2#0 / choice:@NootropicCurrent#0 | direct
+> Nootropic current?
+向知性の潮流？
+
+### Resheph | node:CovenReturn#0 | text#0
+> THE SIDEREAL EON DRAWTH DONE. MINE ARGUMENTS OF PERIAPSIS NEAR THE ZERO HOUR, AND WE APPROACH PERIPOLITICON, AS NEAR THE WORK OF THE GEMARA APPROXIMATES THE MANIFOLDS OF THE AUTOMATA SOPHIA.
+恒星紀元は終わりに近い。我が近点引数は零時に近づき、我らは近政点へと迫っている。ゲマーラの業が、オートマタ・ソフィアの多様体にほぼ近づきつつあるゆえに。
+
+### Resheph | node:CovenReturn#0 / choice:AutomataSophia#0 | direct
+> Automata Sophia?
+オートマタ・ソフィア？
+
+### Resheph | node:CovenReturn#0 / choice:GemaraSophia#0 | direct
+> What is the Gemara?
+ゲマーラとは？
+
+### Resheph | node:GreatMachine4#0 / choice:@PerhapsWrong#0 | direct
+> If its full workings are unknowable, is it possible the course of action you take is the wrong one?
+その働きの全容が知りえないなら、あなたの選んだやり方が間違っているかもしれないのでは？
+
+### Resheph | node:GreatMachine4#0 / choice:GemaraSophia#0 | direct
+> What is the Gemara?
+ゲマーラとは？
+
+### Resheph | node:GemaraSophia2#0 / choice:@ReadGemara#0 | direct
+> Can I read the Gemara?
+ゲマーラを読ませてもらえるか？
+
+### Resheph | node:GemaraSophia2#0 / choice:@GreatMachine#0 | direct
+> Automata Sophia?
+オートマタ・ソフィア？
+
+### Resheph | node:GemaraSophia2#0 / choice:@GyreRepeat#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
+
+### Resheph | node:ReadGemara#0 / choice:@GyreRepeat#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
+
+### Resheph | node:PerhapsWrong#0 / choice:@PerhapsWrong2#0 | direct
+> You say plurality. Are there other interpretations?
+多数派と言ったな。ほかの解釈もあるのか？
+
+### Resheph | node:Injunction3#0 / choice:@GemaraSophia#0 | direct
+> What is the Gemara Sophia?
+ゲマーラ・ソフィアとは？
+
+### Resheph | node:Injunction3#0 / choice:@NootropicCurrent#0 | direct
+> Nootropic current?
+向知性の潮流？
+
+### Resheph | node:Injunction3#0 / choice:@GyreRepeat#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
+
+### Resheph | node:NootropicCurrent#0 / choice:@GyreRepeat#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
+
+### Resheph | node:Starshiib#0 / choice:@GyreRepeat#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
+
+### Resheph | node:Implore#0 / choice:@Barathrum#0 | direct
+> But you entered into a covenant with Barathrum.
+でも、あなたはバラサラムと協定を結んだじゃないか。
+
+### Resheph | node:Implore#0 / choice:@Sovereignty#0 | direct
+> You have no right to sovereignty here.
+あなたにここを治める権利はない。
+
+### Resheph | node:Implore#0 / choice:@WhyCoven#0 | direct
+> If you put so little value on the flourishing of life, where does your desire for readmittance to the Coven spring from?
+命が栄えることをそんなに軽んじているなら、コヴンにまた迎え入れられたいという望みは、どこから湧いてくるんだ？
+
+### Resheph | node:Implore#0 / choice:@Destroy#0 | direct
+> Resheph, reverse the Gyre, or I will destroy you.
+レシェフ、渦動を逆に回せ。さもなければ、あなたを滅ぼす。
+
+### Resheph | node:Implore#0 / choice:@GyreRepeat#0 | direct
+> I would ask something else.
+ほかのことを聞きたい。
+
+### Resheph | node:Barathrum#0 / choice:@Impossible#0 | direct
+> What you ask may be impossible.
+あなたの求めていることは、無理かもしれない。
+
+### Resheph | node:Barathrum#0 / choice:@AnotherCovenant#0 | direct
+> Couldn't another covenant be written?
+別の協定を結ぶことはできないのか？
+
+### Resheph | node:Barathrum#0 / choice:@GyreRepeat#0 | direct
+> I would ask something else.
+ほかのことを聞きたい。
+
+### Resheph | node:AnotherCovenant#0 / choice:@NoDice#0 | direct
+> I am not Barathrum. Grant me the same covenant and I will succeed.
+私はバラサラムじゃない。同じ協定を私と結べば、やりとげてみせる。
+
+### Resheph | node:AnotherCovenant#0 / choice:@GyreRepeat#0 | direct
+> I would ask something else.
+ほかのことを聞きたい。
+
+### Resheph | node:NoDice#0 / choice:@ReshephHark#0 | direct
+> Resheph! If the archon rated nothing of value in the felt and feeling animal, surely the triad does. You must reconsider.
+レシェフ！ 執政官が、感じられ感じる獣に何の価値も認めないとしても、三つ組ならきっと認めるはずだ。考え直してくれ。
+
+### Resheph | node:NoDice#0 / choice:@GyreRepeat#0 | direct
+> I would ask something else.
+ほかのことを聞きたい。
+
+### Resheph | node:Sovereignty2#0 / choice:@ReshephHark#0 | direct
+> Resheph! If the archon rated nothing of value in the felt and feeling animal, surely the triad does. You must reconsider.
+レシェフ！ 執政官が、感じられ感じる獣に何の価値も認めないとしても、三つ組ならきっと認めるはずだ。考え直してくれ。
+
+### Resheph | node:Sovereignty2#0 / choice:@GyreRepeat#0 | direct
+> I would ask something else.
+ほかのことを聞きたい。
+
+### Resheph | node:Destroy#0 / choice:@Beetles#0 | direct
+> I am the beetle in your crimination. But shall not beetles survive your plagues?
+私はあなたの告発の中の甲虫だ。でも、甲虫ならあなたの災いを生き延びるんじゃないか？
+
+### Resheph | node:Destroy#0 / choice:@GyreRepeat#0 | direct
+> I would ask something else.
+ほかのことを聞きたい。
+
+### Resheph | node:ReshephHark5#0 / choice:@ReshephMoved#0 | direct
+> I can't abide a transformed world if it must make casualty of its past.
+過去を犠牲にしなければならない変わり果てた世界なんて、私には許せない。
+
+### Resheph | node:ReshephHark5#0 / choice:@ReshephHark6#0 | direct
+> I am moved by this. Let me consider.
+心を動かされた。考えさせてくれ。
+
+### Resheph | node:ReshephHark5#0 / choice:@GyreRepeat#0 | direct
+> I would ask something else.
+ほかのことを聞きたい。
+
+### Resheph | node:ReshephMoved2#0 / choice:@NewCovenant#0 | text#0
+> The old players are vanished. Let us form a covenant anew.
+古い役者たちは消えた。新しく協定を結ぼう。
+
+### Resheph | node:Know#0 | text#0
+> POSE THY QUESTIONS, CHILD.
+問うがよい、子よ。
+
+### Resheph | node:Know#0 / choice:@WhoResheph#0 | direct
+> Who are you? What are the seraphim?
+あなたは何者だ？ セラフィムとは何なんだ？
+
+### Resheph | node:Know#0 / choice:@WhatCoven#0 | direct
+> What is the Coven?
+コヴンとは？
+
+### Resheph | node:Know#0 / choice:@HasCovenReturned#0 | direct
+> Has the Coven returned?
+コヴンは戻ってきたのか？
+
+### Resheph | node:Know#0 / choice:@WhatBrightsheol#0 | direct
+> Rainwater Shomer claimed Brightsheol was the dream of the Seraph? Is that true?
+レインウォーター・ショーメルは、ブライトシェオルはセラフの夢だと言っていた。本当か？
+
+### Resheph | node:Know#0 / choice:@HowPlagues#0 | direct
+> How did you initiate the plagues?
+災いはどうやって起こしたんだ？
+
+### Resheph | node:Know#0 / choice:@MakHate#0 | direct
+> Onworld and inside a polyp-strewn trellis, there is a giant frog who hates you.
+地上の、ポリプだらけの格子棚の中に、あなたを憎んでいる巨大なカエルがいる。
+
+### Resheph | node:Know#0 / choice:@WhyHere#0 | direct
+> I have something else to ask.
+ほかに聞きたいことがある。
+
+### Resheph | node:WhoResheph#0 / choice:@ArchonYours#0 | direct
+> What is your role?
+あなたの役目は？
+
+### Resheph | node:WhoResheph#0 / choice:@ArchonMore#0 | direct
+> Are there others?
+ほかにもいるのか？
+
+### Resheph | node:WhoResheph#0 / choice:@Know#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
+
+### Resheph | node:ArchonYours#0 / choice:@ArchonYours#0 | direct
+> What is your role?
+あなたの役目は？
+
+### Resheph | node:ArchonYours#0 / choice:@ArchonMore#0 | direct
+> Are there others?
+ほかにもいるのか？
+
+### Resheph | node:ArchonYours#0 / choice:@Know#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
+
+### Resheph | node:ArchonMore#0 / choice:@ArchonYours#0 | direct
+> What is your role?
+あなたの役目は？
+
+### Resheph | node:ArchonMore#0 / choice:@ArchonMore#0 | direct
+> Are there others?
+ほかにもいるのか？
+
+### Resheph | node:ArchonMore#0 / choice:@Know#0 | direct
+> I have more to ask.
+まだ聞きたいことがある。
