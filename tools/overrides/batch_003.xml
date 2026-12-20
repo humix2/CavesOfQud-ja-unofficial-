@@ -185,7 +185,7 @@
   <string Context="Container Has Nothing, Confirm Store" ID="There's nothing =preposition= that. Would you like to store an item?">中には何もない。アイテムを入れますか？</string>
   <string Context="Converation GiveReshephSecret XP popup" ID="You gain {{C|=xp=}} XP.">{{C|=xp=}} XPを獲得した。</string>
   <string Context="Conversation Choice - End tag" ID="{{K|[End]}}">{{K|[終了]}}</string>
-  <string Context="Conversation GlotrotFilter" ID="=GlotrotWord=.">=GlotrotWord=。</string>
+  <string Context="Conversation GlotrotFilter" ID="=GlotrotWord=.">んんんんんん……。</string>
   <string Context="Conversation BuildGolem Tag" ID="{{W|[Build Golem]}}">{{W|[ゴーレムを作る]}}</string>
   <string Context="Conversation Globals - begin trade option" ID="{{g|[begin trade]}}">{{g|[取引を始める]}}</string>
   <string Context="Conversation GiveArtifact Tag" ID="{{g|[give artifact]}}">{{g|[アーティファクトを渡す]}}</string>

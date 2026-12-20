@@ -14,6 +14,15 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
+def allow_ja_possessive(row):
+    """所有格 (.+?)'s を日本語の「の」にも合わせる。
+    ゲームが組み立てる所有格は GrammarPatches.cs が「ヒルの」の形にするので、's だけでは拾えない"""
+    pattern, tab, ja = row.partition("\t")
+    for tail in ("(?:'s|')", "'s"):
+        pattern = pattern.replace("(.+?)" + tail + " ", "(.+?)(?:'s|'|の) ")
+    return pattern + tab + ja
+
+
 def main():
     out = sys.argv[2]
     rows = []
@@ -27,7 +36,7 @@ def main():
         for line in open(own, encoding="utf-8"):
             line = line.rstrip("\n")
             if line and not line.startswith("#") and "\t" in line:
-                rows.append(line)
+                rows.append(allow_ja_possessive(line))
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(rows) + "\n")
     print(f"メッセージのパターン: {len(rows)} 件（すべて自作）")

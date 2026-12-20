@@ -27,7 +27,7 @@ Create a new equipment set	新しい装備セットを作る
 @RelicGenerator Hated Factions Description	 There's an engraving of =factionId.factionName= being =spice:instancesOf.disparaged.!random=.	=factionId.factionName=が=spice:instancesOf.disparaged.!random=さまを描いた彫刻がある。
 #
 # ---- 勢力・評判
-You hold the =faction.rankTerm= of =faction.rank#rank= among them.	あなたは彼らの中で=faction.rank#rank=の=faction.rankTerm=にある。
+You hold the =faction.rankTerm= of =faction.rank#rank= among them.	彼らの中でのあなたのランクは「=faction.rank#rank=」だ。
 Because they =becauseVerb= =object.refname:long:withTitles:withIndefiniteArticle|strip=, your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.	彼らは=object.refname:long:withTitles:withIndefiniteArticle|strip=を=becauseVerb=ので、=faction.the.name|color:C=からの評判が=amount.abs|color.sign#amount==amount.sign:下がり:上がり=、=newRep|color#repColor=になった。
 Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.	=faction.the.name|color:C=からの評判が=amount.abs|color.sign#amount==amount.sign:下がり:上がり=、=newRep|color#repColor=になった。
 You are now {{=repColor=|loved}} by =faction.the.name|color:C=.	=faction.the.name|color:C=から{{=repColor=|敬愛}}されるようになった。
@@ -115,3 +115,5 @@ you are in the path of =object.the.name's:withTitles= irisdual beam	=object.the.
 =subject.Does:spew= a pool of stinking liquid!	=subject.T=は悪臭を放つ液体の水たまりを吐き出した！
 =subject.Does:stare= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly.	=subject.T=は=targets.andList:withTitles:definiteArticles:reflexive=を威圧するようににらみつけた。
 =subject.Does:stare= at =targets.andList:withTitles:definiteArticles= menacingly.	=subject.T=は=targets.andList:withTitles:definiteArticles=を威圧するようににらみつけた。
+# |capitalize.if#capitalize は付けない（引数名 capitalize と取り違えられ、変数がそのまま表示される）。=faction.rankTerm= は英語の rank が入るので使わない
+You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.	ランクが「=faction.rank#rank=」に上がった。

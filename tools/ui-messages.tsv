@@ -32,6 +32,7 @@
 ^You take (?:the |a |an |some )?(.+?) x(\d+) from the (north|south|east|west|northeast|northwest|southeast|southwest)\.$	{2}にある{0}を{1}個拾った。
 ^You take (?:the |a |an |some )(.+?) x(\d+)\.$	{0}を{1}個受け取った。
 ^You take (?:the |a |an |some )(.+?)\.$	{0}を受け取った。
+^You receive (?:the |a |an |some )?(.+?)!$	{0}を受け取った！
 ^You begin sprinting!$	スプリントを始めた！
 ^You stop sprinting\.?$	スプリントをやめた。
 ^You are no longer sprinting\.?$	スプリントが終わった。
