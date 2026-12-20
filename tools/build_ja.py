@@ -606,9 +606,27 @@ def build_data(example_path, out_path, qroots, report):
 
 # ---------------------------------------------------------------- 出力
 
+def indent_xml(elem, level=0):
+    """ET.indent と同じ字下げ。ただし文の中には入らない。
+
+    ゲームは <p> の中の空白と改行をそのまま表示するので、<p> の中と、
+    文字と要素が混ざった所（混在コンテンツ）は書かれたまま残す。
+    """
+    if elem.tag == "p" or len(elem) == 0:
+        return
+    if (elem.text or "").strip() or any((c.tail or "").strip() for c in elem):
+        return
+    inner = "\n" + "  " * (level + 1)
+    elem.text = inner
+    for child in elem:
+        indent_xml(child, level + 1)
+        child.tail = inner
+    elem[-1].tail = "\n" + "  " * level
+
+
 def write_xml(root, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    ET.indent(root, space="  ")
+    indent_xml(root)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write('<?xml version="1.0" encoding="utf-8"?>\n')
         f.write(ET.tostring(root, encoding="unicode"))

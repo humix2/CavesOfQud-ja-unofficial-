@@ -19,11 +19,19 @@ Attribute Points: {{K|<#0>}}	能力値ポイント: {{K|<#0>}}
 Mutation Points: {{G|<#0>}}	突然変異ポイント: {{G|<#0>}}
 Mutation Points: {{K|<#0>}}	突然変異ポイント: {{K|<#0>}}
 {{G|RANK <#0>/<#1>}}	{{G|ランク <#0>/<#1>}}
-{{c|[Physical Mutation]}}	{{c|[身体変異]}}
+{{c|[Physical Mutation]}}	{{c|[肉体変異]}}
 {{c|[Mental Mutation]}}	{{c|[精神変異]}}
-{{R|[Physical Defect]}}	{{R|[身体の欠陥]}}
+{{R|[Physical Defect]}}	{{R|[肉体の欠陥]}}
 {{r|[Mental Defect]}}	{{r|[精神の欠陥]}}
-{{C|[Morphotype]}}	{{C|[モーフタイプ]}}
+{{C|[Morphotype]}}	{{C|[形態型]}}
+# DLC 版では分類（Mutations.xml の category）の Detail の色になる
+{{W|[Physical Mutation]}}	{{W|[肉体変異]}}
+{{M|[Mental Mutation]}}	{{M|[精神変異]}}
+{{W|[Physical Defect]}}	{{W|[肉体の欠陥]}}
+{{M|[Mental Defect]}}	{{M|[精神の欠陥]}}
+{{R|[Morphotype]}}	{{R|[形態型]}}
+{{W|[Trait]}}	{{W|[特性]}}
+{{W|[Species Trait]}}	{{W|[種族特性]}}
 
 # アビリティ一覧（数値の色は、ふつう {{rules|}}、強化中 {{G|}}、弱体中 {{R|}}）
 Cooldown: {{G|<#0>}} rounds	クールダウン: {{G|<#0>}}ラウンド
