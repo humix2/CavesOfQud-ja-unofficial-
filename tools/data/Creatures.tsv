@@ -1,5 +1,5 @@
 # クリーチャーの手訳。英文<TAB>訳
-# 断片 xtagTextFragments のうち村の会話に使う Activity・VillageActivity・SacredThing・ArableLand・ValuedOre は TextFragments.tsv（gen_village_spice.py が作る）
+# 断片 xtagTextFragments のうち村の会話に使う Activity・VillageActivity・SacredThing・ArableLand・ValuedOre・GuestActivity・NeedsItemFor は TextFragments.tsv（gen_village_spice.py が作る）
 # 英語のまま残すもの: 英雄名を組み立てる断片（HeroNameTitle*）、上記以外の xtagTextFragments（組み立てる側の文も英語）、
 # 飛び道具の擬音動詞（PassByVerb）、材料名（Plank・HardMaterial）、内部名（NameForStatus）、代名詞セット
 # 話しかけたとき

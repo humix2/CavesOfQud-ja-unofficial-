@@ -353,7 +353,74 @@
      "塩水に朽ちて",
      "巨人たちのクロームの亡骸の下"
     ]
-   }
+   },
+   "questGift": [
+    "恵み",
+    "贈り物",
+    "助け",
+    "幸い"
+   ],
+   "questProspect": [
+    "商い",
+    "芸術",
+    "財政",
+    "信仰",
+    "祈りの営み",
+    "祭り",
+    "安全",
+    "音楽",
+    "建築",
+    "技術"
+   ],
+   "questKinOurs": [
+    "うちの一族",
+    "うちの者たち",
+    "わが部族",
+    "わが氏族",
+    "仲間たち"
+   ],
+   "questTreasure": [
+    "宝",
+    "秘密",
+    "富",
+    "珠玉",
+    "謎"
+   ],
+   "questRelic": [
+    "聖遺物",
+    "祠",
+    "祭壇"
+   ],
+   "questRecently": [
+    "最近",
+    "ついさっき",
+    "少し前",
+    "先日"
+   ],
+   "questTraveler": [
+    "旅の学者たち",
+    "旅の戦士たち",
+    "旅の司祭たち",
+    "旅の細工師たち",
+    "旅の料理人たち",
+    "放浪者たち",
+    "流浪の民",
+    "旅の占星術師たち",
+    "遍歴の賢者たち"
+   ],
+   "questSuspicious": [
+    "怪しげに",
+    "ためらいがちに",
+    "警戒して",
+    "注意深く",
+    "不安げに"
+   ],
+   "questPay": [
+    "礼はする",
+    "働きには報いる",
+    "手間賃は払う",
+    "骨折りには報いる"
+   ]
   },
   "villages": {
    "description=": [
@@ -616,6 +683,330 @@
     "噂になっている。",
     "鳥たちがさえずっていた。"
    ]
+  },
+  "quests": {
+   "questContext": {
+    "itemNameMutation=": [
+     "=adj==itemName=",
+     "=adj==itemName=",
+     "=adj==itemName=",
+     "=adj==spice:jaVillage.noun.!random=の=itemName="
+    ]
+   },
+   "intro=": [
+    "仕事を探している。",
+    "何か仕事はあるか？",
+    "頼みたい仕事があるなら引き受けよう。",
+    "このあたりに仕事はないか？"
+   ],
+   "thanks=": [
+    "礼を言う、=spice:jaVillage.adventurer.!random=",
+    "力を貸してくれてありがとう、=spice:jaVillage.adventurer.!random=",
+    "=spice:jaVillage.adventurer.!random=、村を代表して感謝する"
+   ],
+   "FindaSpecificItem": {
+    "sacred": {
+     "intro=": [
+      "こっちへ、近くへ！ =^:weUsedTo.!random=",
+      "=spice:jaVillage.adventurer.!random=！ =^:weUsedTo.!random=",
+      "生きて飲め、=spice:jaVillage.adventurer.!random=。=^:weUsedTo.!random=",
+      "聞いてくれ、=spice:jaVillage.adventurer.!random=。=^:weUsedTo.!random=",
+      "=^:weUsedTo.!random="
+     ],
+     "weUsedTo=": [
+      "=spice:jaVillage.questKinOurs.!random=は昔、=^:spentOurDays.!random=",
+      "知っているか、=spice:jaVillage.questKinOurs.!random=はかつて=^:spentOurDays.!random=",
+      "=spice:jaVillage.questKinOurs.!random=には、=^:spentOurDaysTime.!random="
+     ],
+     "spentOurDays=": [
+      "=sample.fragment:Activity:activity=日々を送っていた",
+      "=sample.fragment:Activity:activity=ことに時間のすべてを費やしていた",
+      "日がな一日、=sample.fragment:Activity:activity=暮らしをしていた"
+     ],
+     "spentOurDaysTime=": [
+      "=sample.fragment:Activity:activity=日々を送っていた時代があった",
+      "=sample.fragment:Activity:activity=ことに明け暮れた時代があった"
+     ],
+     "afterLearning=": [
+      "だが=sanctityOfSacredThing=を知ってからは、=^:changedWays.!random=、=^:composedRituals.!random="
+     ],
+     "changedWays=": [
+      "暮らしぶりを改め",
+      "しきたりを変え",
+      "習わしを改め",
+      "生き方を変え"
+     ],
+     "composedRituals=": [
+      "新しい儀式を作り上げた",
+      "新しい祭儀を編み出した",
+      "新しい習慣を生み出した",
+      "新しい通過儀礼を定めた"
+     ],
+     "lostOur=": [
+      "=villager.basename|strip=がわれらの=item.name=をなくしてしまった",
+      "われらの=item.name=が盗まれてしまった",
+      "=^:fate.!random=、われらは=item.name=と引き離されてしまった"
+     ],
+     "fate=": [
+      "運命のいたずらで",
+      "ふとしたことで",
+      "バショウの皮のむけ具合ひとつで",
+      "不運にも"
+     ],
+     "willingToRecover=": [
+      "取り戻してきてはくれないか？ ",
+      "探し出して、われらのもとへ持ち帰ってくれないか？ ",
+      "取り戻してくれる者が要るのだ、=spice:jaVillage.adventurer.!random=。やってくれるか？ "
+     ],
+     "takenTo=": [
+      "=spice:jaVillage.questKinOurs.!random=の話では、=deliveryTarget|initLowerIfArticle|colorSafe=に持ち去られたらしい",
+      "=deliveryTarget|initLowerIfArticle|colorSafe=に持ち去られたと聞いている"
+     ],
+     "rewardYou=": [
+      "=spice:jaVillage.questPay.!random="
+     ]
+    },
+    "personal": {
+     "intro=": [
+      "こっちへ、近くへ！ ",
+      "=spice:jaVillage.adventurer.!random=！ ",
+      "生きて飲め、=spice:jaVillage.adventurer.!random=。",
+      "聞いてくれ、=spice:jaVillage.adventurer.!random=。",
+      "=spice:jaVillage.adj.!random==spice:jaVillage.noun.!random=にかけて、=spice:jaVillage.adventurer.!random=、聞いてくれ。",
+      "いいところに来てくれた、=spice:jaVillage.adventurer.!random=。",
+      "来てくれてありがたい。=spice:jaVillage.adj.!random==spice:jaVillage.noun.!random=に感謝だ、=spice:jaVillage.adventurer.!random=。"
+     ],
+     "iHaveATask=": [
+      "頼みたい仕事がある",
+      "片づけてほしい用事がある",
+      "あなたの手を借りたいことがある",
+      "ひとつ、引き受けてほしい仕事がある"
+     ],
+     "rumor=": [
+      "=^:someoneLearned.!random=",
+      "=^:iVisited.!random=",
+      "=^:iLost.!random="
+     ],
+     "someoneLearned=": [
+      "=spice:jaVillage.questRecently.!random=、=^:itemAtPlace.!random=と知った",
+      "=spice:jaVillage.questRecently.!random=、=villager.basename|strip=が、=^:itemAtPlace.!random=と聞きつけてきた",
+      "=spice:jaVillage.questRecently.!random=、=^:itemAtPlace.!random=という話が耳に入った"
+     ],
+     "itemAtPlace=": [
+      "近くの=deliveryTarget|initLowerIfArticle|colorSafe=に=item.a.name=がある",
+      "=deliveryTarget|initLowerIfArticle|colorSafe=に=item.a.name=が眠っている",
+      "=deliveryTarget|initLowerIfArticle|colorSafe=に=item.a.name=が流れ着いた"
+     ],
+     "iVisited=": [
+      "=spice:jaVillage.questRecently.!random=、=deliveryTarget|initLowerIfArticle|colorSafe=を訪れて=item.a.name=を見かけた",
+      "=spice:jaVillage.questRecently.!random=、=deliveryTarget|initLowerIfArticle|colorSafe=まで旅をして=item.a.name=を見つけた"
+     ],
+     "iLost=": [
+      "=spice:jaVillage.questRecently.!random=、=deliveryTarget|initLowerIfArticle|colorSafe=を訪れたときに=item.a.name=をなくしてしまった",
+      "=spice:jaVillage.questRecently.!random=、=deliveryTarget|initLowerIfArticle|colorSafe=で=item.name=をなくしてしまった"
+     ],
+     "loveToHave=": [
+      "=subject.fragment:NeedsItemFor=、=^:wantIt.!random="
+     ],
+     "wantIt=": [
+      "それが欲しい",
+      "それが必要だ",
+      "ぜひ手に入れたい",
+      "なんとしても手に入れたい",
+      "それが欲しくてたまらない"
+     ],
+     "ifYouRetrieveIt=": [
+      "取ってきてくれたら、=spice:jaVillage.questPay.!random=",
+      "見つけてきてくれ。=spice:jaVillage.questPay.!random=",
+      "=spice:jaVillage.questPay.!random=。手に入れてきてくれるならな"
+     ],
+     "willYouDoIt=": [
+      "やってくれるか？",
+      "頼めるか？",
+      "どうだ？",
+      "どう思う？"
+     ]
+    }
+   },
+   "FindaSite": {
+    "travelers": {
+     "intro=": [
+      "=spice:quests.FindaSpecificItem.personal.intro.!random="
+     ],
+     "cameToOurVillage=": [
+      "先日、=spice:jaVillage.questTraveler.!random=がこの村を訪れた"
+     ],
+     "spokeOfPlace=": [
+      "=sample.fragment:GuestActivity:breaking bread=うちに、客人たちは=^:interesting.!random=場所の話をしてくれた。=siteName=だ"
+     ],
+     "interesting=": [
+      "興味深い",
+      "気になる",
+      "楽しげな",
+      "心ひかれる"
+     ],
+     "wouldYouFindIt=": [
+      "われらのために見つけてくれないか？ ",
+      "その場所を突き止めてはくれないか？ "
+     ],
+     "greatBoon=": [
+      "村の=spice:jaVillage.questProspect.!random=にとって、大きな=spice:jaVillage.questGift.!random=になるだろう"
+     ],
+     "rewardYou=": [
+      "=spice:jaVillage.questPay.!random="
+     ]
+    },
+    "records": {
+     "intro=": [
+      "=spice:jaVillage.adventurer.!random=、=^:poringOver.!random=うちに、民に忘れられた土地が近くにあると分かった。=siteName=だ"
+     ],
+     "poringOver=": [
+      "村の記録を読みふける",
+      "互いに昔話を語り合う",
+      "村の年代記を読む",
+      "=spice:jaVillage.questTraveler.!random=と話す"
+     ],
+     "whatTreasures=": [
+      "そこにはどんな=spice:jaVillage.questTreasure.!random=が眠っているのだろう",
+      "その地はどんな=spice:jaVillage.questTreasure.!random=を隠しているのだろう"
+     ],
+     "ifYouFindIt=": [
+      "見つけてくれたら、=spice:jaVillage.questPay.!random=",
+      "場所を突き止めてくれたら、=spice:jaVillage.questPay.!random="
+     ]
+    },
+    "typeOfDirections": {
+     "radius": {
+      "intro=": [
+       "聞くところでは、=landmark.text=のすぐそばにあるそうだ"
+      ]
+     },
+     "radius_Failsafe": {
+      "intro": [
+       "聞くところでは、=landmark.text=の近くにあるそうだ"
+      ]
+     },
+     "direction": {
+      "intro=": [
+       "聞くところでは、=landmark.text=から=direction.expandedDirection=へ=min=から=max=パラサングのあたりにあるそうだ"
+      ]
+     },
+     "path": {
+      "intro=": [
+       "聞くところでは、=landmark.text=を通る=path=を=direction.expandedDirection=へたどれば見つかるそうだ"
+      ]
+     }
+    }
+   },
+   "InteractWithAnObject": {
+    "holyitem": {
+     "intro=": [
+      "=spice:jaVillage.adventurer.!random=、=deliveryTarget|initLowerIfArticle|strip=にある=item.the.name|strip=のことを聞いたことはあるか",
+      "=spice:jaVillage.adventurer.!random=、=deliveryTarget|initLowerIfArticle|strip=にある=item.the.name|strip=を知っているか",
+      "=spice:jaVillage.adventurer.!random=、=deliveryTarget|initLowerIfArticle|strip=にある=item.the.name|strip=の話を耳にしたことはあるか"
+     ],
+     "itIsHoly=": [
+      "われらにとって、それは=^:holy.!random==spice:jaVillage.questRelic.!random=だ"
+     ],
+     "holy=": [
+      "聖なる",
+      "清らかな",
+      "神々しい",
+      "尊い",
+      "清められた"
+     ],
+     "itIsDespicable=": [
+      "それは=sacredThing=にとって、そしてわれらが=^:holdDear.!random=すべてのものにとって、=^:vile.!random==^:horror.!random=だ"
+     ],
+     "holdDear=": [
+      "大切にしている",
+      "いとおしむ",
+      "尊んでいる"
+     ],
+     "vile=": [
+      "卑しむべき",
+      "恥ずべき",
+      "下劣な",
+      "忌まわしい",
+      "汚らわしい",
+      "呪われた",
+      "おぞましい"
+     ],
+     "horror=": [
+      "汚点",
+      "忌むべきもの",
+      "恥",
+      "災い",
+      "悪行の証し"
+     ],
+     "willInteract=": [
+      "われらはよくそこへ巡礼し、=item.the.name|strip==verb=。そして=sacredThing=に思いをはせるのだ"
+     ],
+     "honorUs=": [
+      "あなたも同じようにしてくれるなら、光栄だ",
+      "あなたも同じようにしてくれるなら、これほどの喜びはない",
+      "あなたも同じようにしてくれるなら、われらにとって何よりの恵みだ"
+     ],
+     "honorUsDesecrate=": [
+      "あなたが=item.the.name|strip==verb=なら、この上ない光栄だ",
+      "あなたが=item.the.name|strip==verb=なら、これほどの喜びはない",
+      "あなたが=item.the.name|strip==verb=なら、われらにとって何よりの恵みだ"
+     ],
+     "willYou=": [
+      "やってくれるか",
+      "引き受けてくれるか",
+      "どうだろう"
+     ],
+     "rewardYou=": [
+      "=spice:jaVillage.questPay.!random="
+     ]
+    },
+    "strangeplan": {
+     "intro=": [
+      "*=spice:jaVillage.questSuspicious.!random=あたりを見回す*",
+      "*=spice:jaVillage.questSuspicious.!random=あたりを見回し、=^:leansIn.!random=*"
+     ],
+     "leansIn=": [
+      "身を寄せてくる",
+      "近づいてくる",
+      "身を乗り出す",
+      "声をひそめる"
+     ],
+     "comeClose=": [
+      "こっちへ、近くへ！ ",
+      "=spice:jaVillage.adventurer.!random=！ ",
+      "生きて飲め、=spice:jaVillage.adventurer.!random=。",
+      "聞いてくれ、=spice:jaVillage.adventurer.!random=。",
+      "=spice:jaVillage.adj.!random==spice:jaVillage.noun.!random=にかけて、=spice:jaVillage.adventurer.!random=、聞いてくれ。"
+     ],
+     "myPlan=": [
+      "わたしの=plan=はもうじき実を結ぶ。=^:oneMoreStep.!random=",
+      "わたしの=plan=はほぼ完成している。=^:oneMoreStep.!random=",
+      "ひそかな=plan=を実行に移しているところだ",
+      "ひそかな=plan=を進めているところだ"
+     ],
+     "oneMoreStep=": [
+      "残すはあと一歩だ",
+      "あとひとつの段階を残すのみだ",
+      "あとひとつだけ、やるべきことがある"
+     ],
+     "goTo=": [
+      "誰かに=deliveryTarget|initLowerIfArticle=へ行って、そこにある=item.the.name|strip==verb=役を頼みたい"
+     ],
+     "IRewardYou=": [
+      "=spice:jaVillage.questPay.!random="
+     ],
+     "byThe_TellNoOne=": [
+      "=sacredThing=にかけて、=^:tellNoOne.!random=",
+      "=^:tellNoOne.!random="
+     ],
+     "tellNoOne=": [
+      "このことは誰にも言うな",
+      "この件は誰にも話すな",
+      "この会話はなかったことにしてくれ"
+     ]
+    }
+   }
   }
  }
 }

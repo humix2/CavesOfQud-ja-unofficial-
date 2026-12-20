@@ -3,16 +3,18 @@
 出力:
   QudJPLang/historyspice.village.ja.json
     "lang":"ja" 付きの上書き。日本語を選んでいるときだけゲームが読み込む（HistoricSpice.Init）。
-    村の会話（村長・番人・移住者・ペット）、ことわざ、うわさ話、村の説明文を日本語の型に差し替える。
+    村の会話（村長・番人・移住者・ペット）、ことわざ、うわさ話、村の説明文、クエストの依頼文を日本語の型に差し替える。
     英語の歴史文（gospels など）と共有している語彙（commonPhrases・instancesOf など）には手を付けず、
     日本語の型が使う語彙は jaVillage の下に別に持つ。
   tools/data/TextFragments.tsv
-    生き物ごとの断片（xtagTextFragments の Activity・VillageActivity・SacredThing・ArableLand・ValuedOre）の手訳。
+    生き物ごとの断片（xtagTextFragments の Activity・VillageActivity・SacredThing・ArableLand・ValuedOre・
+    GuestActivity・NeedsItemFor）の手訳。
     属性の値（カンマ区切りの候補の並び）をそのまま英文のキーにする。build_ja.py がどの雛形でも読む。
 
 断片の形:
-  Activity・VillageActivity は動詞の終止形の句（「うちの食べ物を食べる」）。型の側で「〜のに飽きた」「〜のが日課だ」とつなぐ。
+  Activity・VillageActivity・GuestActivity は動詞の終止形の句（「うちの食べ物を食べる」）。型の側で「〜のに飽きた」「〜のが日課だ」とつなぐ。
   SacredThing・ArableLand・ValuedOre は名詞句。
+  NeedsItemFor は「〜ために」などの句（後に「、それが欲しい」が続く）。
 
 ゲーム本体の更新で HistorySpice.jsonc や断片が増えたら流し直す。足りない訳があれば終了コード 1。
 使い方: python -I tools/gen_village_spice.py
@@ -254,6 +256,35 @@ FRAG = {
         "tracks": "足跡",
         "warm rocks": "温かい岩",
         "water": "水",
+    },
+    "GuestActivity": {
+        "breaking bread": "食事を共にする",
+    },
+    "NeedsItemFor": {
+        "as something to howl at": "吠えかける相手として",
+        "because of its trade value": "高く売れるから",
+        "for burying in the soil": "土に埋めるために",
+        "for croaking at": "鳴きかけるために",
+        "for hissing at": "シューシュー威嚇するために",
+        "for my hive": "巣のために",
+        "for my own collection": "自分の収集品に加えたいから",
+        "for resorbing purposes": "吸収し直すために",
+        "for the games we play under the Beetle Moon": "甲虫の月の下でやる遊びのために",
+        "so I can engulf it": "体で包み込むために",
+        "to absorb it": "吸収するために",
+        "to be my muse": "霊感の源として",
+        "to chirp at": "さえずりかけるために",
+        "to help with farm work": "畑仕事に役立てるために",
+        "to hide in my nest": "巣に隠しておくために",
+        "to hide in my shell": "殻の中に隠しておくために",
+        "to hide in the water": "水の中に隠しておくために",
+        "to impress the other plants": "ほかの植物に見せびらかすために",
+        "to inspire my art": "芸術の霊感を得るために",
+        "to inspire my poetry": "詩の霊感を得るために",
+        "to nest more effectively": "もっとうまく巣ごもりするために",
+        "to sit on and keep me warm": "上に座って暖を取るために",
+        "to slake my greed": "欲を満たすために",
+        "to snarl at meaninglessly": "意味もなくうなりかけるために",
     },
 }
 
@@ -525,6 +556,154 @@ GOSSIP = {
 }
 
 
+# ---------------------------------------------------------------- クエストの依頼文
+# 1 文ずつの部品。句点は文字列テーブルの側（tools/strings/strings-ja-27.tsv）で付ける。
+# =verb= は助詞つきの動詞（「に祈る」「を開ける」）。物の名前のすぐ後に置く
+JA.update({
+    "questGift": ["恵み", "贈り物", "助け", "幸い"],
+    "questProspect": ["商い", "芸術", "財政", "信仰", "祈りの営み", "祭り", "安全", "音楽", "建築", "技術"],
+    "questKinOurs": ["うちの一族", "うちの者たち", "わが部族", "わが氏族", "仲間たち"],
+    "questTreasure": ["宝", "秘密", "富", "珠玉", "謎"],
+    "questRelic": ["聖遺物", "祠", "祭壇"],
+    "questRecently": ["最近", "ついさっき", "少し前", "先日"],
+    "questTraveler": ["旅の学者たち", "旅の戦士たち", "旅の司祭たち", "旅の細工師たち", "旅の料理人たち",
+                      "放浪者たち", "流浪の民", "旅の占星術師たち", "遍歴の賢者たち"],
+    "questSuspicious": ["怪しげに", "ためらいがちに", "警戒して", "注意深く", "不安げに"],
+    "questPay": ["礼はする", "働きには報いる", "手間賃は払う", "骨折りには報いる"],
+})
+
+ADV = j("adventurer")
+COME_CLOSE = ["こっちへ、近くへ！ ", "%s！ " % ADV, "生きて飲め、%s。" % ADV, "聞いてくれ、%s。" % ADV,
+              "%s%sにかけて、%s、聞いてくれ。" % (j("adj"), j("noun"), ADV)]
+PAY = [j("questPay")]
+TARGET = "=deliveryTarget|initLowerIfArticle|colorSafe="
+ACT = "=sample.fragment:Activity:activity="
+
+QUESTS = {
+    "questContext": {
+        "itemNameMutation=": ["=adj==itemName=", "=adj==itemName=", "=adj==itemName=",
+                              "=adj=%sの=itemName=" % j("noun")],
+    },
+    "intro=": ["仕事を探している。", "何か仕事はあるか？", "頼みたい仕事があるなら引き受けよう。", "このあたりに仕事はないか？"],
+    "thanks=": ["礼を言う、%s" % ADV, "力を貸してくれてありがとう、%s" % ADV, "%s、村を代表して感謝する" % ADV],
+    "FindaSpecificItem": {
+        "sacred": {
+            "intro=": ["%s=^:weUsedTo.!random=" % c for c in COME_CLOSE[:4]] + ["=^:weUsedTo.!random="],
+            "weUsedTo=": ["%sは昔、=^:spentOurDays.!random=" % j("questKinOurs"),
+                          "知っているか、%sはかつて=^:spentOurDays.!random=" % j("questKinOurs"),
+                          "%sには、=^:spentOurDaysTime.!random=" % j("questKinOurs")],
+            "spentOurDays=": ["%s日々を送っていた" % ACT, "%sことに時間のすべてを費やしていた" % ACT,
+                              "日がな一日、%s暮らしをしていた" % ACT],
+            "spentOurDaysTime=": ["%s日々を送っていた時代があった" % ACT, "%sことに明け暮れた時代があった" % ACT],
+            "afterLearning=": ["だが=sanctityOfSacredThing=を知ってからは、=^:changedWays.!random=、=^:composedRituals.!random="],
+            "changedWays=": ["暮らしぶりを改め", "しきたりを変え", "習わしを改め", "生き方を変え"],
+            "composedRituals=": ["新しい儀式を作り上げた", "新しい祭儀を編み出した", "新しい習慣を生み出した", "新しい通過儀礼を定めた"],
+            "lostOur=": ["=villager.basename|strip=がわれらの=item.name=をなくしてしまった",
+                         "われらの=item.name=が盗まれてしまった",
+                         "=^:fate.!random=、われらは=item.name=と引き離されてしまった"],
+            "fate=": ["運命のいたずらで", "ふとしたことで", "バショウの皮のむけ具合ひとつで", "不運にも"],
+            "willingToRecover=": ["取り戻してきてはくれないか？ ", "探し出して、われらのもとへ持ち帰ってくれないか？ ",
+                                  "取り戻してくれる者が要るのだ、%s。やってくれるか？ " % ADV],
+            "takenTo=": ["%sの話では、%sに持ち去られたらしい" % (j("questKinOurs"), TARGET),
+                         "%sに持ち去られたと聞いている" % TARGET],
+            "rewardYou=": PAY,
+        },
+        "personal": {
+            "intro=": COME_CLOSE + ["いいところに来てくれた、%s。" % ADV,
+                                    "来てくれてありがたい。%s%sに感謝だ、%s。" % (j("adj"), j("noun"), ADV)],
+            "iHaveATask=": ["頼みたい仕事がある", "片づけてほしい用事がある", "あなたの手を借りたいことがある", "ひとつ、引き受けてほしい仕事がある"],
+            "rumor=": ["=^:someoneLearned.!random=", "=^:iVisited.!random=", "=^:iLost.!random="],
+            "someoneLearned=": ["%s、=^:itemAtPlace.!random=と知った" % j("questRecently"),
+                                "%s、=villager.basename|strip=が、=^:itemAtPlace.!random=と聞きつけてきた" % j("questRecently"),
+                                "%s、=^:itemAtPlace.!random=という話が耳に入った" % j("questRecently")],
+            "itemAtPlace=": ["近くの%sに=item.a.name=がある" % TARGET, "%sに=item.a.name=が眠っている" % TARGET,
+                             "%sに=item.a.name=が流れ着いた" % TARGET],
+            "iVisited=": ["%s、%sを訪れて=item.a.name=を見かけた" % (j("questRecently"), TARGET),
+                          "%s、%sまで旅をして=item.a.name=を見つけた" % (j("questRecently"), TARGET)],
+            "iLost=": ["%s、%sを訪れたときに=item.a.name=をなくしてしまった" % (j("questRecently"), TARGET),
+                       "%s、%sで=item.name=をなくしてしまった" % (j("questRecently"), TARGET)],
+            "loveToHave=": ["=subject.fragment:NeedsItemFor=、=^:wantIt.!random="],
+            "wantIt=": ["それが欲しい", "それが必要だ", "ぜひ手に入れたい", "なんとしても手に入れたい", "それが欲しくてたまらない"],
+            "ifYouRetrieveIt=": ["取ってきてくれたら、%s" % PAY[0], "見つけてきてくれ。%s" % PAY[0],
+                                 "%s。手に入れてきてくれるならな" % PAY[0]],
+            "willYouDoIt=": ["やってくれるか？", "頼めるか？", "どうだ？", "どう思う？"],
+        },
+    },
+    "FindaSite": {
+        "travelers": {
+            "intro=": ["=spice:quests.FindaSpecificItem.personal.intro.!random="],
+            "cameToOurVillage=": ["先日、%sがこの村を訪れた" % j("questTraveler")],
+            "spokeOfPlace=": ["=sample.fragment:GuestActivity:breaking bread=うちに、客人たちは=^:interesting.!random=場所の話をしてくれた。=siteName=だ"],
+            "interesting=": ["興味深い", "気になる", "楽しげな", "心ひかれる"],
+            "wouldYouFindIt=": ["われらのために見つけてくれないか？ ", "その場所を突き止めてはくれないか？ "],
+            "greatBoon=": ["村の%sにとって、大きな%sになるだろう" % (j("questProspect"), j("questGift"))],
+            "rewardYou=": PAY,
+        },
+        "records": {
+            "intro=": ["%s、=^:poringOver.!random=うちに、民に忘れられた土地が近くにあると分かった。=siteName=だ" % ADV],
+            "poringOver=": ["村の記録を読みふける", "互いに昔話を語り合う", "村の年代記を読む", "%sと話す" % j("questTraveler")],
+            "whatTreasures=": ["そこにはどんな%sが眠っているのだろう" % j("questTreasure"), "その地はどんな%sを隠しているのだろう" % j("questTreasure")],
+            "ifYouFindIt=": ["見つけてくれたら、%s" % PAY[0], "場所を突き止めてくれたら、%s" % PAY[0]],
+        },
+        "typeOfDirections": {
+            "radius": {"intro=": ["聞くところでは、=landmark.text=のすぐそばにあるそうだ"]},
+            # 英語の語句には radius_Failsafe が無い（ゲーム側の抜け）ので足す。元に無い項目の中ではキーの末尾の = が外されないので、付けない
+            "radius_Failsafe": {"intro": ["聞くところでは、=landmark.text=の近くにあるそうだ"]},
+            "direction": {"intro=": ["聞くところでは、=landmark.text=から=direction.expandedDirection=へ=min=から=max=パラサングのあたりにあるそうだ"]},
+            "path": {"intro=": ["聞くところでは、=landmark.text=を通る=path=を=direction.expandedDirection=へたどれば見つかるそうだ"]},
+        },
+    },
+    "InteractWithAnObject": {
+        "holyitem": {
+            "intro=": ["%s、=deliveryTarget|initLowerIfArticle|strip=にある=item.the.name|strip=%s" % (ADV, t)
+                       for t in ("のことを聞いたことはあるか", "を知っているか", "の話を耳にしたことはあるか")],
+            "itIsHoly=": ["われらにとって、それは=^:holy.!random=%sだ" % j("questRelic")],
+            "holy=": ["聖なる", "清らかな", "神々しい", "尊い", "清められた"],
+            "itIsDespicable=": ["それは=sacredThing=にとって、そしてわれらが=^:holdDear.!random=すべてのものにとって、=^:vile.!random==^:horror.!random=だ"],
+            "holdDear=": ["大切にしている", "いとおしむ", "尊んでいる"],
+            "vile=": ["卑しむべき", "恥ずべき", "下劣な", "忌まわしい", "汚らわしい", "呪われた", "おぞましい"],
+            "horror=": ["汚点", "忌むべきもの", "恥", "災い", "悪行の証し"],
+            "willInteract=": ["われらはよくそこへ巡礼し、=item.the.name|strip==verb=。そして=sacredThing=に思いをはせるのだ"],
+            "honorUs=": ["あなたも同じようにしてくれるなら、%s" % t for t in ("光栄だ", "これほどの喜びはない", "われらにとって何よりの恵みだ")],
+            "honorUsDesecrate=": ["あなたが=item.the.name|strip==verb=なら、%s" % t
+                                  for t in ("この上ない光栄だ", "これほどの喜びはない", "われらにとって何よりの恵みだ")],
+            "willYou=": ["やってくれるか", "引き受けてくれるか", "どうだろう"],
+            "rewardYou=": PAY,
+        },
+        "strangeplan": {
+            "intro=": ["*%sあたりを見回す*" % j("questSuspicious"),
+                       "*%sあたりを見回し、=^:leansIn.!random=*" % j("questSuspicious")],
+            "leansIn=": ["身を寄せてくる", "近づいてくる", "身を乗り出す", "声をひそめる"],
+            "comeClose=": COME_CLOSE,
+            "myPlan=": ["わたしの=plan=はもうじき実を結ぶ。=^:oneMoreStep.!random=", "わたしの=plan=はほぼ完成している。=^:oneMoreStep.!random=",
+                        "ひそかな=plan=を実行に移しているところだ", "ひそかな=plan=を進めているところだ"],
+            "oneMoreStep=": ["残すはあと一歩だ", "あとひとつの段階を残すのみだ", "あとひとつだけ、やるべきことがある"],
+            "goTo=": ["誰かに=deliveryTarget|initLowerIfArticle=へ行って、そこにある=item.the.name|strip==verb=役を頼みたい"],
+            "IRewardYou=": PAY,
+            "byThe_TellNoOne=": ["=sacredThing=にかけて、=^:tellNoOne.!random=", "=^:tellNoOne.!random="],
+            "tellNoOne=": ["このことは誰にも言うな", "この件は誰にも話すな", "この会話はなかったことにしてくれ"],
+        },
+    },
+}
+
+
+def check_quests():
+    """文字列テーブルの型（英文の ID と、日本語の訳）が引く quests の語句が、すべて日本語にあるか"""
+    t = open(os.path.join(GAME, "Base", "ExampleLanguage", "Strings.example.xml"), encoding="utf-8").read()
+    t += open(os.path.join(ROOT, "tools", "strings", "strings-ja-27.tsv"), encoding="utf-8").read()
+    bad = set()
+    for path in set(re.findall(r"=spice:quests\.([\w.$]+?)\.!random", t)):
+        for p in ([path.replace("$typeOfDirections", k) for k in QUESTS["FindaSite"]["typeOfDirections"]]
+                  if "$" in path else [path]):
+            v = QUESTS
+            *head, last = p.split(".")
+            for k in head:
+                v = v.get(k, {})
+            if last + "=" not in v and last not in v:
+                bad.add("クエストの語句が無い: " + p)
+    return sorted(bad)
+
+
 def check_terrains(spice):
     """ゲームの地形の一覧と、日本語の地形断片の一覧が合っているか"""
     have = set(JA["terrainOver"])
@@ -535,7 +714,7 @@ def check_terrains(spice):
 def main():
     spice = load_spice()
     frags, missing = gen_fragments()
-    missing = sorted(missing) + check_terrains(spice)
+    missing = sorted(missing) + check_terrains(spice) + check_quests()
     if missing:
         print("\n".join(missing))
         sys.exit(1)
@@ -547,6 +726,7 @@ def main():
             "proverbs=": [PROVERBS[k] for k in PROVERB_KEYS],
             "proverbsCoda=": [PROVERBS[k] for k in CODA_KEYS],
             "gossip": GOSSIP,
+            "quests": QUESTS,
         },
     }
     with open(OUT_JSON, "w", encoding="utf-8", newline="\n") as f:
