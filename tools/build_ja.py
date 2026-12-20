@@ -274,7 +274,7 @@ def add_conv_overrides(conv_map, convdir):
     for k in conv_map:
         by_ws.setdefault(collapse_ws(k), []).append(k)
     n = 0
-    for f in sorted(glob.glob(os.path.join(convdir, "*.txt"))):
+    for f in sorted(glob.glob(os.path.join(convdir, "**", "*.txt"), recursive=True)):
         for k, (en, ja) in conv_tool.read_blocks(f).items():
             if not ja or not en:
                 continue
@@ -304,7 +304,7 @@ def conv_by_context(convdir):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import conv_tool
     table = {}
-    for f in sorted(glob.glob(os.path.join(convdir, "*.txt"))):
+    for f in sorted(glob.glob(os.path.join(convdir, "**", "*.txt"), recursive=True)):
         for k, (en, ja) in conv_tool.read_blocks(f).items():
             if not en or not has_ja(ja) or not vars_ok(en, ja, k):
                 continue

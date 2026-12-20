@@ -1,0 +1,117 @@
+### SpokenIonic | node:Start#0 | text#0
+> Sapience? Hey!
+> The time goes, since I have communed last, my adornments speak.
+> Has interstate power been declared among the Codex people?
+知性？ ねえ！
+最後に語らってから、時がゆく、と我が飾りが語る。
+コーデックスの民のあいだで、国をまたぐ力は宣言されたか？
+
+### SpokenIonic | node:Start#0 / choice:Who#0 | direct
+> Who are you? What are you?
+あなたは誰だ？ 何者なんだ？
+
+### SpokenIonic | node:Start#0 / choice:Where#0 | direct
+> What is this place?
+ここはどこだ？
+
+### SpokenIonic | node:Start#0 / choice:Spindle#0 | direct
+> I ascended the Spindle to arrive at this place.
+スピンドルを登って、ここまで来た。
+
+### SpokenIonic | node:Start#0 / choice:Translation#0 | direct
+> What 'interstate power'? Who are the 'Codex people'?
+「国をまたぐ力」とは？ 「コーデックスの民」とは誰だ？
+
+### SpokenIonic | node:Start#0 / choice:Bye#0 | direct
+> Live and... drink?
+生きて……飲め？
+
+### SpokenIonic | node:Ionic#0 | text#0
+> Gathered and spun, I emerge into {{zetachrome|Spoken Ionic Through Covalency Heart}}.
+> What is... what are. I cannot.
+> Finding no entry, for the rest is at home. A strand to you.
+集められ、紡がれ、我は{{zetachrome|共有結合の心を通して語られしイオン}}として現れる。
+何者か……何者たち。我にはできぬ。
+項目が見つからぬ、残りは故郷にあるゆえ。あなたにひと筋を。
+
+### SpokenIonic | node:Ionic#0 / choice:>Greet#0 | direct
+> Greetings, Spoken Ionic Through Covalency Heart. I am =name=.
+はじめまして、共有結合の心を通して語られしイオン。私は=name=だ。
+
+### SpokenIonic | node:Ionic#0 / choice:>Adornments#0 | direct
+> I like your jewelry.
+その装身具、すてきだな。
+
+### SpokenIonic | node:Greet#0 | text#0
+> Joyously!
+よろこばしく！
+
+### SpokenIonic | node:Adornments#0 | text#0
+> I shiver at a magnanimity long since worn! Decorate you, decorate.
+> Your adornments fascinate also, hey!
+> Span of time across stars shines through it.
+とうにすり切れた寛大さに、我は震える！ 飾れ、あなた、飾れ。
+あなたの飾りも、心を奪う、ねえ！
+星々をまたぐ時の幅が、そこから輝く。
+
+### SpokenIonic | node:Journey#0 | text#0
+> Emerges this creature from soil, speaks adornment.
+> Shaken carefully because thought was the line closed.
+> Our remembers at home. Strand.
+土からこの生き物が現れる、と飾りが語る。
+そっと揺さぶられた、線は閉じたと思われていたゆえ。
+我らの覚えは故郷に。ひと筋。
+
+### SpokenIonic | node:Codex#0 | text#0
+> By my adornments, it is the mat below and its home-havers.
+> It is not? I offer a strand. This entry can be at home.
+> Having all time and no entry-home, we addle.
+我が飾りによれば、それは下の敷物と、そこを家とする者たち。
+ちがう？ ひと筋を差し出す。この項目は故郷にあるかもしれぬ。
+時はすべてあり、項目の故郷はなく、我らはかき乱れる。
+
+### SpokenIonic | node:Codex#0 / choice:Howlong#0 | direct
+> How long have you been here?
+ここにはどれくらいいるんだ？
+
+### SpokenIonic | node:Time#0 | text#0
+> I must offer a strand to you.
+> Having not this entry, for I left it at home.
+> At smallest... more than one hundred Codex cycle. Less than ten thousand.
+> Big span. I offer you strands for this.
+あなたにひと筋を差し出さねば。
+この項目は持たぬ、故郷に置いてきたゆえ。
+少なくとも……コーデックスの周期で百より多い。一万より少ない。
+大きな幅。このことに、あなたへ幾筋も差し出す。
+
+### SpokenIonic | node:Temple#0 | text#0
+> Hey! This one I have.
+> Rootbound we to {{M|Star Orchid Temple}}, one of more.
+> Here celebrate burn dust of the tail riders, mosaic innumerability.
+ねえ！ これは持っている。
+我らは{{M|星蘭の神殿}}に根ざす、いくつもあるうちのひとつ。
+ここで尾に乗る者たちの燃える塵を祝う、数えきれぬモザイク。
+
+### SpokenIonic | node:Temple#0 / choice:Else#0 | direct
+> Is there anyone else here?
+ここにはほかに誰かいるのか？
+
+### SpokenIonic | node:Others#0 | text#0
+> For temple 'here' yes:
+> {{zetachrome|Spoken Ionic Through Covalency Heart}} here.
+> Also, you.
+神殿の「ここ」なら、いる。
+{{zetachrome|共有結合の心を通して語られしイオン}}がここに。
+それと、あなた。
+
+### SpokenIonic | node:Others#0 / choice:Whoelse#0 | direct
+> But is there anyone else here on the Quay?
+でも、この埠頭にはほかに誰かいるのか？
+
+### SpokenIonic | node:Quay#0 | text#0
+> Offering adornment,
+> No entry for this.
+> My mat is small.
+飾りを差し出しつつ、
+これには項目がない。
+我が敷物は小さい。

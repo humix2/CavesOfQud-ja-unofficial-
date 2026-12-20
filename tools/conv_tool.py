@@ -248,7 +248,7 @@ def lines(convdir, codetsv, out):
     コードに直書きの文の訳（tools/conv-code.tsv）を足す。同じ英文に訳が複数あれば最初のもの"""
     table = {}
     skipped = 0
-    for f in sorted(glob.glob(os.path.join(convdir, "*.txt"))):
+    for f in sorted(glob.glob(os.path.join(convdir, "**", "*.txt"), recursive=True)):
         for k, (en, ja) in read_blocks(f).items():
             if not ja:
                 continue

@@ -1,0 +1,711 @@
+### Shomer | node:Start#0 | text#0
+> Saad, welcom.
+> Saad, from thyn heres shaken the wet and olde lif.
+> Saad, in-to a smal vessel pouren hit.
+> Saad, to thyn sash attachen the vessel.
+> Saad, crossen nou thrugh the heigh gate and in-to Brightsheol.
+サアドよ、よう来たり。
+サアドよ、汝が髪より、濡れたる古き命を振り落とせ。
+サアドよ、そを小さき器に注ぐべし。
+サアドよ、その器を汝が帯に結ぶべし。
+サアドよ、いざ高き門をくぐり、ブライトシェオルへ渡れ。
+
+### Shomer | node:Start#0 / choice:ChoiceDream#0 | direct
+> Where is Brightsheol in relation to Qud... to Salum?
+ブライトシェオルは、Qud……サルムから見てどこにあるんだ？
+
+### Shomer | node:Start#0 / choice:ChoiceDead#0 | direct
+> Am I dead?
+私は死んだのか？
+
+### Shomer | node:Start#0 / choice:ChoicePlace#0 | direct
+> What is this place?
+ここはどこだ？
+
+### Shomer | node:Start#0 / choice:ChoiceSaad#0 | direct
+> Why do you call me Saad?
+なぜ私をサアドと呼ぶ？
+
+### Shomer | node:Start#0 / choice:ChoiceMission#0 | direct
+> I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?
+私は濃き世界から、ある務めを負って来た。スピンドルの磁場を止めることだ。やってもらえないか？
+
+### Shomer | node:Dead#0 | text#0
+> Saad, the bodi dien, but the mind romen.
+サアドよ、身は死すれど、心はさまよふ。
+
+### Shomer | node:Dead#0 / choice:>Place#0 | direct
+> What is this place?
+ここはどこだ？
+
+### Shomer | node:Dead#0 / choice:>Saad#0 | direct
+> Why do you call me Saad?
+なぜ私をサアドと呼ぶ？
+
+### Shomer | node:Dead#0 / choice:>Mission#0 | direct
+> I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?
+私は濃き世界から、ある務めを負って来た。スピンドルの磁場を止めることだ。やってもらえないか？
+
+### Shomer | node:Place#0 | text#0
+> Saad, stonden thu at the heigh gate to Brightsheol.
+> Saad, thyn heres been wet with olde lif.
+> Saad, shaken thyn hed and cross in-to neue lif.
+サアドよ、汝はブライトシェオルへの高き門に立てり。
+サアドよ、汝が髪は古き命に濡れたり。
+サアドよ、頭を振りて、新しき命へ渡れ。
+
+### Shomer | node:Place#0 / choice:>Resheph#0 | direct
+> Is Resheph here?
+レシェフはここにいるのか？
+
+### Shomer | node:Place#0 / choice:>Dead#0 | direct
+> Am I dead?
+私は死んだのか？
+
+### Shomer | node:Place#0 / choice:>Saad#0 | direct
+> Why do you call me Saad?
+なぜ私をサアドと呼ぶ？
+
+### Shomer | node:Place#0 / choice:>Mission#0 | direct
+> I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?
+私は濃き世界から、ある務めを負って来た。スピンドルの磁場を止めることだ。やってもらえないか？
+
+### Shomer | node:Resheph#0 | text#0
+> No Saad Resheph residen her.
+サアド・レシェフは、ここに住まはず。
+
+### Shomer | node:Resheph#0 / choice:>Dream#0 | direct
+> Where is Brightsheol in relation to Qud... to Salum?
+ブライトシェオルは、Qud……サルムから見てどこにあるんだ？
+
+### Shomer | node:Resheph#0 / choice:>Dead#0 | direct
+> Am I dead?
+私は死んだのか？
+
+### Shomer | node:Resheph#0 / choice:>Saad#0 | direct
+> Why do you call me Saad?
+なぜ私をサアドと呼ぶ？
+
+### Shomer | node:Resheph#0 / choice:>Mission#0 | direct
+> I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?
+私は濃き世界から、ある務めを負って来た。スピンドルの磁場を止めることだ。やってもらえないか？
+
+### Shomer | node:Dream#0 | text#0
+> Alofte of Gjaus a cite twinklen.
+> And ther the Seraph dremen.
+> And Brightsheol is the drem.
+ギャウスの上に、都またたく。
+かしこにてセラフは夢見る。
+しかしてブライトシェオルは、その夢なり。
+
+### Shomer | node:Dream#0 / choice:>Dead#0 | direct
+> Am I dead?
+私は死んだのか？
+
+### Shomer | node:Dream#0 / choice:>Place#0 | direct
+> What is this place?
+ここはどこだ？
+
+### Shomer | node:Dream#0 / choice:>Saad#0 | direct
+> Why do you call me Saad?
+なぜ私をサアドと呼ぶ？
+
+### Shomer | node:Dream#0 / choice:>Mission#0 | direct
+> I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?
+私は濃き世界から、ある務めを負って来た。スピンドルの磁場を止めることだ。やってもらえないか？
+
+### Shomer | node:Saad#0 | text#0
+> Artow a Saad of olde Salum, and nou stonden thu at the heigh gate to Brightsheol.
+汝は古きサルムのサアドなり。しかして今、ブライトシェオルへの高き門に立てり。
+
+### Shomer | node:Saad#0 / choice:>Qud#0 | direct
+> Salum? Is that another name for Qud?
+サルム？ Qud の別の呼び名か？
+
+### Shomer | node:Saad#0 / choice:>Dead#0 | direct
+> Am I dead?
+私は死んだのか？
+
+### Shomer | node:Saad#0 / choice:>Place#0 | direct
+> What is this place?
+ここはどこだ？
+
+### Shomer | node:Saad#0 / choice:>Mission#0 | direct
+> I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?
+私は濃き世界から、ある務めを負って来た。スピンドルの磁場を止めることだ。やってもらえないか？
+
+### Shomer | node:Qud#0 | text#0
+> Saad, yis.
+サアドよ、しかり。
+
+### Shomer | node:Qud#0 / choice:>Dead#0 | direct
+> Am I dead?
+私は死んだのか？
+
+### Shomer | node:Qud#0 / choice:>Place#0 | direct
+> What is this place?
+ここはどこだ？
+
+### Shomer | node:Qud#0 / choice:>Saad#0 | direct
+> Why do you call me Saad?
+なぜ私をサアドと呼ぶ？
+
+### Shomer | node:Qud#0 / choice:>Mission#0 | direct
+> I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?
+私は濃き世界から、ある務めを負って来た。スピンドルの磁場を止めることだ。やってもらえないか？
+
+### Shomer | node:Mission#0 | text#0
+> {{emote|*The clothes shrouding Rainwater Shomer's form are still for many moments.*}}
+>
+> The shomrim connen. Why oghte we?
+{{emote|*レインウォーター・ショーメルの姿を包む衣は、長いあいだ動かない。*}}
+
+ショムリムはそを成し得。されど、何ゆゑに成すべきや？
+
+### Shomer | node:Mission#0 / choice:>ImSaad#0 | direct
+> Because... I am a Saad, after all.
+それは……私がサアドだからだ。
+
+### Shomer | node:Mission#0 / choice:>ImSaad#1 | direct
+> Shomer, you impudent whelp! Saad Resheph stands before you. Do as I say.
+ショーメル、この無礼な小僧め！ お前の前に立っているのはサアド・レシェフだぞ。言うとおりにしろ。
+
+### Shomer | node:Mission#0 / choice:>Salum1#0 | direct
+> Something changed atop the Spindle. If Brightsheol is indeed connected to the city there, then this change may suggest it's in peril...
+スピンドルの頂で何かが変わった。ブライトシェオルが本当にそこの都とつながっているなら、この変化は、そこが危ういということかもしれない……。
+
+### Shomer | node:Mission#0 / choice:>Start#0 | direct
+> Wait. I have more questions to ask.
+待ってくれ。まだ聞きたいことがある。
+
+### Shomer | node:ImSaad#0 | text#0
+> {{emote|*The clothes shrouding Rainwater Shomer's form are still for many moments.*}}
+>
+> The shomrim remainen unbilefful.
+{{emote|*レインウォーター・ショーメルの姿を包む衣は、長いあいだ動かない。*}}
+
+ショムリムは、なほ信ぜず。
+
+### Shomer | node:Salum1#0 | text#0
+> {{emote|*The clothes shrouding Rainwater Shomer's form remain still.*}}
+{{emote|*レインウォーター・ショーメルの姿を包む衣は、動かないままだ。*}}
+
+### Shomer | node:Salum1#0 / choice:>Salum2#0 | direct
+> One year ago, someone began broadcasting a signal from atop the Spindle. I have a recording of it here...
+1年前、誰かがスピンドルの頂から信号を流しはじめた。その記録がここにある……。
+
+### Shomer | node:Salum2#0 | text#0
+> {{emote|*The clothes shrouding Rainwater Shomer's form remain still.*}}
+{{emote|*レインウォーター・ショーメルの姿を包む衣は、動かないままだ。*}}
+
+### Shomer | node:Salum2#0 / choice:>Salum3#0 | direct
+> I ask you: disable the magnetic field so that the Spindle can be ascended and the signal investigated.
+頼む。磁場を止めてくれ。スピンドルを登って、信号を調べられるように。
+
+### Shomer | node:Salum3#0 | text#0
+> {{emote|*The clothes shrouding Rainwater Shomer's form are still for many moments.*}}
+>
+> Saad, the Seraph sprecen.
+> Saad, thu asken, and the shomrim assenten.
+> Saad, wiltou return to Salum or crossen in-to Brightsheol?
+{{emote|*レインウォーター・ショーメルの姿を包む衣は、長いあいだ動かない。*}}
+
+サアドよ、セラフは語れり。
+サアドよ、汝は求め、ショムリムは諾へり。
+サアドよ、汝はサルムへ戻るや、ブライトシェオルへ渡るや？
+
+### Shomer | node:Salum3#0 / choice:>Return#0 | direct
+> If it can be done, return me to Qud. I wish to ascend the Spindle myself.
+できるなら、Qud に戻してくれ。自分でスピンドルを登りたい。
+
+### Shomer | node:Salum3#0 / choice:>Cross#0 | direct
+> ... I've shaken the wet life from my hair. Now I shall cross into Brightsheol.
+……濡れた命は髪から振り落とした。これからブライトシェオルへ渡る。
+
+### Shomer | node:Salum3#0 / choice:>End#0 | direct
+> I need time to consider.
+考える時間がほしい。
+
+### Shomer | node:Return#0 | text#0
+> Saad, nou-then return.
+サアドよ、いざ戻れ。
+
+### Shomer | node:Return#0 / choice:>End#0 | direct
+> I am ready.
+覚悟はできている。
+
+### Shomer | node:Return#0 / choice:>End#1 | direct
+> I need time to reconsider.
+もう一度考える時間がほしい。
+
+### Shomer | node:Cross#0 | text#0
+> Saad, nou-then crossen in-to Brightsheol.
+サアドよ、いざブライトシェオルへ渡れ。
+
+### Shomer | node:Cross#0 / choice:>End#0 | text#0
+> I am ready.
+覚悟はできている。
+
+### Shomer | node:Cross#0 / choice:>End#1 | direct
+> I need time to reconsider.
+もう一度考える時間がほしい。
+
+### ImperialBiographer | node:Start#0 | text#0
+> The engraving is done, Moloch! I do hope it's to your liking. Your deeds are incised here for all time.
+>
+> You may now enter the sarcophagus, Moloch. Be at peace.
+彫刻が仕上がりました、モレクさま！ お気に召せばよいのですが。あなたさまの御業は、ここに永遠に刻まれました。
+
+では、石棺へお入りください、モレクさま。安らかに。
+
+### ImperialBiographer | node:Start#0 / choice:>End#0 | direct
+> Farewell.
+さらばだ。
+
+### ImperialBiographer | node:Start#1 | text#0
+> Now, uh... hop... hop into the sarcophagus.
+>
+> Safe travels.
+では、ええと……ひょいと……ひょいと石棺へお入りを。
+
+よい旅を。
+
+### ImperialBiographer | node:Start#1 / choice:>End#0 | direct
+> Farewell.
+さらばだ。
+
+### ImperialBiographer | node:Start#2 | text#0
+> .....oh... oh? Peace to all who canter in the House of the Coiled Lamb.
+……おや……おや？ とぐろの仔羊の館を駆ける、すべての者に平安を。
+
+### ImperialBiographer | node:Start#2 / choice:BiographerWho#0 | direct
+> Who are you?
+あなたは？
+
+### ImperialBiographer | node:Start#2 / choice:BiographerMark#0 | direct
+> Do you know the Mark of Death?
+死の印を知っているか？
+
+### ImperialBiographer | node:Start#2 / choice:BiographerBrightsheol#0 | direct
+> How do I get to Brightsheol?
+ブライトシェオルへはどう行けばいい？
+
+### ImperialBiographer | node:Start#2 / choice:BiographerUnfinished#0 | direct
+> Why is this tomb unfinished?
+なぜこの墓は未完成なんだ？
+
+### ImperialBiographer | node:Start#2 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ImperialBiographer | node:Who#0 | text#0
+> ...oh..... I am Herododicus, lapidary, lithographer, sculptor, calciminer, and biographer to the Coiled Lamb. I will tarry here until the Godhead passes on, and then I will canonize his deeds in high relief.
+>
+> I've tarried for quite some time, now.... What a prodigious reign! Bless that Coiled Lamb!
+……おや…… わたくしはヘロドディクス。宝石細工師にして石版師、彫刻家、白塗り師、そしてとぐろの仔羊の伝記作者でございます。神なるお方がお隠れになるまでここで待ち、そののち、その御業を高浮き彫りにして聖典といたします。
+
+もう、ずいぶん長いこと待っております……。なんと途方もないご治世！ とぐろの仔羊に祝福あれ！
+
+### ImperialBiographer | node:Who#0 / choice:BiographerSultanGone#0 | direct
+> The sultanate is dissolved. Resheph rules no longer.
+スルタン国はもうない。レシェフはもう治めていない。
+
+### ImperialBiographer | node:Who#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ImperialBiographer | node:SultanGone#0 | text#0
+> .....oh.... oh.... Poor friend. The ironshank must be upsetting your digestion. The darkness must be blooming in your brain, making you slow and doltish.
+>
+> The sultanate dissolved? Tidings would have reached me.... someone would have said so....
+>
+> Oh... poor, doltish friend. You cantered too long outside the House of the Coiled Lamb, and now you are a dolt.
+……おや…… おや…… お気の毒に。アイアンシャンクでお腹の具合が悪いのでしょう。頭の中で闇が花ひらいて、鈍く、ぼんやりさせているのでしょう。
+
+スルタン国がなくなった？ それなら知らせが届いたはず……誰かが言ってくれたはず……。
+
+ああ……お気の毒な、ぼんやりしたお方。とぐろの仔羊の館の外を長く駆けすぎて、ぼんやりになってしまわれたのですね。
+
+### ImperialBiographer | node:SultanGone#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ImperialBiographer | node:Mark#0 | text#0
+> {{emote|Herododicus pauses.}}
+>
+> I do. It's... it's... I am required to know the Mark of Death. Otherwise, I wouldn't know when the Coiled Lamb was dea... is no long... when... if he bore the Mark.
+>
+> .....oh... Is this... is this a test? Do *you* know the Mark?
+{{emote|ヘロドディクスは言葉を切る。}}
+
+存じております。それは……それは…… わたくしは死の印を知っていなければならないのです。さもないと、とぐろの仔羊がいつ死……もはや……いつ……もしあのお方が印を帯びられたら、分からなくなりますので。
+
+……おや…… これは……これは試験ですか？ *あなた*は印をご存じなので？
+
+### ImperialBiographer | node:Mark#0 / choice:>Mark2#0 | direct
+> It is a test. Tell me the answer now.
+試験だ。さあ、答えを言え。
+
+### ImperialBiographer | node:Mark#0 / choice:>Start#0 | direct
+> I want to ask you something else.
+ほかのことを聞きたい。
+
+### ImperialBiographer | node:Mark2#0 | text#0
+> {{emote|Herododicus whirrs fearfully.}}
+>
+> The Mark is =MarkOfDeath=.
+{{emote|ヘロドディクスはおびえたようにブーンと音を立てる。}}
+
+印は=MarkOfDeath=でございます。
+
+### ImperialBiographer | node:Mark2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ImperialBiographer | node:Brightsheol#0 | text#0
+> Oh! Brightsheol? The forever braid of life? The Garden Behind the High Gate? Why, you must rank among the crown echelon of machine and folk, and you must... well, you must...
+>
+> Start to decompose. You must... You must be dead. Dead and entombed. The body remains, but the mind wanders...
+おや！ ブライトシェオル？ 永遠に編まれる命の組紐？ 高き門の向こうの庭？ それには、機械と民の最上の位に列していなければなりませんし、それに……その、それに……
+
+朽ちはじめていなければなりません。つまり……死んでいなければなりません。死んで、墓に納められていなければ。身は残りますが、心はさまようのです……。
+
+### ImperialBiographer | node:Brightsheol#0 / choice:>OnlyWay#0 | direct
+> You must be dead? Is that truly the only way?
+死んでいなければならない？ 本当にそれしか方法はないのか？
+
+### ImperialBiographer | node:Brightsheol#0 / choice:>BearTheMark#0 | direct
+> I bear the Mark. Entomb me.
+私は印を帯びている。私を墓に納めてくれ。
+
+### ImperialBiographer | node:Brightsheol#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ImperialBiographer | node:OnlyWay#0 | text#0
+> {{emote|Herododicus pauses.}}
+>
+> Ye... yes? Is this a test? I suppose you... could we... could we have been in Brightsheol all along? Is that the answer?
+{{emote|ヘロドディクスは言葉を切る。}}
+
+は……はい？ これは試験ですか？ ひょっとして……わたくしたちは……わたくしたちは、ずっとブライトシェオルにいたのでしょうか？ それが答えですか？
+
+### ImperialBiographer | node:OnlyWay#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ImperialBiographer | node:BearTheMark#0 | text#0
+> {{emote|Herododicus worriedly looks you over.}}
+>
+> Should you be.... now I... I don't rank myself among the doyen on the matter of organic life... but my understanding is that the dead do not speak.
+>
+> Besides, you... aren't the Coiled Lamb... are you?
+{{emote|ヘロドディクスは心配そうにこちらを見回す。}}
+
+あなたが、もし……さて、わたくしは……有機の命については大家の端くれとも申せませんが……わたくしの理解では、死者は口をききません。
+
+それに、あなたは……とぐろの仔羊では……ありませんよね？
+
+### ImperialBiographer | node:BearTheMark#0 / choice:>EntombMeReshephDisguise#0 | direct
+> Wrong on both counts. Resheph stands before you. Entomb me.
+どちらも間違いだ。お前の前に立っているのはレシェフだ。私を墓に納めよ。
+
+### ImperialBiographer | node:BearTheMark#0 / choice:>EntombMe#0 | direct
+> Resheph is gone, biographer. I am here, and I have need to travel to Brightsheol. Entomb me.
+レシェフはもういない、伝記作者よ。ここにいるのは私で、私はブライトシェオルへ行かなければならない。私を墓に納めてくれ。
+
+### ImperialBiographer | node:BearTheMark#0 / choice:>Start#0 | direct
+> Of course not. Let's back up.
+もちろん違う。話を戻そう。
+
+### ImperialBiographer | node:EntombMe#0 | text#0
+> That's not even how it works!
+>
+> First, I image your head, read your self's narrative from the folds of your brain, cross-check it against the Thin World's ambient log of your life's deeds...
+>
+> Then I... stylize... the story, and I engrave it on the walls. Once I'm done... then you can entomb =player.reflexive=.
+そういう段取りではございません！
+
+まず、あなたの頭を写し取り、脳のひだからあなたという自己の物語を読み取り、それを薄き世界にただよう、あなたの生涯の御業の記録と突き合わせ……
+
+それから、その物語を……文飾して……壁に彫るのです。それが終わって……ようやく、ご自分で墓に入れるのです。
+
+### ImperialBiographer | node:EntombMe#0 / choice:>DoThat#0 | direct
+> Do that then.
+では、それをやってくれ。
+
+### ImperialBiographer | node:EntombMe#0 / choice:>Start#0 | direct
+> Hold on. I have more to ask.
+待ってくれ。まだ聞きたいことがある。
+
+### ImperialBiographer | node:EntombMeReshephDisguise#0 | text#0
+> {{emote|Herododicus looks you over.}}
+>
+> Coi... Coiled Lamb? Is it truly you? Are you dea.... are you dead?
+>
+> {{emote|Herododicus drops to their knees.}}
+>
+> Oh, forgive me my insolence, Moloch!
+{{emote|ヘロドディクスはこちらを見回す。}}
+
+と……とぐろの仔羊？ 本当にあなたさまで？ お亡く……お亡くなりに？
+
+{{emote|ヘロドディクスはひざまずく。}}
+
+ああ、ご無礼をお許しください、モレクさま！
+
+### ImperialBiographer | node:EntombMeReshephDisguise#0 / choice:>EntombMeResheph#0 | direct
+> You are forgiven. Now entomb me.
+許す。では、我を墓に納めよ。
+
+### ImperialBiographer | node:EntombMeReshephDisguise#0 / choice:>Start#0 | direct
+> I've misled you, biographer. I have another question.
+騙してすまなかった、伝記作者よ。ほかに聞きたいことがある。
+
+### ImperialBiographer | node:EntombMeResheph#0 | text#0
+> Moloch! Allow me to explain the deification procedure, as it is clearly beneath your station to know!
+>
+> First, I must image the great Moloch's head, read your self's narrative from the folds of =ifplayerplural:your:thy= Holiest Brain, cross-check it against the Thin World's ambient log of His Eminence's life's deeds...
+>
+> {{emote|*Herododicus whispers*}} I'm sure your version is the better one, Moloch...
+モレクさま！ 神格化の手順をご説明させてください。あなたさまのご身分でご存じになるようなことではございませんので！
+
+まず、偉大なるモレクさまの御頭を写し取り、いと聖なる御脳のひだからあなたさまという自己の物語を読み取り、それを薄き世界にただよう、猊下の生涯の御業の記録と突き合わせ……
+
+{{emote|*ヘロドディクスがささやく*}} もちろん、あなたさまのお話のほうが優れておりますとも、モレクさま……。
+
+### ImperialBiographer | node:EntombMeResheph2#0 | text#0
+> Then I... stylize... the story, and I engrave it on the walls. Once I'm finished, the sarcophagus will open, and you can lay =player.reflexive= to rest!
+それから、その物語を……文飾して……壁に彫るのです。それが終われば石棺が開き、御身を安らかに横たえられます！
+
+### ImperialBiographer | node:EntombMeResheph2#0 / choice:>DoThatResheph#0 | direct
+> Do it then.
+では、やるがよい。
+
+### ImperialBiographer | node:DoThat#0 | text#0
+> Fine!
+>
+> {{emote|Herododicus shines a cone of blue light at you.}}
+>
+> Starting ptychoscan............
+分かりましたよ！
+
+{{emote|ヘロドディクスは円錐形の青い光をこちらに当てる。}}
+
+ひだ走査を開始…………
+
+### ImperialBiographer | node:DoThat4#0 | text#0
+> Commencing cross-check with the Thin World annals............
+薄き世界の年代記との突き合わせを開始…………
+
+### ImperialBiographer | node:DoThat7#0 | text#0
+> Cross-check complete. Your narrative is compiled. Now to engrave it.
+>
+> Peace.... peace to all who canter in the House of the Coiled Lamb.
+突き合わせ完了。あなたの物語がまとまりました。では、彫るといたしましょう。
+
+平安を……とぐろの仔羊の館を駆ける、すべての者に平安を。
+
+### ImperialBiographer | node:DoThat7#0 / choice:>End#0 | direct
+> Peace, biographer.
+平安を、伝記作者よ。
+
+### ImperialBiographer | node:DoThatResheph#0 | text#0
+> As you wish, Moloch!
+>
+> {{emote|Herododicus shines a cone of blue light at you.}}
+>
+> Starting ptychoscan............
+仰せのままに、モレクさま！
+
+{{emote|ヘロドディクスは円錐形の青い光をこちらに当てる。}}
+
+ひだ走査を開始…………
+
+### ImperialBiographer | node:DoThatResheph4#0 | text#0
+> Commencing cross-check with the Thin World annals............
+薄き世界の年代記との突き合わせを開始…………
+
+### ImperialBiographer | node:DoThat7Resheph#0 | text#0
+> Cross-check complete. Your narrative is compiled, Moloch. Now to go engrave it.
+>
+> Peace.... peace to all who canter in the House of the Coiled... in Your House, Moloch.
+突き合わせ完了。あなたさまの物語がまとまりました、モレクさま。では、彫ってまいります。
+
+平安を……とぐろの……あなたさまの館を駆ける、すべての者に平安を、モレクさま。
+
+### ImperialBiographer | node:DoThat7Resheph#0 / choice:>End#0 | direct
+> Peace, biographer.
+平安を、伝記作者よ。
+
+### ImperialBiographer | node:Unfinished#0 | text#0
+> 'Tis a saying among the stonemasons, "Never finish a job too early." By the decretum of Sagittar, old as it is, they have until the Coiled Lamb is... is decom-.. passed... decompassed.... dead, deadlike... to complete their work on the Tomb.
+>
+> Bless the Coiled Lamb, peace to those who canter in his house, and let us pray the day never comes!
+石工たちのあいだには、「仕事は決して早く仕上げるな」という言い習わしがございましてね。古いものですが、サジッタールの勅令によって、彼らはとぐろの仔羊が……朽ち……お隠れに……朽ち隠れに……死んで、死んだようになるまでに、墓所の仕事を仕上げればよいことになっているのです。
+
+とぐろの仔羊に祝福あれ、その館を駆ける者に平安あれ。そして、その日が決して来ないよう祈りましょう！
+
+### ImperialBiographer | node:Unfinished#0 / choice:>SultanGone#0 | direct
+> But Resheph is dead. The sultanate is dissolved.
+でも、レシェフは死んだ。スルタン国はもうない。
+
+### ImperialBiographer | node:Unfinished#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### GyreWightAgolgot | node:Start#0 | text#0
+> O! O! A new life obtains? You musn't shudder at old Death!~
+> When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.~
+> A plague is what burns the core out and lets the berries grow.~
+> O Nephilim! Come for our star bath??~
+> I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.~
+> O Life, O Change! Embrace us, entangle us...~
+> I can lick the flanges free of their pipe milk and hear my tongue fizzle in foam!~
+> Girsh Agolgot! Red dusts in my nails and burning hot bubbles swell in my glands! Now I point to the future.~
+> The world stews and titrates~
+> O, the thrill of coursing Change within. Each pump of the heart drives it deeper. Each breath a breath of new life.~
+> Roil with me, and bubble over. Let us exceed ourselves!
+おお！ おお！ 新しい命が来るのか？ 古き死に震えてはならぬ！~
+隠者がテラフィムに伺いを立て、死の目を見ても、うろたえるのは愚か者だけ！ 変化はあれど、終わりはない。~
+疫病とは、芯を焼きつくし、実をならせるもの。~
+おお、ネフィリム！ 我らの星の湯浴みに来たのか？？~
+口には塩を、放たれる闇には死んだ目を、そして友にはカエルを。~
+おお、命よ、おお、変化よ！ 我らを抱け、我らを絡めとれ……~
+フランジをなめてパイプの乳をきれいにできるぞ、舌が泡の中でシュワシュワ鳴るのが聞こえる！~
+ギルシュ・アゴルゴット！ 爪には赤い塵、腺には煮えたぎる泡がふくれる！ さあ、未来を指し示すぞ。~
+世界は煮え、滴定される~
+おお、体の中を駆けめぐる変化のなんという快感。心臓が脈打つたび、もっと深く入り込む。ひと息ごとに、新しい命の息。~
+私とともに逆巻き、あふれ出せ。己を超えようではないか！
+
+### GyreWightAgolgot | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### GyreWightBethsaida | node:Start#0 | text#0
+> O! O! A new life obtains? You musn't shudder at old Death!~
+> When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.~
+> A plague is what burns the core out and lets the berries grow.~
+> O Nephilim! Come for our star bath??~
+> I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.~
+> O Life, O Change! Embrace us, entangle us...~
+> Do you wish for a gleaming bath, and fractal veins that pump the continuity of life?~
+> You've a twin across the boundary of the future, where new life blooms in rot. Are you with them?~
+> Would you kill your double? Would you let it kill you?~
+> It is to witness the scalpel parting tissue. The beauty of division and resection.
+おお！ おお！ 新しい命が来るのか？ 古き死に震えてはならぬ！~
+隠者がテラフィムに伺いを立て、死の目を見ても、うろたえるのは愚か者だけ！ 変化はあれど、終わりはない。~
+疫病とは、芯を焼きつくし、実をならせるもの。~
+おお、ネフィリム！ 我らの星の湯浴みに来たのか？？~
+口には塩を、放たれる闇には死んだ目を、そして友にはカエルを。~
+おお、命よ、おお、変化よ！ 我らを抱け、我らを絡めとれ……~
+きらめく湯浴みを望むか？ 命のつながりを送り出す、フラクタルの血管を望むか？~
+未来の境の向こうに、お前の双子がいる。腐れの中で新しい命が花ひらく場所に。お前はそれとともにあるか？~
+お前は自分の分身を殺すか？ それに自分を殺させるか？~
+それは、メスが組織を切り分けるのを見届けること。分かつことと、切り取ることの美しさ。
+
+### GyreWightBethsaida | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### GyreWightShug'ruith | node:Start#0 | text#0
+> O! O! A new life obtains? You musn't shudder at old Death!~
+> When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.~
+> A plague is what burns the core out and lets the berries grow.~
+> O Nephilim! Come for our star bath??~
+> I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.~
+> O Life, O Change! Embrace us, entangle us...~
+> Bore ribbons in the chrome like wild ants and see a cross-section of human and shell!~
+> I dream of a crawl nook on a nether stratum where I out-sweat the burning Gyre, and then peek an eye across a new horizon.~
+> Thirteen years in the ground. Seventeen years in the ground. A thousand years in the ground!
+おお！ おお！ 新しい命が来るのか？ 古き死に震えてはならぬ！~
+隠者がテラフィムに伺いを立て、死の目を見ても、うろたえるのは愚か者だけ！ 変化はあれど、終わりはない。~
+疫病とは、芯を焼きつくし、実をならせるもの。~
+おお、ネフィリム！ 我らの星の湯浴みに来たのか？？~
+口には塩を、放たれる闇には死んだ目を、そして友にはカエルを。~
+おお、命よ、おお、変化よ！ 我らを抱け、我らを絡めとれ……~
+野のアリのようにクロームに帯状の穴をうがち、人と殻の断面を見よ！~
+我は夢見る。地の底の層の這いこむ隙間で、燃える渦動より長く汗をかきつづけ、それから新しい地平の向こうへ片目をのぞかせることを。~
+13年、土の中。17年、土の中。千年、土の中！
+
+### GyreWightShug'ruith | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### GyreWightRermadon | node:Start#0 | text#0
+> O! O! A new life obtains? You musn't shudder at old Death!~
+> When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.~
+> A plague is what burns the core out and lets the berries grow.~
+> O Nephilim! Come for our star bath??~
+> I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.~
+> O Life, O Change! Embrace us, entangle us...~
+> The Fishhead will catalyze the electric lake, and sure we as fossils will brick the ground but what a dais it will be!~
+> The electric sizzle of life! Prickling and crisping skin, red and raw and beautiful beneath.~
+> Eaten by the air. Death by life. O Rermadon!~
+> Live mites in the burning gas will appear green to the Future.
+おお！ おお！ 新しい命が来るのか？ 古き死に震えてはならぬ！~
+隠者がテラフィムに伺いを立て、死の目を見ても、うろたえるのは愚か者だけ！ 変化はあれど、終わりはない。~
+疫病とは、芯を焼きつくし、実をならせるもの。~
+おお、ネフィリム！ 我らの星の湯浴みに来たのか？？~
+口には塩を、放たれる闇には死んだ目を、そして友にはカエルを。~
+おお、命よ、おお、変化よ！ 我らを抱け、我らを絡めとれ……~
+魚頭が電気の湖に火をつける。我らは化石となって地を敷きつめるだろうが、なんと見事な壇となることか！~
+命の電気のジュッという音！ 皮膚がちくちくし、ぱりぱりになって、その下は赤く、むき出しで、美しい。~
+空気に喰われる。命による死。おお、レルマドン！~
+燃えるガスの中の生きたダニは、未来には緑に見えるだろう。
+
+### GyreWightRermadon | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### GyreWightQas | node:Start#0 | text#0
+> O! O! A new life obtains? You musn't shudder at old Death!~
+> When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.~
+> A plague is what burns the core out and lets the berries grow.~
+> O Nephilim! Come for our star bath??~
+> I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.~
+> O Life, O Change! Embrace us, entangle us...~
+> The bell sounds wheel at right angles and shock the wet meat off our perfect bones! I was made to be bones.~
+> The moon is their marriage light! And then a whole world for the Girsh daughters of nephilim!~
+> Reach out and touch the heart. Our bonds transcend distance!~
+> Push out the walls of the new world, Qas, to be its center!
+おお！ おお！ 新しい命が来るのか？ 古き死に震えてはならぬ！~
+隠者がテラフィムに伺いを立て、死の目を見ても、うろたえるのは愚か者だけ！ 変化はあれど、終わりはない。~
+疫病とは、芯を焼きつくし、実をならせるもの。~
+おお、ネフィリム！ 我らの星の湯浴みに来たのか？？~
+口には塩を、放たれる闇には死んだ目を、そして友にはカエルを。~
+おお、命よ、おお、変化よ！ 我らを抱け、我らを絡めとれ……~
+鐘の音が直角に旋回し、我らの完璧な骨から濡れた肉を振り落とす！ 我は骨となるべく作られた。~
+月は彼らの婚礼の灯！ そして、ネフィリムのギルシュの娘たちのための、まるごとひとつの世界！~
+手を伸ばし、心に触れよ。我らの絆は隔たりを超える！~
+新しい世界の壁を押し広げよ、カス。その中心となるために！
+
+### GyreWightQas | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### GyreWightQon | node:Start#0 | text#0
+> O! O! A new life obtains? You musn't shudder at old Death!~
+> When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.~
+> A plague is what burns the core out and lets the berries grow.~
+> O Nephilim! Come for our star bath??~
+> I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.~
+> O Life, O Change! Embrace us, entangle us...~
+> Primrose and witchwood will boil the boundaries of sense into death-pleasure!~
+> The Grounded Mind cannot soar. The Mind Aloft is limitless.~
+> Be open. Receive the Greatest Dreams. Hear the Girsh Sing.~
+> You can be it. We can all be it! Behold Nephilim!
+おお！ おお！ 新しい命が来るのか？ 古き死に震えてはならぬ！~
+隠者がテラフィムに伺いを立て、死の目を見ても、うろたえるのは愚か者だけ！ 変化はあれど、終わりはない。~
+疫病とは、芯を焼きつくし、実をならせるもの。~
+おお、ネフィリム！ 我らの星の湯浴みに来たのか？？~
+口には塩を、放たれる闇には死んだ目を、そして友にはカエルを。~
+おお、命よ、おお、変化よ！ 我らを抱け、我らを絡めとれ……~
+サクラソウとウィッチウッドが、感覚の境を煮立たせて死の快楽に変える！~
+地に縛られた心は舞い上がれぬ。高みにある心に限りはない。~
+開け。至高の夢を受け入れよ。ギルシュの歌を聴け。~
+お前もそれになれる。我らみなそれになれる！ 見よ、ネフィリムを！
+
+### GyreWightQon | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。

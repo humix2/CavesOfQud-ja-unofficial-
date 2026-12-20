@@ -100,6 +100,8 @@ foreach ($f in Get-ChildItem $locSrc -Recurse -Filter *.xml) {
     Copy-Item $f.FullName $to
 }
 Invoke-Py '会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'Conversations.xml') (Join-Path $qudjpWork 'Conversations.jp.xml') (Join-Path $tools 'conv')
+# 隠し会話（レシェフ・終盤のバラサラムなど。HiddenConversations.xml）の自作訳は tools/conv/hidden に分けて置く
+Invoke-Py '隠し会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'HiddenConversations.xml') (Join-Path $qudjpWork 'HiddenConversations.jp.xml') (Join-Path $tools 'conv\hidden')
 Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --qudjp $QudJPPath --pack-in $qudjpWork --pack-out $locDest --pack-report (Join-Path $repDir 'coverage-data.tsv') --pack-ui-dict (Join-Path $work 'ui-dictionary.tsv')
 # 文字列テーブル。ゲームの雛形 ExampleLanguage/Strings*.example.xml の ID（英文）を、次の順で引く:
 #   tools/strings/strings-ja-*.tsv（手訳） > tools/overrides/*.xml（旧 QudJA の訳） > UI 辞書（QudJP の辞書＋ui-overrides）
