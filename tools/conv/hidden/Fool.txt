@@ -1,0 +1,613 @@
+### Fool | start:CovenantWelcome#0 | text#0
+> Once in the fullness of time there met
+> the Fool of the Gyre and a wanderer.
+> The Fool offered a tale of the Reshephs,
+> and the wanderer sat to hear.
+時満ちて、あるとき出会った
+渦動の道化と、さすらう者。
+道化はレシェフたちの話をしようと言い、
+さすらう者は腰をおろして耳を傾けた。
+
+### Fool | start:CovenantWelcome#0 / choice:@Covenant Story#0 | direct
+> Tell me the tale.
+話してくれ。
+
+### Fool | start:CovenantWelcome#0 / choice:@End#0 | direct
+> I must decline.
+遠慮しておく。
+
+### Fool | node:Covenant Story#0 | text#0
+> Ere the limen, ere ascension,
+> when the spire rose lonely strong,
+> the Reshephs ruled the hollow land
+> devouring one another
+> as they saw fit.
+>
+> Qud held no mysterious borders,
+> grasped no guiding hands --
+> at least, none the denizens could grasp.
+> So they knew.
+リーメンより前、昇天より前、
+尖塔がひとり強くそびえていたころ、
+レシェフたちがうつろの地を治め
+思うがままに
+互いをむさぼり合った。
+
+Qud には謎めいた境もなく、
+導く手を握ることもなかった――
+少なくとも、住人に握れる手はなかった。
+そう彼らは知っていた。
+
+### Fool | node:Covenant2#0 | text#0
+> None hailed =name=
+> and =name= hailed none
+> but with word and blade
+> deed and disregard
+> they stood apart and above
+>
+> To push back the Gyre,
+> to spill of Nephil ichor
+> they took to the spire
+> and quieted the Reshephate.
+誰も=name=を称えず
+=name=も誰をも称えず
+ただ言葉と刃で
+行いと無頓着で
+ひとり離れて、上に立った
+
+渦動を押し返すため、
+ネフィルの霊液を流すため
+彼らは尖塔へ登り
+レシェフの治世を鎮めた。
+
+### Fool | node:Covenant3#0 | text#0
+> Only silence on the ground
+> met we benighted things
+> until the Knights Liminal
+> drew their lines upon the salt.
+>
+> Unknowing, unseeing,
+> waiting only to know
+> who will spin us around next.
+地上の沈黙だけが
+闇に迷うわれらを迎えた
+境界騎士団が
+塩の上に線を引くまでは。
+
+知らず、見ず、
+ただ知るのを待つ
+次にわれらを回すのは誰かを。
+
+### Fool | node:Covenant3#0 / choice:@CovenantWho#0 | direct
+> Who are you?
+あなたは？
+
+### Fool | node:Covenant3#0 / choice:@CovenantPC#0 | direct
+> Who is =name=?
+=name=とは誰だ？
+
+### Fool | node:Covenant3#0 / choice:@CovenantResheph#0 | direct
+> What is a Resheph?
+レシェフとは？
+
+### Fool | node:Covenant3#0 / choice:@CovenantLimen#0 | direct
+> What is the Limen? The Knights Liminal?
+リーメンとは？ 境界騎士団とは？
+
+### Fool | node:Covenant3#0 / choice:@End#0 | direct
+> Thank you. Farewell.
+ありがとう。さようなら。
+
+### Fool | node:CovenantWho#0 | text#0
+> Who, I?
+> Only a fool, tra la,
+> only a remnant scrap.
+>
+> Only left-behind,
+> only madness,
+> only an echoing gyre.
+誰かって、わたし？
+ただの道化さ、トゥラララ、
+ただの残りの切れっぱし。
+
+ただの置き去り、
+ただの狂気、
+ただのこだまする渦。
+
+### Fool | node:CovenantPC#0 | text#0
+> No one of fate,
+> no one of blood,
+> no one of importance,
+> until, suddenly, someone of all of these things.
+>
+> =name= is a dream from which we cannot awaken.
+運命の者でもなく、
+血筋の者でもなく、
+大事な者でもなかった、
+それが突然、そのすべての者になった。
+
+=name=は、われらが覚めることのできない夢。
+
+### Fool | node:CovenantResheph#0 | text#0
+> The Resheph, power-haver,
+> ruler of souls,
+> holder of land,
+> authority made singular.
+レシェフ、力を持つ者、
+魂を治める者、
+地を握る者、
+ひとつにまとめられた権威。
+
+### Fool | node:CovenantLimen#0 | text#0
+> O to step over a line
+> one is not meant to cross
+> to parts unknown and desired!
+> O to be halted
+> by chants and weapons
+> and crushing shibboleth.
+> O coven! O not coven?
+> I only want to see!
+ああ、越えてはならない
+線をまたいで
+知らぬ、焦がれる地へ行けたなら！
+ああ、止められるとは
+詠唱と武器と
+押しつぶす合言葉に。
+ああ、コヴン！ ああ、コヴンじゃない？
+わたしはただ見たいだけなのに！
+
+### Fool | start:ReturnWelcome#0 | text#0
+> Once in the fullness of time there met
+> the Fool of the Gyre and a wanderer.
+> The Fool offered stories of journeyers past
+> and the wanderer sat to hear.
+時満ちて、あるとき出会った
+渦動の道化と、さすらう者。
+道化は昔の旅人たちの話をしようと言い、
+さすらう者は腰をおろして耳を傾けた。
+
+### Fool | start:ReturnWelcome#0 / choice:@Return Story#0 | direct
+> Tell me the tale.
+話してくれ。
+
+### Fool | start:ReturnWelcome#0 / choice:@End#0 | direct
+> I must decline.
+遠慮しておく。
+
+### Fool | node:Return Story#0 | text#0
+> Ere the Freeholds, ere ascension,
+> when the spire rose lonely strong,
+> Kings and Sultans ruled the hollow land
+> devouring one another
+> as they saw fit.
+自由領より前、昇天より前、
+尖塔がひとり強くそびえていたころ、
+王とスルタンがうつろの地を治め
+思うがままに
+互いをむさぼり合った。
+
+### Fool | node:Return2#0 | text#0
+> None hailed =name=
+> and =name= hailed none
+> but with word and blade
+> deed and disregard
+> they stood against old rule.
+>
+> To push back the Gyre,
+> to spill of Nephil ichor
+> they took to the spire
+> and quieted the remnants.
+誰も=name=を称えず
+=name=も誰をも称えず
+ただ言葉と刃で
+行いと無頓着で
+古い支配に立ち向かった。
+
+渦動を押し返すため、
+ネフィルの霊液を流すため
+彼らは尖塔へ登り
+残りかすを鎮めた。
+
+### Fool | node:Return3#0 | text#0
+> Upon their return
+> what power =name= wrested
+> they called on allies
+> to distribute and dissolve.
+>
+> The Freeholders,
+> new hollowers,
+> the Quetzal Council,
+> and other such fools.
+>
+> Countless years of struggle
+> centuries of change.
+> We remember what we can
+> and watch new and old die.
+戻ってくると
+=name=はもぎ取った力を
+仲間に呼びかけて
+分け与え、解きほぐした。
+
+自由領の民、
+新しいうつろ掘り、
+ケツァル評議会、
+そのほかの愚か者たち。
+
+数えきれない年の争い
+幾世紀の移り変わり。
+われらは覚えていられることを覚え
+新しきも古きも死ぬのを見ている。
+
+### Fool | node:Return3#0 / choice:@ReturnWho#0 | direct
+> Who are you?
+あなたは？
+
+### Fool | node:Return3#0 / choice:@ReturnPC#0 | direct
+> Who is =name=?
+=name=とは誰だ？
+
+### Fool | node:Return3#0 / choice:@ReturnFreeholder#0 | direct
+> What is a Freeholder?
+自由領の民とは？
+
+### Fool | node:Return3#0 / choice:@End#0 | direct
+> Thank you. Farewell.
+ありがとう。さようなら。
+
+### Fool | node:ReturnWho#0 | text#0
+> Who, I?
+> Only a fool, tra la,
+> only a remnant scrap.
+>
+> Only left-behind,
+> only madness,
+> only an echoing gyre.
+誰かって、わたし？
+ただの道化さ、トゥラララ、
+ただの残りの切れっぱし。
+
+ただの置き去り、
+ただの狂気、
+ただのこだまする渦。
+
+### Fool | node:ReturnPC#0 | text#0
+> No one of fate,
+> no one of blood,
+> no one of importance,
+> until their return
+> and the realization of their future.
+>
+> =name= is a temple in memory
+> upon which hopes are hung
+> and rage is borne out.
+>
+> Too great to be real,
+> too foundational not to be,
+> too contradictory to have ever existed.
+運命の者でもなく、
+血筋の者でもなく、
+大事な者でもなかった、
+戻ってきて
+その未来がかなうまでは。
+
+=name=は思い出の中の神殿
+望みがかけられ
+怒りがぶちまけられる場所。
+
+本物にしては大きすぎ、
+いないにしては土台でありすぎ、
+いたにしては食い違いすぎる。
+
+### Fool | node:ReturnFreeholder#0 | text#0
+> Freeholder:
+> one who argues; bickerer.
+>
+> Freeholder:
+> a peer among peers
+> among peers among peers
+> tessellated thus
+> until one must scream to be heard.
+自由領の民：
+言い争う者。口げんか屋。
+
+自由領の民：
+対等の者のなかの対等の者
+のなかの対等の者のなかの対等の者
+そうして敷きつめられて
+聞いてもらうには叫ぶしかなくなる。
+
+### Fool | start:StarfarerWelcome#0 | text#0
+> Once in the fullness of time there met
+> the Fool of the Gyre and a wanderer.
+> The Fool offered stories spanning ground to sky
+> and the wanderer sat to hear.
+時満ちて、あるとき出会った
+渦動の道化と、さすらう者。
+道化は地から空にまたがる話をしようと言い、
+さすらう者は腰をおろして耳を傾けた。
+
+### Fool | start:StarfarerWelcome#0 / choice:@Starfarer Story#0 | direct
+> Tell me the tale.
+話してくれ。
+
+### Fool | start:StarfarerWelcome#0 / choice:@End#0 | direct
+> I must decline.
+遠慮しておく。
+
+### Fool | node:Starfarer Story#0 | text#0
+> Ere the struggles of our day,
+> when the spire rose lonely strong,
+> Sultans ruled the hollow land
+> devouring one another
+> as they saw fit.
+今の世の争いより前、
+尖塔がひとり強くそびえていたころ、
+スルタンたちがうつろの地を治め
+思うがままに
+互いをむさぼり合った。
+
+### Fool | node:Starfarer2#0 | text#0
+> None hailed =name=
+> and =name= hailed none
+> but with word and blade
+> deed and disregard
+> they stood against old rule.
+>
+> To push back the Gyre,
+> to spill of Nephil ichor
+> they took to the spire
+> and quieted the remnants.
+誰も=name=を称えず
+=name=も誰をも称えず
+ただ言葉と刃で
+行いと無頓着で
+古い支配に立ち向かった。
+
+渦動を押し返すため、
+ネフィルの霊液を流すため
+彼らは尖塔へ登り
+残りかすを鎮めた。
+
+### Fool | node:Starfarer3#0 | text#0
+> Though =name= was gone
+> our memories remained
+> and the plagues receded
+> and many rejoiced.
+>
+> To this day
+> eyes turn to the stars
+> looking for a sign that our starfarer
+> has deigned to return.
+>
+> Countless years of struggle
+> centuries of change.
+> We remember what we can
+> and watch new and old die.
+=name=は去ったけれど
+われらの思い出は残り
+災いは引いて
+多くの者が喜んだ。
+
+今日にいたるまで
+目は星々へ向けられる
+われらの星渡りが
+戻ってくださるしるしを探して。
+
+数えきれない年の争い
+幾世紀の移り変わり。
+われらは覚えていられることを覚え
+新しきも古きも死ぬのを見ている。
+
+### Fool | node:Starfarer3#0 / choice:@StarfarerWho#0 | direct
+> Who are you?
+あなたは？
+
+### Fool | node:Starfarer3#0 / choice:@StarfarerPC#0 | direct
+> Who is =name=?
+=name=とは誰だ？
+
+### Fool | node:Starfarer3#0 / choice:@StarfarerTravel#0 | direct
+> Is it really possible to travel the stars?
+本当に星々を旅することはできるのか？
+
+### Fool | node:Starfarer3#0 / choice:@End#0 | direct
+> Thank you. Farewell.
+ありがとう。さようなら。
+
+### Fool | node:StarfarerWho#0 | text#0
+> Who, I?
+> Only a fool, tra la,
+> only a remnant scrap.
+>
+> Only left-behind,
+> only madness,
+> only an echoing gyre.
+誰かって、わたし？
+ただの道化さ、トゥラララ、
+ただの残りの切れっぱし。
+
+ただの置き去り、
+ただの狂気、
+ただのこだまする渦。
+
+### Fool | node:StarfarerPC#0 | text#0
+> Starfarer, herald, disruptor,
+> feared, revered,
+> savior and abandoner.
+>
+> =name= is a dream from which we will one day awaken.
+星渡り、先触れ、かき乱す者、
+恐れられ、崇められ、
+救い手にして、見捨てた者。
+
+=name=は、われらがいつか覚める夢。
+
+### Fool | node:StarfarerTravel#0 | text#0
+> Who cares?
+>
+> Can one? Maybe.
+> Can I? Surely not.
+> Can YOU? Well.
+> Prove it.
+どうでもいいじゃない？
+
+誰かにできる？ たぶんね。
+わたしにできる？ まさか。
+あなたにできる？ さあね。
+やってみせてよ。
+
+### Fool | start:AccessionWelcome#0 | text#0
+> Once, after it all burst apart,
+> the Fool of the Gyre met a wise jelly.
+> They sat in the slag of the world
+> and the Fool told the story of nowaday.
+あるとき、すべてが弾け散ったあと、
+渦動の道化は賢いゼリーに出会った。
+ふたりは世界の燃えかすの中に座り
+道化は今の世の話をした。
+
+### Fool | start:AccessionWelcome#0 / choice:@Accession Story#0 | direct
+> Bloop, blorp. (Proceed.)
+ぷく、ぽこ。（続けて。）
+
+### Fool | start:AccessionWelcome#0 / choice:@End#0 | direct
+> Glub. (I must decline.)
+ごぼ。（遠慮しておく。）
+
+### Fool | node:Accession Story#0 | text#0
+> Ere the melting of everything,
+> when the spire rose lonely strong,
+> Creatures ruled the hollow land
+> devouring one another
+> as they saw fit.
+すべてが溶けるより前、
+尖塔がひとり強くそびえていたころ、
+生き物たちがうつろの地を治め
+思うがままに
+互いをむさぼり合った。
+
+### Fool | node:Accession2#0 | text#0
+> None hailed =name=
+> and =name= hailed none
+> but with word and blade
+> deed and disregard
+> they stood against their kind.
+>
+> To push back the Gyre,
+> to spill of Nephil ichor
+> they took to the spire
+> and enacted a great betrayal.
+>
+> Death of impossible scale reigned
+> and we Nervous Ones fell,
+> and as the Gyre swallowed us
+> we sang to the last.
+誰も=name=を称えず
+=name=も誰をも称えず
+ただ言葉と刃で
+行いと無頓着で
+同族に立ち向かった。
+
+渦動を押し返すため、
+ネフィルの霊液を流すため
+彼らは尖塔へ登り
+大いなる裏切りをなした。
+
+ありえないほどの死が君臨し
+われら神経ある者は倒れ、
+渦動がわれらを呑みこむあいだ
+われらは最後まで歌った。
+
+### Fool | node:Accession3#0 | text#0
+> Yet some remained
+> in comb-cave and vault,
+> we Nervous Ones,
+> watching our successors burgeon:
+>
+> You alveolates, you diatoms,
+> you scum-blooms and gillcaps,
+> you one-cells and slime-cities.
+> rising glorious and shining
+> out of our withering shadow.
+それでも、いくらかは残った
+巣房の洞窟と地下室に、
+われら神経ある者が、
+あとを継ぐ者たちの芽吹きを見ながら。
+
+あなたたち、アルベオラータ、珪藻、
+あなたたち、アオコの花、ヒダタケ、
+あなたたち、単細胞と粘菌の都。
+栄えて輝き、立ちのぼる
+しおれていくわれらの影の中から。
+
+### Fool | node:Accession3#0 / choice:@AccessionWho#0 | direct
+> Who are you?
+あなたは？
+
+### Fool | node:Accession3#0 / choice:@AccessionPC#0 | direct
+> Who is =name=?
+=name=とは誰だ？
+
+### Fool | node:Accession3#0 / choice:@AccessionNervous#0 | direct
+> I thought the Nervous Ones extinct.
+神経ある者たちは滅びたと思っていた。
+
+### Fool | node:Accession3#0 / choice:@End#0 | direct
+> Thank you. Farewell.
+ありがとう。さようなら。
+
+### Fool | node:AccessionWho#0 | text#0
+> I am the carcass of a fool
+> made to jump and dance
+> by a troupe of merry bacteria.
+>
+> Do you like how I walk?
+> Do you like how I talk?
+> Do you like how my face
+> disintegrates into salt?
+わたしは道化のなきがら
+陽気な細菌の一座に
+跳ねさせられ、踊らされている。
+
+わたしの歩き方、好き？
+わたしの話し方、好き？
+わたしの顔が
+崩れて塩になっていくの、好き？
+
+### Fool | node:AccessionPC#0 | text#0
+> Determiner and fate.
+>
+> More a thing of nature
+> than a being of any kind.
+>
+> More the context of our existence
+> than anything in it.
+決める者にして、運命。
+
+どんな存在というより
+むしろ自然の一部。
+
+われらの在ることの中の何かというより
+むしろ在ることそのものの成り立ち。
+
+### Fool | node:AccessionNervous#0 | text#0
+> Perhaps we are,
+> perhaps we are.
+> What wiggles in the hot soil?
+> Flagella?
+>
+> Or could it be a tail?
+そうかもね、
+そうかもね。
+熱い土の中でうごめいているのは何？
+鞭毛？
+
+それとも、しっぽかな？
+
+### BarathrumHologram | node:Start#0 | text#0
+> O? What.. am I cohering? Curious! To fetch my notebook. But, o...
+おお？ 何と……わしは凝りつつあるのか？ 面白い！ 手帳を取ってこねば。だが、おお……
+
+### RebekahHologram | node:Start#0 | text#0
+> Aha, thy phantasm Magicks art crystalsibs to the shivers o' the skin of Avalon. And, thee? Moon King??
+あは、そなたの幻の魔術は、アヴァロンの肌のおののきと水晶の兄弟ね。それで、そなたは？ 月の王？？
