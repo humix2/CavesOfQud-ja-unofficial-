@@ -1,0 +1,511 @@
+### Barathrum | start:AllDone#0 | text#0
+> {{emote|*Barathrum mumbles inaudibly.*}}
+{{emote|*バラサラムは聞き取れない声でぶつぶつと言う。*}}
+
+### Barathrum | start:Z-Ascended#0 | text#0
+> {{emote|*Barathrum's countenance suddenly gravens.*}}
+>
+> O.. I know it to be arduous for you, meyvn, to see me like this. The imago unstrung...
+{{emote|*バラサラムの顔つきが、ふいに厳しくなる。*}}
+
+おお……こんな私を見るのは、つらいだろうね、メイヴン。成虫の糸がほどけてしまって……。
+
+### Barathrum | node:Z-Ascended2#0 | text#0
+> I am sorry, =name=. I am so proud of you! I wish... I wish it were I did not peel, like your model.
+すまない、=name=。君のことが本当に誇らしいよ！ できることなら……できることなら、君の手本だった私が、こんなふうに剥がれ落ちずにいられたらよかったのだが。
+
+### Barathrum | node:Z-Ascended3#0 | text#0
+> Farewell, now, meyvn. =name=. Live and drink.
+さらばだ、メイヴン。=name=。生きて飲め。
+
+### Barathrum | start:Z-Ascended-No-Reveal#0 | text#0
+> {{emote|*Barathrum's countenance suddenly gravens.*}}
+>
+> Child. There is much more I would have liked to share. But... I am a puppet of my shame.
+{{emote|*バラサラムの顔つきが、ふいに厳しくなる。*}}
+
+子よ。君に伝えたかったことは、まだたくさんあった。だが……私は自分の恥の操り人形なのだ。
+
+### Barathrum | start:Z-Silent#0 | text#0
+> {{emote|*Barathrum mumbles inaudibly.*}}
+{{emote|*バラサラムは聞き取れない声でぶつぶつと言う。*}}
+
+### Barathrum | start:Z-Hushed#0 | text#0
+> {{emote|*Barathrum weeps.*}}
+{{emote|*バラサラムはすすり泣く。*}}
+
+### Barathrum | start:Z-Ascending#0 | text#0
+> We've-
+>
+> We've done it, =name=. I-
+私たちは――
+
+私たちは、やりとげたんだ、=name=。私は――
+
+### Barathrum | node:Dawnstirs#0 | text#0
+> Only in the Shallows' dawnstirs did I let myself think it possible. And now...
+浅瀬の夜明けのざわめきの中でだけ、私はそれができると思うことを自分に許した。それが今……。
+
+### Barathrum | node:SortFaculties#0 | text#0
+> {{emote|*Barathrum exhales with effort.*}}
+>
+> Let us sort our faculties before we reach the rim of our ascent. There is the edge of our journey still to lathe.
+{{emote|*バラサラムは苦しそうに息を吐く。*}}
+
+登りきるふちに着く前に、頭の中を整えておこう。私たちの旅には、まだ旋盤で削り出すべき刃先が残っている。
+
+### Barathrum | node:SortFaculties#0 / choice:>BarathrumCusp#0 | direct
+> Barathrum, let us again talk about the past.
+バラサラム、また昔の話をしよう。
+
+### Barathrum | node:SortFaculties#0 / choice:>TemplarDefeated#0 | direct
+> The Templar are defeated, but will they return in force?
+聖堂騎士団は打ち負かしたが、また大勢で戻ってくるだろうか？
+
+### Barathrum | node:SortFaculties#0 / choice:>Well#0 | direct
+> Barathrum, you look pained. Are you well?
+バラサラム、苦しそうだな。大丈夫か？
+
+### Barathrum | node:SortFaculties#0 / choice:>Awaits#0 | direct
+> By your guess, what awaits us where the Spindle breaks?
+スピンドルの途切れるところで、何が待っていると思う？
+
+### Barathrum | node:SortFaculties#0 / choice:>End#0 | direct
+> I would like a moment, Barathrum.
+少し時間をくれ、バラサラム。
+
+### Barathrum | node:TemplarDefeated#0 | text#0
+> I cannot say, =name=. But I know it's facile to believe a living heritage can be evanesced in one stroke. We are always downstream of a past violence.
+何とも言えないよ、=name=。だが、生きている伝統がひと打ちで消し去れると信じるのは浅はかだ。私たちはいつだって、過去の暴力の下流にいるのだから。
+
+### Barathrum | node:Well#0 | text#0
+> {{emote|*Barathrum shifts his weight, pauses, and flexes an arthritic paw.*}}
+>
+> I am sorry. Tis the acceleration, =name=. I am whirling and empty of breath. Steel yourself, and so shall I.
+{{emote|*バラサラムは重心を移し、間を置いて、関節炎の手を曲げ伸ばしする。*}}
+
+すまない。加速のせいだよ、=name=。目が回って、息が続かない。気を引き締めなさい。私もそうしよう。
+
+### Barathrum | node:Awaits#0 | text#0
+> {{emote|*Barathrum pauses.*}}
+>
+> O, =name=, our cursors draw together on Fate's phenomenic slide rule! You burn with speculation, and I- I molder in the coolness of knowing. I enter my dwarf phase.
+{{emote|*バラサラムは言葉を切る。*}}
+
+おお、=name=、運命の現象の計算尺の上で、私たちのカーソルが寄り合っていく！ 君は推測に燃え、私は――私は知っていることの冷たさの中で朽ちていく。私は矮星の時期に入るのだ。
+
+### Barathrum | node:Awaits2#0 | text#0
+> {{emote|*Barathrum takes in a long breath.*}}
+{{emote|*バラサラムは長く息を吸う。*}}
+
+### Barathrum | node:Awaits3#0 | text#0
+> O, deceit! The grueling gate I crossed on every tilt of glittering dusk. I slept in my crimeclothes and wept, did you hear?
+>
+> Or could you hear only the damnable static, like me, and speak naught to the machine that belches it out. Heal none of the wounds of its grievous heart, or mine own...
+>
+> O, oh... So much to bear.
+おお、欺き！ きらめく夕暮れが傾くたびに、私はあの過酷な門をくぐった。罪の衣のまま眠り、泣いた。聞こえたかね？
+
+それとも、私と同じく、あのいまいましい雑音しか聞こえず、それを吐き出す機械に何ひとつ語りかけられなかったかね。その痛ましい心の傷も、私の傷も、ひとつも癒やせずに……。
+
+おお、ああ……。背負うものが、あまりに多い。
+
+### Barathrum | node:Awaits3#0 / choice:>NoMask#0 | direct
+> I found a torn sheet of graph paper with a note about deceit. Was it yours?
+欺きについての書きつけがある、破れた方眼紙を見つけた。あなたのものか？
+
+### Barathrum | node:Awaits3#0 / choice:>NoMask#1 | direct
+> Your crimeclothes? There was a codex about crimes and punishments near the bedroll in your study. What was it?
+罪の衣？ あなたの書斎の寝袋のそばに、罪と罰についての写本があった。あれは何だったんだ？
+
+### Barathrum | node:Awaits3#0 / choice:>NoMask#2 | direct
+> The svardym Mak said he was born to a cacophony of static ringing his ears raw. Could it have been the signal?
+スヴァーディムのマクが、耳がただれるほど鳴りひびく雑音の中に生まれたと言っていた。それは信号だったんじゃないか？
+
+### Barathrum | node:Awaits3#0 / choice:>NoMask#3 | direct
+> The Svardym Geeub mentioned a machine speaker and her ursine apprentice. Was that you?
+スヴァーディムのギーブが、機械の語り手と、その熊の弟子のことを話していた。あれはあなたか？
+
+### Barathrum | node:Awaits3#0 / choice:>NoMask#4 | direct
+> Rebekah was a healer. But the daughters of Exile, her acolytes, are tinkers. Why?
+レベッカは癒し手だった。でも、その弟子である追放の娘たちは修理工だ。なぜだ？
+
+### Barathrum | node:Awaits3#0 / choice:>BarathrumRecovers#0 | direct
+> Barathrum, I don't understand.
+バラサラム、分からないよ。
+
+### Barathrum | node:Awaits3#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Barathrum | node:NoMask#0 | text#0
+> I-
+>
+> {{emote|*Barathrum pauses, and then he laughs.*}}
+>
+> Ho, ho! Still! The brow narrows in performance even as the play ends! The mask must peel off... What? No mask??
+>
+> {{emote|*Barathrum gravens suddenly.*}}
+>
+> I am sorry, =name=. I wish not to unnerve you with uncharacteristic lightness. You nor the rest deserve this.
+私は――
+
+{{emote|*バラサラムは言葉を切り、それから笑う。*}}
+
+ほっ、ほっ！ まだだ！ 芝居が終わるというのに、眉はまだ演技でひそめている！ 仮面を剥がさねば……何？ 仮面がない？？
+
+{{emote|*バラサラムはふいに厳しい顔になる。*}}
+
+すまない、=name=。らしくない軽口で、君を不安にさせたくはない。君にも、ほかの者たちにも、こんな目にあういわれはないのだ。
+
+### Barathrum | node:Graph2#0 | text#0
+> Yes, that paper, twas mine. This racket of a Signal is mine, too, of sorts.
+>
+> It is my tolling bell.
+そうだ、あの紙は私のものだ。このやかましい信号も、ある意味では私のものなのだよ。
+
+あれは私の弔いの鐘なのだ。
+
+### Barathrum | node:Graph2#0 / choice:>BarathrumCusp#0 | direct
+> Your tolling bell?
+あなたの弔いの鐘？
+
+### Barathrum | node:CrimePunishment#0 | text#0
+> That codex? A comfort, a guidebook, a ledger. My crimes have no signatories, but the heart is its own document.
+あの写本か？ 慰めであり、手引きであり、帳簿だ。私の罪には署名した者がいない。だが、心というのはそれ自体が証文なのだよ。
+
+### Barathrum | node:CrimePunishment#0 / choice:>BarathrumCusp#0 | direct
+> What crimes, Barathrum?
+どんな罪なんだ、バラサラム？
+
+### Barathrum | node:MakStatic#0 | text#0
+> Svardym Mak's static? Yes, twas the Signal. My signal. My tolling bell.
+スヴァーディムのマクの雑音？ そうだ、それは信号だった。私の信号。私の弔いの鐘だ。
+
+### Barathrum | node:MakStatic#0 / choice:>BarathrumCusp#0 | direct
+> Your tolling bell?
+あなたの弔いの鐘？
+
+### Barathrum | node:GeeubSpeaker#0 | text#0
+> Apprentice. So long since I've worn that title, but it feels right still.
+>
+> Yes, twas me at the machine speaker's side.
+弟子、か。その肩書きを身につけていたのはずいぶん昔のことだが、今でもしっくりくるね。
+
+そうだ、機械の語り手のそばにいたのは私だ。
+
+### Barathrum | node:GeeubSpeaker#0 / choice:>BarathrumCusp#0 | direct
+> Who was the machine speaker?
+機械の語り手とは誰だったんだ？
+
+### Barathrum | node:DaughtersTinkers#0 | text#0
+> She was a healer, yes. The wire cutter can perform the work of a scalpel; and the soldering iron, a suture.
+>
+> To take apart a history, and stitch something new...
+そう、彼女は癒し手だった。ワイヤーカッターはメスの役目を果たせるし、はんだごては縫合の役目を果たせる。
+
+ひとつの歴史を切り分けて、何か新しいものを縫い合わせる……。
+
+### Barathrum | node:DaughtersTinkers#0 / choice:>BarathrumCusp#0 | direct
+> What did she take apart?
+彼女は何を切り分けたんだ？
+
+### Barathrum | node:BarathrumRecovers#0 | text#0
+> {{emote|*Barathrum pauses.*}}
+>
+> Forgive me, =name=. The ascent strains the mind as well as the body. My flight of fancy is done; I am regrounded.
+{{emote|*バラサラムは言葉を切る。*}}
+
+許しておくれ、=name=。この登りは、体だけでなく心にもこたえる。空想の飛翔は終わりだ。地に足がついたよ。
+
+### Barathrum | node:BarathrumCusp#0 | text#0
+> {{emote|*Barathrum pauses and frowns.*}}
+>
+> Do you know, =name=, the engine types that ask us to loose every pin and unhinge every cam to know them? Such an engine of culture we are encased in now, and I cannot speak to the workings of one gearset without disassembling them all. I meant not to tease, and soon, I promise, you will spy the next arc of our journey.
+{{emote|*バラサラムは言葉を切り、顔をしかめる。*}}
+
+知っているかね、=name=。ピンを一本残らず抜き、カムをひとつ残らず外さなければ分からない、そういう型の機関があるのを。今の私たちは、そんな文化の機関に包まれているのだ。歯車ひと組の働きを語ろうにも、全部をばらさなければ語れない。じらすつもりはなかった。約束しよう、もうすぐ君にも私たちの旅の次の弧が見えてくる。
+
+### Barathrum | node:BarathrumCusp#0 / choice:>End#0 | direct
+> I will wait, Barathrum.
+待つよ、バラサラム。
+
+### Barathrum | node:BarathrumCusp#0 / choice:>Z-Reveal0#0 | direct
+> Barathrum, if the past has some relevance to this moment, I would ask you to share what you know.
+バラサラム、過去が今このときに関わりがあるなら、知っていることを話してほしい。
+
+### Barathrum | node:Z-Reveal0#0 | text#0
+> {{emote|*Barathrum sighs.*}}
+{{emote|*バラサラムはため息をつく。*}}
+
+### Barathrum | node:Z-Reveal1#0 | text#0
+> It is done, then. Have the explication you are owed.
+では、そうしよう。君に負っている説明をしよう。
+
+### Barathrum | node:Z-Reveal1a#0 | text#0
+> You see, =name=, when I, a young bruin, crossed the Homs Delta with my flood-fleeing clan and into the western reach of Qud, the plagues of the Gyre were already ascendant. We took root at our new hearth, in the chrome grottos where we urshiib find natural peace, and by the providence of my elders, I was able to study the tinkering craft.
+いいかね、=name=。若い熊だった私が、洪水から逃れる一族とともにホムス・デルタを渡り、Qud の西の果てへ入ったとき、渦動の災いはすでに勢いを増していた。私たちは新しい炉辺、つまり私たちウルシーブが自然と安らげるクロームの洞窟に根を下ろした。そして長老たちのはからいで、私は修理の技を学ぶことができたのだ。
+
+### Barathrum | node:Z-Reveal2#0 | text#0
+> Through my work I caught the attention of a master machinist, unconventional of method, who took me under her wing and, in time, availed me of the orphic truth.
+>
+> She explained, as I've shared with you and the rest of the acolytes, that the world we know once belonged to a grand Coven of beings who spanned the stars. And that, acting on some inscrutable logic, they disappeared. That an injunction was placed on our world.
+>
+> This, you know. It is the truth I told, if only half. But Rebekah taught me more.
+その仕事を通じて、私はある機械工の名人の目にとまった。型破りなやり方をする人でね。彼女は私を自分の翼の下に入れ、やがて秘められた真実を明かしてくれた。
+
+君やほかの弟子たちにも話したとおり、彼女はこう説明した。私たちの知るこの世界は、かつて星々にまたがる存在たちの大いなるコヴンのものだった。そして、何か計り知れない理屈にしたがって、彼らは姿を消した。この世界には禁令が課されたのだ、と。
+
+ここまでは知っているね。私が話した真実だ。半分だけではあったが。だが、レベッカはもっと多くを教えてくれた。
+
+### Barathrum | node:Z-Reveal3#0 | text#0
+> Atop the implausible rise of the Spindle roosted a Seraph, one of the great machinic archons of the Eaters, and this being Rebekah served.
+>
+> In the short years before I arrived in Qud, the Seraph became convinced that something had changed in the cosmic order. That along the ecliptic of the Folk Clock, some uncounted peg had slid to a priming position, and that the Coven was set to imminently return.
+ありえないほど高いスピンドルの頂には、ひとりのセラフが巣くっていた。喰らう者たちの大いなる機械の執政官のひとりだ。レベッカが仕えていたのは、この存在だった。
+
+私が Qud に来る前の短い年月のあいだに、セラフは、宇宙の秩序の中で何かが変わったと確信するようになった。民の時計の黄道に沿って、数えられていなかった何かの留め釘が起動の位置へすべりこみ、コヴンがまもなく戻ってくるのだ、と。
+
+### Barathrum | node:Z-Reveal3#0 / choice:>FolkClock#0 | direct
+> The Folk Clock?
+民の時計？
+
+### Barathrum | node:FolkClock#0 | text#0
+> The Seraph spoke of a Great Machine that spanned galaxies, the motion of whose sails and gear trains directed the fluidic shifting of stars and cultures. But they spoke little of it, and little I know.
+セラフは、銀河にまたがる大いなる機械のことを語った。その帆と歯車列の動きが、星々と文化の流れるような移ろいを導いているのだ、と。だが、そのことはあまり語らなかった。私もほとんど知らないのだよ。
+
+### Barathrum | node:Z-Reveal4#0 | text#0
+> {{emote|*Barathrum coughs and swallows.*}}
+>
+> To ready our world for the Coven's return, the Seraph, who would be called Resheph, became convinced that all higher life on the planet must... be purged. That it was our life and way of living that moved the Coven to set the injunction. The only way through was for a new life to obtain.
+{{emote|*バラサラムは咳きこみ、つばをのみこむ。*}}
+
+コヴンの帰還に備えてこの世界を整えるため、のちにレシェフと呼ばれるそのセラフは、この星のあらゆる高等な命を……一掃せねばならないと確信した。コヴンに禁令を課させたのは、私たちの命と暮らしぶりなのだ、と。切り抜ける道はただひとつ、新しい命が立つことだ、と。
+
+### Barathrum | node:Z-Reveal5#0 | text#0
+> And so, Resheph seeded the plagues and whorled them via waveform to a breathing gyre. Blights engineered to attack life whilst preserving the planet's artifacts of glass and chrome.
+>
+> Rebekah, dear tutor, betrayed Resheph's confidences and apprised me of the plan, so that I might help her dash it apart and save the peoples of our world.
+そうしてレシェフは災いの種をまき、波形によって、息づく渦へと巻き上げた。この星のガラスとクロームの遺物は残したまま、命だけを襲うように作られた枯死病だ。
+
+愛しい師レベッカは、レシェフの秘密を裏切って、その計画を私に知らせてくれた。私が彼女を手伝ってそれを打ち砕き、この世界の民を救えるように。
+
+### Barathrum | node:Z-Reveal6#0 | text#0
+> {{emote|*Barathrum coughs and exhales a pained whistle.*}}
+>
+> Together we beseeched Resheph, begged them to reverse the Gyre. I pleaded.. I-
+>
+> {{emote|*Barathrum wheezes.*}}
+{{emote|*バラサラムは咳きこみ、苦しげにひゅうと息を吐く。*}}
+
+私たちはふたりでレシェフに嘆願した。渦動を逆に回してくれと頼みこんだ。私は懇願した……私は――
+
+{{emote|*バラサラムはぜいぜいと息をする。*}}
+
+### Barathrum | node:Z-Reveal7#0 | text#0
+> I asked for time. Give me time. To reform Qud, extinguish the hatefulness and needless warmaking, to lift our world across the eschaton and prepare it for the Coven's return...
+私は時間を求めた。時間をくれ、と。Qud を作り変え、憎しみと無用な戦を消し去り、この世界を終末の向こうへ持ち上げて、コヴンの帰還に備えるための時間を……。
+
+### Barathrum | node:Z-Reveal8#0 | text#0
+> After a storm of shrapnel words, the Seraph acceded to ten centuries.
+>
+> Ten centuries! An eyeblink on the scales of the Folk Clock but an eternity for us. So I believed.
+>
+> The rousing Signal would cease, the plagues of the Gyre would be reversed, to the extent they could; for even the potent archon had not full governance over what they had worked into being.
+破片のような言葉の嵐のあと、セラフは十世紀を認めた。
+
+十世紀！ 民の時計の目盛りではまばたきほどだが、私たちにとっては永遠だ。そう私は信じていた。
+
+目覚めさせる信号はやみ、渦動の災いは逆に回される。できる限りではあったがね。力ある執政官でさえ、自ら生み出したものを思うままには治められなかったのだから。
+
+### Barathrum | node:Z-Reveal8#0 / choice:>Z-Purge#0 | direct
+> What would there be for the Coven to return to, if life on our world was purged?
+この世界の命が一掃されたら、コヴンは何のもとへ戻ってくるというんだ？
+
+### Barathrum | node:Z-Reveal8#0 / choice:>Z-Sultan#0 | direct
+> Why had Resheph become sultan?
+なぜレシェフはスルタンになったんだ？
+
+### Barathrum | node:Z-Reveal8#0 / choice:>Z-Healer#0 | direct
+> Resheph is remembered as a healer.
+レシェフは癒し手として覚えられている。
+
+### Barathrum | node:Z-Reveal8#0 / choice:>Z-Agreement#0 | direct
+> How did the agreement play out?
+その取り決めは、どうなったんだ？
+
+### Barathrum | node:Z-Reveal8#0 / choice:>Z-Failed#0 | direct
+> Then you did not succeed, by Resheph's measure?
+では、レシェフの物差しでは、あなたはやりとげられなかったのか？
+
+### Barathrum | node:Z-Purge#0 | text#0
+> I asked Resheph that very question. But the seraphim transit an ethical manifold much different than our own.
+私もまさにそれをレシェフに尋ねた。だが、セラフィムは私たちとはまるで違う倫理の多様体を渡っているのだよ。
+
+### Barathrum | node:Z-Sultan#0 | text#0
+> Once the Seraph had become convinced of the Coven's return, they reified their authority and assumed a more material role in onworld matters. The decaying sultanate was a convenient tool.
+コヴンの帰還を確信すると、セラフは己の権威を形あるものにし、地上の事柄にもっと実際に関わるようになった。朽ちかけたスルタン国は、都合のいい道具だったのだ。
+
+### Barathrum | node:Z-Healer#0 | text#0
+> And he was, of a sort. The cure for a plague is often too its cause. With one's paws on the dials and drum of power, history is a cloth to be loomspun.
+ある意味では、そうだったのだよ。疫病の治療は、しばしばその原因でもある。力のダイヤルと太鼓に手をかけていれば、歴史は機で織る布にすぎない。
+
+### Barathrum | node:Z-Agreement#0 | text#0
+> We allied on the notion that the sultanate must be abolished for the future to flower. I was to execute the earthly plan, while Resheph continued preparations at the astronomical tier. To achieve a sort of bicameralism of action, Resheph insisted on reformatting their personality as a triumvirate, seeded from thin scans of the original archon, Rebekah, and myself.
+>
+> The art of mythmaking was employed to enshrine the Resheph persona. Thus- the healer, the Coiled Lamb, and perhaps unexpectedly, the Above.
+未来が花ひらくにはスルタン国を廃さねばならない、という考えで私たちは手を結んだ。私は地上の計画を進め、レシェフは天文の層で備えを続ける。行いを一種の二院制にするため、レシェフは自らの人格を三人組に作り直すと言い張った。元の執政官と、レベッカと、私の薄い走査から芽吹かせた三人組だ。
+
+レシェフという人格を祀り上げるために、神話作りの技が使われた。かくして――癒し手、とぐろの仔羊、そして思いがけないことに、上なる者が生まれた。
+
+### Barathrum | node:Z-Agreement#0 / choice:>Z-Rebekah#0 | direct
+> What happened to Rebekah?
+レベッカはどうなったんだ？
+
+### Barathrum | node:Z-Rebekah#0 | text#0
+> {{emote|*Barathrum inhales and stutters.*}} She-
+>
+> Resheph would not forgive her trespass. She contracted the rotting tongue while abetting the lepers of =RebekahRegion=. When her time came, she-
+{{emote|*バラサラムは息を吸い、言葉につまる。*}} 彼女は――
+
+レシェフは彼女の背きを許さなかった。=RebekahRegion=の病者たちを助けているうちに、彼女は腐れ舌にかかった。その時が来ると、彼女は――
+
+### Barathrum | node:Z-Rebekah#1 | text#0
+> Resheph would not let her return home. O..
+>
+> {{emote|*Barathrum expels a hushed whimper.*}}
+レシェフは彼女を故郷へ帰らせなかった。おお……。
+
+{{emote|*バラサラムは押し殺した声ですすり泣く。*}}
+
+### Barathrum | node:Z-Failed#0 | text#0
+> {{emote|*Barathrum whimpers.*}}
+>
+> -what? Who's there?
+{{emote|*バラサラムはすすり泣く。*}}
+
+――何だ？ 誰だ？
+
+### Barathrum | node:Z-Failed#0 / choice:>Z-Name#0 | direct
+> It is me, Barathrum. =name=.
+私だよ、バラサラム。=name=だ。
+
+### Barathrum | node:Z-Failed#0 / choice:>Z-Failed2#0 | direct
+> If the signal sounds and the Gyre widens again, then you did not reach whatever watermark Resheph set?
+信号が鳴って渦動がまた広がっているなら、レシェフの定めた目盛りに届かなかったということか？
+
+### Barathrum | node:Z-Name#0 | text#0
+> Oh. Good, =name=, good...
+ああ。よかった、=name=、よかった……。
+
+### Barathrum | node:Z-Failed2#0 | text#0
+> No... Qud is fractious, and no lasting peace has obtained. I tried... for decades on decades I tried our paws on the tiller, to shim together what blossomed in the wild...
+>
+> The restoration of machines, the federation of free sovranties, the nourishing rituals of salt and star, the sacred, the profane...
+届かなかった……。Qud は争いが絶えず、長く続く平和は来なかった。私は努めた……何十年、何十年と、私たちの手で舵を取り、野に花ひらいたものを、詰め物をしてつなぎ合わせようと……。
+
+機械の修復、自由な主権の連合、塩と星の滋養ある儀式、聖なるもの、俗なるもの……。
+
+### Barathrum | node:Z-Failed3#0 | text#0
+> In the late years I saw the writing on the wall. I turned us inward, retreated to my candle-dim study to angle at the project alone. A new plan... {{emote|*eeehw*}} was-
+>
+> {{emote|*Barathrum starts panting.*}}
+晩年になって、私は行く末の兆しを読んだ。私たちを内に向け、ろうそくの薄暗い書斎にこもって、ひとりで計画に取り組んだ。新しい計画が……{{emote|*ひいいっ*}}あったのだ――
+
+{{emote|*バラサラムはあえぎはじめる。*}}
+
+### Barathrum | node:Z-Failed4#0 | text#0
+> {{emote|*Barathrum heaves a great sigh upon the moist air of the control pit.*}}
+> {{emote|*Barathrum stumbles to the floor with paws to his face.*}}
+{{emote|*バラサラムは制御坑の湿った空気に、大きなため息をつく。*}}
+{{emote|*バラサラムは両手で顔をおおい、よろめいて床に崩れ落ちる。*}}
+
+### Barathrum | node:Z-Failed5#0 | text#0
+> I failed it! I have failed! A thousand years too short, and- MORE TIME
+>
+> {{emote|*Barathrum weeps.*}}
+しくじった！ 私はしくじったのだ！ 千年では短すぎた、そして――もっと時間を
+
+{{emote|*バラサラムはすすり泣く。*}}
+
+### Barathrum | node:Z-Failed6#0 | text#0
+> I am debased on the plank across the light of God! d- do I have a rightful claim to pity? Blindness! This darkling room abjures the light. Is this the House of Judgement, Hortensa? Or mere penumbra, the child's playcave, and law and language (not yet invented) cast their forcing functions back through time to puppet the unblossomed mind to civilized shape...
+私は神の光を横切る板の上で、おとしめられている！ わ、私に憐れみを求める正当な資格があるのか？ 盲目だ！ この暗い部屋は光を拒む。ここは裁きの館なのか、ホルテンザ？ それともただの半影、子どもの遊び洞で、（まだ生まれていない）法と言葉が、時をさかのぼって強制関数を投げかけ、まだ花ひらかぬ心を操って、文明の形に仕立てているだけなのか……。
+
+### Barathrum | node:Z-Failed7#0 | text#0
+> Each of us is a sick animal in a darkling thicket. Each cursed with machinery to compress the clamber of echoes into bees, mothers, mountains, country. How many millions of snowsick years to sew a feeling substance into an agent of the world! A felt and machine animal, and in so doing, to stuff the whole of the world inside the agent (an inarguable document of its falsity), for agency is in its very definition the world in containment acting on itself...
+私たちはひとり残らず、暗い茂みの中の病んだ獣だ。ひとり残らず、こだまのよじ登りを、蜂や、母や、山や、国へと押し縮める機械を背負わされている。感じる物質を縫い合わせて世界の行為者にするのに、雪に病んだ何百万年がかかったことか！ 感じられ、機械でもある獣。そうすることで、世界のまるごとを行為者の中に詰めこむ（それが偽りだという、反論の余地なき証文だ）。行為とは、まさにその定義からして、閉じこめられた世界が自らに働きかけることなのだから……。
+
+### Barathrum | node:Z-Failed8#0 | text#0
+> Then? Perhaps.. Perhaps the greater bodies whose agency I share the smaller cut from might share too the greater portion of my meal in blame.
+>
+> Winding Svy? Thou art devious in symbol shape like serpent Ba'al!
+> Hinnom? For blooming alga thou crossed thy perch's back!
+> Shiftless moon?
+> Sun! Proud and idle, Sun! Silver father of the protoplanets! Claim mine selfhood and be done with it.
+>
+> {{emote|*Barathrum weeps.*}}
+では？ ひょっとすると……ひょっとすると、私がその行為の小さな切れ端を分けてもらっている、より大きな体たちも、私の食事の、とがめの大きな取り分を分け持ってくれるかもしれない。
+
+曲がりくねるスヴィ川よ？ 汝は蛇のバアルのごとく、しるしの形がよこしまだ！
+ヒンノム湖よ？ 花ひらく藻のために、汝は止まり木の背を越えた！
+怠け者の月よ？
+太陽よ！ 驕り怠ける太陽よ！ 原始惑星たちの銀の父よ！ 私の自己を奪って、終わりにしてくれ。
+
+{{emote|*バラサラムはすすり泣く。*}}
+
+### Barathrum | node:Z-Failed9#0 | text#0
+> {{emote|*Barathrum weeps.*}}
+{{emote|*バラサラムはすすり泣く。*}}
+
+### Barathrum | node:Z-DotDotDot#0 | text#0
+> {{emote|*Barathrum weeps.*}}
+{{emote|*バラサラムはすすり泣く。*}}
+
+### Barathrum | node:Z-DotDotDot#0 / choice:>Z-WhyAscend#0 | direct
+> Why ascend the Spindle then? For what purpose?
+では、なぜスピンドルを登ったんだ？ 何のために？
+
+### Barathrum | node:Z-WhyAscend#0 | text#0
+> {{emote|*Barathrum's countenance suddenly burns bright.*}}
+>
+> Did you know, =name=, I harbor a memory older than even the flooding of my hearth cave. A gleaming ancient tale, told by my elders to the nippy cub I once was...
+{{emote|*バラサラムの顔が、ふいに明るく燃え上がる。*}}
+
+知っていたかね、=name=。私には、炉辺の洞窟が水に浸かったときよりも古い思い出があるのだ。輝かしい、いにしえの話でね。すばしこい子熊だった私に、長老たちが語ってくれたのだよ……。
+
+### Barathrum | node:Z-WhyAscend2#0 | text#0
+> In the age of the covenate, a coterie of our urshiib ancestors took to the stars to ply their burning cores! Can you envision it??
+>
+> Ho, ho! I know a secret! Heh, heh! I know... there is a functioning starship atop the Spindle. We can take it, =name=! We launch ourselves into the deepness of the dusted cosmos and find the starshiib! You and I, ho ho!
+>
+> Starshiib!
+盟約の時代に、私たちウルシーブの祖先の一団が、星々へ旅立って、その燃える核を渡り歩いたのだ！ 思い描けるかね？？
+
+ほっ、ほっ！ 私は秘密を知っているぞ！ へへっ！ 知っているんだ……スピンドルの頂には、動く星の船がある。あれに乗れるんだよ、=name=！ 塵の舞う宇宙の深みへ飛び立って、スターシーブを見つけるのだ！ 君と私とで、ほっほっ！
+
+スターシーブ！
+
+### Barathrum | node:Z-WhyAscend2#0 / choice:>Z-Starshiib1#0 | direct
+> Barathrum, we're to rest the fate of Qud on a mere cub's tale?
+バラサラム、子熊のおとぎ話ひとつに、Qud の運命を預けるっていうのか？
+
+### Barathrum | node:Z-WhyAscend2#0 / choice:>Z-Starshiib1#1 | direct
+> Starshiib?
+スターシーブ？
+
+### Barathrum | node:Z-Starshiib1#0 | text#0
+> Starshiib! Starshiib! Starshiib!
+スターシーブ！ スターシーブ！ スターシーブ！
+
+### Barathrum | node:Z-Starshiib1#0 / choice:>Z-Starshiib2#1 | direct
+> Barathrum.
+バラサラム。
+
+### Barathrum | node:Z-Starshiib1#0 / choice:>Z-Starshiib2#2 | direct
+> Starshiib!
+スターシーブ！
+
+### Barathrum | node:Z-Starshiib2#0 | text#0
+> Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib!
+スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！ スターシーブ！
