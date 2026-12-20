@@ -1,0 +1,2051 @@
+### ChavvahPrime | node:WelcomeNoPhysiology#0 | text#0
+> We share the bright and now, traveler =name=.
+我らは輝きと今とを分かちあう、旅人=name=よ。
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>Chavvah#0 | direct
+> What is this place?
+ここはどこだ？
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>Name#0 | direct
+> Who are you?
+あなたは？
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>Chime#0 | direct
+> The entity I spoke with at Eyn Roj mentioned a chiming rock...
+エイン・ロジで話した存在が、鳴り岩のことを言っていたが……。
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>ActiveQuest#0 | direct
+> Explain once more what I must do with Tau's chime.
+タウのチャイムをどうすればいいのか、もう一度説明してくれ。
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>DoneQuest#0 | direct
+> I've reunited Tau with her chime.
+タウを彼女のチャイムと再会させた。
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>DoneQuest#1 | direct
+> I've destroyed the chime, Dyvvrach.
+チャイムは壊した、ディヴラック。
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>BarathrumChavvahDone#0 | direct
+> I have completed the ritual of -elseing. Will you power Barathrum's starclimb, as you said?
+-エルスの儀式を終えた。約束どおり、バラサラムの星登りに力を貸してくれるか？
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>Barathrum#0 | direct
+> I come in the name of need. Barathrum asks the strength of your psyche to power our starclimb.
+頼みがあって来た。バラサラムが、私たちの星登りの動力として、あなたの精神の力を貸してほしいと言っている。
+
+### ChavvahPrime | node:WelcomeNoPhysiology#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ChavvahPrime | node:Chavvah#0 | text#0
+> This keter roams above my trunk at Eyn Roj, traveler =name=, and across the Stair I dream. You found me, this keter where I chime in dozens.
+このケテルは、エイン・ロジにある我が幹の上をさまよう、旅人=name=よ。そして階段の向こうで、我は夢を見る。そなたは我を見つけた。我が何十ものチャイムで鳴る、このケテルで。
+
+### ChavvahPrime | node:Chime#0 | text#0
+> Ah, I am in need, and so I turned my chimes trunkward to tune. You struck the chime and now you are here. Are you a waterhand, and free?
+ああ、我には頼みがある。ゆえに我がチャイムを幹のほうへ向け、調べを合わせた。そなたはチャイムを打ち、今ここにいる。そなたは水の手か？ 自由の身か？
+
+### ChavvahPrime | node:Chime#0 / choice:>Work#0 | direct
+> What do you need?
+何が必要なんだ？
+
+### ChavvahPrime | node:Work#0 | text#0
+> My chimeling Tau leaves Chavvah, leaves me. It is her choice.
+>
+> Her transit-psyche manifests at the bottom of Taproot, where we cannot consciously go. To finish the ritual of -elseing, to let Tau become -else, I need a traveler such as you, =name=.
+我がチャイムの子タウが、チャヴァを去る。我のもとを去る。それが彼女の選んだことだ。
+
+彼女の移ろう精神は、タップルートの底に現れる。我らが意識して行くことのできぬ場所だ。-エルスの儀式を終えるには、タウを-エルスにならせるには、そなたのような旅人が要るのだ、=name=。
+
+### ChavvahPrime | node:Work#0 / choice:>Work2#0 | direct
+> What must I do?
+何をすればいい？
+
+### ChavvahPrime | node:Work#0 / choice:>Tau#0 | direct
+> Who is Tau?
+タウとは？
+
+### ChavvahPrime | node:Work2#0 | text#0
+> Take Tau's chime, silent and still. Carry it to the bottom of Taproot, deep under my trunk, where she will make the chime her transit-body and walk away forever. Finish the ritual of -elseing.
+>
+> At the bottom of Taproot, Tau manifests. She tells us, too, that another waits for her there.
+静まり、黙したタウのチャイムを取れ。我が幹のはるか下、タップルートの底まで運べ。そこで彼女はチャイムを移ろう体とし、永遠に歩み去る。-エルスの儀式を終えよ。
+
+タップルートの底に、タウは現れる。そこで別の者が待っているとも、彼女は言っている。
+
+### ChavvahPrime | node:Work2#0 / choice:>Accept#0 | direct
+> I will do as you ask.
+頼みどおりにしよう。
+
+### ChavvahPrime | node:Work2#0 / choice:>Welcome#0 | direct
+> I have more to ask, first.
+その前に、もう少し聞きたいことがある。
+
+### ChavvahPrime | node:ActiveQuest#0 | text#0
+> Take Tau's chime, silent and still. Carry it to the bottom of Taproot, deep under my trunk, where she will make the chime her transit-body and walk away forever. Finish the ritual of -elseing.
+>
+> At the bottom of Taproot, Tau manifests. She tells us, too, that another waits for her there.
+静まり、黙したタウのチャイムを取れ。我が幹のはるか下、タップルートの底まで運べ。そこで彼女はチャイムを移ろう体とし、永遠に歩み去る。-エルスの儀式を終えよ。
+
+タップルートの底に、タウは現れる。そこで別の者が待っているとも、彼女は言っている。
+
+### ChavvahPrime | node:DoneQuest#0 | text#0
+> So you have, and what proceeds, proceeds.
+>
+> I felt your coming here, =name=, in Gyredream. I've felt this moment. I feel it now.
+>
+> The ritual of -elseing is complete, waterhand. You are done, and with our thanks.
+そのようだ。そして、進むものは進む。
+
+そなたがここへ来ることを、我は渦動夢の中で感じていた、=name=。この時を感じていた。今も感じている。
+
+-エルスの儀式は終わった、水の手よ。そなたの務めは果たされた。我らの感謝とともに。
+
+### ChavvahPrime | node:DoneQuest#0 / choice:>End#0 | text#0
+> Live and drink.
+生きて飲め。
+
+### ChavvahPrime | node:Accept#0 | text#0
+> Thank you, traveler =name=.
+感謝する、旅人=name=よ。
+
+### ChavvahPrime | node:Tau#0 | text#0
+> My chimeling, burning bright, all starlight and right angles in her heart. She leaves Chavvah; it is her choice. I..
+我がチャイムの子。明るく燃え、その心は星の光と直角ばかり。彼女はチャヴァを去る。それが彼女の選んだことだ。我は……。
+
+### ChavvahPrime | node:Tau#0 / choice:>Work2#0 | direct
+> What must I do?
+何をすればいい？
+
+### ChavvahPrime | node:Name#0 | text#0
+> A sophist of the Self spilled ink and called me, long ago, the Tree of Life. To me, I am the many Selves pinched up my taproot from the permeating Soft.
+>
+> I am Chavvah, and I am dyvvrach.
+遠い昔、ある「自己」の詭弁家がインクをこぼし、我を生命の樹と呼んだ。我にとっての我は、しみわたるソフトから主根を通って吸い上げられた、あまたの「自己」だ。
+
+我はチャヴァ。そして我はディヴラック。
+
+### ChavvahPrime | node:Name#0 / choice:>ManySelves#0 | direct
+> Many selves? What does this mean?
+あまたの自己？ どういう意味だ？
+
+### ChavvahPrime | node:ManySelves#0 | text#0
+> As Chavvah I am many. As dyvvrach I am one. I am one and many. One-selves have called me tree city, the sentient place. You may think of the Selves this way, sprouted in keter from Twofirm.
+チャヴァとして、我は多。ディヴラックとして、我は一。我は一にして多。ひとつの自己しか持たぬ者たちは、我を樹の都、意識を持つ場所と呼んできた。「自己」をそのように思ってもよい。ツーファームから、ケテルに芽吹いたものだと。
+
+### ChavvahPrime | node:ManySelves#0 / choice:>Physiology#0 | direct
+> Twofirm?
+ツーファーム？
+
+### ChavvahPrime | node:Physiology#0 | text#0
+> Deep under earth and permeating our roots is Soft, our feeling substance. Ground pressure pushes it up the taproot to our trunk, where it condenses into Twofirm: the biformal phase that contains the two sefirots, -then and -else.
+大地の奥深く、我らの根にしみわたっているのがソフト、我らの感じる物質だ。地の圧がそれを主根から幹へと押し上げ、そこでツーファームに凝る。ふたつのセフィロト、-ゼンと-エルスとを含む、二つの形を持つ相だ。
+
+### ChavvahPrime | node:Physiology#0 / choice:>Physiology2#0 | direct
+> *continue listening*
+*聞きつづける*
+
+### ChavvahPrime | node:Physiology2#0 | text#0
+> This is the genesis my distinct Self, an awareness that contains both -then, what I will become, and -else, what I will not. Twofirm flows up my sapwood to the keter, where -then manifests as an entity and I chime: I speak and hear the world.
+これが我が個々の「自己」の起こりだ。-ゼン、すなわち我がなるもの、そして-エルス、すなわち我がならぬものの、両方を含む意識だ。ツーファームは我が辺材を伝ってケテルへ流れ、そこで-ゼンはひとつの存在として現れ、我は鳴る。我は世界に語り、世界を聞く。
+
+### ChavvahPrime | node:BarathrumChavvahDone#0 | text#0
+> {{emote|*Dyvvrach chimes*}}
+{{emote|*ディヴラックが鳴る*}}
+
+### ChavvahPrime | node:BarathrumChavvahDone2#0 | text#0
+> You have completed the ritual of -elseing. You have set bright Tau free.
+>
+> Yes, =name=. I will turn my chimes Spindleward to tune, then vibrate at our verve frequency. I will power your starclimb.
+>
+> Be vested to tell whoever you must that Chavvah has made this commitment.
+そなたは-エルスの儀式を終えた。輝くタウを解き放った。
+
+よかろう、=name=。我がチャイムをスピンドルのほうへ向けて調べを合わせ、我らの活力の周波で震わせよう。そなたの星登りに力を与えよう。
+
+チャヴァがこれを約したと、伝えるべき者に伝えるがよい。そなたにはその権がある。
+
+### ChavvahPrime | node:BarathrumChavvahDone2#0 / choice:@End#0 | direct
+> Thank you, Dyvvrach. Live and drink.
+ありがとう、ディヴラック。生きて飲め。
+
+### ChavvahPrime | node:Barathrum#0 | text#0
+> I start at this but Tikva settles me. I remember now: from a cub I've known Barathrum to be weak in telling but bold in asking. A starclimb? You mean, an ascent to the long chiming rock?
+これには驚くが、ティクヴァが我を落ち着かせる。思い出した。子熊のころから、バラサラムは語るのは下手だが、頼むのは大胆だった。星登り？ あの長い鳴り岩を登るということか？
+
+### ChavvahPrime | node:Barathrum#0 / choice:>Ascent#0 | direct
+> Barathrum intends to ascend the Spindle to discover the source of the Signal, yes. He needs a power source for the climber, one shielded from electromagnetic disturbance.
+そうだ。バラサラムはスピンドルを登って、信号の出どころを突きとめるつもりだ。登攀機には、電磁の乱れから守られた動力源が要る。
+
+### ChavvahPrime | node:Ascent#0 | text#0
+> oh. This. Was this felt in gyredream? Your coming to keter? I ask, do not answer.
+ああ。これか。これも渦動夢の中で感じたのか？ そなたがケテルへ来ることも？ 問うているが、答えずともよい。
+
+### ChavvahPrime | node:Ascent#0 / choice:>Gyredream#0 | direct
+> What is gyredream?
+渦動夢とは？
+
+### ChavvahPrime | node:Gyredream#0 | text#0
+> A future shock. My chimeling _ is vision-gifted, a lichen who clings to shorerock on the straits of Tomorrow. Just a short time ago a sea wave crested and broke beneath her, and she saw in its recession all the bright and violent channel paths.
+>
+> We all felt it. A recoming, and the gyre in final tension. I felt...
+未来の衝撃だ。我がチャイムの子＿は幻視の才を持つ。「明日」の海峡の岸の岩にしがみつく地衣だ。ついこのあいだ、その下で波が盛り上がって砕け、引いていく波の中に、彼女は輝かしく荒々しい水路の道筋をすべて見た。
+
+我らは皆それを感じた。ふたたびの到来、そして最後の張りつめにある渦動を。我は感じた……。
+
+### ChavvahPrime | node:Gyredream#0 / choice:>GyredreamMore#0 | direct
+> *continue listening*
+*聞きつづける*
+
+### ChavvahPrime | node:GyredreamMore#0 | text#0
+> It was too much for my chimeling Tau. She gasped for air and her chime stilled. She leaves us now, to become -else. It is her choice.
+我がチャイムの子タウには、耐えきれぬものだった。彼女は息をあえがせ、そのチャイムは静まった。彼女は今、我らのもとを去り、-エルスになる。それが彼女の選んだことだ。
+
+### ChavvahPrime | node:GyredreamMore#0 / choice:>WillYouHelp#0 | direct
+> I am sorry. But will you help Barathrum do as he asks?
+気の毒に。でも、バラサラムの頼みを聞いてくれるか？
+
+### ChavvahPrime | node:GyredreamMore#0 / choice:>WillYouHelp_ChavvahFinished#0 | direct
+> I am sorry. But will you help Barathrum do as he asks?
+気の毒に。でも、バラサラムの頼みを聞いてくれるか？
+
+### ChavvahPrime | node:WillYouHelp#0 | text#0
+> {{emote|*Dyvvrach chimes*}}
+{{emote|*ディヴラックが鳴る*}}
+
+### ChavvahPrime | node:WillYouHelp2#0 | text#0
+> I will power his starclimb. If you take Tau's chime to taproot, for her to walk away. If you finish the ritual of -elseing.
+彼の星登りに力を与えよう。そなたがタウのチャイムをタップルートへ運び、彼女を歩み去らせるならば。-エルスの儀式を終えるならば。
+
+### ChavvahPrime | node:WillYouHelp2#0 / choice:>Work#0 | direct
+> The ritual of -elseing?
+-エルスの儀式？
+
+### ChavvahPrime | node:WillYouHelp2#0 / choice:>Welcome#0 | direct
+> I see.
+なるほど。
+
+### ChavvahPrime | node:WillYouHelp_ChavvahFinished#0 | text#0
+> {{emote|*Dyvvrach chimes*}}
+{{emote|*ディヴラックが鳴る*}}
+
+### ChavvahPrime | node:SlynthRequestAccept#0 | text#0
+> We find no precedent for this, yet is there space upon our crystal arms and an openness within us. It is agreed: if these slynth will be of us, we will have them here.
+我らにとって前例のないことだが、我らの水晶の腕には場所があり、我らの内には開かれた心がある。合意した。そのスリンスたちが我らの一部となるなら、ここに迎えよう。
+
+### ChavvahPrime | node:SlynthRequestAccept#0 / choice:@End#0 | text#0
+> You all have my thanks.
+皆に感謝する。
+
+### ChavvahPrime | node:SlynthArrived#0 | text#0
+> How this keter rustles! The slynth are among us and we adapt, our impressions a melange of excitement, apprehension, and wonder.
+>
+> Though I have no single sentiment to express, we nonetheless approach -then with our new companions.
+なんとこのケテルのざわめくことか！ スリンスが我らのあいだに来て、我らはなじもうとしている。我らの思いは、高ぶりと、不安と、驚きとのまぜこぜだ。
+
+ひとつの思いとして言い表すことはできぬが、それでも我らは新しい仲間とともに-ゼンへと向かう。
+
+### ChavvahPrime | node:SlynthArrived#0 / choice:@Start#0 | direct
+> My thanks, dyvvrach.
+感謝する、ディヴラック。
+
+### ChavvahPrime | node:SlynthSettled#0 | text#0
+> You are well-found, =name=. Though several have chosen their -else, the first of the slynth have joined to us like our Sant, mobile and apart but shared and together. This is a strange -then, but what branches may spill forth from it? I anticipate the witnessing.
+よく来た、=name=。幾人かは己の-エルスを選んだが、最初のスリンスたちは我らのサントのように我らに加わった。動き回り、離れていながら、分かちあい、ともにある。奇妙な-ゼンだが、そこからどんな枝があふれ出るだろうか？ それを見届けるのが楽しみだ。
+
+### ChavvahPrime | node:SlynthSettled#0 / choice:@Start#0 | direct
+> Live and drink together, Chavvah.
+ともに生きて飲め、チャヴァ。
+
+### Miryam | start:KilledTau#0 | text#0
+> Strange creatures can be so cruel and arbitrary, I say in greeting.
+見知らぬ生き物は、なんと残酷で気まぐれになれるものか。挨拶がわりに、そう言わせて。
+
+### Miryam | start:KilledTau#0 / choice:>Killed2#0 | direct
+> Tau has departed.
+タウは去った。
+
+### Miryam | node:Killed2#0 | text#0
+> {{emote|*Miryam chimes low.*}}
+>
+> I cannot properly remember her with you here.
+>
+> Leave, I beg you.
+{{emote|*ミリヤムが低く鳴る。*}}
+
+あなたがここにいては、あの子をきちんと偲ぶことができない。
+
+お願い、去って。
+
+### Miryam | node:Killed2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Miryam | start:LostInSoft#0 | text#0
+> I see you.
+あなたが見える。
+
+### Miryam | start:LostInSoft#0 / choice:>Lost2#0 | direct
+> Tau has departed.
+タウは去った。
+
+### Miryam | node:Lost2#0 | text#0
+> I do not know how to remember beloved Tau, struggling like a minnow in Soft. In a place between death and living.
+>
+> Leave me, please.
+愛しいタウを、どう偲べばいいのか分からない。小魚のようにソフトの中でもがいている、あの子を。死と生のあいだの場所で。
+
+ひとりにして、お願い。
+
+### Miryam | node:Lost2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Miryam | start:KilledCompanion#0 | text#0
+> No parting is simple. I see you, -elser.
+たやすい別れなどない。あなたが見える、-エルスさせた人。
+
+### Miryam | start:KilledCompanion#0 / choice:>Companion2#0 | direct
+> Tau has completed the -elseing ritual.
+タウは-エルスの儀式を終えた。
+
+### Miryam | node:Companion2#0 | text#0
+> And the sole tether she reached for severed. I mourn for the future she built for herself, now, and worry for Tau herself.
+>
+> Thank you, all the same, for taking part in this. May you find your comfort.
+そして、あの子が手を伸ばしたただひとつの綱は断たれた。あの子が自分で築いた行く末を、今は悼むわ。そしてタウ自身のことが心配。
+
+それでも、この儀式に加わってくれてありがとう。あなたに安らぎがありますように。
+
+### Miryam | node:Companion2#0 / choice:>PostQuestions#0 | direct
+> You are welcome. I yet have questions.
+どういたしまして。まだ聞きたいことがある。
+
+### Miryam | node:Companion2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Miryam | start:ElseWelcome#0 | text#0
+> No parting is simple. I see you, fair -elser.
+たやすい別れなどない。あなたが見える、やさしく-エルスさせた人。
+
+### Miryam | start:ElseWelcome#0 / choice:>Else2#0 | direct
+> Tau has completed the -elseing ritual.
+タウは-エルスの儀式を終えた。
+
+### Miryam | node:Else2#0 | text#0
+> {{emote|*Miryam tolls.*}}
+>
+> And the gyre tide carries her a darkling way, perhaps never for us to see again. I will carry with me memory of her -then.
+>
+> Thank you for taking part in this. May you find your comfort.
+{{emote|*ミリヤムが弔いの鐘のように鳴る。*}}
+
+そして渦動の潮が、あの子を暗い道へと運んでいく。もう二度と会えないかもしれない。あの子の-ゼンの思い出を、私は持ちつづけるわ。
+
+この儀式に加わってくれてありがとう。あなたに安らぎがありますように。
+
+### Miryam | node:Else2#0 / choice:>PostQuestions#0 | direct
+> You are welcome. I yet have questions.
+どういたしまして。まだ聞きたいことがある。
+
+### Miryam | node:Else2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Miryam | start:Welcome#0 | text#0
+> Oh? A traveler? I see you, then. Live... and drink.
+あら？ 旅の人？ では、あなたが見えるわ。生きて……飲んで。
+
+### Miryam | start:Welcome#0 / choice:>Name#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Miryam | start:Welcome#0 / choice:>Black#0 | direct
+> Your chime is cracked and ribboned on inside with starless clouds. Why?
+あなたのチャイムはひびが入っていて、中に星のない雲が筋になって走っている。どうして？
+
+### Miryam | start:Welcome#0 / choice:>Gyredream#0 | direct
+> Were you affected by gyredream?
+渦動夢の影響を受けたのか？
+
+### Miryam | start:Welcome#0 / choice:>TauChime#0 | direct
+> I am to carry Tau's chime to Taproot, so she can leave Chavvah.
+タウがチャヴァを去れるように、彼女のチャイムをタップルートまで運ぶことになっている。
+
+### Miryam | start:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Miryam | node:PostQuestions#0 | text#0
+> Oh? Please, then, friend, ask.
+あら？ では、どうぞ、聞いて。
+
+### Miryam | node:Name#0 | text#0
+> {{emote|*Miryam chimes in deep tones.*}}
+>
+> I am Miryam, friend.
+{{emote|*ミリヤムが深い音で鳴る。*}}
+
+私はミリヤムよ。
+
+### Miryam | node:Black#0 | text#0
+> {{emote|*Miryam chimes in long tones.*}}
+>
+> It's the kriah, traveler. I am in mourning, and I chime in low tones.
+{{emote|*ミリヤムが長い音で鳴る。*}}
+
+これはクリアー、喪の裂け目よ、旅の人。私は喪に服していて、低い音で鳴っているの。
+
+### Miryam | node:Black#0 / choice:>Loss#0 | direct
+> I am sorry, Miryam. Did you lose someone close to you?
+気の毒に、ミリヤム。身近な誰かを亡くしたのか？
+
+### Miryam | node:Loss#0 | text#0
+> {{emote|*Miryam chimes in deep tones.*}}
+>
+> I swim in cool and dark waters, traveler. For me, it is Shiva, the lament of seven thousand years.
+>
+> I mourn the passing of all life, and all the necessity of death life must bring. For you, traveler, to come here, how many had to die? I mourn them.
+>
+> Or are you the rarest one, who walks below the bright arches and claims no such cost? Even then, what losses did {{M|you}} suffer to come, traveler? What selves of yours had you to shed? Those are -else to us, and I mourn them as well.
+{{emote|*ミリヤムが深い音で鳴る。*}}
+
+私は冷たく暗い水の中を泳いでいるの、旅の人。私にとって、これはシヴァ、七千年の嘆き。
+
+私はすべての命が過ぎ去ることを悼む。命がもたらさずにはいない、あらゆる死の定めを悼む。旅の人、あなたがここへ来るために、どれだけの者が死ななければならなかった？ 私はその者たちを悼むわ。
+
+それとも、あなたは輝くアーチの下を歩きながら、そんな代価を払わずにすんだ、まれな人なのかしら？ だとしても、ここへ来るために{{M|あなた}}はどんなものを失ったの？ どんな自分を脱ぎ捨てなければならなかったの？ それは私たちにとって-エルス。私はそれも悼むわ。
+
+### Miryam | node:Loss#0 / choice:>Loss2#0 | direct
+> *continue listening*
+*聞きつづける*
+
+### Miryam | node:Loss2#0 | text#0
+> {{emote|*Miryam chimes in aching tones.*}}
+>
+> ...but, too, someone close. Tau. Bright tau. She is gone.
+{{emote|*ミリヤムが痛ましい音で鳴る。*}}
+
+……でも、身近な誰かも。タウ。輝くタウ。あの子はいなくなる。
+
+### Miryam | node:Gyredream#0 | text#0
+> {{emote|*Miryam chimes in woeful tones.*}}
+>
+> Oh? You know of our pain. Our felt dream?
+>
+> The aching, traveler. =name=, I feel the slump of a Great Dying, the spinning out of all life on Earth, and I, drowning in grief. Or... do I? Is it but a new spring flowering, the slump having landed us in a meadow, and they, the gods, who are dead?
+{{emote|*ミリヤムが悲しげな音で鳴る。*}}
+
+あら？ 私たちの痛みを知っているの？ 私たちが感じた夢を？
+
+あの疼きよ、旅の人。=name=、私は大絶滅の崩れ落ちを感じる。地上のすべての命がほどけて散っていくのを。そして私は悲しみに溺れている。それとも……そうなのかしら？ それはただ新しい春の花ざかりで、崩れ落ちた先は牧場で、死んだのは彼ら、神々のほうなのでは？
+
+### Miryam | node:Gyredream#0 / choice:>Aching#0 | direct
+> *continue listening*
+*聞きつづける*
+
+### Miryam | node:Aching#0 | text#0
+> {{emote|*Miryam chimes in aching tones.*}}
+{{emote|*ミリヤムが痛ましい音で鳴る。*}}
+
+### Miryam | node:TauChime#0 | text#0
+> {{emote|*Miryam chimes in melodic tones.*}}
+>
+> Oh? You would finish the -elseing act?
+>
+> I am your debtor, =name=. The ritual is how we organize the anguished practice of being. Now my grieving can begin.
+>
+> Bright Tau shines always, here or there.
+{{emote|*ミリヤムが歌うような音で鳴る。*}}
+
+あら？ あなたが-エルスの務めを果たしてくれるの？
+
+恩に着るわ、=name=。儀式は、在ることの苦しいならわしを、私たちが整えるためのもの。これで私の嘆きを始められる。
+
+輝くタウは、ここでもあちらでも、いつも輝いている。
+
+### ChavvahFrontChime | start:Welcome#0 | text#0
+> {{emote|*The chiming rock burns in soft light.*}}
+{{emote|*鳴り岩がやわらかな光に燃えている。*}}
+
+### ChavvahFrontChime | start:Welcome#0 / choice:>What#0 | text#0
+> ...what are you?
+……お前は何だ？
+
+### ChavvahFrontChime | start:Welcome#0 / choice:>Welcome#0 | text#0
+> [Touch the chiming rock and attune to Chavvah.]
+［鳴り岩に触れ、チャヴァと同調する。］
+
+### ChavvahFrontChime | start:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### ChavvahFrontChime | node:What#0 | text#0
+> {{emote|*The chiming rock rings a sonorous tone.*}}
+>
+> Touch the chiming rock and seek me at the keter. Will you?
+{{emote|*鳴り岩が朗々と鳴る。*}}
+
+鳴り岩に触れ、ケテルにいる我を訪ねよ。そうするか？
+
+### ChavvahFrontChime | node:What#0 / choice:@Mean#0 | direct
+> What does that mean?
+どういう意味だ？
+
+### ChavvahFrontChime | node:Mean#0 | text#0
+> {{emote|*The chiming rock is silent and still.*}}
+{{emote|*鳴り岩は静まり、黙している。*}}
+
+### ChavvahFrontChime | node:AlreadyAttuned#0 | text#0
+> {{emote|*You are already attuned.*}}
+{{emote|*すでに同調している。*}}
+
+### Tzedech | start:KilledTau#0 | text#0
+> {{emote|*The chime rings a bone-shaking alarm.*}}
+>
+> Is this a taunt? A challenge? What cruelty drives you to attempt communication after what you have done?
+{{emote|*チャイムが、骨まで揺さぶる警鐘を鳴らす。*}}
+
+これは嘲りか？ 挑みか？ あんなことをしておいて、なお言葉を交わそうとするとは、どんな残酷さがお前を駆り立てるのだ？
+
+### Tzedech | start:KilledTau#0 / choice:>Killed2#0 | direct
+> How do you feel about Tau's departure?
+タウが去ったことを、どう思う？
+
+### Tzedech | start:KilledTau#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tzedech | node:Killed2#0 | text#0
+> Your mockery disgusts me. You disgust me. I will not be calmed, Tikva!
+お前の嘲りに虫酸が走る。お前に虫酸が走る。なだめられはせぬぞ、ティクヴァ！
+
+### Tzedech | node:Killed2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tzedech | start:LostInSoft#0 | text#0
+> {{emote|*The chime rings a knell.*}}
+>
+> O gesticulating hand.
+{{emote|*チャイムが弔鐘を鳴らす。*}}
+
+ああ、身ぶりする手よ。
+
+### Tzedech | start:LostInSoft#0 / choice:>Lost2#0 | direct
+> How do you feel about Tau's departure?
+タウが去ったことを、どう思う？
+
+### Tzedech | node:Lost2#0 | text#0
+> We are adrift now. I will seek signs of her, or whatever she becomes. What do you care?
+>
+> Do not answer.
+我らは今、漂っている。我は彼女の、あるいは彼女がなるものの、しるしを探そう。お前に何の関わりがある？
+
+答えるな。
+
+### Tzedech | node:Lost2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tzedech | start:KilledCompanion#0 | text#0
+> {{emote|The chime rings loud and sharp.}}
+>
+> Heavy the hand. Heavy the head.
+{{emote|チャイムが大きく鋭く鳴る。}}
+
+重き手。重き頭。
+
+### Tzedech | start:KilledCompanion#0 / choice:>Companion2#0 | direct
+> Tau has completed her -elseing.
+タウは-エルスを終えた。
+
+### Tzedech | node:Companion2#0 | text#0
+> I wonder how it must feel to be =name=, so loath to see the pen of fate in another's grasp that you see fit to wrench it away. Does it bring exultation of control, or relief from a gnawing insecurity?
+>
+> Do not answer. I will not be calmed. Ask if asking.
+=name=であるとは、どんな心地なのだろうな。運命の筆が他者の手にあるのが我慢ならず、もぎ取ってよいと考えるほどとは。思うままにする歓喜をもたらすのか、それとも、さいなむ不安からの安堵か？
+
+答えるな。なだめられはせぬ。問うなら、問え。
+
+### Tzedech | node:Companion2#0 / choice:>PostQuestions#0 | direct
+> I do have questions, still.
+まだ聞きたいことがある。
+
+### Tzedech | node:Companion2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tzedech | start:ElseWelcome#0 | text#0
+> You. I roil to see you. I welcome you. I churn.
+>
+> Do you know this weight, I wonder? Can you?
+お前か。お前を見ると、我は煮えくり返る。お前を迎える。我は渦巻く。
+
+この重さを、お前は知っているのか？ 知りうるのか？
+
+### Tzedech | start:ElseWelcome#0 / choice:>Else2#0 | direct
+> Tau has completed the -elseing ritual.
+タウは-エルスの儀式を終えた。
+
+### Tzedech | node:Else2#0 | text#0
+> I am torn asunder! This outcome, this outcome, the shear splits me. Why Ptoh? How? Has this always been us? Which of us yet carry this -else to reify under pressure to our extancy?
+>
+> Do not answer. There is no word-answer, and perhaps none at all. You have done us a service and I thank you for this -elseing.
+我は引き裂かれる！ この結末、この結末、そのずれが我を割る。なぜプトーなのだ？ どうやって？ これはずっと我らのありようだったのか？ 我らのうちの誰が、まだこの-エルスを抱え、圧のもとで我らの存在にまで形を取らせようとしているのか？
+
+答えるな。言葉の答えはない。おそらく、答えそのものもない。お前は我らに尽くしてくれた。この-エルスに感謝する。
+
+### Tzedech | node:Else2#0 / choice:>PostQuestions#0 | direct
+> You are welcome. I yet have questions.
+どういたしまして。まだ聞きたいことがある。
+
+### Tzedech | node:Else2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tzedech | start:Declaration#0 | text#0
+> {{emote|*the chime rings a sharp, urgent gonging tone*}}
+>
+> Entity! You are given persistent will and agency, twice-hewn architecture of body and strong fiber that pulls. You bolt upright and damp-haired into fullness, your grasp abrading the threads of existence. Your responsibility remains whether acknowledged or not. Have strength, the time is now.
+{{emote|*チャイムが鋭く、せき立てるように鳴りわたる*}}
+
+存在よ！ お前には、絶えぬ意志と行う力が与えられている。二度削り出された体の構えと、引く力の強い筋とが。お前は濡れた髪のまま跳ね起きて満ちた姿となり、その手は存在の糸をすり減らす。認めようと認めまいと、お前の責は残る。強くあれ。時は今だ。
+
+### Tzedech | start:Declaration#0 / choice:>What#0 | direct
+> Sorry?
+何だって？
+
+### Tzedech | start:Declaration#0 / choice:>Name#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Tzedech | start:Declaration#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tzedech | node:Welcome#0 / choice:>Name#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Tzedech | node:Welcome#0 / choice:>Upset#0 | direct
+> Is something the matter?
+何かあったのか？
+
+### Tzedech | node:Welcome#0 / choice:>Gyredream#0 | direct
+> Is all this about gyredream?
+これはみんな、渦動夢のせいなのか？
+
+### Tzedech | node:Welcome#0 / choice:>Tau#0 | direct
+> I am to carry Tau's chime to Taproot, so she can leave Chavvah.
+タウがチャヴァを去れるように、彼女のチャイムをタップルートまで運ぶことになっている。
+
+### Tzedech | node:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tzedech | node:PostQuestions#0 | text#0
+> I accept. Ask if asking.
+受けよう。問うなら、問え。
+
+### Tzedech | node:What#0 | text#0
+> {{emote|*the chime rings again, echoing louder in the walls of your mind*}}
+>
+> Hear me! It is more important than ever to know that you are a driver, reforged and honed. You tool yourself to apply selective atrocity. It cannot be helped. You shape this, your path bloody and blooming. You start in sleep and shake the ground.
+>
+> All must, but you most of all. The weight may have been negligent once, but it is terribly heavy now.
+>
+> Do you accept responsibilty?
+{{emote|*チャイムがふたたび鳴り、心の壁にいっそう大きく響く*}}
+
+聞け！ お前が鍛え直され、研ぎ澄まされた駆動者であると知ることは、かつてなく大切だ。お前は選んだ残虐をふるうべく、己を道具に仕立てる。それはどうしようもない。お前はこれを形づくる。お前の道は血にまみれ、花ひらく。お前は眠りの中で身じろぎし、大地を揺らす。
+
+誰もがそうせねばならぬ。だが、とりわけお前がだ。その重さは、かつては取るに足らなかったかもしれぬ。だが今は、恐ろしく重い。
+
+責を受け入れるか？
+
+### Tzedech | node:What#0 / choice:>Accept#0 | direct
+> I do.
+受け入れる。
+
+### Tzedech | node:What#0 / choice:>Deny#0 | direct
+> I do not.
+受け入れない。
+
+### Tzedech | node:What#0 / choice:>What2#0 | direct
+> What?
+何だって？
+
+### Tzedech | node:Deny#0 | text#0
+> Yet, what you break is broken. -else is not -then regardless of will. This way split me again from Tikva, sundered early the love I knew, the denial. Our cowardice.
+>
+> Ignore this digression. Ask, if asking.
+それでも、お前が壊したものは壊れている。意志がどうあれ、-エルスは-ゼンではない。こうして我はふたたびティクヴァと裂かれ、知っていた愛は早くに断たれた。拒むこと。我らの臆病さ。
+
+今の脇道は忘れよ。問うなら、問え。
+
+### Tzedech | node:Deny#0 / choice:>Lover#0 | direct
+> You loved another chime?
+ほかのチャイムを愛していたのか？
+
+### Tzedech | node:What2#0 | text#0
+> You are encysted as Tikva, just as they! Milky white keratinous thoughts melt to a sick mass, wrapped in a protective membrane. I tremble. So it is.
+>
+> Ask, if asking.
+お前はティクヴァのように袋に包まれている。あれらと同じだ！ 乳白色の角質の思いが溶けて病んだ塊となり、身を守る膜にくるまれている。我は震える。そういうものだ。
+
+問うなら、問え。
+
+### Tzedech | node:What2#0 / choice:>Cyst#0 | direct
+> That's disgusting.
+気持ち悪い。
+
+### Tzedech | node:What2#0 / choice:>Lover#0 | direct
+> What's that about Tikva?
+ティクヴァがどうしたって？
+
+### Tzedech | node:Cyst#0 | text#0
+> Just as Tikva, you turn away from your self-disgust. Yet, it is you and within you. You contain that you cannot tolerate.
+ティクヴァと同じく、お前は己への嫌悪から目をそらす。だが、それはお前であり、お前の内にある。お前は、耐えられぬものを抱えているのだ。
+
+### Tzedech | node:Accept#0 | text#0
+> {{emote|*Tzedech emits a powerful, body-thrumming chime*}}
+>
+> Yes. You understand destroying. You know the weight. We are past time of querulous inquisition, of confessions on lined parchment. Was the whole of this in your weight? It no longer matters. Scale the firmament, smite or soothe what rouses there.
+{{emote|*ツェデクが、体を震わせるほど力強いチャイムを鳴らす*}}
+
+そうだ。お前は壊すことを分かっている。重さを知っている。愚痴っぽい詮議の時も、罫線入りの羊皮紙に書く告白の時も、もう過ぎた。このすべてがお前の重さのうちにあったのか？ もはやどうでもよい。天空をよじ登れ。そこで目覚めるものを、打ちのめすか、なだめるかせよ。
+
+### Tzedech | node:Name#0 | text#0
+> {{emote|*the chime rings clear and loud*}}
+>
+> This called Tzedech. Compass, judgment, motivation. Once lover of Tikva, apart now after gyredream.
+{{emote|*チャイムが澄んで大きく鳴る*}}
+
+これはツェデクと呼ばれる。羅針、裁き、動機。かつてはティクヴァを愛する者。渦動夢のあとは、離れている。
+
+### Tzedech | node:Name#0 / choice:>Lover#0 | direct
+> You were another chime's lover?
+ほかのチャイムと愛しあっていたのか？
+
+### Tzedech | node:Upset#0 | text#0
+> {{emote|*Tzedech chimes, buzzing with agitation*}}
+>
+> Twofirm roils in me with the enormity. Can it contain so much gone and unremunerated? Tau, Tikva, and more to come. Consumed, we, and paralyzed.
+{{emote|*ツェデクが、いらだちにうなりながら鳴る*}}
+
+その途方もなさに、我が内でツーファームが煮え立つ。これほど多くの、去ったもの、報われぬものを抱えきれるのか？ タウ、ティクヴァ、そしてこの先もっと。我らは呑みこまれ、すくんでいる。
+
+### Tzedech | node:Gyredream#0 | text#0
+> It consumes me. I witnessed so little from the weave of outcomes. If I could remember them all, could I influence the course? Would I know what safe means? Too many questions with no conceivable answer. Was your rekindling the spark that caught fire? I do not know.
+>
+> We are adrift.
+それが我を呑みこむ。結末の織物のうち、我が見届けたのはほんのわずかだ。すべてを覚えていられたら、流れを変えられたか？ 安全とは何かが分かったか？ 思いつく答えのない問いが多すぎる。お前がふたたび灯ったことが、燃え移った火花だったのか？ 分からぬ。
+
+我らは漂っている。
+
+### Tzedech | node:Tau#0 | text#0
+> Tau. We ache in her empty space. Who awaits at taproot? What fate is this?
+>
+> This is the path. Be wary.
+タウ。彼女のいなくなった場所で、我らは疼く。タップルートで待つのは誰だ？ これはどんな運命だ？
+
+これが道だ。用心せよ。
+
+### Tzedech | node:Lover#0 | text#0
+> Tikva. Once lover, now foil, perhaps lover again.
+>
+> Its light invites and overwhelms, a hope blind and blinding. Cruel frustration at storm-time. When its eyes are needed they turn away. I will not be calmed. I will not be calmed!
+ティクヴァ。かつては愛する者、今は引き立て役、そしておそらく、また愛する者に。
+
+その光は誘い、圧倒する。盲目で、目をくらませる希望だ。嵐の時の、むごいもどかしさ。その目が要るときに、それは目をそらす。なだめられはせぬ。なだめられはせぬぞ！
+
+### Tzedech | node:Lover#0 / choice:>Lovers#0 | direct
+> How can chimes in a tree be lovers?
+木のチャイム同士が、どうやって愛しあうんだ？
+
+### Tzedech | node:Lover#0 / choice:>Cycle#0 | direct
+> You'll be together again?
+また一緒になれるのか？
+
+### Tzedech | node:Lover#0 / choice:>End#0 | direct
+> I should go. Live and drink.
+もう行かないと。生きて飲め。
+
+### Tzedech | node:Lovers#0 | text#0
+> You are terribly small. Your love, small. Confined.
+>
+> I cannot will not uplift your little concept. Do it yourself.
+お前はひどくちっぽけだ。お前の愛も、ちっぽけだ。狭苦しい。
+
+お前のささやかな考えを、我は引き上げられぬ、引き上げぬ。自分でやれ。
+
+### Tzedech | node:Cycle#0 | text#0
+> As seasons cycle, so Chavvah cycles. We are not as you, our love is not as you. But it is come early, this winter. Gyredream shakes us.
+>
+> This is insufficient and I cannot bridge understanding. Consider questions of greater utility.
+季節がめぐるように、チャヴァもめぐる。我らはお前のようではない。我らの愛もお前のようではない。だが、この冬は早く来た。渦動夢が我らを揺さぶる。
+
+これでは足りぬ。分かりあうための橋を、我は架けられぬ。もっと役に立つ問いを考えよ。
+
+### Tikva | start:KilledTau#0 | text#0
+> {{emote|*the sound of the chime rings querulous and faint, its light flickering.*}}
+>
+> Please... no...
+{{emote|*チャイムの音が、か細く不安げに鳴り、その光がちらつく。*}}
+
+お願い……いや……。
+
+### Tikva | start:KilledTau#0 / choice:>Killed2#0 | direct
+> Tau has departed.
+タウは去った。
+
+### Tikva | node:Killed2#0 | text#0
+> It ignores the monster. It ignores it. It ignores it.
+それは怪物を見ないふりをする。見ないふりをする。見ないふりをする。
+
+### Tikva | node:Killed2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tikva | start:LostInSoft#0 | text#0
+> {{emote|*the sound of the chime rings querulous.*}}
+>
+> The light shines upon you but illuminates nothing. It quails.
+{{emote|*チャイムの音が不安げに鳴る。*}}
+
+光はあなたを照らすけれど、何も照らし出さない。それはおびえる。
+
+### Tikva | start:LostInSoft#0 / choice:>Lost2#0 | direct
+> Tau has departed.
+タウは去った。
+
+### Tikva | node:Lost2#0 | text#0
+> It stares into the light and wishes away the monster.
+それは光を見つめて、怪物が消えるように願う。
+
+### Tikva | node:Lost2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tikva | start:KilledCompanion#0 | text#0
+> Relief, relief. Relief from the void, safety from its creases.
+安堵、安堵。虚空からの安堵。そのひだからの安らぎ。
+
+### Tikva | start:KilledCompanion#0 / choice:>Companion2#0 | direct
+> How do you feel about Tau's departure?
+タウが去ったことを、どう思う？
+
+### Tikva | node:Companion2#0 | text#0
+> The light shines so bright, the voidshadow folds not upon it. It exults. It relaxes. It wills this troubled feeling away.
+>
+> Thank you for clearing Tau's path, =name=. This is better.
+光はとてもまぶしく輝いて、虚空の影もその上には折り重ならない。それは歓ぶ。それはくつろぐ。それは、この乱れた思いを追い払おうとする。
+
+タウの道を開いてくれてありがとう、=name=。このほうがいい。
+
+### Tikva | node:Companion2#0 / choice:>PostQuestions#0 | direct
+> You are welcome. I yet have questions.
+どういたしまして。まだ聞きたいことがある。
+
+### Tikva | node:Companion2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tikva | start:ElseWelcome#0 | text#0
+> It is happy, it lies. It swells to witness Tau's choice, in pantomime of shared joy.
+それはうれしい、とそれは嘘をつく。タウの選んだ道を見届けて、喜びを分かちあうふりをしながら、それはふくらむ。
+
+### Tikva | start:ElseWelcome#0 / choice:>Else2#0 | direct
+> How do you feel about Tau's departure?
+タウが去ったことを、どう思う？
+
+### Tikva | node:Else2#0 | text#0
+> It wills this troubled feeling away. It looks to the light with something in its eyes. It tries to blink the something away, but it cannot. The light is dim through the something in its eyes.
+>
+> But the light yet shines. It will blink and it will see the light in searing glory. I thank you, I thank you, I thank you.
+それは、この乱れた思いを追い払おうとする。目に何かを浮かべて、それは光を見る。まばたきでその何かを払おうとするけれど、できない。目の中の何かを通すと、光はかすんでいる。
+
+でも、光はまだ輝いている。それはまばたきをして、焼けつくような栄光の中に光を見るの。ありがとう、ありがとう、ありがとう。
+
+### Tikva | node:Else2#0 / choice:>PostQuestions#0 | direct
+> You are welcome. I yet have questions.
+どういたしまして。まだ聞きたいことがある。
+
+### Tikva | node:Else2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tikva | start:Welcome#0 | text#0
+> {{emote|*the chime rings a long, clarion tone.*}}
+>
+> You are as beautiful as imagined. You ring with a shining purpose. This chime is awed to bask in your presence.
+{{emote|*チャイムが、長く、高らかに鳴る。*}}
+
+あなたは思い描いていたとおり美しい。輝く目的をもって鳴りひびいている。このチャイムは、あなたのそばにいられることに畏れ入っている。
+
+### Tikva | start:Welcome#0 / choice:>Name#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Tikva | start:Welcome#0 / choice:>Light#0 | direct
+> Your chime shines with such painful light.
+あなたのチャイムは、目が痛むほどの光で輝いている。
+
+### Tikva | start:Welcome#0 / choice:>Gyredream#0 | direct
+> Were you affected by gyredream?
+渦動夢の影響を受けたのか？
+
+### Tikva | start:Welcome#0 / choice:>TauChime#0 | direct
+> I am to carry Tau's chime to Taproot, so she can leave Chavvah.
+タウがチャヴァを去れるように、彼女のチャイムをタップルートまで運ぶことになっている。
+
+### Tikva | start:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tikva | node:PostQuestions#0 | text#0
+> Yes. It looks into the light with you.
+ええ。それは、あなたと一緒に光を見つめる。
+
+### Tikva | node:Name#0 | text#0
+> {{emote|*the chime rings again*}}
+>
+> It is called Tikva, low and humble. The chime rests in a web of strong love, a little piece of something greater and so much more beautiful. As are you, but a gestalt unto yourself. A world to be orbited.
+{{emote|*チャイムがふたたび鳴る*}}
+
+それはティクヴァと呼ばれる。低く、つつましい者。このチャイムは強い愛の網の中に憩っている。もっと大きく、もっとずっと美しい何かの、小さなかけらとして。あなたもそう。でも、あなたはそれだけでひとつのまとまり。めぐられるための世界なの。
+
+### Tikva | node:Light#0 | text#0
+> It channels the breathtaking things seen and heard and known. Bathe your senses in it until they grow accustomed. You will see nothing else.
+それは、見て、聞いて、知った、息をのむようなものを流しこむ。慣れるまで、その中に感覚を浸して。ほかには何も見えなくなるわ。
+
+### Tikva | node:Gyredream#0 | text#0
+> {{emote|*the chime rings, a querulous and tinny sound*}}
+>
+> It... can scarce find the dream in this light. It thinks of Tzedech and weeps. It was not here, last time the static was in high pitch, but it remembers the pain and fear. It is not ready to feel these, it cannot. Gaze into its light and speak not of nightmares.
+{{emote|*チャイムが、不安げで薄っぺらな音で鳴る*}}
+
+それは……この光の中では、夢をほとんど見つけられない。それはツェデクを思って泣く。前に雑音がかん高く鳴ったとき、それはここにいなかった。けれど、その痛みと恐れは覚えている。それはまだ、それを感じる心構えができていない。感じられない。その光を見つめて、悪夢の話はしないで。
+
+### Tikva | node:Gyredream#0 / choice:>Lover#0 | direct
+> Tzedech?
+ツェデク？
+
+### Tikva | node:TauChime#0 | text#0
+> {{emote|*the chime goes silent, and its voice in your mind is small and subdued*}}
+>
+> It begs. Speak not of Tau. She shone so bright, with none of the heat from my -- from Tzedech.
+>
+> To remember her departure harms it. This and gyredream are too much for it to bear.
+{{emote|*チャイムは黙り、心の中に聞こえるその声は小さく沈んでいる*}}
+
+それは頼む。タウの話はしないで。あの子はとてもまぶしく輝いていた。わたしの――ツェデクのような熱は少しもなく。
+
+あの子が去ったことを思い出すと、それは傷つく。このことと渦動夢とは、それには重すぎる。
+
+### Tikva | node:TauChime#0 / choice:>Lover#0 | direct
+> 'Your' Tzedech?
+「わたしの」ツェデク？
+
+### Tikva | node:Lover#0 | text#0
+> {{emote|*the deathbell tolls.*}}
+>
+> No, it cannot, it cannot, it cannot. It misses it, it misses it, it misses it, it cannot it cannot it cannot.
+>
+> Look into the light. It burns away the sorrow, it burns away. Please, please, please.
+{{emote|*弔いの鐘が鳴る。*}}
+
+だめ、それにはできない、できない、できない。それはあれが恋しい、恋しい、恋しい、できない、できない、できない。
+
+光を見て。光が悲しみを焼き払う、焼き払ってくれる。お願い、お願い、お願い。
+
+### Dreamer | start:KilledTau#0 | text#0
+> {{emote|*A long chime rings. The bed of a shallow creek teems with brief life.*}}
+{{emote|*長いチャイムが鳴る。浅い小川の川底に、短い命がひしめいている。*}}
+
+### Dreamer | start:KilledTau#0 / choice:>Killed2#0 | direct
+> Tau has met her fate.
+タウは運命を迎えた。
+
+### Dreamer | node:Killed2#0 | text#0
+> {{emote|*You tumble from the jar, your sinewy body twisting against the electric emptiness in your belly, the weight of eggs. You discover a morsel and consume it soft and delicious. You will spawn here. You will eat the morsels. Your babies will eat all of the morsels.}}
+{{emote|*あなたは瓶から転がり落ちる。腹の中のしびれるような空っぽと、卵の重みに逆らって、筋ばった体をよじる。ひと口の餌を見つけ、やわらかくおいしいそれを平らげる。あなたはここで卵を産むだろう。餌を食べるだろう。あなたの子らが、餌をすべて食べつくすだろう。}}
+
+### Dreamer | node:Killed2#0 / choice:>Welcome#0 | direct
+> I... have more to ask you.
+まだ……聞きたいことがある。
+
+### Dreamer | node:Killed2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Dreamer | start:LostInSoft#0 | text#0
+> {{emote|*A long chime rings. The bed of a shallow creek teems with life and death, nature's self-consuming ouroboros.*}}
+{{emote|*長いチャイムが鳴る。浅い小川の川底に、生と死がひしめいている。己を喰らう自然のウロボロスだ。*}}
+
+### Dreamer | start:LostInSoft#0 / choice:>Lost2#0 | direct
+> Tau is gone.
+タウはいなくなった。
+
+### Dreamer | node:Lost2#0 | text#0
+> {{emote|*Wielding an oversized jar in little hands, a child tips it into the running current of a softly burbling creek. Tiny creatures that had been living in the jar spill into the creek, protected from the killing current by a clump of slimy biofilm. The child peers at a little fry swimming in the jar.}}
+{{emote|*小さな手に大きすぎる瓶を抱えた子どもが、さらさらと流れる小川に瓶を傾ける。瓶の中で暮らしていた小さな生き物たちが小川にこぼれ出るが、ぬめった生物膜の塊に守られて、命を奪う流れから逃れる。子どもは瓶の中を泳ぐ小さな稚魚をのぞきこむ。}}
+
+### Dreamer | node:Lost2#0 / choice:>Welcome#0 | direct
+> I... have more to ask you.
+まだ……聞きたいことがある。
+
+### Dreamer | node:Lost2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Dreamer | start:KilledCompanion#0 | text#0
+> {{emote|*A long chime rings. The bed of a shallow creek teems with life and death, nature's self-consuming ouroboros.}}
+{{emote|*長いチャイムが鳴る。浅い小川の川底に、生と死がひしめいている。己を喰らう自然のウロボロスだ。}}
+
+### Dreamer | start:KilledCompanion#0 / choice:>Companion2#0 | direct
+> Tau has completed the -elseing ritual.
+タウは-エルスの儀式を終えた。
+
+### Dreamer | node:Companion2#0 | text#0
+> {{emote|*From the banks of a shallow creek, you watch a toad floating on the water, belly up. It flails, helpless against even the gentle current of the water in which you placed it seconds ago. You watch it float away, toward the rushing currents ahead.
+>
+> Helpless to myriad unknowable fates, the toad disappears from view into the rapids, sent there by your hand.*}}
+{{emote|*浅い小川の岸から、あなたは腹を上にして水に浮かぶヒキガエルを見ている。ほんの数秒前にあなたが置いたその水の、ゆるやかな流れにさえ逆らえず、カエルはもがく。先の速い流れのほうへ、カエルが流されていくのをあなたは見ている。
+
+知りえぬ無数の運命にあらがうすべもなく、カエルは早瀬の中へと見えなくなる。あなたの手によって、そこへ送られて。*}}
+
+### Dreamer | node:Companion2#0 / choice:>Welcome#0 | direct
+> I... have more to ask you.
+まだ……聞きたいことがある。
+
+### Dreamer | node:Companion2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Dreamer | start:ElseWelcome#0 | text#0
+> {{emote|*A long chime rings. The bed of a shallow creek teems with life and death, nature's self-consuming ouroboros.*}}
+{{emote|*長いチャイムが鳴る。浅い小川の川底に、生と死がひしめいている。己を喰らう自然のウロボロスだ。*}}
+
+### Dreamer | start:ElseWelcome#0 / choice:>Else2#0 | direct
+> Tau has completed the -elseing ritual.
+タウは-エルスの儀式を終えた。
+
+### Dreamer | node:Else2#0 | text#0
+> {{emote|*From the mouth of the jar in your little hands, you watch a frog leap into the water of a softly burbling creek. The gentle current sweeps the frog's little body away to an unknown fate as curious crayfish peek out from their hiding places. The jar in your hands is empty.*}}
+{{emote|*あなたの小さな手の中の瓶の口から、カエルがさらさらと流れる小川の水へ跳びこむのを、あなたは見ている。物好きなザリガニたちが隠れ場所から顔をのぞかせるなか、ゆるやかな流れがカエルの小さな体を知らない運命へと運んでいく。あなたの手の中の瓶は、空っぽだ。*}}
+
+### Dreamer | node:Else2#0 / choice:>Welcome#0 | direct
+> I... have more to ask you.
+まだ……聞きたいことがある。
+
+### Dreamer | node:Else2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Dreamer | start:Welcome#0 | text#0
+> {{emote|*the chime rings*}}
+>
+> {{emote|*In your mind's eye, you see yourself touching a mirror. You tap the glass and it ripples like the surface of a placid lake.*}}
+{{emote|*チャイムが鳴る*}}
+
+{{emote|*心の目に、鏡に触れる自分の姿が見える。ガラスを軽くたたくと、静かな湖の水面のように波紋が広がる。*}}
+
+### Dreamer | start:Welcome#0 / choice:>Name#0 | direct
+> Your name is pronounced as the pause between two words, friend. How do I know this?
+友よ、あなたの名前は、ふたつの言葉のあいだの間として発音される。なぜ私はそれを知っているんだ？
+
+### Dreamer | start:Welcome#0 / choice:>Gyredream#0 | direct
+> Tell me of gyredream.
+渦動夢のことを教えてくれ。
+
+### Dreamer | start:Welcome#0 / choice:>TauChime#0 | direct
+> I am to carry Tau's chime to Taproot, so she can leave Chavvah.
+タウがチャヴァを去れるように、彼女のチャイムをタップルートまで運ぶことになっている。
+
+### Dreamer | start:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Dreamer | node:Silent#0 | text#0
+> {{emote|*The moment stretches on into a steep asymptote, the peaks and valleys of possible outcomes speeding by in an imaginary blur. You imagine the sound of a tiny metal thread brushing across the bottom of a dusty valley, amplified a thousand times.*}}
+{{emote|*その一瞬は、険しい漸近線へと引き伸ばされていく。ありうる結末の山と谷とが、想像のぼやけの中を飛び去っていく。ほこりっぽい谷の底を細い金属の糸がかすめる音を、千倍に増幅して思い浮かべる。*}}
+
+### Dreamer | node:Name#0 | text#0
+> {{emote|*the entity chimes, and you witness water lapping at the long edge of a pebble beach. Slowly, the tide brushes clean the surface of each rock, etching time's passage onto millions of tiny canvases. Somewhere, something dies.*}}
+{{emote|*その存在が鳴ると、小石の浜の長い波打ちぎわに水が寄せるのが見える。潮はゆっくりと石のひとつひとつの表面を洗い清め、何百万もの小さなカンバスに時の流れを刻みこんでいく。どこかで、何かが死ぬ。*}}
+
+### Dreamer | node:Gyredream#0 | text#0
+> {{emote|*Your entire self buzzes at the sound of _'s chime, a shock from the center and radiating outward. Sensation bubbles up to the surface, a tightening of the self. It is as if cresting a great hill atop a cathedra or an oncoming witchwood overdose; the void yawns under you. Something terrible is born.*}}
+{{emote|*＿のチャイムの音に、あなたの全身がうなる。中心から外へと広がっていく衝撃だ。感覚が表面へと泡立ちのぼり、自己が締めつけられる。司教座に乗って大きな丘を越えるときのような、ウィッチウッドの過剰摂取が迫ってくるときのような。足もとで虚空が口を開ける。何か恐ろしいものが生まれる。*}}
+
+### Dreamer | node:Gyredream#0 / choice:>Meaning#0 | direct
+> I don't understand. What could it mean?
+分からない。どういう意味なんだ？
+
+### Dreamer | node:Gyredream#0 / choice:>Welcome#0 | direct
+> Let... let us speak of other things.
+ほ……ほかの話をしよう。
+
+### Dreamer | node:Gyredream#0 / choice:>End#0 | direct
+> Excuse... excuse me.
+し……失礼する。
+
+### Dreamer | node:Meaning#0 | text#0
+> {{emote|*You are a little sapfly resting in the crook of a swarmshade tree. The boughs stretch in great barkish deserts before exploding into a tangle of branches. Your brethren buzz in an agitated cloud, feeling fear or excitement or hunger. Something buzzes beyond the leafy reaches of your sight, all-consuming but unclear.*}}
+{{emote|*あなたは、スウォームシェイドの木の股で休む小さな樹液バエだ。大枝は樹皮の大砂漠となって伸び、やがて小枝のもつれへと弾けている。仲間たちは、恐れか、高ぶりか、飢えを感じて、ざわめく雲となってうなっている。葉の茂る視界の向こうで、何かがうなっている。すべてを呑みこむ、けれど定かでない何かが。*}}
+
+### Dreamer | node:Meaning#0 / choice:>Welcome#0 | direct
+> I... wish to speak of other things.
+ほかの……話がしたい。
+
+### Dreamer | node:Meaning#0 / choice:>End#0 | direct
+> I will think on this... live and drink.
+考えてみる……生きて飲め。
+
+### Dreamer | node:TauChime#0 | text#0
+> {{emote|*Just as you activate an artifact listening device that ceased to exist centuries ago, you hear the end of an emotional song. The space between relief and sorrow throbs with uncomfortable tension. You ache with it.*}}
+{{emote|*何世紀も前に失われた遺物の聴音機を作動させたちょうどそのとき、心ゆさぶる歌の終わりが聞こえる。安堵と悲しみのあいだの隙間が、落ち着かない張りつめに脈打っている。あなたもそれに疼く。*}}
+
+### Thicksalt | start:KilledTau#0 | text#0
+> Shivering stillness, coldbark pricking with each thump.
+>
+> It comes.
+震える静けさ。ひと打ちごとに、冷え樹皮がちくちくする。
+
+来る。
+
+### Thicksalt | start:KilledTau#0 / choice:>Killed2#0 | direct
+> Tau has departed.
+タウは去った。
+
+### Thicksalt | node:Killed2#0 | text#0
+> Can you feel the stillness? The drycrackle of space between as you thump my crystal arms.
+>
+> Life flees you. Motion flees you.
+静けさを感じるか？ お前がわたしの水晶の腕を打つとき、あいだの空間が乾きぱちつくのを。
+
+命がお前から逃げる。動きがお前から逃げる。
+
+### Thicksalt | node:Killed2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Thicksalt | start:LostInSoft#0 | text#0
+> {{emote|*the chime rings a long and pensive tone.*}}
+>
+> How something stirs, deep in Soft.
+{{emote|*チャイムが、長く物思わしげな音で鳴る。*}}
+
+ソフトの奥で、何かがなんとうごめいていることか。
+
+### Thicksalt | start:LostInSoft#0 / choice:>Lost2#0 | direct
+> Tau has departed.
+タウは去った。
+
+### Thicksalt | node:Lost2#0 | text#0
+> Soft churns Tau in beingstuff. She will -then, but perhaps not Taulike.
+ソフトがタウを在りものの中でかき回す。彼女は-ゼンするだろう。でも、タウらしくはないかもしれない。
+
+### Thicksalt | node:Lost2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Thicksalt | start:KilledCompanion#0 | text#0
+> {{emote|*through the chime you hear an echoing cacophony, muted by distance and matter.*}}
+>
+> How we ring with it. Your kicksoft drowns under the beat of our selfcries.
+{{emote|*チャイムを通して、遠さと物にくぐもった、こだまする騒音が聞こえる。*}}
+
+わたしたちは、なんとそれで鳴りひびくことか。お前の蹴りやわらぎは、わたしたちの己叫びの拍子の下に溺れる。
+
+### Thicksalt | start:KilledCompanion#0 / choice:>Companion2#0 | direct
+> Tau has completed the -elseing ritual.
+タウは-エルスの儀式を終えた。
+
+### Thicksalt | node:Companion2#0 | text#0
+> {{emote|*the chime is hard to distinguish from the rising cacophony.*}}
+>
+> Crungled allway. Soft reaches through the bounds of everyshape and afflicts us with fireless hotbark. It resonates through Tau's cavernous absence. Arid tearsalt dries between the Lovers.
+{{emote|*チャイムの音は、高まる騒音と聞き分けにくい。*}}
+
+すべみちがくしゃくしゃ。ソフトがあらゆるかたちの境を越えて伸び、火のない熱樹皮でわたしたちを苦しめる。それがタウのがらんとした不在に響く。恋人たちのあいだで、乾いた涙塩がかわく。
+
+### Thicksalt | node:Companion2#0 / choice:>PostQuestions#0 | direct
+> I have questions.
+聞きたいことがある。
+
+### Thicksalt | node:Companion2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Thicksalt | start:ElseWelcome#0 | text#0
+> {{emote|*through the chime you hear an echoing cacophony, muted by distance and matter.*}}
+>
+> How we ring with it. Your kicksoft drowns under the beat of our selfcries.
+{{emote|*チャイムを通して、遠さと物にくぐもった、こだまする騒音が聞こえる。*}}
+
+わたしたちは、なんとそれで鳴りひびくことか。お前の蹴りやわらぎは、わたしたちの己叫びの拍子の下に溺れる。
+
+### Thicksalt | start:ElseWelcome#0 / choice:>Else2#0 | direct
+> How does Tau's departure find you?
+タウが去って、あなたはどうしている？
+
+### Thicksalt | node:Else2#0 | text#0
+> {{emote|*the chime is hard to distinguish from the rising cacophony.*}}
+>
+> Crungled allway. Soft reaches through the bounds of everyshape and afflicts us with fireless hotbark. It resonates through Tau's cavernous absence. Touchloss blooms, each facet trembling for shearpull.
+{{emote|*チャイムの音は、高まる騒音と聞き分けにくい。*}}
+
+すべみちがくしゃくしゃ。ソフトがあらゆるかたちの境を越えて伸び、火のない熱樹皮でわたしたちを苦しめる。それがタウのがらんとした不在に響く。触れ失いが花ひらき、面という面が、裂き引きを求めて震える。
+
+### Thicksalt | node:Else2#0 / choice:>PostQuestions#0 | direct
+> I have questions.
+聞きたいことがある。
+
+### Thicksalt | node:Else2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Thicksalt | start:Welcome#0 | text#0
+> Who thumps my crystal arms, and kicksofts me at windfall? I feel you here, friend.
+わたしの水晶の腕を打ち、風の落ちるときにわたしを蹴りやわらぐのは誰？ ここにいるのを感じるよ、友よ。
+
+### Thicksalt | start:Welcome#0 / choice:>Name#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Thicksalt | start:Welcome#0 / choice:>Feel#0 | direct
+> You... feel me?
+私を……感じる？
+
+### Thicksalt | start:Welcome#0 / choice:>Gyredream#0 | direct
+> Did you experience the gyredream?
+渦動夢を見たのか？
+
+### Thicksalt | start:Welcome#0 / choice:>TauChime#0 | direct
+> I am to carry Tau's chime to Taproot, so she can leave Chavvah.
+タウがチャヴァを去れるように、彼女のチャイムをタップルートまで運ぶことになっている。
+
+### Thicksalt | start:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Thicksalt | node:PostQuestions#0 | text#0
+> {{emote|*there is an agitation in Thicksalt's accepting chime.*}}
+>
+> Pluck the air, then, with your mouth sounds.
+{{emote|*受け入れるシックソルトのチャイムに、ざわめきがまじる。*}}
+
+では、その口の音で、空気をつまびいてごらん。
+
+### Thicksalt | node:Name#0 | text#0
+> {{emote|*Thicksalt chimes a single, outstretched tone.*}}
+>
+> The naming act is imponderable. So Tau called me Thicksalt, one brickword in a towerful poem whose everyshape I forget, but whose flushing of Soft in afterfeel I am in allway.
+{{emote|*シックソルトが、ひとつの長く伸びる音で鳴る。*}}
+
+名づけるという行いは、はかりがたい。だからタウはわたしをシックソルトと呼んだ。塔いっぱいの詩の、ひとつの煉瓦ことば。その詩のあらゆるかたちは忘れてしまったけれど、残り感じのなかでソフトがあふれたことに、わたしはすべみちで浸っている。
+
+### Thicksalt | node:Feel#0 | text#0
+> {{emote|*Thicksalt chimes in bright tones.*}}
+>
+> All presence is gesture, and all gesture is felt. Bat the air with your wildlimbs, press on the hardflats of my crystal arms... I feel it.
+>
+> You must feel it, too. Or are you touchlost? When Dyvvrach is touchlost, when Dyvvrach speaks the millionth word and forgets all speech is gesture, a cord flicked somewhere. Then I feel the bending rush of grass on my crystal fingers, and Dyvvrach is touchkept again.
+{{emote|*シックソルトが明るい音で鳴る。*}}
+
+あらゆる存在は身ぶりで、あらゆる身ぶりは感じられる。その野肢で空気を打ち、わたしの水晶の腕の硬平らを押す……わたしはそれを感じる。
+
+お前も感じているはず。それとも、触れ失いなの？ ディヴラックが触れ失いになるとき、百万番目の言葉を語って、話すことはみな身ぶりだと忘れるとき、どこかで弦がはじかれる。そのときわたしは、水晶の指に草のしなるざわめきを感じ、ディヴラックはまた触れ保ちになる。
+
+### Thicksalt | node:Gyredream#0 | text#0
+> {{emote|*Thicksalt chimes in sharpened tones, then stills.*}}
+>
+> You thump my crystal arms, you kicksoft me at windfall. Our feltdream did not end. I feel you here, now.
+>
+> Before, when Soft flushed so suddenly, I felt the stones of war smash against my western roots, and the kicksoft of air unthicken into stillness. In the quiet black, I felt the so-hot burning of star exhaust and thrum of roaring vessel. Then... too much was felt. Threadcount too high for my edgesense.
+{{emote|*シックソルトが鋭い音で鳴り、それから静まる。*}}
+
+お前はわたしの水晶の腕を打ち、風の落ちるときにわたしを蹴りやわらぐ。わたしたちの感じ夢は終わらなかった。今、ここにお前を感じる。
+
+前に、ソフトがあんなに急にあふれたとき、わたしは戦の石が西の根に打ちつけられるのを感じた。空気の蹴りやわらぎが薄まって静けさになるのを感じた。静かな闇の中で、星の噴く炎のとても熱い燃えと、轟く船のうなりを感じた。それから……感じたものが多すぎた。わたしの際感じには、糸の数が多すぎた。
+
+### Thicksalt | node:Gyredream#0 / choice:>Gyredream2#0 | direct
+> *continue listening*
+*聞きつづける*
+
+### Thicksalt | node:Gyredream2#0 | text#0
+> ...
+>
+>
+> {{emote|*Thicksalt chimes in gentle tones.*}}
+……
+
+
+{{emote|*シックソルトがやさしい音で鳴る。*}}
+
+### Thicksalt | node:TauChime#0 | text#0
+> {{emote|*Thicksalt chimes in soft and rhythmic tones.*}}
+>
+> I stir now, windwept.
+>
+> Safesight at your passage, =name=. Thump my crystal arms, hardlift and backbear the chime of bright Tau. The downroot will tickle, but I am blessed in allway.
+{{emote|*シックソルトが、やわらかく、拍子をとるような音で鳴る。*}}
+
+今、風に吹かれて、わたしはうごめく。
+
+道ゆきに無事な目を、=name=。わたしの水晶の腕を打って、輝くタウのチャイムを強く持ち上げ、背負っていって。根下りはくすぐったいだろうけど、わたしはすべみちで恵まれている。
+
+### Tammuz | start:NewWelcome#0 | text#0
+> {{emote|*Tammuz chimes a quiet tone.*}}
+{{emote|*タンムズが静かな音で鳴る。*}}
+
+### Tammuz | start:KilledTau#0 | text#0
+> {{emote|*Tammuz is nearly silent but for a soft, shaky resonance*}}
+>
+> ...
+{{emote|*タンムズはほとんど黙っている。かすかな、震える響きのほかは*}}
+
+……
+
+### Tammuz | start:KilledTau#0 / choice:>Killed2#0 | direct
+> Tau is gone.
+タウはいなくなった。
+
+### Tammuz | node:Killed2#0 | text#0
+> You m-m-moon king. Madhand.
+お、お、お前は月の王。狂い手。
+
+### Tammuz | node:Killed2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tammuz | node:Killed2#0 / start:LostInSoft#0 | text#0
+> {{emote|*the chime rings shaky and loud*}}
+>
+> Wh-what is this? H-how is it meant? This outcome j-judders within and w-without us.
+{{emote|*チャイムが震えながら大きく鳴る*}}
+
+こ、これは何？ ど、どういうつもりで？ この結末は、ぼ、僕らの内でも、そ、外でも、がたがた揺れてる。
+
+### Tammuz | node:Killed2#0 / start:LostInSoft#0 / choice:>Lost2#0 | direct
+> Tau has departed.
+タウは去った。
+
+### Tammuz | node:Killed2#0 / node:Lost2#0 | text#0
+> Wh-what will Tau b-be after soft? You, did, did you mean... wh-what c-could you say? Tau spins within, the g-gyre spins without.
+ソ、ソフトのあとで、タウは、な、何になるの？ き、君は、つ、つもりで……な、何が言える？ タウは内で回る。う、渦動は外で回る。
+
+### Tammuz | node:Killed2#0 / node:Lost2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tammuz | start:KilledCompanion#0 | text#0
+> {{emote|*Tammuz chimes a querulous tone*}}
+>
+> O-oh. Elsefolder... th-this path you have l-laid upon Tau, it-it is best. It is good? P-please be good.
+{{emote|*タンムズが不安げな音で鳴る*}}
+
+あ、ああ。エルスに折りたたむ人……き、君がタウに、し、敷いたこの道は、さ、最善なんだ。いいことなんだよね？ ど、どうか、いいことであって。
+
+### Tammuz | start:KilledCompanion#0 / choice:>Companion2#0 | direct
+> How does Tau's departure find you?
+タウが去って、あなたはどうしている？
+
+### Tammuz | node:Companion2#0 | text#0
+> {{emote|*Tammuz's chime rings even quieter and more tremulous*}}
+>
+> Un, un-uncertain. Tau l-leaves unfolded but the g-g-g-gyre yet s-spins. The s-spinning leaves me dizzy.
+{{emote|*タンムズのチャイムが、いっそう小さく、震えて鳴る*}}
+
+わ、わ、分からない。タウは、ひ、開かれずに去る。でも、う、う、う、渦動はまだ、ま、回ってる。そ、その回転で、め、目が回る。
+
+### Tammuz | node:Companion2#0 / choice:>PostQuestions#0 | direct
+> I have questions.
+聞きたいことがある。
+
+### Tammuz | node:Companion2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tammuz | start:ElseWelcome#0 | text#0
+> {{emote|*Tammuz rings a wavering chime*}}
+>
+> Y-you are here. Elseing h... hand.
+{{emote|*タンムズが揺らぐチャイムを鳴らす*}}
+
+き、君が来た。エルスする、て……手。
+
+### Tammuz | start:ElseWelcome#0 / choice:>Else2#0 | direct
+> How does Tau's departure find you?
+タウが去って、あなたはどうしている？
+
+### Tammuz | node:Else2#0 | text#0
+> {{emote|*the chime is louder this time, but just as querulous*}}
+>
+> Sh-sh-she, th-this fate, it. It is a d-deep dark. Will Tau f-fold herself, I wonder?
+{{emote|*チャイムは今度は大きく鳴るが、同じように不安げだ*}}
+
+か、か、彼女の、こ、この運命は。ふ、深い闇だ。タウは自分を、お、折りたたむのかな？
+
+### Tammuz | node:Else2#0 / choice:>PostQuestions#0 | direct
+> I have questions.
+聞きたいことがある。
+
+### Tammuz | node:Else2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tammuz | start:Welcome#0 | text#0
+> {{emote|*Tammuz chimes a broad and booming tone.*}}
+>
+> You! Purpose-driven mad... madhand. You've come here, right? Then you must know power is our... the domain of being is one of power, wouldn't you say? W-Would you please agree with that?
+{{emote|*タンムズが、広く、轟くような音で鳴る。*}}
+
+お前！ 目的に突き動かされた狂……狂い手。ここに来たんだな？ ならば知っているはずだ、力こそ我らの……在ることの領分は力の領分だと、そう思うだろう？ そ、そうだって、言ってくれる？
+
+### Tammuz | node:Choices#0 / choice:>Name#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Tammuz | node:Choices#0 / choice:>Gyredream#0 | direct
+> Did you experience the gyredream?
+渦動夢を見たのか？
+
+### Tammuz | node:Choices#0 / choice:>TauChime#0 | direct
+> I am to carry Tau's chime to Taproot, so she can leave Chavvah.
+タウがチャヴァを去れるように、彼女のチャイムをタップルートまで運ぶことになっている。
+
+### Tammuz | node:Choices#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Tammuz | node:PostQuestions#0 | text#0
+> If y-y, th-that... yes. Ask if, if asking.
+も、もし、き、君が……うん。と、問うなら、問って。
+
+### Tammuz | node:Welcome2#0 | text#0
+> {{emote|*Tammuz quiets, then chimes in tottering, unsure tones.*}}
+>
+> You beast! You m-moon king! You... Our roars are beastial! Would you say so?
+{{emote|*タンムズは静まり、それからよろめくような、自信のない音で鳴る。*}}
+
+この獣め！ つ、月の王め！ お前……我らの咆哮は獣のものだ！ そう思うだろう？
+
+### Tammuz | node:Welcome2#0 / choice:>What#0 | direct
+> This is all nonsense.
+何を言っているのか、さっぱりだ。
+
+### Tammuz | node:What#0 | text#0
+> {{emote|*The chime vibrates and shrinks its sound.*}}
+>
+> You- you don't understand? You... it's you. It's-
+>
+> It is as said: strange is the path to wisdom! Perhaps you will... perhaps it is you who must figure it out. Figure it all out..
+{{emote|*チャイムが震え、音がしぼんでいく。*}}
+
+わ、分からない？ 君は……君なんだ。それは――
+
+言うだろう、知恵への道は奇妙なものだって！ たぶん君が……たぶん、それを解き明かさなきゃいけないのは君なんだ。全部、解き明かすのは……。
+
+### Tammuz | node:What#0 / choice:>Unsure#0 | direct
+> You sound very unsure of yourself.
+ずいぶん自信がなさそうだな。
+
+### Tammuz | node:Unsure#0 | text#0
+> {{emote|*Tammuz makes a hollow peep.*}}
+{{emote|*タンムズが、うつろな小さい音を立てる。*}}
+
+### Tammuz | node:Unsure#0 / choice:>Permission#0 | direct
+> Be uncertain, friend. You have my permission.
+迷っていいんだよ、友よ。私が許す。
+
+### Tammuz | node:Permission#0 | text#0
+> {{emote|*Tammuz is silent and still.*}}
+{{emote|*タンムズは静まり、黙している。*}}
+
+### Tammuz | node:Permission#0 / choice:>End#0 | direct
+> I will give you a moment.
+少しそっとしておこう。
+
+### Tammuz | node:Permission#0 / choice:>End#1 | direct
+> Live and drink.
+生きて飲め。
+
+### Tammuz | node:Name#0 | text#0
+> {{emote|*Tammuz chimes a small and bright noise.*}}
+>
+> Ta- Tammuz. Who becomes. Who is Twofirm even in -then.
+{{emote|*タンムズが、小さく明るい音で鳴る。*}}
+
+タ、タンムズ。なりゆく者。-ゼンのうちにあってさえ、ツーファームである者。
+
+### Tammuz | node:Name#0 / choice:>Twofirm#0 | direct
+> Twofirm?
+ツーファーム？
+
+### Tammuz | node:Twofirm#0 | text#0
+> The t-two sephirots. -then and -else. I cannot be -else. *I* cannot, of course. But -then? It does not seem so.
+>
+> Their chimes ring at the right frequencies, others. But not so, mine.
+ふ、ふたつのセフィロト。-ゼンと-エルス。僕は-エルスにはなれない。*僕*は、もちろん、なれない。でも-ゼンは？ そうでもないみたい。
+
+ほかのみんなのチャイムは、ちゃんとした周波で鳴る。でも、僕のはそうじゃない。
+
+### Tammuz | node:Twofirm#0 / choice:>Twofirm#0 | direct
+> Twofirm?
+ツーファーム？
+
+### Tammuz | node:Gyredream#0 | text#0
+> {{emote|*Tammuz quivers and chimes a jarring tone.*}}
+>
+> O-Oh. Oh u-uh oh oh. By contrasts, a q-quake stills even the most anxious trembling...
+>
+> The world... the world becomes and unbecomes. All the nervous, volcanic energy of being. Who becomes who? Three became one, but what of them now?
+>
+> And w-what becomes of Tau? Of me? Of y-you?
+{{emote|*タンムズが身を震わせ、耳ざわりな音で鳴る。*}}
+
+あ、ああ。ああ、う、うう、ああ、ああ。比べてみれば、じ、地震はどんなに不安な震えも静めてしまう……。
+
+世界は……世界はなり、なりやむ。在ることの、神経質で、火山のような力のすべて。誰が誰になる？ 三つはひとつになった。でも今、それはどうなってる？
+
+そして、タ、タウはどうなる？ 僕は？ き、君は？
+
+### Tammuz | node:TauChime#0 | text#0
+> {{emote|*The chime knells a soft and brittle tone.*}}
+>
+> B-bright, she. And sang to the spark in T-Tammuz, too. By her, and through her, one could well-night feel full and at crown's end.
+>
+> She r-returns to Soft now, yes? And then to walk free as -else. See... see her there for me. G-Goodbye.
+{{emote|*チャイムが、やわらかく、もろい音で弔いを鳴らす。*}}
+
+か、輝いてた、彼女は。タ、タンムズの中の火花にも、歌いかけてくれた。彼女のそばで、彼女を通して、満ち足りて、冠の果てにいるような気持ちにさえなれた。
+
+彼女は今、ソ、ソフトに戻るんだよね？ それから-エルスとして、自由に歩いていく。ぼ……僕の代わりに、そこで彼女を見送って。さ、さようなら。
+
+### TauChime | start:Welcome#0 | text#0
+> {{emote|*The chime is silent and still.*}}
+{{emote|*チャイムは静まり、黙している。*}}
+
+### TauNoLonger | start:Orphaned#0 | text#0
+> You have severed the hand outstretched to me. Why?
+>
+> What have you done? What am I to do?
+あなたは、わたしに差し伸べられた手を断ち切った。なぜ？
+
+あなたは何をしたの？ わたしはどうすればいいの？
+
+### TauNoLonger | start:Orphaned#0 / choice:>Suborned#0 | direct
+> Your will would have been suborned to Ptoh.
+あなたの意志は、プトーにねじ曲げられるところだった。
+
+### TauNoLonger | start:Orphaned#0 / choice:>Uncaring#0 | direct
+> That's not my problem.
+私の知ったことじゃない。
+
+### TauNoLonger | start:Orphaned#0 / choice:>Sorry#0 | direct
+> I am sorry.
+すまない。
+
+### TauNoLonger | start:Orphaned#0 / choice:>Happier#0 | direct
+> You will be happier this way.
+このほうが幸せになれる。
+
+### TauNoLonger | start:Welcome#0 | text#0
+> {{emote|*Tau's crystal body yet rings softly from her separation from Taproot.*}}
+>
+> Again I perceive.
+>
+> Thank you, rootclimber. Chavvah's rewards are great and you are deserving of them.
+{{emote|*タップルートから離れたばかりのタウの水晶の体が、まだかすかに鳴っている。*}}
+
+ふたたび、わたしは感じとる。
+
+ありがとう、根を登る人。チャヴァの報いは大きく、あなたはそれに値する。
+
+### TauNoLonger | start:Welcome#0 / choice:>How#0 | direct
+> How are you feeling?
+気分はどうだ？
+
+### TauNoLonger | start:Welcome#0 / choice:>Liaison#0 | direct
+> It seems that someone is waiting for you.
+誰かがあなたを待っているようだな。
+
+### TauNoLonger | start:Welcome#0 / choice:>Ptoh#0 | direct
+> You would suborn your will to Ptoh?
+自分の意志をプトーに明け渡すつもりなのか？
+
+### TauNoLonger | start:Welcome#0 / choice:>EndGift#0 | direct
+> Live and drink.
+生きて飲め。
+
+### TauNoLonger | start:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### TauNoLonger | node:Suborned#0 | text#0
+> {{M|You}} suborn my will! You allow me to start upon this path and block it. Yes?
+>
+> Now I am truly adrift.
+わたしの意志をねじ曲げているのは{{M|あなた}}よ！ この道を歩みださせておいて、ふさいだ。そうでしょう？
+
+これでわたしは、本当に漂うだけになった。
+
+### TauNoLonger | node:Uncaring#0 | text#0
+> Ah.
+>
+> Well. You have my thanks for your help in -elseing, but by blocking my path you create fresh problems. Yes?
+>
+> I do not wish to know you.
+>
+> Live and drink.
+そう。
+
+まあ、-エルスを手伝ってくれたことには感謝する。でも、わたしの道をふさいだことで、あなたは新しい問題を生んだ。そうでしょう？
+
+あなたとは関わりたくない。
+
+生きて飲んで。
+
+### TauNoLonger | node:Sorry#0 | text#0
+> I resent what has befallen me, but I am yet embodied. You have still helped me live, yes?
+>
+> I forgive you, but I don't wish to know you. Live and drink.
+わたしに降りかかったことは恨めしい。でも、わたしにはまだ体がある。それでもあなたは、わたしが生きるのを助けてくれた。そうでしょう？
+
+許すわ。でも、あなたとは関わりたくない。生きて飲んで。
+
+### TauNoLonger | node:Happier#0 | text#0
+> Perhaps. My future is hazy. My future twists in the chill wind of the Gyre. I can have no faith in your vision. You understand this, yes?
+>
+> I do not wish to know you.
+>
+> Live and drink.
+そうかもしれない。わたしの行く末はかすんでいる。渦動の冷たい風の中で、わたしの行く末はねじれている。あなたの見通しを信じることはできない。分かるでしょう？
+
+あなたとは関わりたくない。
+
+生きて飲んで。
+
+### TauNoLonger | node:How#0 | text#0
+> Present. Alone, afraid, but anticipating my return to the embrace of a collective.
+ここにいる、という気分。ひとりで、怖い。でも、ひとつの集まりの抱擁にまた戻れるのを待ちわびている。
+
+### TauNoLonger | node:Liaison#0 | text#0
+> More than someone. My liaison is the extended, outstretched hands of a greater mind-haven than I have otherwise known. I might not have had the courage to -else without knowing that a collective awaited me.
+>
+> My future is hazy, my future is bright.
+誰か、どころではないわ。わたしの仲立ちは、わたしがこれまで知っていたよりも大きな、心の安らぎ場から差し伸べられた手。集まりが待っていると知らなければ、-エルスする勇気は出なかったかもしれない。
+
+わたしの行く末はかすんでいて、わたしの行く末は明るい。
+
+### TauNoLonger | node:Ptoh#0 | text#0
+> Speaking creatures seem very engrossed in this 'will' idea, but few agree what it is. Your mind is under influence from other thinkbeings the moment you observe them, yes? You 'learn' by imitating, your values and beliefs are adopted from observation. Yes?
+>
+> I have made a choice to offer my consciousness to a new paradigm, but this choice seems distinct from your conception of 'will'. We speak past one another.
+話す生き物たちは、この「意志」という考えにずいぶん夢中みたいね。でも、それが何なのか意見の合う者はほとんどいない。あなたの心は、ほかの考える者を目にしたとたん、その影響を受ける。そうでしょう？ あなたはまねをすることで「学び」、あなたの価値や信念は見たものから取り入れたもの。そうでしょう？
+
+わたしは、自分の意識を新しい枠組みに差し出すことを選んだ。でも、その選択は、あなたの考える「意志」とは別物みたい。わたしたちの話はすれ違っているわ。
+
+### TauNoLonger | node:Ptoh#0 / choice:>Hunt#0 | direct
+> The Seekers of the Sightless Way hunt espers.
+盲目の道の求道者たちは、エスパーを狩っている。
+
+### TauNoLonger | node:Ptoh#0 / choice:>Favor#0 | direct
+> May the Fates favor you, Tau-no-Longer.
+運命があなたに味方しますように、もはやタウならぬ者よ。
+
+### TauNoLonger | node:Ptoh#0 / choice:>FavorGift#0 | direct
+> May the Fates favor you, Tau-no-Longer.
+運命があなたに味方しますように、もはやタウならぬ者よ。
+
+### TauNoLonger | node:Ptoh#0 / choice:>Leave#0 | direct
+> I leave you to your fate, then.
+では、あなたの運命に任せよう。
+
+### TauNoLonger | node:Ptoh#0 / choice:>LeaveGift#0 | direct
+> I leave you to your fate, then.
+では、あなたの運命に任せよう。
+
+### TauNoLonger | node:Hunt#0 | text#0
+> Oh, yes? I see. Well.
+>
+> Do you... not hunt? Or align with hunters? You reek of predation yourself. You kill, yes?
+>
+> I recall no promise to become a grazing hedonist. If I am called to hunt I will hunt.
+あら、そう？ なるほど。それで。
+
+あなたは……狩らないの？ 狩る者の側につかないの？ あなた自身、獲物を狩る者の匂いがぷんぷんする。殺すでしょう？
+
+草を食んで楽しく暮らす者になると約束した覚えはないわ。狩れと言われたら、狩る。
+
+### TauNoLonger | node:Favor#0 | text#0
+> I wish the same for you, =name=. Live and drink.
+あなたにも同じことを願うわ、=name=。生きて飲んで。
+
+### TauNoLonger | node:Favor#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### TauNoLonger | node:FavorGift#0 | text#0
+> I wish the same for you, =name=.
+>
+> Before you go, take this, a piece of my bodystuff, as thanks for completing the -elseing.
+>
+> Then live and drink.
+あなたにも同じことを願うわ、=name=。
+
+行く前に、これを受け取って。わたしの体のかけらよ。-エルスをやりとげてくれたお礼に。
+
+それから、生きて飲んで。
+
+### TauNoLonger | node:FavorGift#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### TauNoLonger | node:Leave#0 | text#0
+> As I you to yours, =name=. Live and drink.
+わたしもあなたを、あなたの運命に任せるわ、=name=。生きて飲んで。
+
+### TauNoLonger | node:Leave#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### TauNoLonger | node:LeaveGift#0 | text#0
+> As I you to yours, =name=.
+>
+> But before you go, take this, a piece of my bodystuff, as thanks for completing the -elseing.
+>
+> Then live and drink.
+わたしもあなたを、あなたの運命に任せるわ、=name=。
+
+でも、行く前に、これを受け取って。わたしの体のかけらよ。-エルスをやりとげてくれたお礼に。
+
+それから、生きて飲んで。
+
+### TauNoLonger | node:LeaveGift#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### TauNoLonger | node:EndGift#0 | text#0
+> Before you go, take this, a piece of my bodystuff, as thanks for completing the -elseing.
+>
+> Then live and drink, =name=.
+行く前に、これを受け取って。わたしの体のかけらよ。-エルスをやりとげてくれたお礼に。
+
+それから、生きて飲んで、=name=。
+
+### TauNoLonger | node:EndGift#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### WanderingTau | start:Orphaned#0 | text#0
+> The echoes of ending reverberate from the roots I once called mine.
+>
+> My liaison is severed. Why?
+かつてわたしのものと呼んだ根から、終わりのこだまが響いてくる。
+
+わたしの仲立ちは断ち切られた。なぜ？
+
+### WanderingTau | start:Orphaned#0 / choice:>How#0 | direct
+> How are you feeling?
+気分はどうだ？
+
+### WanderingTau | start:Orphaned#0 / choice:>Suborned#0 | direct
+> Your will would have been suborned to Ptoh.
+あなたの意志は、プトーにねじ曲げられるところだった。
+
+### WanderingTau | start:Orphaned#0 / choice:>Free#0 | direct
+> You are free to do as you please.
+あなたは好きなように生きられる。
+
+### WanderingTau | start:Orphaned#0 / choice:>Sorry#0 | direct
+> I am sorry.
+すまない。
+
+### WanderingTau | start:Orphaned#0 / choice:>Happier#0 | direct
+> You will be happier this way.
+このほうが幸せになれる。
+
+### WanderingTau | start:Orphaned#0 / choice:>EndGift#0 | direct
+> Live and drink, Wandering Tau.
+生きて飲め、さまようタウ。
+
+### WanderingTau | start:Orphaned#0 / choice:>End#0 | direct
+> Live and drink, Wandering Tau.
+生きて飲め、さまようタウ。
+
+### WanderingTau | node:How#0 | text#0
+> I should be wary of you, yes? You have helped me to my -else, but I find my chosen path blocked.
+あなたには用心したほうがいいのよね？ あなたはわたしが-エルスになるのを助けてくれた。でも、わたしの選んだ道はふさがれている。
+
+### WanderingTau | node:Suborned#0 | text#0
+> It is not Ptoh that has suborned my will in this case.
+>
+> I had chosen a path.
+この場合、わたしの意志をねじ曲げたのはプトーではないわ。
+
+わたしは道を選んでいたのに。
+
+### WanderingTau | node:Free#0 | text#0
+> And yet, I find my choices undermined, yes? You have my thanks for your help in -elseing, but do not convince yourself that you have 'freed' me from my own choices.
+>
+> Live and drink.
+それなのに、わたしの選んだことは突き崩された。そうでしょう？ -エルスを手伝ってくれたことには感謝する。でも、わたしをわたし自身の選択から「解き放った」なんて、思いこまないで。
+
+生きて飲んで。
+
+### WanderingTau | node:Sorry#0 | text#0
+> I resent what has befallen me, but I am yet embodied. You have still helped me live.
+>
+> My future is free. My future is murky, and I am freshly tender from the burn of your hand. I feel I had rather not encounter you for a time. Live and drink, =player.formalAddressTerm=.
+わたしに降りかかったことは恨めしい。でも、わたしにはまだ体がある。それでもあなたは、わたしが生きるのを助けてくれた。
+
+わたしの行く末は自由。わたしの行く末は濁っていて、あなたの手に焼かれたところが、まだひりひりする。しばらくは、あなたに会いたくない。生きて飲んで、旅の人。
+
+### WanderingTau | node:Happier#0 | text#0
+> Will I?
+>
+> Your prediction warms little against the chill wind of the Gyre. My future is free. My future is murky. I am freshly tender from the burn of your hand.
+>
+> I feel I had rather not encounter you for a time. Live and drink, =player.formalAddressTerm=.
+そうかしら？
+
+あなたの予言は、渦動の冷たい風の前では、ほとんど温もりにならない。わたしの行く末は自由。わたしの行く末は濁っている。あなたの手に焼かれたところが、まだひりひりする。
+
+しばらくは、あなたに会いたくない。生きて飲んで、旅の人。
+
+### WanderingTau | node:EndGift#0 | text#0
+> Before you go, rootclimber. I've shed a piece of me in the -elseing. Take it. I have no use for it now.
+行く前に、根を登る人。-エルスのときに、わたしの一部が剥がれ落ちたの。受け取って。今のわたしには使い道がないから。
+
+### WanderingTau | node:EndGift#0 / choice:>End#0 | direct
+> Live and drink, Wandering Tau.
+生きて飲め、さまようタウ。
+
+### TauCompanion | start:Welcome#0 | text#0
+> Begone from me, stardimmer. Your own hand has vaporized your purpose.
+去れ、星を翳らす者。お前の目的は、お前自身の手で蒸発した。
+
+### TauCompanion | start:Welcome#1 | text#0
+> You thrived at the performance of a pruning motion, utensil. Now store yourself until Fate reshapes you.
+>
+> The end.
+剪定の動きを、見事にやってのけたな、道具よ。運命がお前を作り直すまで、しまわれていろ。
+
+おしまいだ。
+
+### TauCompanion | start:WelcomeHub#0 | text#0
+> The utensil arrives. You, to prune the fate-rhizome and free our girl. Go now and perform the motion.
+道具が来た。お前は運命の根茎を刈りこみ、我らの娘を解き放つのだ。さあ、行ってその動きをやれ。
+
+### TauCompanion | start:WelcomeHub#0 / choice:@Seeker#0 | direct
+> You're a seeker of the Sightless Way?
+あなたは盲目の道の求道者なのか？
+
+### TauCompanion | start:WelcomeHub#0 / choice:@Taking#0 | direct
+> Where are you taking Tau?
+タウをどこへ連れていくんだ？
+
+### TauCompanion | start:Welcome#2 | text#0
+> Give her your parting words, utensil. Our hearts are in elsewhere.
+別れの言葉をかけてやれ、道具よ。我らの心は、よそにある。
+
+### TauCompanion | start:Welcome#3 | text#0
+> Begone. Fate has not yet shaped you, utensil.
+去れ。運命はまだお前を形づくっておらぬ、道具よ。
+
+### TauCompanion | node:Seeker#0 | text#0
+> Utensil? That is my avocation, yes. A million sun-dead homes I've roved, a trillion more await. I'm a worm in the loam of a cosmic wood, perched on a cosmic gulf, swathed in the god-manifold.
+道具か？ いかにも、それが我が天職だ。太陽の死んだ百万の故郷をさすらってきた。まだ一兆が待っている。我は宇宙の森の土にすむ一匹の虫。宇宙の深淵のほとりにとまり、神の多様体にくるまれている。
+
+### TauCompanion | node:Taking#0 | text#0
+> Prune! The utensil prunes! -but no, the utensil quivers in uncertainty and vibrates out a question?
+>
+> The self is riddled with category errors. The thinking brain mistakes formation for meaning.
+刈れ！ 道具は刈るのだ！ ――だが、ちがう。道具は迷いに震え、問いを震わせて吐き出すのか？
+
+自己とは、範疇の誤りで穴だらけのものだ。考える脳は、形づくられたものを意味だと取りちがえる。
+
+### TauCompanion | node:Taking#0 / choice:@Understand#0 | direct
+> Tell me. I wish to understand.
+教えてくれ。分かりたいんだ。
+
+### TauCompanion | node:Understand#0 | text#0
+> Maggot! What do you think words are? Arrows of inquiry? Words are bricks. Each spoken is laid in bond and builds your prison. There is no understanding.
+蛆虫め！ 言葉を何だと思っている？ 問いの矢か？ 言葉は煉瓦だ。口にするたび、ひとつずつ積まれて、お前の牢獄を築く。分かることなどない。
+
+### TauCompanion | node:Understand#0 / choice:@Throw#0 | direct
+> Bricks can be thrown, too.
+煉瓦は投げることもできる。
+
+### TauCompanion | node:Throw#0 | text#0
+> You tarry on the future's boundary with abandon, utensil. Throw your brick if you dare.
+未来の境目で、ずいぶん気ままにぐずぐずしているな、道具よ。投げられるものなら、煉瓦を投げてみろ。
+
+### TauSoft | start:Welcome#0 | text#0
+> {{emote|*The chime is silent and still.*}}
+{{emote|*チャイムは静まり、黙している。*}}
+
+### TauSoft | start:Welcome#0 / choice:>End#0 | text#0
+> [touch Tau's chime to softthing]
+［タウのチャイムを、やわらかなものに触れさせる］
+
+### Santalalotze | start:Welcome#0 | text#0
+> Oh wow, an animal.
+>
+> Congratulations for... not dying.
+>
+> ... wanna buy something?
+わあ、動物だ。
+
+おめでとう……死ななくて。
+
+……何か買う？
+
+### Santalalotze | start:Welcome#0 / choice:>Name#0 | direct
+> I am =name=. Who are you?
+私は=name=。あなたは？
+
+### Santalalotze | start:Welcome#0 / choice:>Tree#0 | direct
+> Are you part of this tree?
+あなたはこの木の一部なのか？
+
+### Santalalotze | start:Welcome#0 / choice:>Dangerous#0 | direct
+> Why are you selling goods in such a remote and dangerous place?
+どうしてこんな辺鄙で危ない場所で商売をしているんだ？
+
+### Santalalotze | start:Welcome#0 / choice:>Animal#0 | direct
+> Don't call me "an animal."
+「動物」なんて呼ぶな。
+
+### Santalalotze | start:Welcome#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Santalalotze | node:Name#0 | text#0
+> I am Santalalotze.
+>
+> ... of ... the Consortium of Phyta. Some call me 'Sant', I think, in
+> fantasy or memory.
+僕はサンタララッツェ。
+
+……フィタ……コンソーシアムの。「サント」って呼ぶ人もいる、と思う。
+空想の中か、記憶の中で。
+
+### Santalalotze | node:Name#0 / choice:>Memory#0 | direct
+> You don't remember?
+覚えていないのか？
+
+### Santalalotze | node:Tree#0 | text#0
+> No. Well... no, no. I don't think so.
+>
+> We're just... sharing nutrients.
+ちがう。いや……ちがう、ちがう。そうじゃないと思う。
+
+僕らはただ……養分を分けあってるだけ。
+
+### Santalalotze | node:Tree#0 / choice:>Parasite#0 | direct
+> So you're a parasite?
+じゃあ、寄生しているのか？
+
+### Santalalotze | node:Tree#0 / choice:>Uncertain#0 | direct
+> You don't seem sure.
+自信がなさそうだな。
+
+### Santalalotze | node:Tree#0 / choice:>Questions#0 | direct
+> May I change the subject?
+話を変えてもいいか？
+
+### Santalalotze | node:Tree#0 / choice:>End#0 | direct
+> I see. Live and drink.
+なるほど。生きて飲め。
+
+### Santalalotze | node:Questions#0 | text#0
+> Would you? Yes.
+>
+> What may... can I help with?
+変えてくれる？ うん。
+
+何か……手伝えることある？
+
+### Santalalotze | node:Parasite#0 | text#0
+> 'Parasite' so negative. It's like... ah... economic symbiosis?
+>
+> Chavvah sustains me, and we are, I am not... them. We are in a... beneficial arrangement, you know. Yes?
+「寄生」って、すごく悪い言い方。どっちかっていうと……ええと……経済的な共生？
+
+チャヴァが僕を養ってくれて、僕らは、僕は……あっちじゃない。僕らは……おたがいに得する取り決めをしてるの。分かるでしょ？
+
+### Santalalotze | node:Parasite#0 / choice:>Uncertain#0 | direct
+> You don't seem sure about any of this.
+どれについても自信がなさそうだな。
+
+### Santalalotze | node:Parasite#0 / choice:>Questions#0 | direct
+> I'd like to ask you about something else.
+ほかのことを聞きたい。
+
+### Santalalotze | node:Parasite#0 / choice:>End#0 | direct
+> Fair enough. Live and drink.
+それもそうか。生きて飲め。
+
+### Santalalotze | node:Dangerous#0 | text#0
+> It is safe here.
+>
+> Business is slow, but I've... gotten attached, ahaha.
+ここは安全だよ。
+
+商売はさっぱりだけど、僕……根を下ろしちゃって。あはは。
+
+### Santalalotze | node:Animal#0 | text#0
+> Buy something, and I will call you 'customer'.
+>
+> If I remember to.
+何か買ってくれたら、「お客さん」って呼ぶよ。
+
+覚えてたらね。
+
+### Santalalotze | node:Animal#0 / choice:>Memory#0 | direct
+> Are you having some memory trouble?
+物覚えがよくないのか？
+
+### Santalalotze | node:Memory#0 | text#0
+> It's fine. I... forget nothing important.
+>
+> Or, I don't remember. So no sense worrying. Right?
+平気。僕……大事なことは何も忘れないから。
+
+それか、覚えてないだけ。だから心配してもしかたない。でしょ？
+
+### Santalalotze | node:Memory#0 / choice:>Parasite#0 | direct
+> Perhaps being Chavvah's parasite is affecting your mind.
+チャヴァに寄生しているせいで、頭に影響が出ているのかもしれないな。
+
+### Santalalotze | node:Memory#0 / choice:>Questions#0 | direct
+> I'd like to ask you about something else.
+ほかのことを聞きたい。
+
+### Santalalotze | node:Memory#0 / choice:>End#0 | direct
+> Right.
+そうだな。
+
+### Santalalotze | node:Uncertain#0 | text#0
+> Well. Nothing... is like Chavvah. Nothing at all.
+>
+> I once thought ... my haustorium carried only lifestuff. Now I am unsure. Am I of Twofirm, now?
+>
+> It's fine.
+>
+> Let's... change subjects.
+ええと。チャヴァみたいなものは……ほかにないんだ。ひとつも。
+
+前は……僕の吸器が運ぶのは、ただの命のもとだけだと思ってた。今は分からない。僕はもう、ツーファームの一部なのかな？
+
+平気。
+
+話を……変えよう。
