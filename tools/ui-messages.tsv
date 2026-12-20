@@ -24,6 +24,8 @@
 ^(?:The |the )?(?:\{\{[\w ]+\|[Ff]laming\}\}|[Ff]laming) (.+?) beats at the flames with (?:his|her|its|their) (.+?)!$	燃えている{0}は{1}で炎をはたいた！
 ^(?:The |the )?(.+?) beats at the flames with (?:his|her|its|their) (.+?)!$	{0}は{1}で炎をはたいた！
 ^You beat at the flames with your (.+?)!$	{0}で炎をはたいた！
+^You take a sip of fresh water from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の真水をひと口飲んだ。
+^(?:The |the )?(.+?) takes a sip of fresh water from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}の真水をひと口飲んだ。
 ^(.+?) takes (?:the |a |an |some )(.+?) x(\d+)\.$	{0}は{1}を{2}個受け取った。
 ^(.+?) takes (?:the |a |an |some )(.+?)\.$	{0}は{1}を受け取った。
 ^You take (?:the |a |an |some )?(.+?) from the (north|south|east|west|northeast|northwest|southeast|southwest)\.$	{1}にある{0}を拾った。
