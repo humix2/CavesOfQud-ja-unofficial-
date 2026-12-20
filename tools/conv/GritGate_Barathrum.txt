@@ -382,7 +382,11 @@
 > As I'd hoped you would, =name=. Take this disk with the signal encoded, just in case. And take this tattoo gun for when you recover the Mark of Death. You'll want to bring a pickaxe, too, or some other instrument for digging through stone. And beware: the Tomb is a vast and ancient space, and sacred to many. I cannot speak to what you will experience there.
 そう言ってくれると思っておったよ、=name=。念のため、信号を記録したこのディスクを持っていきなさい。それと、死の印を見つけたときのために、このタトゥーガンもだ。つるはしか、岩を掘り抜く道具も持っていくといい。そして気をつけるのだ。墓所は広大で古く、多くの者にとって聖なる場所だ。そこでお前が何を見るかは、私にも分からん。
 
-### Barathrum | node:TombBody3#0 / choice:>End#0 | text#0
+### Barathrum | node:TombBody3#0 / choice:TombAcceptTattooGun#0 | text#0
+> I heed your warning. Farewell, Barathrum.
+忠告は心に留めておく。さらばだ、バラサラム。
+
+### Barathrum | node:TombBody3#0 / choice:TombAcceptChisel#0 | text#0
 > I heed your warning. Farewell, Barathrum.
 忠告は心に留めておく。さらばだ、バラサラム。
 

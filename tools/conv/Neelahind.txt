@@ -1081,3 +1081,31 @@
 ### Neelahind | node:Start#13 / choice:>End#0 | direct
 > Live and drink.
 生きて飲め。
+
+### Neelahind | Node:Eskhind is dead.#0 | text#0
+> Oh.
+>
+> Oh.
+>
+> Did... you recover Kindrish?
+そう……。
+
+そう、なのね……。
+
+それで……キンドリッシュは、取り戻せたの？
+
+### Neelahind | Node:Eskhind is dead.#0 / choice:>No. I'm sorry.#0 | direct
+> No. She must have sold the artifact.
+いや。腕輪はもう売り払われていたらしい。
+
+### Neelahind | Node:Eskhind is dead.#0 / choice:>No. The Hindriarch lied to you.#0 | direct
+> No. The Hindriarch lied to you.
+いや。ヒンドリアークはあなたに嘘をついていた。
+
+### Neelahind | Node:Eskhind is dead.#0 / choice:>No, this was for fun.#0 | direct
+> No, this was for fun.
+いや。ただの楽しみでやった。
+
+### Neelahind | Node:Eskhind is dead.#0 / choice:>No. I'm sorry.#1 | direct
+> No. I'm sorry.
+いや。すまない。

@@ -1,0 +1,119 @@
+### Naphtaali | node:Start#0 | text#0
+> Be nimble.~
+> Be sodder-handed.~
+> Where is your minyan?~
+> Bow to the Godhed.~
+> No goatfolk?~
+> A-ye.~
+> Sower's eye pass over you.~
+> Find Chrome, lonelyfolk.~
+> Ah, lonelyfolk.~
+> Blessed be the Godhed, Whom we planish and uplift.~
+> Trees shield you.
+身軽であれ。~
+はんだの手であれ。~
+おまえのミニヤン、どこ？~
+ゴッドヘッドに頭を垂れよ。~
+ヤギ人、いない？~
+あいぃ。~
+種まく者の目が、おまえを見過ごしますよう。~
+クロームを見つけよ、ひとりもの。~
+ああ、ひとりもの。~
+ゴッドヘッドに祝福あれ。われらが打ちならし、高く掲げるお方に。~
+木々が、おまえを守りますよう。
+
+### Naphtaali | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Oboroqoru | node:Start#0 | text#0
+> {{emote|*Oboroqoru, Ape God ignores you and muses.*}}
+{{emote|*猿神オボロクルは、こちらに目もくれず物思いにふけっている。*}}
+
+### Oboroqoru | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Star | node:Start#0 | text#0
+> {{emote|*inscrutably being*}}
+{{emote|*計り知れぬまま、ただ在る*}}
+
+### Star | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### AgateSeveranceStar | node:Start#0 | text#0
+> You are either very brave or very foolish, to stop me in my path. Perhaps both. What do you want?
+私の行く手をふさぐとは、よほど勇敢か、よほど愚かか。両方かもしれんな。何の用だ？
+
+### AgateSeveranceStar | node:Start#0 / choice:>End#0 | direct
+> Nothing. Live and drink.
+何でもない。生きて飲め。
+
+### SparkingBaetyl | node:Start#0 | text#0
+> YOU ARE OF NO INTEREST.
+汝ニ用ハナイ。
+
+### SparkingBaetyl | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### 1-FF | node:Start#0 | text#0
+> {{emote|*Out of an oculus pours a scanning cone of mosaic light. It's unclear if they regard you as an interloper, but they take no aggressive action.*}}
+{{emote|*丸い覗き窓から、モザイク模様の光が円錐形に流れ出し、こちらをなめるように走査する。よそ者と見なされたのかは分からないが、襲ってくる様子はない。*}}
+
+### 1-FF | node:Start#0 / choice:>End#0 | direct
+> Live and... remain ever rustless.
+生きて飲め……そして、とこしえに錆びずにあれ。
+
+### ConsortiumGlowpad | node:Start#0 | text#0
+> Psst!
+>
+> Hey, can I interest you in some Consortium wares?
+ちょっと、ちょっと！
+
+ねえ、コンソーシアムの品物を見ていかない？
+
+### BethesdaBaetyl | node:Start#0 | text#0
+> [The Baetyl emits an almost subliminal glow.]
+[ベテルは、気づくか気づかないかほどの淡い光を放っている。]
+
+### BethesdaBaetyl | node:Start#0 / choice:>End#0 | direct
+> [Insert Disk]
+[ディスクを差し込む]
+
+### BethesdaBaetyl | node:Start#0 / choice:>End#1 | direct
+> [Leave]
+[立ち去る]
+
+### SusaAlchemist | node:Start#0 | text#0
+> Liquids are better.
+>
+> I prefer liquids.
+液体のほうがいい。
+
+液体が好きなんだ。
+
+### SusaAlchemist | node:Start#0 / choice:>Liquids#0 | direct
+> Who are you?
+何者だ？
+
+### SusaAlchemist | node:Start#0 / choice:>End#0 | direct
+> Live and drink, hermit.
+生きて飲め、隠者よ。
+
+### SusaAlchemist | node:Liquids#0 | text#0
+> A connoisseur of liquids. Sure, I dabble in other states of matter.
+>
+> But I prefer the shifting and tumbling of angleless motion.
+>
+> Not too hot, not too cold, not too indeterminate.
+液体の目利きさ。まあ、ほかの物質の状態にも少しは手を出すけどね。
+
+でも好きなのは、角のない動きで揺らいで、転がっていくもの。
+
+熱すぎず、冷たすぎず、あいまいすぎず。
+
+### SusaAlchemist | node:Liquids#0 / choice:>End#0 | direct
+> Live and drink, hermit.
+生きて飲め、隠者よ。

@@ -1658,9 +1658,29 @@
 > Let's trade. {{g|[begin trade]}}
 取引しよう。 {{g|[取引を始める]}}
 
-### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | direct
-> What is your name?~What is your name, =pronouns.formalAddressTerm=?~What may I call you, =pronouns.formalAddressTerm=?~What are you called, =pronouns.formalAddressTerm=?~I am =name=, =pronouns.formalAddressTerm=. What is your name?~I am =name=, =pronouns.formalAddressTerm=. What may I call you?
-名前は？~お名前を聞いても？~何と呼べばいい？~何と呼ばれている？~私は=name=。あなたの名前は？~私は=name=。何と呼べばいい？
+### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | text#0
+> What is your name?
+名前は？
+
+### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | text#1
+> What is your name, =pronouns.formalAddressTerm=?
+お名前を聞いても？
+
+### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | text#2
+> What may I call you, =pronouns.formalAddressTerm=?
+何と呼べばいい？
+
+### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | text#3
+> What are you called, =pronouns.formalAddressTerm=?
+何と呼ばれている？
+
+### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | text#4
+> I am =name=, =pronouns.formalAddressTerm=. What is your name?
+私は=name=。あなたの名前は？
+
+### GenericAskNameOption | node:Start#0 / choice:>*askname#0 | text#5
+> I am =name=, =pronouns.formalAddressTerm=. What may I call you?
+私は=name=。何と呼べばいい？
 
 ### GenericAskNameOption | node:TellName#0 | text#0
 > You may call me =subject.refname=.~
@@ -1672,9 +1692,17 @@
 =subject.refname=と呼ばれている。~
 みんなには=subject.refname=と呼ばれているよ。
 
-### GenericAskNameOption | node:TellName#0 / choice:>Start#0 | direct
-> Thank you, =pronouns.formalAddressTerm=.~My thanks, =pronouns.formalAddressTerm=.~Pleased to meet you, =pronouns.formalAddressTerm=.
-ありがとう。~感謝する。~よろしく。
+### GenericAskNameOption | node:TellName#0 / choice:>Start#0 | text#0
+> Thank you, =pronouns.formalAddressTerm=.
+ありがとう。
+
+### GenericAskNameOption | node:TellName#0 / choice:>Start#0 | text#1
+> My thanks, =pronouns.formalAddressTerm=.
+感謝する。
+
+### GenericAskNameOption | node:TellName#0 / choice:>Start#0 | text#2
+> Pleased to meet you, =pronouns.formalAddressTerm=.
+よろしく。
 
 ### Slynth | node:Start#0 | text#0
 > Ah?

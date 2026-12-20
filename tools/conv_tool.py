@@ -60,13 +60,13 @@ def units(root):
             if ch.tag == "text":
                 out[f"{conv} | {' / '.join(path) or '-'} | text#{texts}"] = ch
                 texts += 1
-            elif ch.tag in CONTAINERS:
+            elif ch.tag.lower() in CONTAINERS:  # 原文に <Node> と大文字で書いた所がある（ゲームは区別しない）
                 lb = label(ch)
                 n = seen.get(lb, 0)
                 seen[lb] = n + 1
                 walk(ch, conv, path + [f"{lb}#{n}"])
         # 選択肢の直下に書かれた文（<choice GotoID="X">文</choice>）
-        if el.tag == "choice" and texts == 0 and norm(el.text):
+        if el.tag.lower() == "choice" and texts == 0 and norm(el.text):
             out[f"{conv} | {' / '.join(path)} | direct"] = el
 
     # 同じ ID の会話が複数あるとき（BaseConversation など）は、2つ目以降を「ID#n」で区別する
@@ -79,11 +79,31 @@ def units(root):
     return out
 
 
+def subtexts(el):
+    """<text> の中に並んだ <text>（ランダムに選ばれる別案）。ゲームの古い形の「~」区切りと同じに扱う"""
+    return [c for c in el if c.tag == "text"] if el.tag == "text" else []
+
+
 def get_text(el):
+    subs = subtexts(el)
+    if subs:
+        return "~\n".join(norm(c.text) for c in subs)
     return norm(el.text)
 
 
 def set_text(el, ja):
+    subs = subtexts(el)
+    if subs:
+        parts = [p.strip() for p in ja.split("~")]
+        if len(parts) != len(subs):
+            raise ValueError(f"別案の数が原文 {len(subs)} と訳 {len(parts)} で違う: {ja[:40]}")
+        for c, p in zip(subs, parts):
+            _set_plain(c, p)
+        return
+    _set_plain(el, ja)
+
+
+def _set_plain(el, ja):
     # 元の字下げを真似る（見た目のためだけ。ゲームは行頭の空白を無視する）
     orig = el.text or ""
     m = re.search(r"\n([ \t]*)\S", orig)
@@ -137,7 +157,11 @@ def ensure(root, broot, key):
     if last == "direct":
         return el
     k = int(last.split("#")[1])
-    return grow(el, bel, lambda c: c.tag == "text", k)[0]
+    t, bt = grow(el, bel, lambda c: c.tag == "text", k)
+    # 別案の入れ子は、原文と同じ数だけ子の <text> を作っておく（set_text が順に埋める）
+    for bc in subtexts(bt)[len(subtexts(t)):]:
+        ET.SubElement(t, "text", dict(bc.attrib))
+    return t
 
 
 def read_blocks(path):
