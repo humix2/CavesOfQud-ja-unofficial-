@@ -16,3 +16,10 @@
 @direction.description (U)	above	上に
 @direction.description (.)	here	ここに
 @direction.description (?)	somewhere	どこかに
+# 一覧の [ ] に入る短い方角。1 文字の ID は自動では訳されないので、ここで指定する
+@direction.short (N)	N	北
+@direction.short (S)	S	南
+@direction.short (E)	E	東
+@direction.short (W)	W	西
+@direction.short (U)	U	上
+@direction.short (D)	D	下
