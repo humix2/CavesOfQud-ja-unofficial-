@@ -1,6 +1,6 @@
 # Caves of Qud 日本語化（非公式）
 
-Caves of Qud を日本語で遊ぶための MOD「QudJP Lang」と、それを作るツール一式です。個人で作っている非公式のものです。
+Caves of Qud を日本語で遊ぶための MOD と、それを作るツール一式です。個人で作っている非公式のものです。
 
 ## 導入方法（遊ぶ人向け）
 
@@ -9,7 +9,7 @@ Caves of Qud を日本語で遊ぶための MOD「QudJP Lang」と、それを�
 1. [Releases](https://github.com/humix2/CavesOfQud-ja-unofficial-/releases) から `QudJPLang-v○○.zip` をダウンロードして展開する
 2. ゲームを終了し、エクスプローラーのアドレス欄に `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud` を貼り付けて開く
 3. `QudJPLang` フォルダを丸ごと `Mods` フォルダの中に置く（`Mods` が無ければ作る。`Mods\QudJPLang\manifest.json` がある形になれば正解）
-4. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする（ほかの日本語化 MOD は無効にする）
+4. ゲームを起動し、Mods 画面で「Caves of Qud 日本語化（Diaspora 版）」を有効にする（v0.1.0 では「QudJP Lang」という名前です。ほかの日本語化 MOD は無効にする）
 5. メインメニューの **Language** で「日本語」を選ぶ
 
 - **更新するとき:** 古い `QudJPLang` フォルダを消してから、新しいものを置いてください。上書きだと古いファイルが残ります
@@ -53,7 +53,7 @@ v0.1.0（2026-12-20、ゲームのビルド 2.0.213.26）の時点で、22,145 �
 
 ## このリポジトリの中身
 
-DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入りました。翻訳は XML で渡します。このリポジトリは、その仕組みを使う日本語言語パック **QudJP Lang** と、それを作る道具です。訳はすべて自作で、ほかの MOD は要りません。
+DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入りました。翻訳は XML で渡します。このリポジトリは、その仕組みを使う日本語言語パック「Caves of Qud 日本語化（Diaspora 版）」（内部の ID とフォルダ名は `QudJPLang`）と、それを作る道具です。訳はすべて自作で、ほかの MOD は要りません。
 
 | 場所 | 中身 |
 |---|---|
@@ -79,7 +79,7 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 
    - 出力を `| Select-Object` などで途中で切らないでください。スクリプトごと止まります
    - .NET SDK（`dotnet`）があれば、配置の前に C# のコンパイル確認をします（[tools/compile-check/](tools/compile-check/)）。エラーがあれば配置しません
-2. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする（ほかの日本語化 MOD は無効）
+2. ゲームを起動し、Mods 画面で「Caves of Qud 日本語化（Diaspora 版）」を有効にする（ほかの日本語化 MOD は無効）
 3. メインメニューの **Language** で「日本語」を選ぶ
 
 訳を直したら `./deploy.ps1` を再実行して、ゲームを再起動すると反映されます。
@@ -170,6 +170,6 @@ python tools/check_strings_ja.py "<Mods>\QudJPLang\Localization\Strings.ja.xml" 
 
 - このリポジトリで自作したコードと訳文は [MIT License](LICENSE)（© 2026 humix2）です。著作権表示とライセンス文を残せば、改変や再配布は自由です
 - **ゲームの英語原文・固有名・設定は MIT License の対象外です。** 権利は Freehold Games にあります。`tools/conv`・`tools/data` などに入っている英語原文は、訳と対応させるための見出しです。開発側が翻訳者向けに公開している [example language](https://github.com/gnarf/caves-of-qud-example-language) と、[公式 Wiki の翻訳の手引き](https://wiki.cavesofqud.com/wiki/Localization:Overview)の仕組みに沿って使っています（DLC の原文は example language に含まれていません）
-- 2026-12-19 までの QudJP Lang と、タグ `legacy-final` の QudJP Lite は、QudJP（Steam ワークショップ 3718988020、MIT License、© ToaruPen & Contributors）の翻訳データを使っていました。今の版には含まれていません
+- 2026-12-19 までのこの MOD（旧名 QudJP Lang）と、タグ `legacy-final` の QudJP Lite は、QudJP（Steam ワークショップ 3718988020、MIT License、© ToaruPen & Contributors）の翻訳データを使っていました。今の版には含まれていません
 - [QudJPLang/MapTextJa.cs](QudJPLang/MapTextJa.cs)の考え方（浮かぶ文字のフォントの差し替え、タイル文字の粒子の出し直し）は、「ケイブス・オブ・クアド 日本語化パッチ」（髭匠さん、MIT License）を参考にしました。コードは書き直したもので、訳文は使っていません
 - Caves of Qud は Freehold Games, LLC の作品です。このリポジトリは非公式の個人プロジェクトで、Freehold Games とは関係ありません

@@ -1,5 +1,5 @@
 """
-言語パック QudJP Lang のデータ XML と会話の訳を作る（deploy.ps1 が呼ぶ）。
+言語パック（QudJPLang）のデータ XML と会話の訳を作る（deploy.ps1 が呼ぶ）。
 
 入力:
   - ゲームの StreamingAssets/Base/ExampleLanguage/*.example.xml  (翻訳対象の一覧。訳文は "▶英語")
@@ -674,7 +674,7 @@ def make_dlc_examples(game, out_dir):
 
 
 def build_lang_pack(game, loc_in, loc_out, report_path, ui_dict=None):
-    """言語パック（QudJP Lang）用: ゲームの雛形をもとに、訳の部分だけを持つ Lang="ja" の XML を作る。
+    """言語パック（QudJPLang）用: ゲームの雛形をもとに、訳の部分だけを持つ Lang="ja" の XML を作る。
       - データ XML（アイテム・クリーチャー・変異など）: <雛形名>.ja.xml
       - 会話: Strings.Conversations.ja.xml（会話の英語原文 → 訳）
     loc_in: 会話の自作訳を適用済みの会話ファイルのフォルダ（conv_tool.py apply の出力）

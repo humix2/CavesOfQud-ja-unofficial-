@@ -1,4 +1,4 @@
-# QudJP Lang（DLC Diaspora 以降向けの日本語言語パック）をゲームのローカル Mods フォルダへ配置する。
+# Caves of Qud 日本語化（Diaspora 版）（言語パック QudJPLang）をゲームのローカル Mods フォルダへ配置する。
 # ゲーム本体の多言語対応を使う: 翻訳 XML のルートに Lang="ja" を付け、言語「日本語」を選んだときだけ読ませる。
 #   - データ・会話の訳: ゲームの雛形 ExampleLanguage に沿って、自作の訳（tools/data・tools/conv）から生成
 #   - コードの中の文: 文字列テーブル Strings.ja.xml（tools/strings の手訳 ＋ 早い時期の訳 ＋ UI 辞書から生成）
@@ -106,4 +106,4 @@ if ($LASTEXITCODE -ne 0) {
 Invoke-Py '比較表の作成' (Join-Path $tools 'compare_xml.py') (Join-Path $base 'ExampleLanguage') $locDest $compareHtml
 
 Write-Host "配置完了: $dest（翻訳 XML $((Get-ChildItem $locDest -Filter *.xml).Count) ファイル、すべて自作の訳）"
-Write-Host "Mods 画面で 'QudJP Lang' を有効にし（ほかの日本語化 MOD は無効）、メインメニューの Language で「日本語」を選んでください。"
+Write-Host "Mods 画面で 「Caves of Qud 日本語化（Diaspora 版）」を有効にし（ほかの日本語化 MOD は無効）、メインメニューの Language で「日本語」を選んでください。"

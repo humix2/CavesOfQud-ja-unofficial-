@@ -134,7 +134,7 @@ def main():
 
 
 PAGE = r"""<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><title>原文と訳の比較（QudJP Lang）</title>
+<html lang="ja"><head><meta charset="utf-8"><title>原文と訳の比較（QudJPLang）</title>
 <style>
 body{font-family:"Yu Gothic UI","Meiryo",sans-serif;margin:0;background:#f6f7f8;color:#222}
 header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ccc;padding:8px 12px;z-index:2}

@@ -1,4 +1,4 @@
-﻿QudJP Lang（Caves of Qud 非公式日本語化・DLC Diaspora 版）
+﻿Caves of Qud 日本語化（Diaspora 版） ※非公式
 
 ■ 必要なもの
 ・Windows 版の Caves of Qud（DLC「Diaspora」以降の、メインメニューに Language があるビルド）
@@ -11,7 +11,7 @@
 3. 中の Mods フォルダを開く（無ければ作る）
 4. この zip の QudJPLang フォルダを、丸ごと Mods の中に置く
      Mods\QudJPLang\manifest.json がある形になれば正解です
-5. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする
+5. ゲームを起動し、Mods 画面で「Caves of Qud 日本語化（Diaspora 版）」を有効にする
 6. メインメニューの Language で「日本語」を選ぶ
 
 ■ 更新

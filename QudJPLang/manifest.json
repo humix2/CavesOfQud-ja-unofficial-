@@ -1,9 +1,9 @@
 {
   "Id": "QudJPLang",
-  "Title": "QudJP Lang (日本語言語パック・DLC 版)",
-  "Description": "DLC Diaspora 以降のゲーム本体の多言語対応を使う日本語言語パック。メインメニューの Language で「日本語」を選ぶと有効になる。Windows の日本語フォントを登録し、訳はすべて自作。ほかの日本語化 MOD とは同時に有効にしないこと。",
+  "Title": "Caves of Qud 日本語化（Diaspora 版）",
+  "Description": "非公式の日本語化 MOD。DLC Diaspora 以降のゲーム本体の多言語対応を使う日本語言語パック。メインメニューの Language で「日本語」を選ぶと有効になる。Windows の日本語フォントを登録し、訳はすべて自作。ほかの日本語化 MOD とは同時に有効にしないこと。",
   "Author": "humix2",
-  "Version": "0.1.0",
+  "Version": "0.1.1",
   "LoadAfter": ["Diaspora"],
   "Tags": ["Localization", "Japanese"]
 }
