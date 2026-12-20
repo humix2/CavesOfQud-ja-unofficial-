@@ -1,8 +1,8 @@
 """
-QudJP Lite 用の UI 辞書（英語 → 日本語の完全一致表）を作る。
+UI 辞書（英語 → 日本語の完全一致表）を作る。QudJP Lite と共用。
 
 材料:
-  - QudJP (MIT) の Localization/Dictionaries/**/*.json の "entries"（完全一致の訳のみ。正規表現の patterns は使わない）
+  - QudJP (MIT) の Localization/Dictionaries/**/*.json の "entries"（Lite だけ。完全一致の訳のみ）
   - tools/overrides/*.xml の自作訳のうち、=変数= を含まない固定の文
   - tools/ui-dict-*.tsv（QudJP の UI 辞書に頼っていた文字列の自作訳）
 出力: TSV（1行 = 英語<TAB>日本語。改行は \\n、タブは \\t で表す）
@@ -75,7 +75,7 @@ def main():
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         for k, v in d.items():
             f.write(f"{esc(k)}\t{esc(v)}\n")
-    print(f"UI辞書: {len(d)} 件（自作 {own} 件 + QudJP {len(d) - own} 件）")
+    print(f"UI辞書: {len(d)} 件（自作 {own} 件 + QudJP {len(d) - own} 件）" if len(d) > own else f"UI辞書: {own} 件（すべて自作）")
 
 
 if __name__ == "__main__":

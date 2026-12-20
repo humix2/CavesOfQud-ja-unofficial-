@@ -425,7 +425,7 @@ class Index:
 
 QDICT = {}  # 変異の説明文などデータ XML の補助に使う QudJP 辞書
 
-# 言語パック用: UI 辞書（英文の完全一致 → 訳。QudJP の辞書＋自作分）。
+# 言語パック用: UI 辞書（英文の完全一致 → 訳）。
 # QudJP の XML に訳が無い項目（スキル名の DisplayName、InventoryActions、Statistics など）を埋める
 UIDICT = {}
 
@@ -500,6 +500,14 @@ def fix_nested(ex, out):
                     o.set(k, en)
 
 
+def ui_lookup(ex, k, v):
+    """UI 辞書で属性を引く。識別名・文法の材料になる語は、同じ綴りの UI の語の訳を当てると誤訳になるので引かない
+    （手訳 tools/data に書いたものは使う）"""
+    if k == "NameForStatus" or ex.tag == "stag" or ex.get("Name") in ("WorshippedAs", "ServingType"):
+        return None
+    return UIDICT.get(strip_mark(v))
+
+
 def convert_element(ex, q, stats, owner=None):
     """見本要素 ex と QudJP 側の対応要素 q から、日本語訳だけを持つ要素を作る。訳が無ければ None"""
     out = ET.Element(ex.tag, {k: v for k, v in ex.attrib.items() if not is_tr(v)})
@@ -519,7 +527,7 @@ def convert_element(ex, q, stats, owner=None):
             if not has_ja(qv):
                 qv = fix_qudjp(q.get(k)) if q is not None else None
             if not has_ja(qv):
-                qv = UIDICT.get(strip_mark(v))
+                qv = ui_lookup(ex, k, v)
             if has_ja(qv) and vars_ok(strip_mark(v), qv, f"{ex.tag} {k}"):
                 out.set(k, qv)
                 stats[0] += 1

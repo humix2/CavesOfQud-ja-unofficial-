@@ -2,7 +2,7 @@
 
 ゲームは Bodies.xml の部位の説明（Description、無ければ Type）の前に Laterality の語を付けて表示する。
 装備画面などは先頭大文字の形で辞書を引くので、大文字・小文字の両方を書き出す。
-部位の基本名の訳は UI 辞書（tools/report/noqudjp の ui-dictionary.tsv、自作だけで作ったもの）から引き、
+部位の基本名の訳は UI 辞書（ゲームの Mods フォルダに配置した ui-dictionary.tsv）から引き、
 ui-overrides.tsv に手で書いた形（"left stem → 左の茎" など）があればそれを使う。
 
 使い方: python -I tools/gen_bodypart_names.py <ゲームの Base フォルダ> tools/ui-dict-bodyparts.tsv
@@ -79,7 +79,7 @@ def load_tsv(path):
 
 def main():
     base, out = sys.argv[1], sys.argv[2]
-    dic = load_tsv(os.path.join(HERE, "report", "noqudjp", "Mods", "QudJPLang", "Data", "ui-dictionary.tsv"))
+    dic = load_tsv(os.path.join(os.path.expanduser("~"), "AppData", "LocalLow", "Freehold Games", "CavesOfQud", "Mods", "QudJPLang", "Data", "ui-dictionary.tsv"))
     over = load_tsv(os.path.join(HERE, "ui-overrides.tsv"))
     root = ET.parse(os.path.join(base, "Bodies.xml")).getroot()
     desc = {}

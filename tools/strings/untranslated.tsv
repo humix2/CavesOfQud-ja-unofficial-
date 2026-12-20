@@ -1,6 +1,8 @@
 # Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
+HistoricEvent InitializeRegion orgPrincipleStash	nothing
 HistoricEvent FakedDeath gospel search for e'ntropic'	ntropic
 QudHistoryFactory article chance	the
+Last Sultan Name	Resheph
 MakeAndList Final And	and
 MakeOrList Final Or	or
 FactionInterest (should never be used except mods, and river is untranslated)	locations along the River =@river|capitalize=
@@ -35,15 +37,13 @@ Examiner Partial Success snapshotDoesSeem	=item.It.does:seem=
 Rebekahs tombstone engraving	=spice:tombstones.intro.!random=\n\n=name=\n\nSuccumbed to glotrot.\n\n=stringgamestate:MarkOfDeath=
 TeleportGate DisplayName Base	secant
 TeleportGate DisplayName Base	=n=-ring
+Inventory CommandEquipObject Error	Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)
 AccelerativeTeleporter Techscan Failure	NoGroundContact
 BootSequence Default VerbOnBootInitialized	beep
 BootSequence Default VerbOnBootDone	click
 BootSequence Default VerbOnBootAborted	bloop
 DeployableInfrastructure Default Noun	tech
 DeployableInfrastructure Default Verb	deploy
-DismemberAdjacentHostiles Techscanning NameForStatus	AntipersonnelSystems
-Displacer Techscanning NameForStatus	SpatialTransposer
-Engraver NameForStatus	PrecisionEngraver
 GasTumbler NameForStatus TechScanning	GasDensifier
 HologramProjector NameForStatus TechScanning	Holography
 ITeleporter FailureDescription FAIL_WORLD	RelativityCompensationFailure
@@ -55,62 +55,21 @@ PointDefense NameForStatus TechScanning	PointDefenseTracking
 PoweredFloating NameForStatus TechScanning	HoverSystems
 RecoilOnDeath NameForStatus TechScanning	EmergencyMedEvac
 ReflectProjectiles DefaultVerb	reflect
-Stopsvaalinn Techscanning NameForStatus	ForceEmitter
-TattooGun NameForStatus	IntradermalInjector
-TemplarPhylactery NameForStatus	ContinuityEngine
-ThermalAmp NameForStatus	ThermalAmp
-Toolbox NameForStatus	ToolSystems
-StunOnHit TechScanning NameForStatus	StunMechanism
 ElectricalDischargeLoader NameForStatus TechScanning	ElectricalDischargeSystem
 EnergyAmmoLoader NameForStatus TechScanning	EnergyWeaponSystem
 LiquidAmmoLoader NameForStatus TechScanning	LiquidProjector
 MagazineAmmoLoader NameForStatus TechScanning	FiringMechanism
-PoweredMissilePerformance Techscanning NameForStatus	PerformanceEnhancementSystems
 Projectile Default PassByVerb	whiz
 Smartgun Local Failure Status	DataProviderNotFound
-ModBeetlehost Techscanning NameForStatus	AutomataFab
-ModBiomech Techscanning NameForStatus	Biomachinery
-ModBlinkEscape Techscanning NameForStatus	EmergencyTeleporter
-ModCleated Techscanning NameForStatus	StabilityAssist
-ModCoProcessor Techscanning NameForStatus	CoProcessor
-ModCounterweighted Techscanning NameForStatus	BalanceSystems
-ModCybrid Techscanning NameForStatus	BiomechanicalAdapter
-ModDisplacer Techscanning NameForStatus	SpatialTransposer
-ModElectrified Techscanning NameForStatus	ArcDischarger
-ModFactionSlayer Techscanning NameForStatus	ProfilingEngine
-ModFateCaller Techscanning NameForStatus	ProbabilityEngine
-ModFlaming Techscanning NameForStatus	HeatingElement
-ModFreezing Techscanning NameForStatus	HeatPump
-ModGigantic Techscanning NameForStatus	MassEnhancement
-ModHardened Techscanning NameForStatus	ElectromagneticShielding
-ModHighCapacity Techscanning NameForStatus	HighCapacityStorage
-ModLiquidCooled Techscanning NameForStatus	CoolantSystem
-ModMagnetized Techscanning NameForStatus	MagLev
-ModMercurial Techscanning NameForStatus	ReactiveTeleporter
-ModMetered Techscanning NameForStatus	ChargeMeter
-ModMorphogenetic Techscanning NameForStatus	MorphogeneticResonator
-ModOverloaded Techscanning NameForStatus	PowerRegulator
-ModPadded Techscanning NameForStatus	Padding
-ModPhaseHarmonic Techscanning NameForStatus	PhaseRegulator
-ModQuantumReverb Techscanning NameForStatus	QuantumReverb
-ModRelicFreezing Techscanning NameForStatus	HeatPump
-ModSereneVisage Techscanning NameForStatus	SereneVisage
-ModSharp Techscanning NameForStatus	EdgeEnhancement
-ModSpiked Techscanning NameForStatus	PenetrationModule
-ModSpringLoaded Techscanning NameForStatus	MobilityAssist
-ModSturdy Techscanning NameForStatus	StructuralSupport
-ModTerrifyingVisage Techscanning NameForStatus	TerrifyingVisage
-ModVisor Techscanning NameForStatus	Visor
-ModWired Techscanning NameForStatus	Wiring
-ModImprovedBlock Techscanning NameForStatus	ImprovedBlock
+IModification Wish No Modification	No modification specified.
 SensePsychic hostile perception verb	sense
 HeightenedHearing hostile perception verb	hear
 HeightenedSmell hostile perception verb	smell
 shock damage message (TODO)	from %t electrical discharge!
 RefractLight default verb	refract
+Campfire PreserveExotic ConfirmUseImportant verb	preserve
+Container part - default =preposition=	in
 StiltWell Verb ConfirmUseImportant	throw
-Vehicle NameForStatus	PrimeMover
-VehicleIntercom NameForStatus	Intercom
 Golem Quest Mount Build Key	Backspace
 Settlements Generate Farm Name fallback nameRoot	Urist
 Settlements pig farm name 15%	=spice:commonPhrases.secluded.!random|Article= pig farm
@@ -129,6 +88,8 @@ RingGateBuilder GateName PrefixRoot 1	Bet-
 RingGateBuilder GateName PrefixRoot 2	Gimel-
 RingGateBuilder GateName PrefixRoot 3	Daled-
 RingGateBuilder GateName PrefixRoot 4+	He-
+RingGateBuilder GateName OrderWord 0	moon
+RingGateBuilder GateName OrderWord 1	sun
 RingGateBuilder GateName OrderWord 2	fool
 RingGateBuilder GateName OrderWord 3+	milk
 RingGateBuilder TeleportGateName	=prefixRoot==root= =orderWord= gate

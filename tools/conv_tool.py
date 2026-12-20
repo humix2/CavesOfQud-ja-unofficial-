@@ -238,7 +238,7 @@ def apply(base, target, convdir):
                 missing += 1
             done += 1
     tree.write(target, encoding="utf-8", xml_declaration=True)
-    print(f"会話の自作訳: 適用 {done}（うち QudJP に無く追加 {missing}） / 原文変更で不採用 {stale} / 未訳 {empty}")
+    print(f"会話の自作訳: 適用 {done}（うち元の会話ファイルに無く追加 {missing}） / 原文変更で不採用 {stale} / 未訳 {empty}")
 
 
 def seg_norm(s):
