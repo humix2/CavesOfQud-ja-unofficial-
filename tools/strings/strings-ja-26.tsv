@@ -1,0 +1,59 @@
+# 2026-12-18 版で英文が変わったもの（旧い形の訳は 02・04・06・09・15・16・17 にある）と、QudJP の辞書だけに頼っていたもの
+=glyph:ChargenBullet= Base move speed =moveSpeed=	=glyph:ChargenBullet= 基本移動速度 =moveSpeed=
+=subject.ifPluralOrStack:These items are:This item is= too complex for =trader.the.name= to repair.	=subject.ifPluralOrStack:これらの品:この品=は複雑すぎて、=trader.the.name=には修理できない。
+You need {{C|=cost=}} =cost.pluralize:dram= of fresh water to repair =object.ifPluralOrStack:those:that=.	=object.ifPluralOrStack:それら:それ=を修理するには真水{{C|=cost=}}ドラムが必要だ。
+You may repair =object.ifPluralOrStack:those:that= for {{C|=cost=}} =cost.pluralize:dram= of fresh water.	真水{{C|=cost=}}ドラムで=object.ifPluralOrStack:それら:それ=を修理してもらえる。
+=subject.ifPluralOrStack:Those items aren't:That item isn't= broken!	=subject.ifPluralOrStack:それらの品:その品=は壊れていない！
+=trader.Does:don't|strip= have =give= =give.pluralize:dram= of fresh water to even up the trade! Do you want to complete the trade anyway?	=trader.T|strip=は差額の真水=give=ドラムを持っていない！ それでも取引しますか？
+You need {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water to charge =object.ifPluralOrStack:one of those:that=.	=object.ifPluralOrStack:そのうちの一つ:それ=を充電するには真水{{C|=cost=}}ドラムが必要だ。
+You may recharge =object.ifPluralOrStack:one of those:that= for {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water.	真水{{C|=cost=}}ドラムで=object.ifPluralOrStack:そのうちの一つ:それ=を充電してもらえる。
+=subject.Does:are|strip= fully charged!	=subject.T|strip=は満充電だ！
+=subject.Does:gain= =mutation.name=!	=subject.T=は=mutation.name=を得た！
+=subject.Does:break= free from =object.the.name:withTitles=!	=subject.T=は=object.the.name:withTitles=から逃れた！
+=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.	=user.The.name's.item:includeAdjunctNoun#subject=があたり一面に火花を散らした。
+=subject.Does:yell:withTitles=, {{W|'=message='}}	=subject.T:withTitles=は叫んだ。{{W|「=message=」}}
+Fabricate =sample.name:asIfKnown|pluralize=	=sample.name:asIfKnown=を生成
+=subject.Does#fabricateVerb= =number.a.or.cardinal.names#object= from =source=.	=subject.T=は=source=から=number.a.or.cardinal.names#object=を作り出した。
+=subject.Does:resist:withTitles= being confused.	=subject.T:withTitles=は混乱に抵抗した。
+Without a tongue, you cannot proselytize =object.the.name=, as you cannot make telepathic contact with =object.them=.	舌がなく、テレパシーでもつながれないので、=object.the.name=に布教できない。
+Without a tongue, you cannot proselytize =object.the.name=.	舌がないので、=object.the.name=に布教できない。
+Frozen solid, you cannot proselytize =object.the.name=.	凍りついているので、=object.the.name=に布教できない。
+You must have a spear equipped in your primary hand to use that ability.	その能力を使うには利き手に槍を装備している必要がある。
+@InventoryAndEquipmentStatusScreen equipment sets setting disabled	Disabled	無効
+@CrungleGaze PickTarget Label	Crungling Gaze	クランゲルの凝視
+@CrungleGaze Ability Name	Crungling Gaze	クランゲルの凝視
+Lithifying Gaze	石化の凝視
+Irisdual Beam	虹彩二重光線
+@IceBreather =breathName=	ice	冷気
+# 「fire」は短い語の辞書で「撃つ」になっていた
+@FireBreather =breathName=	fire	炎
+@ActivePartStatus	Rusted	錆びつき
+@ActivePartStatus	ProcessInputMissing	入力なし
+@ReflectProjectiles Details FailureDescription	Deactivated	停止中
+@MakeFussOnTaken DefaultAction	found	見つけた
+@WaterRitual BecauseVerb fragment	love	愛している
+@WaterRitual BecauseVerb fragment	regard	重んじている
+# GivesRep の理由。「,」で区切って読まれるので、訳に「,」を入れない
+defending their village	村を守っている
+outskirts	はずれ
+@JoppaWorldBuilder ZoneName - Village Outskirts Sky	sky	空
+@JoppaWorldBuilder ZoneName - Village Sky	sky	空
+perch	止まり岩
+terraces	岩棚
+# 村のクエスト（使う・祈る・冒涜する）。動詞は助詞ごと訳してある（data/Furniture.tsv）。
+# 過去形は英語の変化をかけられて崩れるので、=verb.pastTense= は使わない
+desecrate	を冒涜する
+I haven't =verb.pastParticiple= =item.the.basename|strip= yet.	=item.the.basename|strip=の件はまだ済んでいない。
+=verb|title= =item.the.name|titleCaseWithArticle=	=item.the.name==verb=
+=verb|title= =item.the.basename|strip|titleCaseWithArticle=	=item.the.basename|strip==verb=
+You =verb.pastTense= =item.the.name:long=.	=item.the.name:long=の務めを果たした。
+While exploring =object.zone.name=, =name= =verb.pastTense= the fabled contraption called =item.the.basename=.	=object.zone.name=を探索していた=name=は、=item.the.basename=と呼ばれる伝説のからくりのもとで務めを果たした。
+While visiting an obscure =spice:professions.$profession.guildhall=, =name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.the.basename=.	人知れぬ=spice:professions.$profession.guildhall=を訪れていたとき、=name=は=spice:professions.$profession.plural=の一団に会い、のちに=item.the.basename=と呼ばれるものを作らせた。
+While visiting an obscure =spice:professions.$profession.guildhall=, =player.name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.refname:withDefiniteArticle=.	人知れぬ=spice:professions.$profession.guildhall=を訪れていたとき、=player.name=は=spice:professions.$profession.plural=の一団に会い、のちに=item.refname:withDefiniteArticle=と呼ばれるものを作らせた。
+Acting against the persecution of =faction.formattedName=, =player.name= led an army to the lost gates of =sitename=. =player.They= liberated its citizens, who together in =player.their= honor =spice:history.gospels.Celebration.LateSultanate.!random=.	=faction.formattedName=への迫害に抗って、=player.name=は軍を率いて=sitename=の失われた門へと進み、その市民たちを解き放った。市民たちは=player.name=をたたえて=spice:history.gospels.Celebration.LateSultanate.!random=。
+@HistoricEvent InspiringExperience prefix	One auspicious day	ある吉日
+Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.	=terrain.t=のどこかで、=name=は星の果汁を1ドラム飲む夢を見た。=spice:commonPhrases.fromThenOn.!random=、=name=はいつも瓶に入れた星をいくつか身につけるようになった。
+Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.	ゴルゴタの腸の奥深くで、=subject.name=は秘密の儀式を執り行う巨大なナメクジに出くわした。=subject.name=の=spice:elements.$element.quality.!random=ゆえに、ナメクジは=subject.name=にナメクジであることの秘訣を授けた。
+=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.	=year=、=spice:instancesOf.afterTumultuousYears.!random=、=subject.name=の顧問たちは=subject.name=に=spice:instancesOf.abdicate.!random=よう進言した。だが=subject.name=は食事をとり、水晶の体を持つ者へと姿を変えた。
+Through the use of =player.their= divinely =spice:elements.$element.adjectives.!random= eyes, =player.name= discovered the lost location of =sitename=.	=player.name=は、=spice:elements.$element.adjectives.!random=神々しい目によって、=sitename=の失われた在りかを見いだした。
+At a remote tavern near =landmark.nearest=, =player.name= met with a group of kippers and, divinely inspired by =spice:elements.$domain.practices.!random=, invented the dish called =recipe.name=.	=landmark.nearest=の近くの辺境の酒場で、=player.name=は燻製屋の一団と出会い、=spice:elements.$domain.practices.!random=に神の啓示を受けて、=recipe.name=と呼ばれる料理を生み出した。

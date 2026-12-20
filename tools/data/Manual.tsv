@@ -14,3 +14,10 @@ Saving Throws	セーヴィングスロー
 Action Costs	行動コスト
 \nThe amount of time it takes to do something is assessed in terms of an\naction cost. Most tasks have an action cost of 1000. Your Quickness\nincreases the rate at which you recover this cost, enabling you to act\nmore often than slower creatures.\n\nSome skills, mutations, and equipment enable you to take specific actions\nat reduced or zero action cost.\n	\n何かをするのにかかる時間は、行動コストで表される。ほとんどの行動の行動コストは 1000。クイックネスはこのコストを回復する速さを高め、遅いクリーチャーより多く行動できるようにする。\n\n一部のスキル・変異・装備では、特定の行動を少ない行動コストか、コストなしで行える。
 Open Source Licenses	オープンソースライセンス
+Attributes	能力値
+Skills	スキル
+Artifacts	遺物
+Tonics	トニック
+Combat	戦闘
+Credits	クレジット
+Open Source Licenses	オープンソースライセンス

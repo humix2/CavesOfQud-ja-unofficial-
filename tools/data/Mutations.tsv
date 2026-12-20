@@ -376,3 +376,6 @@ jittery	ゆらぐ
 Socially Repugnant	嫌われ者
 wretchmoot	嫌われ者の寄り合い
 <p>Others find it difficult to tolerate you in social settings.</p><br /><p>-50 reputation with every faction</p>	<p>人づきあいの場で、ほかの者はあなたに我慢がならない。</p><br /><p>すべての勢力からの評判-50</p>
+Psionic Hands	サイオニック・ハンズ
+<p>You bear multiple psionic hands that float around you.</p>	<p>身のまわりに浮かぶサイオニックの手をいくつも持つ。</p>
+<p><stat Name="AttackChance" />% chance for each psionic hand to deliver an additional melee attack whenever you make a melee attack</p>	<p>近接攻撃のたびに、サイオニックの手がそれぞれ <stat Name="AttackChance" />% の確率で追加の近接攻撃を行う</p>

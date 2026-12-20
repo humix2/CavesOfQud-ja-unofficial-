@@ -1118,7 +1118,7 @@ dawning ape	夜明けの猿
 decarbonizer	脱炭素器
 {{C|molecular cannon beam}}	{{C|分子砲の光線}}
 dreamcrungle	ドリームクランゲル
-{{B|crungling gaze}}	{{B|クランゲルのまなざし}}
+{{B|crungling gaze}}	{{B|クランゲルの凝視}}
 sated dreamcrungle	満腹のドリームクランゲル
 galgal	ガルガル
 naser cannon	ネイザー砲
@@ -1516,7 +1516,7 @@ wild-eyed water merchant	目を血走らせた水商人
 Oboroqoru	オボロクル
 mighty fist	力強い拳
 Slog	スロッグ
-{{w|bilge sphincter}}	{{w|船底の括約筋}}
+{{w|bilge sphincter}}	{{w|汚水の括約筋}}
 corpse of Slog	スロッグの死体
 alchemist	錬金術師
 Saad Amus	サアド・アムス
@@ -1689,3 +1689,38 @@ Goatfolk Pariah	ヤギ人のはぐれ者
 Mamon Souldrinker	魂を飲む者マモン
 It's sickening!	吐き気がする！
 You now know the location of {{M|Hamilcrab's shop}}.	{{M|ハミルクラブの店}}の場所がわかった。
+# 生き物ごとの断片（xtagTextFragments）: 体の特徴と肌。ゴーレムや村の絵の説明に「、」でつないで出る（CherubPatch.cs と訳をそろえる）
+ageless shelf of shell,titanic claws,stilted eyes	老いを知らぬ甲羅の棚,巨大なはさみ,柄の先の目
+braided feet,gentle stillness,verdurous bearing	編み込まれた足,優しい静寂,緑豊かな振る舞い
+chromium sheen,winking diodes,air vents	クロムの光沢,またたくダイオード,通気口
+contoured fins,iridescence,slim dimensionality	なだらかなひれ,虹色の輝き,薄い体つき
+dazzling pearls,geometric beauty,ageless bearing	まばゆい真珠,幾何学的な美しさ,老いを知らぬ振る舞い
+diaphanous wings,airy spiracles,photofractal eyes	透きとおる翅,風通しのよい気門,光を刻む複眼
+eightfold gams,hundred lenses,ageless bearing	八本の脚,百のレンズ,老いを知らぬ振る舞い
+flawless geometry,translucence,peaceful squish	欠けるところのない幾何学,半透明の体,安らかなやわらかさ
+sagittal beak,cherubic wings,proud bearing	矢のようなくちばし,智天使の翼,誇り高い振る舞い
+shiny teeth,hispid skin,spheric hooves	輝く歯,剛毛の生えた肌,球形の蹄
+stony stillness,ageless bearing,lidded eyes	石のような静けさ,老いを知らぬ振る舞い,まぶたの重い目
+stony stillness,iridescence,lidded eyes	石のような静けさ,虹色の輝き,まぶたの重い目
+tall forehead,outstretched legs,eyes full of wonder	広い額,伸ばした脚,驚異に満ちた目
+triangle ears,pearly whiskers,ageless eyes	三角の耳,真珠色のひげ,老いを知らぬ目
+undulation,geometric simplicity,ageless bearing	うねり,幾何学的な単純さ,老いを知らぬ振る舞い
+vast shoulders,gentle countenance,musing eyes	広い肩,穏やかな顔つき,物思う目
+vast shoulders,oily nose,ageless eyes	広い肩,脂ぎった鼻,老いを知らぬ目
+wheezing gills,turgidness,hunger for dead things	喘ぐようなひだ,膨張,死骸への渇望
+annuli	環帯
+branchiae	鰓
+cuticle	クチクラ
+feathers	羽毛
+fur	毛皮
+keratin	ケラチン質
+scales	鱗
+shell	殻
+skin	肌
+stipe	柄
+braided feet,gentle stillness,lust for water	編み込まれた足,優しい静寂,水への渇望
+communal spirit,maze of blades,sharp wit	群れの心,葉の刃の迷路,鋭い機知
+enormity,verdurous bearing,gentle stillness	巨大さ,緑豊かな振る舞い,優しい静寂
+ethereal petals,simple geometry,ageless beauty	この世ならぬ花びら,単純な幾何学,老いを知らぬ美しさ
+quincunx spines,fluted stems,plush hair	五点形に並ぶとげ,溝のある茎,柔らかな毛
+verdurous bearing,labyrinth of fingers,sensuality	緑豊かな振る舞い,指の迷宮,官能

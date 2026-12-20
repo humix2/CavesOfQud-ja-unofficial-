@@ -608,3 +608,21 @@ passenger seat	同乗席
 Teal foam pads the inside back and the deep seat well, and a single dial dresses the right armrest. The whole chair swivels atop an ejection motor.	青緑のフォームが背もたれの内側と深い座面に詰められ、右のひじ掛けにはダイヤルがひとつついている。椅子はまるごと、射出用のモーターの上で回る。
 pilot console	操縦盤
 Inside a metal frame damp with soup dew, a glass lune is painted with the data glyphs of navigation and two-body alignment. 3D models of a large and smaller creature rotate on their vertical axes, and a psychoelectric scan shows the status of the meld.	スープの露で湿った金属の枠の中で、三日月形のガラスに、航法と二体の位置合わせのデータの文字が描かれている。大小二つの生き物の立体模型がそれぞれの縦の軸で回り、精神電気の走査が融合の状態を示している。
+# 2026-12-18 版で「.」が「:」になった記念碑
+This object is a monument to a scene from the history of {{M|Kyakukya}}:\n\nUnder the Beetle Moon, folks settled here to gather goods of passage for Ape Saad Oboroqoru, and so Kyakukya was founded.\n	これは{{M|キャクキャ}}の歴史のひと場面を記念するものだ。\n\n甲虫の月の下、人々が猿のサアド・オボロクルへの通行の品を集めるためにここに住みつき、こうしてキャクキャが生まれた。\n
+This object is a monument to a scene from the history of {{M|Kyakukya}}:\n\nIn 979, Nuntu, the legendary albino ape, grew tired of bludgeoning things to death and journeyed to a root-strangled place on the River Svy. There he came upon Kyakukya and its inhabitants. The villagers of Kyakukya asked Nuntu to employ his magisterial skills and lead the village.\n	これは{{M|キャクキャ}}の歴史のひと場面を記念するものだ。\n\n979年、伝説の白い猿ヌントゥは、物を殴り殺すことに飽きて、スヴィ川のほとりの根に絡みつかれた場所へ旅をした。そこで彼はキャクキャとその住人に出会った。キャクキャの村人たちは、ヌントゥにその堂々たる力を振るって村を率いてくれるよう頼んだ。\n
+This object is a monument to a scene from the history of the {{M|Yd Freehold}}:\n\nCenturies after the height of the Gyre, the svardym Goek, Mak, and Geeub met the galgal Many Eyes while languishing inside of a reef sponge. Together they founded the Yd Freehold to live out the rest of their lives.\n	これは{{M|イド自由領}}の歴史のひと場面を記念するものだ。\n\n渦動の最盛期から何世紀ものち、スヴァーディムのゴーク、マク、ギーアブは、礁の海綿の中でくすぶっていたとき、ガルガルのメニー・アイズに出会った。彼らは共にイド自由領を築き、そこで余生を送ることにした。\n
+This object is a monument to a scene from the history of the {{M|Yd Freehold}}:\n\nIn 901, the villagers of the Yd Freehold and its founders abolished all forms of hierarchy from their settlement. The two pillars of civic life in the Freehold thus became anarchy and authenticity.\n	これは{{M|イド自由領}}の歴史のひと場面を記念するものだ。\n\n901年、イド自由領の村人と創設者たちは、集落からあらゆる形の上下関係をなくした。こうして自由領の市民生活の二本の柱は、無秩序と真正さになった。\n
+# 村のクエストの動詞。助詞ごと訳し、「=item==verb=」とつなぐ（strings-ja-03・26）
+cook at	で料理する
+drink from	から飲む
+enter	に入る
+open,close	を開ける,を閉める
+pray at,desecrate	に祈る,を冒涜する
+put something in	に何かを入れる
+put something on	に何かを載せる
+sit on,sleep in	に座る,で眠る
+sit on	に座る
+sleep in	で眠る
+sleep on	で眠る
+smoke from	で煙を吸う

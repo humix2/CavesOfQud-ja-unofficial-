@@ -62,11 +62,11 @@ Yes. I will find =item.the.name= as you ask.	わかった。言われた通り=i
 I've found =item.the.name=.	=item.the.name=を見つけた。
 I don't have =item.the.name= yet.	=item.the.name=はまだ持っていない。
 Locate =item.the.name:includeAdjunctNoun|strip= at =deliveryTarget|initLowerIfArticle=.	=deliveryTarget|initLowerIfArticle=で=item.the.name:includeAdjunctNoun|strip=を見つける。
-Yes. I will =verb= =item.the.basename|strip= as you ask.	わかった。言われた通り=item.the.basename|strip=を=verb=。
-Travel to =deliveryTargetName= and =verb= =item.the.basename|strip=.	=deliveryTargetName=へ行き、=item.the.basename|strip=を=verb=。
+Yes. I will =verb= =item.the.basename|strip= as you ask.	わかった。言われた通り=item.the.basename|strip==verb=。
+Travel to =deliveryTargetName= and =verb= =item.the.basename|strip=.	=deliveryTargetName=へ行き、=item.the.basename|strip==verb=。
 You receive =item.a.name=.	=item.a.name=を受け取った。
 =villageName= recoiler	=villageName=のリコイラー
-pray at	祈る
+pray at	に祈る
 {{C|=faction.formattedName|capitalize=}} =faction.ifPlural:despise:despises= you. Even docile =faction.ifPlural:ones:members= will attack you.	{{C|=faction.formattedName|capitalize=}}はあなたをひどく嫌っている。おとなしい者でも襲ってくる。
 {{C|=faction.formattedName|capitalize=}} =faction.ifPlural:dislike:dislikes= you, but docile =faction.ifPlural:ones:members= won't attack you.	{{C|=faction.formattedName|capitalize=}}はあなたを嫌っているが、おとなしい者は襲ってこない。
 {{C|=faction.formattedName|capitalize=}} =faction.ifPlural:favor:favors= you. Aggressive =faction.ifPlural:ones:members= won't attack you.	{{C|=faction.formattedName|capitalize=}}はあなたに好意を持っている。攻撃的な者も襲ってこない。

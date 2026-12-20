@@ -3,7 +3,7 @@
 Mods	MOD
 Add how many =subject.name= to trade.	=subject.name=をいくつ取引に加えるか。
 OK	OK
-I =verb.pastTense= =item.the.basename|strip=.	=item.the.basename|strip=を=verb.pastTense=。
+I =verb.pastTense= =item.the.basename|strip=.	=item.the.basename|strip=の件は済ませた。
 =subject.does:stiffen=.	=subject.T=はこわばった。
 +10% hit points	HP +10%
 =subject.it.does:teleport=.	=subject.T=はテレポートした。

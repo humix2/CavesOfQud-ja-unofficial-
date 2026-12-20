@@ -259,6 +259,10 @@ def main():
         if key in seen or sid is None:
             continue
         seen.add(key)
+        # 英雄の肩書き（Naming.xml。英語のまま動かし、表示だけ TitleJapanese.cs で訳す）と照らし合わせる語。
+        # 訳すと「stalwart を含むか」などの判定が外れ、肩書きに応じた能力や装備が付かなくなる
+        if ctx and ctx.endswith("Naming.xml Context"):
+            continue
         bare = MARKUP_RE.sub("", VAR_RE.sub("", sid))
         if (not re.search(r"[A-Za-z]{2,}", bare) and not VERB_VAR_RE.search(sid)
                 and (ctx, sid) not in CTX_DICT and sid not in d):

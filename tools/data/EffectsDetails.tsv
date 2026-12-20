@@ -66,3 +66,4 @@ turn	ターン
 <p>Can't physically interact with creatures and objects unless they're also phased.</p><p>Can pass through solids.</p>	<p>相手も位相がずれていない限り、クリーチャーや物に物理的に触れられない。</p><p>固体を通り抜けられる。</p>
 <p>Rebuked into obedience by another creature.</p>	<p>ほかのクリーチャーに叱りつけられ、服従している。</p>
 <p>Gain a level as this creature to wake pleasantly.</p><p>Die or abandon character to wake fitfully.</p>	<p>このクリーチャーとしてレベルを上げると、心地よく目覚める。</p><p>死ぬかキャラクターを放棄すると、うなされて目覚める。</p>
+<p><stat Name="MoveSpeedBonus" Filters="signed" /> Move Speed</p>	<p>移動速度 <stat Name="MoveSpeedBonus" Filters="signed" /></p>

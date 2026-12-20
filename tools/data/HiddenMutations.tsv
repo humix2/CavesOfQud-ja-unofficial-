@@ -113,7 +113,7 @@ Astral	星幽
 <p>You live in an alternate plane of reality.</p>	<p>現実の別の位相に生きている。</p>
 Decarbonizer	脱炭素化
 Lithifying Gaze	石化の凝視
-Crungling Gaze	クランジルの凝視
+Crungling Gaze	クランゲルの凝視
 Liquid Font	液体の泉
 Irisdual Beam	虹彩二重光線
 Bilge Sphincter	汚水の括約筋
@@ -163,3 +163,21 @@ Reflect Shame	恥の反射
 Repelling Force	反発の力
 <p>You invoke a repelling force in the surrounding area, throwing enemies back.</p>	<p>まわりに反発の力を呼び起こし、敵を吹き飛ばす。</p>
 A hideous specimen.	おぞましい標本。
+# 生き物だけが持つ変異の説明
+<p>You belch forth various urchins.</p>	<p>さまざまなウニを吐き出す。</p>
+<p>You belch urchins in a nearby area.</p><statline Name="Amount" DisplayName="Number of urchins" /><statline Name="Range" DisplayName="Range" /><statline Name="Radius" DisplayName="Radius" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>近くの範囲にウニを吐き出す。</p><statline Name="Amount" DisplayName="ウニの数" /><statline Name="Range" DisplayName="射程" /><statline Name="Radius" DisplayName="半径" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>Several horns jut out of your head.</p>	<p>頭から何本もの角が突き出している。</p>
+<p>20% chance on melee attack to gore your opponent</p><statline Name="Damage" DisplayName="Damage increment" /><switch Name="LevelMatch"><case Value="true"><p>Goring attacks may cause bleeding</p></case><default><p>{{rules|Increased bleeding save difficulty and intensity}}</p></default></switch><p>+<stat Name="AV" /> AV</p><p>Cannot wear helmets</p><p>Can launch into a destructive charge after a one round warm-up.</p><statline Name="Distance" DisplayName="Charge distance" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>近接攻撃のたびに 20% の確率で相手を突き刺す</p><statline Name="Damage" DisplayName="ダメージ増分" /><switch Name="LevelMatch"><case Value="true"><p>突き刺しは出血を起こすことがある</p></case><default><p>{{rules|出血のセーブ難易度と強さが上がる}}</p></default></switch><p>AV +<stat Name="AV" /></p><p>兜をかぶれない</p><p>1 ラウンドの溜めのあと、あらゆる物を壊しながら突撃できる。</p><statline Name="Distance" DisplayName="突撃の距離" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>You extract carbon from living material.</p>	<p>生きた体から炭素を抜き取る。</p>
+<p>Shoots a beam with a 3-round windup that dismembers the limbs of its targets.</p><statline Name="BeamDistance" DisplayName="Beam distance" Unit="space" /><statline Name="Cooldown" DisplayName="Cooldown" />	<p>3 ラウンドの溜めのあと、標的の肢を切り落とす光線を撃つ。</p><statline Name="BeamDistance" DisplayName="光線の距離" Unit="マス" /><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>You turn things to stone with your gaze.</p>	<p>まなざしで物を石に変える。</p>
+<p>You can gaze <stat Name="Range" Unit="square" /> after a <stat Name="Delay" />-round warmup and turn targets to stone.</p><statline Name="Cooldown" DisplayName="Cooldown" />	<p><stat Name="Delay" /> ラウンドの溜めのあと、<stat Name="Range" Unit="マス" />先までを見つめ、標的を石に変える。</p><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>You provoke waking dreams with your gaze.</p>	<p>まなざしで白昼夢を呼び起こす。</p>
+<p>You can gaze <stat Name="Range" Unit="square" /> after a <stat Name="Delay" />-round warmup and send your target to a waking dream.</p><statline Name="Cooldown" DisplayName="Cooldown" />	<p><stat Name="Delay" /> ラウンドの溜めのあと、<stat Name="Range" Unit="マス" />先までを見つめ、標的を白昼夢へ送る。</p><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>You ooze fluids with the best of them.</p>	<p>体から液体をにじみ出させることにかけては、誰にも引けを取らない。</p>
+<p>You molt powerful beams across the spectrum of light and matter.</p>	<p>光と物質のあらゆる波長にわたる強力な光線を、脱皮するように放つ。</p>
+<p>Fires <stat Name="Beams" Unit="beam" /> at random enemies every round for <stat Name="Duration" /></p><statline Name="Cooldown" DisplayName="Cooldown" />	<p><stat Name="Duration" />のあいだ、毎ラウンド無作為の敵に光線を <stat Name="Beams" Unit="本" />撃つ</p><statline Name="Cooldown" DisplayName="クールダウン" />
+<p>You bear a sphincter-choked bilge hose that you use to slurp up nearby liquids and spew them at enemies, occasionally knocking them down.</p>	<p>括約筋で締まる汚水のホースを持つ。近くの液体を吸い上げて敵に吐きかけ、ときに相手を転倒させる。</p>
+<p>+6 Strength</p><p>+1 AV</p><p>+100 Acid Resistance</p><p>+300 reputation with mollusks</p><p>Bilge sphincter acts as a melee weapon.</p><p>+50 move speed when moving through tiles with 200+ drams of liquid</p><p>You can spew liquid from your tile into a nearby area.</p><statline Name="Range" DisplayName="Spew range" /><statline Name="Area" DisplayName="Spew area" /><p>Spew chance to knock the targets down: Strength/Agility save vs. character level</p><statline Name="Cooldown" DisplayName="Spew cooldown" />	<p>筋力 +6</p><p>AV +1</p><p>酸耐性 +100</p><p>軟体動物の評判 +300</p><p>汚水の括約筋は近接武器になる。</p><p>液体が 200 ドラム以上あるマスを通るとき、移動速度 +50</p><p>自分のいるマスから近くの範囲へ液体を吐き出せる。</p><statline Name="Range" DisplayName="吐き出しの射程" /><statline Name="Area" DisplayName="吐き出しの範囲" /><p>吐き出しで標的を転倒させる確率：筋力／敏捷のセーブ 対 キャラクターレベル</p><statline Name="Cooldown" DisplayName="吐き出しのクールダウン" />
+<p>You are a crystalline being.</p>	<p>水晶の体を持つ。</p>
+<p>+4 AV</p><p>-50 Electrical Resistance</p><p>25% chance to refract light-based attacks</p><p>Effects that make non-biological clones of you produce twice as many.</p>	<p>AV +4</p><p>電撃耐性 -50</p><p>25% の確率で光の攻撃を屈折させる</p><p>生体でない分身を作る効果が、2 倍の数の分身を作る。</p>

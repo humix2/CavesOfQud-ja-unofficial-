@@ -7,50 +7,26 @@ FactionInterest (should never be used except mods, and river is untranslated)	lo
 FactionInterest (should never be used except mods, and river is untranslated)	locations in the River =@river|capitalize='s duskwaters
 FactionInterest (should never be used except mods, and tagList is untranslated)	the locations of other =@tagList.join: |pluralize=
 FactionInterest (should never be used except mods, and tagList is untranslated)	the locations of =@tagList.join: |pluralize=
-Chargen Locomotion Info MoveSpeed	=glyph:ChargenBullet= Base move speed =moveSpeed=
 Stat Debug Penetration Summary	Penning Bonus: =bonus= Max: =maxbonus= Used: =used= Target: =target= (Penned =pens.things:time=)
 Stat RollSave SavingThrowDebug	=who= rolled =naturalroll= =roll|wrap:modified to = on =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= with difficulty =basediff= =moddiff|wrap:modified to =
 Stat MakeSave SavingThrowDebug	=who= =success.if:made:failed= =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = on =reallynatural.if:natural= =naturalroll= =roll|wrap:modified to = with difficulty =basediff= =moddiff|wrap:modified to = =godmode.if:(godmode)=
-XRLUITradeUI RepairTooComplex	=subject.ifPluralOrStack:These items are:This item is= too complex for =trader.the.name= to repair.
-XRLUITradeUI TooPoorToRepair	You need {{C|=cost=}} =cost.pluralize:dram= of fresh water to repair =object.ifPluralOrStack:those:that=.
-XRLUITradeUI RepairCost	You may repair =object.ifPluralOrStack:those:that= for {{C|=cost=}} =cost.pluralize:dram= of fresh water.
-XRLUITradeUI NotBroken	=subject.ifPluralOrStack:Those items aren't:That item isn't= broken!
-XRLUITradeUI PoorTrader	=trader.Does:don't|strip= have =give= =give.pluralize:dram= of fresh water to even up the trade! Do you want to complete the trade anyway?
-XRLUITradeUI TooPoor For Recharge	You need {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water to charge =object.ifPluralOrStack:one of those:that=.
-XRLUITradeUI Recharge Cost	You may recharge =object.ifPluralOrStack:one of those:that= for {{C|=cost.cardinal=}} =cost.pluralize:dram= of fresh water.
-XRLUITradeUI Fully Charged	=subject.Does:are|strip= fully charged!
-BuyRandomMutation Gain Mutation	=subject.Does:gain= =mutation.name=!
 DynamicQuestConversationHelper reward choice dialog	=spice:quests.thanks.!random|capitalize=. Our village owes you a debt. For now, please choose a reward from our stockpile as payment for your service.
 DynamicQuestConversationHelper village zero main quest dialog	=spice:quests.thanks.!random|capitalize=. You've proven =player.reflexive= a friend to our village. Take this recoiler and return whenever your throat is dry.
-FindASiteDynamicQuestTemplate Completion muralText	Through the use of =player.their= divinely =spice:elements.$element.adjectives.!random= eyes, =player.name= discovered the lost location of =sitename=.
-FindASiteDynamicQuestTemplate Completion gospelText	Acting against the persecution of =faction.formattedName=, =player.name= led an army to the lost gates of =sitename=. =player.They= liberated its citizens, who together in =player.their= honor =spice:history.gospels.Celebration.LateSultanate.!random=.
 FindASiteDynamicQuestTemplate quest intro dialog	=spice:quests.FindaSite.travelers.intro.!random|capitalize= =spice:quests.FindaSite.travelers.cameToOurVillage.!random|capitalize=. =spice:quests.FindaSite.travelers.spokeOfPlace.!random|capitalize|a.to.an=. But they wouldn't reveal the location. =spice:quests.FindaSite.travelers.wouldYouFindIt.!random|capitalize= =spice:quests.FindaSite.travelers.greatBoon.!random|capitalize=. =spice:quests.FindaSite.travelers.rewardYou.!random|capitalize=.\n\n=spice:quests.FindaSite.typeOfDirections.$typeOfDirections.intro.!random|capitalize=.
 FindASiteDynamicQuestTemplate quest intro dialog	=spice:quests.FindaSite.records.intro.!random|capitalize=. =spice:quests.FindaSite.records.whatTreasures.!random|capitalize=? =sample.fragment:ValuedOre:precious metals|capitalize=? =sample.fragment:ArableLand:arable land|capitalize=? A =spice:commonPhrases.shrine.!random= to =quest.sacredThing=? We must know. =spice:quests.FindaSite.records.ifYouFindIt.!random|capitalize=. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.FindaSite.typeOfDirections.$typeOfDirections.intro.!random|capitalize=.
-FindASpecificItemDynamicQuestTemplate gospel text	While visiting an obscure =spice:professions.$profession.guildhall=, =player.name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.refname:withDefiniteArticle=.
 FindASpecificItemDynamicQuestTemplate quest name personal favor	=spice:commonPhrases.helping.!random|title= =giver.refname:withIndefiniteArticle|titleCaseWithArticle= to Find =item.the.name:includeAdjunctNoun|strip|titleCaseWithArticle=
-InteractWithAnObjectDynamicQuestTemplate muralText	While exploring =object.zone.name=, =name= =verb.pastTense= the fabled contraption called =item.the.basename=.
-InteractWithAnObjectDynamicQuestTemplate gospelText	While visiting an obscure =spice:professions.$profession.guildhall=, =name= met with a group of =spice:professions.$profession.plural= and commissioned what came to be known as =item.the.basename=.
 InteractWithAnObjectDynamicQuestTemplate quest name (50/50)	=subject.basename's|strip= Strange =plan|title=
 InteractWithAnObjectDynamicQuestTemplate quest intro	=spice:quests.InteractWithAnObject.strangeplan.intro.!random=\n\n=spice:quests.InteractWithAnObject.strangeplan.comeClose.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.myPlan.!random|capitalize=. =spice:quests.InteractWithAnObject.strangeplan.goTo.!random|capitalize=. No, I cannot tell you why. =spice:quests.FindaSpecificItem.personal.willYouDoIt.!random|capitalize= =spice:quests.InteractWithAnObject.strangeplan.IRewardYou.!random|capitalize=.\n\n=spice:quests.InteractWithAnObject.strangeplan.byThe_TellNoOne.!random|capitalize=.
-InteractWithAnObjectDynamicQuestTemplate incomplete option	I haven't =verb.pastParticiple= =item.the.basename|strip= yet.
 hostile perception verb	perceive
 Faction Heirloom Article	the
-CookingDomainDensity_UnitPermanentAV Accomplishment	Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.
-CookingDomainSpecial_UnitSlogTransform gospelText	Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.
-CookingDomainSpecial_UnitCrystalTransform muralText	=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.
-Hooked Effect Break Free Message	=subject.Does:break= free from =object.the.name:withTitles=!
-RealityStabilized ShortCircuitDevice, other user	=user.The.name's.item:includeAdjunctNoun#subject= =subject.verb:shower= sparks everywhere.
 CellTeleport default arriveVerb	appear
 CellTeleport default LeaveVerb	disappear
 TeleportTo default leaveVerb	disappear
 TeleportTo default arriveVerb	appear
 GameObject ConfirmUseImportant DefaultVerb	use
-Joppa Zealot Yell	=subject.Does:yell:withTitles=, {{W|'=message='}}
 treasure grass grabbed	grabbed
 treasure grass by	by
 FabricateFromSelf Default FabricateVerb	fabricate
-FabricateFromSelf Ability DisplayName	Fabricate =sample.name:asIfKnown|pluralize=
-FabricateFromSelf MessageLog	=subject.Does#fabricateVerb= =number.a.or.cardinal.names#object= from =source=.
 Grabber Default StuckAdjective	grabbed
 Grabber Default StuckPreposition	by
 hostile perception verb	detect
@@ -127,17 +103,11 @@ ModTerrifyingVisage Techscanning NameForStatus	TerrifyingVisage
 ModVisor Techscanning NameForStatus	Visor
 ModWired Techscanning NameForStatus	Wiring
 ModImprovedBlock Techscanning NameForStatus	ImprovedBlock
-Confusion Resist MessageLog	=subject.Does:resist:withTitles= being confused.
 SensePsychic hostile perception verb	sense
 HeightenedHearing hostile perception verb	hear
 HeightenedSmell hostile perception verb	smell
 shock damage message (TODO)	from %t electrical discharge!
 RefractLight default verb	refract
-Campfire CookFromIngredients Inspired Recipe GospelText	At a remote tavern near =landmark.nearest=, =player.name= met with a group of kippers and, divinely inspired by =spice:elements.$domain.practices.!random=, invented the dish called =recipe.name=.
-Proselytize Fail no tongue, telepathy failed	Without a tongue, you cannot proselytize =object.the.name=, as you cannot make telepathic contact with =object.them=.
-Proselytize Fail no tongue	Without a tongue, you cannot proselytize =object.the.name=.
-Proselytize Fail Frozen	Frozen solid, you cannot proselytize =object.the.name=.
-Spear Primary Missing	You must have a spear equipped in your primary hand to use that ability.
 StiltWell Verb ConfirmUseImportant	throw
 Vehicle NameForStatus	PrimeMover
 VehicleIntercom NameForStatus	Intercom
@@ -154,8 +124,6 @@ JoppaWorldBuilder ZoneName Article - Village Outskirts Sky	the
 JoppaWorldBuilder ZoneName Article - Village Sky	the
 JoppaWorldBuilder ZoneName Article - Village underground	the
 JoppaWorldBuilder ZoneName Indefinite Article - Bey Lah outskirts	some
-perch noun	perch
-perch terrace noun	terraces
 RingGateBuilder GateName PrefixRoot 0	Aleph-
 RingGateBuilder GateName PrefixRoot 1	Bet-
 RingGateBuilder GateName PrefixRoot 2	Gimel-
