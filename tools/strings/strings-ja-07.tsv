@@ -51,7 +51,7 @@ The arc avoided =alternate.the.name=.	電弧は=alternate.the.name=を避けた�
 You don't have any =cleaningLiquid= to clean =object.them|strip= with.	きれいにするための=cleaningLiquid=を持っていない。
 Enter notes for =object.the.name|strip=.	=object.the.name|strip=のメモを入力してください。
 you see =object.the.name:baseOnly= being injured	=object.the.name:baseOnly=が傷つくのが見えた
-you hear =object.the.name:baseOnly= being injured =object.to.the.direction=	=object.to.the.direction=で=object.the.name:baseOnly=が傷つく音が聞こえた
+you hear =object.the.name:baseOnly= being injured =object.to.the.direction=	=object.the.name:baseOnly=が傷つく音が=object.to.the.direction=聞こえた
 You =accidental.if:accidentally :=killed =subject.itself=.	=accidental.if:うっかり:=自分を殺してしまった。
 You were =accidental.if:accidentally :=killed by =object.an=.	=object.an=に=accidental.if:誤って:=殺された。
 remove cell: =cell.long.name=	セルを外す: =cell.long.name=

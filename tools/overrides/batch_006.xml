@@ -80,8 +80,8 @@
   <string Context="EatMemoriesOnHit TriedToEatButStarves" ID="=subject.Does:try= to eat your memories, but =subject.it.does:starve=.">=subject.T=はあなたの記憶を食べようとしたが、飢えている。</string>
   <string Context="EelSpawn Successful You" ID="A sewage eel wraps itself around you!">下水ウナギがあなたに巻き付いた！</string>
   <string Context="EelSpawn Successful Your Part" ID="A sewage eel wraps itself around your =part.ordinalName=!">下水ウナギがあなたの=part.ordinalName=に巻き付いた！</string>
-  <string Context="EelSpawn Spotted Eel" ID="=subject.Does:spot= a sewage eel =object.to.the.direction=!">=subject.T=は=object.to.the.direction=に下水ウナギを見つけた！</string>
-  <string Context="EelSpawn Revealed" ID="=subject.Does:spot= a sewage eel =object.to.the.direction=!">=subject.T=は=object.to.the.direction=に下水ウナギを見つけた！</string>
+  <string Context="EelSpawn Spotted Eel" ID="=subject.Does:spot= a sewage eel =object.to.the.direction=!">=subject.T=は=object.to.the.direction=下水ウナギを見つけた！</string>
+  <string Context="EelSpawn Revealed" ID="=subject.Does:spot= a sewage eel =object.to.the.direction=!">=subject.T=は=object.to.the.direction=下水ウナギを見つけた！</string>
   <string Context="EelSpawn Can't Reach You" ID="A sewage eel tries to wrap itself around you, but cannot reach!">下水ウナギがあなたに巻き付こうとしたが、届かなかった！</string>
   <string Context="EelSpawn Different Phase You" ID="A sewage eel tries to wrap itself around you, but passes through you!">下水ウナギがあなたに巻き付こうとしたが、すり抜けた！</string>
   <string Context="EjectionSeat Unable" ID="Your seat is unable to eject.">座席が射出できない。</string>

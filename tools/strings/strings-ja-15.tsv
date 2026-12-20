@@ -46,26 +46,26 @@ You can't impale =object.the.name=.	=object.the.name=は串刺しにできない
 =subject.Does:stop= impaling =object.the.name=.	=subject.T=は=object.the.name=の串刺しをやめた。
 =subject.Does:push= =object.the.name= backwards.	=subject.T=は=object.the.name=を押し返した。
 =subject.Does:swipe= =subject.their= spear in the air, pushing =subject.their= foes backward.	=subject.T=は槍を宙で薙ぎ払い、敵を押し返した。
-There =campfire.is= already =campfire.a.name= =subject.to.its.direction#campfire=. Do you want to go to =campfire.them=?	=subject.to.its.direction#campfire=にすでに=campfire.a.name=があります。そこへ行きますか？
+There =campfire.is= already =campfire.a.name= =subject.to.its.direction#campfire=. Do you want to go to =campfire.them=?	=subject.to.its.direction#campfire=すでに=campfire.a.name=があります。そこへ行きますか？
 You aren't hungry.	お腹は空いていない。
 =subject.Does:scrounge= around and find =ingredients.andList=.	=subject.T=はあたりをあさって=ingredients.andList=を見つけた。
 You cannot juke into =object.the.name=.	=object.the.name=の方へはかわし動けない。
 You cannot juke =object.the.name= out of your way.	=object.the.name=をよけて進めない。
 You cannot juke both =object.the.name= and =otherObject.the.name= out of your way.	=object.the.name=と=otherObject.the.name=の両方をよけては進めない。
-=subject.Does:juke= =dir.to.the.direction=, moving =object.the.name= out of =subject.their= way.	=subject.T=は=dir.to.the.direction=へ身をかわし、=object.the.name=を押しのけた。
+=subject.Does:juke= =dir.to.the.direction=, moving =object.the.name= out of =subject.their= way.	=subject.T=は=dir.to.the.direction=身をかわし、=object.the.name=を押しのけた。
 =subject.Does:kick= at =object.the.name=, but the kick passes through =object.them=.	=subject.T=は=object.the.name=を蹴ったが、すり抜けてしまった。
 =subject.Does:kick= at =object.the.name=, but =object.it.does:hold= =object.their= ground.	=subject.T=は=object.the.name=を蹴ったが、=object.T=は踏みとどまった。
 =subject.Does:kick= =object.the.name= backwards.	=subject.T=は=object.the.name=を蹴り飛ばした。
 It would take {{C|=needed=}} =bits.bitString= =needed.ifplural:bits:bit= to fully recharge =object.the.name:single=. You have {{C|=available=}}. How many do you want to use?	=object.the.name:single=を満充電するには=bits.bitString=のビットが {{C|=needed=}} 個要ります。手持ちは {{C|=available=}} 個です。いくつ使いますか？
 It looks like an awfully long fall. Are you sure you want to jump into the shaft?	ずいぶん深く落ちそうだ。本当に縦穴に飛び込みますか？
-Your =subject.pluralize.word:companion=, =subject.a.name:withTitles=, =subject.verb:have= fallen =object.tag:FallPreposition:down= =object.the.or.a.name#useDefinite= =object.to.the.direction=!	仲間の=subject.a.name:withTitles=が=object.to.the.direction=の=object.the.or.a.name#useDefinite=に落ちた！
+Your =subject.pluralize.word:companion=, =subject.a.name:withTitles=, =subject.verb:have= fallen =object.tag:FallPreposition:down= =object.the.or.a.name#useDefinite= =object.to.the.direction=!	仲間の=subject.a.name:withTitles=が=object.to.the.direction=ある=object.the.or.a.name#useDefinite=に落ちた！
 =bonus.signed= move speed while swimming	泳いでいるときの移動速度 =bonus.signed=
 Removes the movement speed penalty when swimming.	泳いでいるときに移動が遅くならなくなる。
 =bonus.signed= move speed while swimming with the swimming skill.	水泳スキルで泳いでいるときの移動速度 =bonus.signed=。
 At the center of a particularly thick copse, the vegetation clears. Flower-bedecked huts huddle in the clearing within, surrounded by phalanxes of tidy watervine rows and carefully-tended lah.	ひときわ深い木立の中心で、草木が途切れている。その空き地に花で飾られた小屋が寄り集まり、整然と並ぶウォーターヴァインの畝と丹念に手入れされたラーに囲まれている。
 As the prism shatters, =numClones.ifPlural:reflections:a reflection= of =subject.the.name:baseOnly= =numClones.ifPlural:are:is= caught on the limen of realities and =numClones.ifPlural:appear:appears= out of nowhere.	プリズムが砕けると、=subject.the.name:baseOnly=の映し身が現実の閾に捕らえられ、どこからともなく現れた。
 In =year=, =name= won a decisive victory against the combined force of =hatedFaction.the.name= from =subject.terrain.t= at the bloody Battle of =locName=.	=year=年、=name=は血塗られた=locName=の戦いで、=subject.terrain.t=から来た=hatedFaction.the.name=の連合軍に決定的な勝利を収めた。
-=subject.Does:pluck= =object.name|when.confused:coral polyp|article= off the strut =subject.to.its.direction#object= and =subject.verb:toss= it aside.	=subject.T=は=subject.to.its.direction#object=の支柱から=object.name|when.confused:coral polyp|article=をむしり取り、脇へ放った。
+=subject.Does:pluck= =object.name|when.confused:coral polyp|article= off the strut =subject.to.its.direction#object= and =subject.verb:toss= it aside.	=subject.T=は=subject.to.its.direction#object=ある支柱から=object.name|when.confused:coral polyp|article=をむしり取り、脇へ放った。
 The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=, but it's no longer legible.	この墓の壁画には古のスルタン=sultanName|withCognomen#cognomen=の生涯における重要な出来事が描かれているが、もう判読できない。
 The tomb mural depicts a significant event from the life of the ancient sultan =sultanName|withCognomen#cognomen=:\n\n=tombInscription=	この墓の壁画には古のスルタン=sultanName|withCognomen#cognomen=の生涯における重要な出来事が描かれている:\n\n=tombInscription=
 Herododicus says '{{W|I'm finished, Moloch! Praise =name= Resheph, all who canter in this House!}}'	ヘロドディクスが言った。「{{W|終わったぞ、モロク！ この館を駆ける者はみな、=name=レシェフを讃えよ！}}」

@@ -34,7 +34,7 @@ You strain to part the veil of time in order to use psychometry on =object.the.n
 You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but your psyche is too exhausted.	=object.the.name:single=にサイコメトリーを使おうと時の帳を開こうとしたが、精神が疲れ切っている。
 Your concentration slips and the channel between you and =object.the.name= dissipates into aether.	集中が途切れ、=object.the.name=との間の通い路は霊気の中に消えた。
 You burrow a channel through the psychic aether to =object.the.name= and begin to sunder =object.its= mind!	サイキックの霊気を掘り進んで=object.the.name=への通い路を開き、その精神を引き裂きはじめた！
-=subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!	=subject.to.the.direction=の=subject.The.name=がサイキックの霊気を掘り進んで通い路を開き、あなたの精神を引き裂きはじめた！
+=subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!	=subject.to.the.direction=いる=subject.The.name=がサイキックの霊気を掘り進んで通い路を開き、あなたの精神を引き裂きはじめた！
 =subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!	=subject.T=は=object.the.name:withTitles=の精神を引き裂き=pens.pens=、%d のダメージを与えた！
 =subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.	=subject.T=はサイキックの霊気を掘り進んで=object.the.name=の精神を引き裂こうとしたが、効果はなかった。
 Teleport Others	他者テレポート
@@ -52,7 +52,7 @@ Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.na
 =subject.Does:try= to pull =object.the.name= toward =subject.them=, but cannot!	=subject.T=は=object.the.name=を引き寄せようとしたが、できなかった！
 =subject.Does:pull= =object.the.name= to =subject.them=!	=subject.T=は=object.the.name=を引き寄せた！
 =subject.Does:pull= =object.the.name= toward =subject.them=!	=subject.T=は=object.the.name=を手前へ引き寄せた！
-=subject.Does:dash= through a tunnel in spacetime =subject.to.the.direction=.	=subject.T=は時空のトンネルを抜けて=subject.to.the.direction=へ駆けた。
+=subject.Does:dash= through a tunnel in spacetime =subject.to.the.direction=.	=subject.T=は時空のトンネルを抜けて=subject.to.the.direction=駆けた。
 Must have a natural weapon on a hand or foot.	手か足に生まれつきの武器が必要。
 Your =carapace.name= =carapace.verb:loosen=. =subject.The.name's= AV decreases by {{R|=tightFactor=}}.	=carapace.name=がゆるんだ。=subject.The.name=の AV が {{R|=tightFactor=}} 下がった。
 Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.	内蔵電源: 装備していると、発電でこれに電力を送れる。

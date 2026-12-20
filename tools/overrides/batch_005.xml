@@ -182,7 +182,7 @@
   <string Context="Disassembly learn to build ('You may now' fragment)" ID="build =object.pluralize:direct=">=object.pluralize:direct=を作る</string>
   <string Context="Disassembly Message, learned no newline" ID="=itemsMessage= =learnedMessage=">=itemsMessage= =learnedMessage=</string>
   <string Context="Disassembly Report Items (fragment)" ID="You disassemble =items.andList=.">=items.andList=を分解した。</string>
-  <string Context="Disassembly where(fragment)" ID="=subject.to.its.direction#object=">=subject.to.its.direction#object=の</string>
+  <string Context="Disassembly where(fragment)" ID="=subject.to.its.direction#object=">=subject.to.its.direction#object=ある</string>
   <string Context="Disassembly Message, learned has newline" ID="=itemsMessage=&#10;&#10;=learnedMessage=">=itemsMessage=
 
 =learnedMessage=</string>

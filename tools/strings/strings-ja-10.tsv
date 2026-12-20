@@ -30,7 +30,7 @@ Swarm Alpha: As long as =subject.thisCreature= =subject.verb:are= adjacent to =s
 Swarmer: =subject.ThisCreature= =subject.verb:receive= +1 to hit in melee and +1 to penetration rolls for each other hostile swarmer beyond the first who is in another square adjacent to =subject.its= target. (currently =bonus.signed=)	群れる者: 標的に隣接する別のマスにいる敵対的な群れる者が、1体目を超えて1体増えるごとに、近接の命中と貫通の判定に +1。（現在 =bonus.signed=）
 Change Domecast Orientation	ドームキャストの向きを変える
 The antenna is oriented for =eastWestMode.if:east/west:north/south= scanning.	アンテナは=eastWestMode.if:東西:南北=方向の走査に向いている。
-By astronomical calculation, you discover =mapNote.text= =dir.to.the.direction=!	天文計算により、=dir.to.the.direction=に=mapNote.text=を見つけた！
+By astronomical calculation, you discover =mapNote.text= =dir.to.the.direction=!	天文計算により、=dir.to.the.direction==mapNote.text=を見つけた！
 Select Orientation	向きを選ぶ
 Choose an orientation for the Domecast antenna	ドームキャストのアンテナの向きを選んでください
 Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.\nReputation costs in the water ritual are reduced by =ritualCostReduction=%.\nYou may Proselytize =proselytizeLimitBonus.things:additional creature=.\nCompute power on the local lattice increases this implant's effectiveness.	初めての相手と水の儀式を行うたびに、評判を追加で =repBonus= 得る。相手と初めて交渉したあとにこのインプラントを取り付けた場合は、次にその相手と交渉したときに評判を =repBonus= 得る。\n水の儀式で消費する評判が =ritualCostReduction=% 減る。\n布教できる相手が =proselytizeLimitBonus= 体増える。\n周囲の格子の演算力が多いほど、このインプラントの効果が高まる。

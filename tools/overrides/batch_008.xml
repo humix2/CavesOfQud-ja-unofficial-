@@ -73,7 +73,7 @@
   <string Context="HeatAbsorption heal message (player only)" ID="You are healed for =amount= by the heat.">熱によってHPが=amount=回復した。</string>
   <string Context="HEGrenade Detonate Message Log" ID="=subject.Does:explode=!">=subject.T=は爆発した！</string>
   <string Context="HexCrystal Twin Prefix Fragment" ID="anti-">反</string>
-  <string Context="HiddenRender RevealedSomewhere" ID="=subject.A.name= =subject.verb:are= revealed =subject.to.the.direction=!">=subject.to.the.direction=で=subject.A.name=の姿が露わになった！</string>
+  <string Context="HiddenRender RevealedSomewhere" ID="=subject.A.name= =subject.verb:are= revealed =subject.to.the.direction=!">=subject.to.the.direction==subject.A.name=の姿が露わになった！</string>
   <string Context="HighScoreScreen FetchLoaderboard ErrorWithStacktrace" ID="{{R|Error: &#10;=stacktrace=}}">{{R|エラー: 
 =stacktrace=}}</string>
   <string Context="HighScoresRow - Top Line" ID="=score.name= :: Level =score.level= :: =score.gameMode=">=score.name= :: レベル=score.level= :: =score.gameMode=</string>

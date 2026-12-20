@@ -27,7 +27,7 @@
 </string>
   <string Context="OriginalItemType Snapshot =originalItem=" ID="=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=">=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=</string>
   <string Context="PartsGas RulesPostfix Always Nearby" ID="Repels gases near =part.operationalScope=. =part.statusSummary|addParens=">=part.operationalScope=付近のガスを払いのける。=part.statusSummary|addParens=</string>
-  <string Context="PaxInfection FireEvent ActivatePaxInfection" ID="=subject.Does:spew= a cloud of spores =subject.to.the.direction:noHere=.">=subject.T=は=subject.to.the.direction:noHere=へ胞子の雲を吐き出した。</string>
+  <string Context="PaxInfection FireEvent ActivatePaxInfection" ID="=subject.Does:spew= a cloud of spores =subject.to.the.direction:noHere=.">=subject.T=は=subject.to.the.direction:noHere=胞子の雲を吐き出した。</string>
   <string Context="PetPhylactery Spawn Appear" ID="=subject.Does:appear=.">=subject.T=が現れた。</string>
   <string Context="PetPhylactery DisplayName" ID="phylactery of =subject.name=">=subject.name=の聖遺物箱</string>
   <string Context="PetPhylactery Spawn Activate" ID="=subject.Does:activate= =object.the.name=.">=subject.T=は=object.the.name=を起動した。</string>

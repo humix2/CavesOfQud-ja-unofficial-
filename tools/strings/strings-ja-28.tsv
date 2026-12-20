@@ -11,3 +11,8 @@
 @Settlements starapple farm name 15%	=spice:commonPhrases.secluded.!random|Article= starapple farm	=spice:commonPhrases.secluded.!random=スターアップル農場
 @Settlements Generate Farm Name TitleFinal chance	=article|spaceAfter==prefix|title= =suffix|title=	=prefix==suffix=
 @Settlements Generate Farm Name TitleFinal chance	the =suffix|title= of =article|spaceAfter==prefix=	=prefix==suffix=
+# 「=…to.the.direction=」の値。「北に」と同じく「に」まで含める（後ろに で・へ・に・の を付けない）
+@direction.description (D)	below	下に
+@direction.description (U)	above	上に
+@direction.description (.)	here	ここに
+@direction.description (?)	somewhere	どこかに
