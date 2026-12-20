@@ -25,5 +25,6 @@ Language を英語に戻し、Mods の中の QudJPLang フォルダを消して�
 ・村や歴史の文は世界を作るときに決まるので、新しく始めたゲームから日本語になります
 ・QUIT など、確認のために打ち込む言葉は英語のままです
 
-このMODは非公式の個人制作で、Freehold Games とは関係ありません。
+この MOD は humix2 による非公式の個人制作で、Freehold Games とは関係ありません。
+自作のコードと訳文は MIT License です（QudJPLang\LICENSE.txt）。ゲームの原文の権利は Freehold Games にあります。
 https://github.com/humix2/CavesOfQud-ja-unofficial-

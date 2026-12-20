@@ -188,6 +188,8 @@ Lite は、共用の訳データ（`tools/conv`、`tools/ui-*.tsv`、`tools/term
 
 ## ライセンス・クレジット
 
+- このリポジトリで自作したコードと訳文は [MIT License](LICENSE)（© 2026 humix2）です。著作権表示とライセンス文を残せば、改変や再配布は自由です
+- **ゲームの英語原文・固有名・設定は MIT License の対象外です。** 権利は Freehold Games にあります。`tools/conv`・`tools/data` などに入っている英語原文は、訳と対応させるための見出しです。開発側が翻訳者向けに公開している [example language](https://github.com/gnarf/caves-of-qud-example-language) と、[公式 Wiki の翻訳の手引き](https://wiki.cavesofqud.com/wiki/Localization:Overview)の仕組みに沿って使っています（DLC の原文は example language に含まれていません）
 - QudJP Lite は、QudJP（Steam ワークショップ 3718988020、MIT License、© ToaruPen & Contributors）の翻訳データを使います。配置時に `LICENSE-QudJP.txt` を同梱します。QudJP Lang も 2026-12-19 までは同じデータを使っていました
 - [QudJPLang/MapTextJa.cs](QudJPLang/MapTextJa.cs)の考え方（浮かぶ文字のフォントの差し替え、タイル文字の粒子の出し直し）は、「ケイブス・オブ・クアド 日本語化パッチ」（髭匠さん、MIT License）を参考にしました。コードは書き直したもので、訳文は使っていません
-- Caves of Qud は Freehold Games の作品です。このリポジトリは非公式の個人プロジェクトで、Freehold Games とは関係ありません
+- Caves of Qud は Freehold Games, LLC の作品です。このリポジトリは非公式の個人プロジェクトで、Freehold Games とは関係ありません
