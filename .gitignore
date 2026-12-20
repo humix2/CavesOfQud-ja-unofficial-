@@ -1,4 +1,4 @@
-# release.ps1 の zip と legacy/tools/build_ja.py の出力（いつでも再生成できる。保存用の版は snapshots/ に置く）
+# release.ps1 で作る導入用の zip
 dist/
 
 # Python
@@ -13,8 +13,6 @@ snapshots/
 jp-localization-skill/
 
 # コンパイル確認の出力
-legacy/compile-check/bin/
-legacy/compile-check/obj/
 tools/compile-check/bin/
 tools/compile-check/obj/
 tools/report/

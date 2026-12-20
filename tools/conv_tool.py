@@ -12,13 +12,10 @@
 
 使い方:
   python -I tools/conv_tool.py extract <ゲームのBase/Conversations.xml> <出力.txt> <会話ID ...>
-      英語原文から訳の下書きファイルを作る（訳文の欄には QudJP の訳を入れておく）。
-      環境変数 QUDJP_CONV に QudJP の Conversations.jp.xml を指定すると、その訳を下書きに使う
-  python -I tools/conv_tool.py apply <ゲームのBase/Conversations.xml> <QudJPのConversations.jp.xml> <tools/conv>
-      QudJP の会話ファイルの文を自作訳で差し替える（ファイルを上書き）。
+      英語原文から訳の下書きファイルを作る（訳文の欄は空）
+  python -I tools/conv_tool.py apply <ゲームのBase/Conversations.xml> <会話ファイル> <tools/conv>
+      会話ファイルに自作訳を入れる（ファイルを上書き。無い場面は英語原文と同じ位置に足す）。
       英語原文が変わった訳は使わずに一覧を出す
-  python -I tools/conv_tool.py lines <tools/conv> <tools/conv-code.tsv> <出力.tsv>
-      コードで組み立てられる会話（生成された村の住人など）用に、1文ごとの英→日表を作る
 """
 import glob
 import os
@@ -132,7 +129,7 @@ def _attrs_for(lbl):
 
 
 def ensure(root, broot, key):
-    """QudJP 側に無い要素を、英語原文と同じ位置（同じタグ・ID・同じIDの何番目か）に作って返す。
+    """会話ファイルに無い要素を、英語原文と同じ位置（同じタグ・ID・同じIDの何番目か）に作って返す。
     ゲームは「タグ＋ID＋同じIDの順番」で会話を合成する。属性の有無で ID の扱いが変わる
     （属性つきの <text> は ID なし扱い）ので、足す要素には英語原文の同じ要素の属性を写す。
     中身のない要素は合成しても既存の内容を変えない。"""
@@ -196,9 +193,6 @@ def read_blocks(path):
 
 def extract(base, out, ids):
     b = units(ET.parse(base).getroot())
-    q = {}
-    if os.environ.get("QUDJP_CONV"):
-        q = units(ET.parse(os.environ["QUDJP_CONV"]).getroot())
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         for k, el in b.items():
             if k.split(" | ")[0].split("#")[0] not in ids:
@@ -209,9 +203,7 @@ def extract(base, out, ids):
             f.write(f"### {k}\n")
             for l in en.split("\n"):
                 f.write(f"> {l}\n" if l else ">\n")
-            ja = get_text(q[k]) if k in q else ""
-            f.write((ja + "\n") if ja else "\n")
-            f.write("\n")
+            f.write("\n\n")
     print(f"書き出し: {out}")
 
 
@@ -233,51 +225,12 @@ def apply(base, target, convdir):
             if k in t:
                 set_text(t[k], ja)
             else:
-                # QudJP に無い場面（英語のまま表示されている所）は、同じ位置に要素を足す
+                # 会話ファイルに無い場面は、同じ位置に要素を足す
                 set_text(ensure(tree.getroot(), broot, k), ja)
                 missing += 1
             done += 1
     tree.write(target, encoding="utf-8", xml_declaration=True)
     print(f"会話の自作訳: 適用 {done}（うち元の会話ファイルに無く追加 {missing}） / 原文変更で不採用 {stale} / 未訳 {empty}")
-
-
-def seg_norm(s):
-    """「~」で区切った1文を、ゲーム側と同じ形（行ごとに前後の空白を除く）にそろえる。"""
-    return "\n".join(l.strip() for l in s.strip().split("\n")).strip()
-
-
-def esc(s):
-    return s.replace("\\", "\\\\").replace("\t", "\\t").replace("\n", "\\n")
-
-
-def lines(convdir, codetsv, out):
-    """コードで組み立てられる会話（生成された村の住人など）用の、1文ごとの英→日表を作る。
-    tools/conv の訳を「~」で区切って1文ずつ対応させ（文の数が合うブロックだけ）、
-    コードに直書きの文の訳（tools/conv-code.tsv）を足す。同じ英文に訳が複数あれば最初のもの"""
-    table = {}
-    skipped = 0
-    for f in sorted(glob.glob(os.path.join(convdir, "**", "*.txt"), recursive=True)):
-        for k, (en, ja) in read_blocks(f).items():
-            if not ja:
-                continue
-            es, js = en.split("~"), ja.split("~")
-            if len(es) != len(js):
-                skipped += 1
-                continue
-            for e, j in zip(es, js):
-                e, j = seg_norm(e), seg_norm(j)
-                if e and j and re.search(r"[A-Za-z]", e):
-                    table.setdefault(e, j)
-    for line in open(codetsv, encoding="utf-8"):
-        line = line.rstrip("\n").rstrip("\r")
-        if not line or line.startswith("#") or "\t" not in line:
-            continue
-        e, j = line.split("\t", 1)
-        table[seg_norm(e)] = seg_norm(j)
-    with open(out, "w", encoding="utf-8", newline="\n") as fo:
-        for e, j in table.items():
-            fo.write(f"{esc(e)}\t{esc(j)}\n")
-    print(f"会話の1文ごとの訳: {len(table)} 件（文の数が合わず飛ばしたブロック {skipped}）")
 
 
 if __name__ == "__main__":
@@ -286,7 +239,5 @@ if __name__ == "__main__":
         extract(sys.argv[2], sys.argv[3], set(sys.argv[4:]))
     elif cmd == "apply":
         apply(sys.argv[2], sys.argv[3], sys.argv[4])
-    elif cmd == "lines":
-        lines(sys.argv[2], sys.argv[3], sys.argv[4])
     else:
         sys.exit(__doc__)

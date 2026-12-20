@@ -1,7 +1,7 @@
-# QudJP Lang（DLC Diaspora 版向けの日本語言語パック）をゲームのローカル Mods フォルダへ配置する。
+# QudJP Lang（DLC Diaspora 以降向けの日本語言語パック）をゲームのローカル Mods フォルダへ配置する。
 # ゲーム本体の多言語対応を使う: 翻訳 XML のルートに Lang="ja" を付け、言語「日本語」を選んだときだけ読ませる。
 #   - データ・会話の訳: ゲームの雛形 ExampleLanguage に沿って、自作の訳（tools/data・tools/conv）から生成
-#   - コードの中の文: 文字列テーブル Strings.ja.xml（tools/strings の手訳 ＋ 旧 QudJA の訳 ＋ UI 辞書から生成）
+#   - コードの中の文: 文字列テーブル Strings.ja.xml（tools/strings の手訳 ＋ 早い時期の訳 ＋ UI 辞書から生成）
 # 実行には Python 3 が要る。出力は切らずに実行すること（| Select などで途中で切るとスクリプトごと止まる）。
 param(
     [string]$ModsPath  = "$env:USERPROFILE\AppData\LocalLow\Freehold Games\CavesOfQud\Mods",
@@ -19,7 +19,7 @@ $compareHtml = Join-Path $tools 'report\compare.html'
 $dest  = Join-Path $ModsPath 'QudJPLang'
 
 if (-not (Test-Path (Join-Path $base 'ExampleLanguage'))) {
-    throw "ゲームに ExampleLanguage がありません: $base`nDLC Diaspora 以降のブランチで実行してください（通常版では legacy/deploy-lite.ps1 を使う）。"
+    throw "ゲームに ExampleLanguage がありません: $base`nDLC Diaspora 以降のブランチで実行してください。"
 }
 
 function Invoke-Py {
@@ -55,14 +55,14 @@ $env:PYTHONIOENCODING = 'utf-8'
 $work = Join-Path ([IO.Path]::GetTempPath()) 'qudjplang-build'
 if (Test-Path $work) { Remove-Item $work -Recurse -Force }
 New-Item -ItemType Directory -Force $work | Out-Null
-$convWork = Join-Path $work 'conv\Localization'
+$convWork = Join-Path $work 'conv'
 $locDest = Join-Path $dest 'Localization'
 New-Item -ItemType Directory -Force $locDest | Out-Null
 
 # UI 辞書・メッセージのパターン・数値入りの文の型（どれも自作）。
 # データ XML・文字列テーブルの生成に使い、実行時の取りこぼし対策（Fallback.cs）用に Data/ にも置く
-Invoke-Py 'UI辞書の生成' (Join-Path $tools 'build_lite_dict.py') $work (Join-Path $work 'ui-dictionary.tsv')
-Invoke-Py 'メッセージのパターンの生成' (Join-Path $tools 'build_message_patterns.py') $work (Join-Path $work 'ui-messages.tsv')
+Invoke-Py 'UI辞書の生成' (Join-Path $tools 'build_ui_dict.py') (Join-Path $work 'ui-dictionary.tsv')
+Invoke-Py 'メッセージのパターンの生成' (Join-Path $tools 'build_message_patterns.py') (Join-Path $work 'ui-messages.tsv')
 $tpl = Get-ChildItem $tools -Filter 'ui-templates*.tsv' | Sort-Object Name | ForEach-Object { [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8) }
 [IO.File]::WriteAllText((Join-Path $work 'ui-templates.tsv'), ($tpl -join "`n"), (New-Object Text.UTF8Encoding $false))
 $dataDest = Join-Path $dest 'Data'
@@ -77,9 +77,9 @@ foreach ($n in 'Conversations.jp.xml', 'HiddenConversations.jp.xml') {
 Invoke-Py '会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'Conversations.xml') (Join-Path $convWork 'Conversations.jp.xml') (Join-Path $tools 'conv')
 # 隠し会話（レシェフ・終盤のバラサラムなど。HiddenConversations.xml）の自作訳は tools/conv/hidden に分けて置く
 Invoke-Py '隠し会話の自作訳の適用' (Join-Path $tools 'conv_tool.py') apply (Join-Path $base 'HiddenConversations.xml') (Join-Path $convWork 'HiddenConversations.jp.xml') (Join-Path $tools 'conv\hidden')
-Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --qudjp (Split-Path $convWork) --pack-in $convWork --pack-out $locDest --pack-report (Join-Path $repDir 'coverage-data.tsv') --pack-ui-dict (Join-Path $work 'ui-dictionary.tsv')
+Invoke-Py 'データ XML・会話の生成' (Join-Path $tools 'build_ja.py') --game $base --pack-in $convWork --pack-out $locDest --pack-report (Join-Path $repDir 'coverage-data.tsv') --pack-ui-dict (Join-Path $work 'ui-dictionary.tsv')
 # 文字列テーブル。ゲームの雛形 ExampleLanguage/Strings*.example.xml の ID（英文）を、次の順で引く:
-#   tools/strings/strings-ja-*.tsv（手訳） > tools/overrides/*.xml（旧 QudJA の訳） > UI 辞書（ui-overrides・ui-dict-*）
+#   tools/strings/strings-ja-*.tsv（手訳） > tools/overrides/*.xml（早い時期の訳） > UI 辞書（ui-overrides・ui-dict-*）
 $dicts = @(Get-ChildItem (Join-Path $tools 'strings') -Filter 'strings-ja-*.tsv' | Sort-Object Name | ForEach-Object FullName) +
          @(Get-ChildItem (Join-Path $tools 'overrides') -Filter '*.xml' | Sort-Object Name | ForEach-Object FullName) +
          @(Join-Path $work 'ui-dictionary.tsv')
@@ -106,4 +106,4 @@ if ($LASTEXITCODE -ne 0) {
 Invoke-Py '比較表の作成' (Join-Path $tools 'compare_xml.py') (Join-Path $base 'ExampleLanguage') $locDest $compareHtml
 
 Write-Host "配置完了: $dest（翻訳 XML $((Get-ChildItem $locDest -Filter *.xml).Count) ファイル、すべて自作の訳）"
-Write-Host "Mods 画面で 'QudJP Lang' を有効にし（'QudJP Lite' は無効）、メインメニューの Language で「日本語」を選んでください。"
+Write-Host "Mods 画面で 'QudJP Lang' を有効にし（ほかの日本語化 MOD は無効）、メインメニューの Language で「日本語」を選んでください。"

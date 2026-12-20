@@ -1,7 +1,7 @@
 """DLC 版（Diaspora）の文字列テーブル Strings.ja.xml を作る。
 
 ゲーム同梱の雛形（ExampleLanguage/Strings.example.xml など）の各 <string> について、
-ID（英文）を QudJP Lite の訳資産で引き、訳せたものだけを書き出す。訳せなかったものは
+ID（英文）を 自作の訳で引き、訳せたものだけを書き出す。訳せなかったものは
 レビュー用の TSV に出す（Context と ID と、どの段階でも当たらなかったこと）。
 
 照合の順:
@@ -38,7 +38,7 @@ def unescape_tsv(s):
 
 
 def load_dict(path):
-    """「英文<TAB>訳」の TSV か、<strings><string ID="英文">訳</string></strings> の XML（QudJA の overrides）"""
+    """「英文<TAB>訳」の TSV か、<strings><string ID="英文">訳</string></strings> の XML（tools/overrides）"""
     d = {}
     if path.lower().endswith(".xml"):
         for el in ET.parse(path).getroot().iter("string"):
@@ -250,7 +250,7 @@ def main():
 
     stats = {"dict": 0, "pattern": 0, "segments": 0}
     out = ['<?xml version="1.0" encoding="utf-8"?>',
-           "<!-- 自動生成: tools/build_strings_ja.py（ゲームの Strings.example.xml の ID を QudJP Lite の訳資産で引いたもの） -->",
+           "<!-- 自動生成: tools/build_strings_ja.py（ゲームの Strings.example.xml の ID を 自作の訳で引いたもの） -->",
            '<strings Lang="ja" Encoding="utf-8">']
     misses = []
     seen = set()

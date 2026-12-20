@@ -1,21 +1,17 @@
 """
-Caves of Qud 公式ローカライズ基盤 (lang-experimental) 向けの日本語パックを生成する。
+言語パック QudJP Lang のデータ XML と会話の訳を作る（deploy.ps1 が呼ぶ）。
 
 入力:
   - ゲームの StreamingAssets/Base/ExampleLanguage/*.example.xml  (翻訳対象の一覧。訳文は "▶英語")
   - ゲームの StreamingAssets/Base/Conversations.xml など         (会話の英語原文)
-  - QudJP (Steam ワークショップ, MIT License) の Localization    (既存の日本語訳)
-  - tools/overrides/*.xml                                          (手作業・追加の訳。最優先)
+  - tools/data/*.tsv・tools/conv・tools/overrides/*.xml          (自作の訳)
+  - UI 辞書（tools/build_ui_dict.py の出力）
 
-出力: dist/QudJA/ (そのまま Mods フォルダへコピーできる MOD)
-      dist/report/ (未訳の一覧など)
-
-使い方: python -I tools/build_ja.py [--game <CoQ_Data/StreamingAssets/Base>] [--qudjp <QudJP folder>]
+使い方: python -I tools/build_ja.py --pack-in <会話> --pack-out <出力先> --pack-report <集計.tsv> [--game <Base>] [--pack-ui-dict <辞書.tsv>]
 """
 import argparse
 import copy
 import glob
-import json
 import os
 import re
 import shutil
@@ -23,17 +19,12 @@ import sys
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)          # リポジトリのルート（tools/overrides・reference・dist）
+ROOT = os.path.dirname(HERE)          # リポジトリのルート（tools/overrides・tools/report）
 
 DEFAULT_GAME = r"D:\Program Files (x86)\Steam\steamapps\common\Caves of Qud\CoQ_Data\StreamingAssets\Base"
-DEFAULT_QUDJP = r"D:\Program Files (x86)\Steam\steamapps\workshop\content\333640\3718988020"
 
 MARK = "\u25b6"  # ▶ 見本ファイルで訳文を示す印
 JA = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uff01-\uff9f]")
-# データ XML の要素照合に使う属性（見本の冒頭コメントで Key とされているもの）
-KEY_NAMES = ["Name", "ID", "Command", "Class", "Part", "Tags", "WillBuy", "WillSell",
-             "MatchAny", "Inverse", "Level", "x", "y", "name", "Type"]
-IGNORE_ATTRS = {"Load", "Replace", "Lang", "Encoding", "LoadPriority"}
 # 生成しないファイル
 #  - Naming: 照合が順番頼みで不安定
 #  - Relics: Name は画面に出ず、HistorySpice の品物の種類の語（英語のまま）を遺物の種類に
@@ -59,25 +50,7 @@ REJECTED = []  # 変数が壊れていて採用しなかった訳
 BROKEN = re.compile(r"＝[A-Za-z_.']+＝|<spice|\*\w*Name\*|\*[A-Za-z]+\*")
 
 
-# QudJP の旧書式の変数を今の書式に直す（通常版の QudJP Lite が自前で埋めていたもの）
-OLD_VARS = {
-    "{year}": "=now.year=",
-    "{day_of_year}": "=now.dayOfYear=",
-}
 OLD_BRACE = re.compile(r"(?<!\{)\{[A-Za-z_][A-Za-z_0-9]*\}(?!\})")
-
-
-def fix_qudjp(s):
-    """QudJP の値を今のゲーム向けに直す。
-    QudJP の XML は Encoding 指定が無く CP437 として読まれる前提で書かれているため、
-    0x80〜0xFF の文字（&#249; = ∙ など）を CP437 の文字に戻す。旧書式の {year} なども直す。"""
-    if not s:
-        return s
-    if any("\x80" <= c <= "\xff" for c in s):
-        s = "".join(bytes([ord(c)]).decode("cp437") if "\x80" <= c <= "\xff" else c for c in s)
-    for k, v in OLD_VARS.items():
-        s = s.replace(k, v)
-    return s
 
 
 def var_names(s):
@@ -123,12 +96,6 @@ def norm_lines(s):
     return "\n".join(line.strip() for line in s.strip().splitlines()).strip()
 
 
-def norm_key(s):
-    s = re.sub(r"\{\{[^|}]*\|", "", s).replace("}}", "")
-    s = re.sub(r"&[A-Za-z]|\^[A-Za-z]", "", s)
-    return s.strip().lower()
-
-
 def load_xml(path):
     try:
         return ET.parse(path).getroot()
@@ -137,22 +104,7 @@ def load_xml(path):
         return None
 
 
-# ---------------------------------------------------------------- QudJP 辞書
-
-def load_qudjp_dict(qudjp):
-    d = {}
-    for f in glob.glob(os.path.join(qudjp, "Localization", "Dictionaries", "**", "*.json"), recursive=True):
-        try:
-            j = json.load(open(f, encoding="utf-8"))
-        except Exception:
-            continue
-        if not isinstance(j, dict):
-            continue
-        for e in j.get("entries", []):
-            if isinstance(e, dict) and isinstance(e.get("key"), str) and has_ja(e.get("text")):
-                d.setdefault(e["key"], e["text"])
-    return d
-
+# ---------------------------------------------------------------- 訳の読み込み
 
 def load_overrides():
     """tools/overrides/*.xml の <string Context ID>訳</string> を読み込む"""
@@ -206,7 +158,7 @@ def conv_sig(c):
     return ("goto", c.get("GotoID") or c.get("Target") or "")
 
 
-def build_conversation_map(game, qudjp, loc=None):
+def build_conversation_map(game, loc):
     # 英文 → {訳: 回数}。同じ英文（"Yes." など）が場面ごとに別の訳になっていることがあるので、
     # いちばん多く使われている訳を選ぶ（同数なら先に出てきたもの）
     counts = {}
@@ -217,7 +169,6 @@ def build_conversation_map(game, qudjp, loc=None):
             for e, j in zip(bt, qt):
                 if has_ja(j):
                     c = counts.setdefault(e, {})
-                    j = fix_qudjp(j)
                     c[j] = c.get(j, 0) + 1
         qidx = {}
         for c in q:
@@ -236,20 +187,20 @@ def build_conversation_map(game, qudjp, loc=None):
 
     for name in ("Conversations", "HiddenConversations"):
         b = load_xml(os.path.join(game, name + ".xml"))
-        q = load_xml(os.path.join(loc or os.path.join(qudjp, "Localization"), name + ".jp.xml"))
+        q = load_xml(os.path.join(loc, name + ".jp.xml"))
         if b is not None and q is not None:
             walk(b, q)
     return {e: max(c.items(), key=lambda kv: kv[1])[0] for e, c in counts.items()}
 
 # ---------------------------------------------------------------- strings 表
 
-def translate_string(ctx, sid, overrides, qdict, qnorm, extra):
+def translate_string(ctx, sid, overrides, extra):
     by_ctx, by_id = overrides
     if (ctx, sid) in by_ctx:
         return by_ctx[(ctx, sid)]
     if sid in by_id:
         return by_id[sid]
-    val = lookup_qudjp(sid, qdict, qnorm, extra)
+    val = lookup_conv(sid, extra)
     if val is not None and vars_ok(sid, val, ctx or ""):
         return val
     return None
@@ -263,7 +214,7 @@ def collapse_ws(s):
 
 
 def add_conv_overrides(conv_map, convdir):
-    """会話の自作訳（tools/conv/*.txt）を会話の対応表に入れる（QudJP の訳より優先）。
+    """会話の自作訳（tools/conv/*.txt）を会話の対応表に入れる。
     DLC 版では、1つの <text> に「~」区切りで入っていた別案が入れ子の <text> に分かれたり、
     文中の空白が改行に変わったりして、conv_tool.py apply の照合から外れるものがある。
     英文と訳を「~」で分けて1案ずつ入れ、照合は空白の違いを無視する"""
@@ -321,9 +272,7 @@ def conv_by_context(convdir):
     return table
 
 
-def lookup_qudjp(sid, qdict, qnorm, extra):
-    if sid in qdict:
-        return qdict[sid]
+def lookup_conv(sid, extra):
     if extra:
         n = norm_lines(sid)
         if n in extra:
@@ -336,13 +285,10 @@ def lookup_qudjp(sid, qdict, qnorm, extra):
             parts = [extra.get(norm_lines(p)) for p in n.split("~")]
             if all(parts):
                 return "~".join(parts)
-    # 色指定などを含まない文だけ、表記ゆれを無視して照合
-    if norm_key(sid) == sid.strip().lower() and norm_key(sid) in qnorm:
-        return qnorm[norm_key(sid)]
     return None
 
 
-def build_strings(example_path, out_path, overrides, qdict, qnorm, extra, report):
+def build_strings(example_path, out_path, overrides, extra, report):
     root = load_xml(example_path)
     out = ET.Element("strings", {"Lang": "ja", "Encoding": "utf-8"})
     total = done = 0
@@ -351,7 +297,7 @@ def build_strings(example_path, out_path, overrides, qdict, qnorm, extra, report
         sid = s.get("ID")
         ctx = s.get("Context")
         total += 1
-        val = translate_string(ctx, sid, overrides, qdict, qnorm, extra)
+        val = translate_string(ctx, sid, overrides, extra)
         if val is None:
             missing.append((ctx or "", sid))
             continue
@@ -369,67 +315,11 @@ def build_strings(example_path, out_path, overrides, qdict, qnorm, extra, report
 
 # ---------------------------------------------------------------- データ XML
 
-def key_attrs(el):
-    named = {k: v for k, v in el.attrib.items() if k in KEY_NAMES and not is_tr(v)}
-    if named:
-        return named
-    return {k: v for k, v in el.attrib.items() if k not in IGNORE_ATTRS and not is_tr(v)}
-
-
-class Index:
-    """同じタグ・キー属性の要素をすばやく探すための索引"""
-
-    def __init__(self, children):
-        self.children = list(children)
-        self.by_tag = {}
-        for c in self.children:
-            self.by_tag.setdefault(c.tag, []).append(c)
-        self.cache = {}
-
-    def find(self, ex, ordinal):
-        ka = key_attrs(ex)
-        same = self.by_tag.get(ex.tag, [])
-        if not ka:
-            return same[ordinal] if ordinal < len(same) else None
-        sig = (ex.tag, tuple(sorted(ka)))
-        idx = self.cache.get(sig)
-        if idx is None:
-            groups = {}
-            for c in same:
-                groups.setdefault(tuple(c.get(k) for k in sorted(ka)), []).append(c)
-            idx = {}
-            for key, cs in groups.items():
-                if len(cs) == 1:
-                    idx[key] = cs[0]
-                    continue
-                # 同じキーの要素が複数ある（HiddenMutations と Mutations の category Name="Physical"
-                # など、同じ根タグのファイルを合わせたとき）。属性は訳のあるものを優先し、子は全部まとめる
-                m = ET.Element(cs[0].tag)
-                for c in cs:
-                    for k, v in c.attrib.items():
-                        if k not in m.attrib or (has_ja(v) and not has_ja(m.get(k))):
-                            m.set(k, v)
-                    if m.text is None or (has_ja(c.text) and not has_ja(m.text)):
-                        m.text = c.text
-                    m.extend(list(c))
-                idx[key] = m
-            self.cache[sig] = idx
-        found = idx.get(tuple(ka[k] for k in sorted(ka)))
-        if found is None and "ID" in ka:
-            # 新版で ID が付いた要素（クエストなど）は、旧版の Name と照合する
-            for c in same:
-                if c.get("Name") == ka["ID"]:
-                    return c
-        return found
-
-
-QDICT = {}  # 変異の説明文などデータ XML の補助に使う QudJP 辞書
-
 # 言語パック用: UI 辞書（英文の完全一致 → 訳）。
-# QudJP の XML に訳が無い項目（スキル名の DisplayName、InventoryActions、Statistics など）を埋める
+# 手訳に無い項目（スキル名の DisplayName、InventoryActions、Statistics など）を埋める
 UIDICT = {}
 
-# 言語パック用: データ XML の手訳（tools/data/<雛形名>.tsv、英文 → 訳）。QudJP の訳より優先する。
+# 言語パック用: データ XML の手訳（tools/data/<雛形名>.tsv、英文 → 訳）。
 # 生成中のファイルの分だけが入る（build_data が読み替える）
 HAND = {}
 # 同じ手訳を、混在コンテンツの空白・▶ 印の違いを無視したキーでも引けるようにしたもの。
@@ -479,7 +369,7 @@ def load_ui_dict(path):
 
 def fix_nested(ex, out):
     """混在コンテンツを丸ごと訳したあと、中の要素（statline の欄名・単位など）の訳す属性を埋める。
-    QudJP の訳は古い形で、こうした属性が英語のままか欠けていることがある"""
+    手訳にこうした属性が英語のまま残っているか、欠けていることがある"""
     for e in ex.iter():
         if e is ex:
             continue
@@ -508,8 +398,8 @@ def ui_lookup(ex, k, v):
     return UIDICT.get(strip_mark(v))
 
 
-def convert_element(ex, q, stats, owner=None):
-    """見本要素 ex と QudJP 側の対応要素 q から、日本語訳だけを持つ要素を作る。訳が無ければ None"""
+def convert_element(ex, stats):
+    """見本要素 ex から、日本語訳だけを持つ要素を作る。訳が無ければ None"""
     out = ET.Element(ex.tag, {k: v for k, v in ex.attrib.items() if not is_tr(v)})
     has = False
     for k, v in ex.attrib.items():
@@ -524,8 +414,6 @@ def convert_element(ex, q, stats, owner=None):
                 stats[0] += 1
                 has = True
                 continue
-            if not has_ja(qv):
-                qv = fix_qudjp(q.get(k)) if q is not None else None
             if not has_ja(qv):
                 qv = ui_lookup(ex, k, v)
             if has_ja(qv) and vars_ok(strip_mark(v), qv, f"{ex.tag} {k}"):
@@ -559,25 +447,9 @@ def convert_element(ex, q, stats, owner=None):
             for c in frag:
                 out.append(c)
             done = True
-        if not done and q is not None:
-            inner = fix_qudjp((q.text or "") + "".join(ET.tostring(c, encoding="unicode") for c in q))
-            if has_ja(inner) and vars_ok(english, inner, ex.tag):
-                out.text = fix_qudjp(q.text)
-                for c in q:
-                    cc = copy.deepcopy(c)
-                    for e in cc.iter():
-                        e.text = fix_qudjp(e.text)
-                        e.tail = fix_qudjp(e.tail)
-                    out.append(cc)
-                done = True
         if not done and not len(ex):
             jt = UIDICT.get(strip_mark(ex.text))
             if has_ja(jt) and vars_ok(english, jt, ex.tag):
-                out.text = jt
-                done = True
-        if not done and ex.tag == "description" and owner:
-            jt = QDICT.get("mutation:" + owner)
-            if has_ja(jt) and vars_ok(english, jt, "mutation " + owner):
                 out.text = jt
                 done = True
         if done and len(ex):
@@ -587,13 +459,8 @@ def convert_element(ex, q, stats, owner=None):
             has = True
         if len(ex):  # 混在コンテンツ（<p> など）は丸ごと扱ったので子は見ない
             return out if has else None
-    qi = Index(q) if q is not None else None
-    ordinals = {}
     for c in ex:
-        n = ordinals.get(c.tag, 0)
-        ordinals[c.tag] = n + 1
-        qc = qi.find(c, n) if qi is not None else None
-        r = convert_element(c, qc, stats, ex.get("Name") or owner)
+        r = convert_element(c, stats)
         if r is not None:
             out.append(r)
             has = True
@@ -606,16 +473,7 @@ def convert_element(ex, q, stats, owner=None):
     return out if has else None
 
 
-def load_qudjp_roots(qudjp, loc=None):
-    roots = {}
-    for f in glob.glob(os.path.join(loc or os.path.join(qudjp, "Localization"), "**", "*.xml"), recursive=True):
-        r = load_xml(f)
-        if r is not None:
-            roots.setdefault(r.tag, []).append(r)
-    return roots
-
-
-def build_data(example_path, out_path, qroots, report):
+def build_data(example_path, out_path, report):
     ex = load_xml(example_path)
     if ex is None:
         return
@@ -629,11 +487,8 @@ def build_data(example_path, out_path, qroots, report):
     HAND_NORM.clear()
     for k, v in HAND.items():
         HAND_NORM.setdefault(norm_mixed(k), v)
-    merged = ET.Element(ex.tag)
-    for r in qroots.get(ex.tag, []):
-        merged.extend(list(r))
     stats = [0, 0]
-    out = convert_element(ex, merged, stats)
+    out = convert_element(ex, stats)
     report.append((os.path.basename(example_path), stats[0], stats[1]))
     if out is None:
         return
@@ -818,21 +673,15 @@ def make_dlc_examples(game, out_dir):
     return made
 
 
-def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
+def build_lang_pack(game, loc_in, loc_out, report_path, ui_dict=None):
     """言語パック（QudJP Lang）用: ゲームの雛形をもとに、訳の部分だけを持つ Lang="ja" の XML を作る。
-    QudJP の XML（通常版向けにデータ定義を丸ごと上書きする形式）はそのまま置かず、訳を取り出すだけに使う。
       - データ XML（アイテム・クリーチャー・変異など）: <雛形名>.ja.xml
       - 会話: Strings.Conversations.ja.xml（会話の英語原文 → 訳）
-    loc_in: QudJP の Localization（会話の自作訳を適用済みのもの）
+    loc_in: 会話の自作訳を適用済みの会話ファイルのフォルダ（conv_tool.py apply の出力）
     loc_out に同名のファイルがあれば手作りのものとして上書きしない（PronounSets.ja.xml など）。
     Strings.example / appendix は tools/build_strings_ja.py が受け持つ。"""
     example = os.path.join(game, "ExampleLanguage")
-    qdict = load_qudjp_dict(qudjp)
-    QDICT.update(qdict)
     UIDICT.update(load_ui_dict(ui_dict))
-    qnorm = {}
-    for k, v in qdict.items():
-        qnorm.setdefault(norm_key(k), v)
     overrides = load_overrides()
     # 会話の手訳（tools/data/Strings.Conversations*.tsv、「文脈<TAB>訳」）は何より優先する。
     # 文脈は雛形の Context から先頭の "Conversation " を除いたもの（例: Nuntu.Work.Text）
@@ -851,13 +700,12 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
                 continue
             if vars_ok(s.get("ID"), ja, ctx):
                 overrides[0][(s.get("Context"), s.get("ID"))] = ja
-    conv_map = build_conversation_map(game, qudjp, loc_in)
+    conv_map = build_conversation_map(game, loc_in)
     add_conv_overrides(conv_map, os.path.join(os.path.dirname(os.path.abspath(__file__)), "conv"))
     report = []
     build_strings(os.path.join(example, "Strings.Conversations.example.xml"),
                   os.path.join(loc_out, "Strings.Conversations.ja.xml"),
-                  overrides, qdict, qnorm, conv_map, report)
-    qroots = load_qudjp_roots(qudjp, loc_in)
+                  overrides, conv_map, report)
     for p in sorted(glob.glob(os.path.join(example, "*.example.xml"))):
         name = os.path.basename(p)
         if name.startswith("Strings") or name in SKIP_DATA:
@@ -866,14 +714,14 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
         if os.path.exists(out_path):
             report.append((name + "（手作り）", 0, 0))
             continue
-        build_data(p, out_path, qroots, report)
+        build_data(p, out_path, report)
     # DLC（Diaspora など）のデータ。雛形を作ってから同じ手順で訳す（手訳は tools/data/DLC.<…>.tsv）
     for p in make_dlc_examples(game, os.path.join(ROOT, "tools", "report", "dlc-examples")):
         out_path = os.path.join(loc_out, os.path.basename(p).replace(".example.", ".ja."))
         if os.path.exists(out_path):
             report.append((os.path.basename(p) + "（手作り）", 0, 0))
             continue
-        build_data(p, out_path, qroots, report)
+        build_data(p, out_path, report)
     with open(report_path, "w", encoding="utf-8", newline="\n") as f:
         f.write("file\ttranslated\ttotal\n")
         for n, d, t in report:
@@ -881,7 +729,7 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
     # 変数が壊れていて採用しなかった訳の一覧（直すときの手がかり）
     with open(os.path.join(os.path.dirname(report_path), "rejected-vars-data.tsv"), "w",
               encoding="utf-8", newline="\n") as f:
-        f.write("# 場所\t英語\tQudJP の訳\n")
+        f.write("# 場所\t英語\t訳\n")
         for w, e, j in REJECTED:
             f.write("\t".join(x.replace("\n", "\\n").replace("\t", " ") for x in (w, e, j)) + "\n")
     td = sum(d for _, d, _ in report)
@@ -893,91 +741,12 @@ def build_lang_pack(game, qudjp, loc_in, loc_out, report_path, ui_dict=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--game", default=DEFAULT_GAME)
-    ap.add_argument("--qudjp", default=DEFAULT_QUDJP)
-    ap.add_argument("--out", default=os.path.join(ROOT, "dist"))
-    ap.add_argument("--pack-in", help="言語パック用: QudJP の Localization（会話の自作訳を適用済み）")
-    ap.add_argument("--pack-out", help="言語パック用: 出力先の Localization フォルダ")
-    ap.add_argument("--pack-report", help="言語パック用: カバー率の出力先 TSV")
-    ap.add_argument("--pack-ui-dict", help="言語パック用: UI 辞書（XML に訳が無い項目を英文の完全一致で埋める）")
+    ap.add_argument("--pack-in", required=True, help="会話の自作訳を適用済みの会話ファイルのフォルダ")
+    ap.add_argument("--pack-out", required=True, help="出力先の Localization フォルダ")
+    ap.add_argument("--pack-report", required=True, help="カバー率の出力先 TSV")
+    ap.add_argument("--pack-ui-dict", help="UI 辞書（手訳に無い項目を英文の完全一致で埋める）")
     a = ap.parse_args()
-    if a.pack_out:
-        build_lang_pack(a.game, a.qudjp, a.pack_in, a.pack_out, a.pack_report, a.pack_ui_dict)
-        return
-
-    example = os.path.join(a.game, "ExampleLanguage")
-    if not os.path.isdir(example):
-        # ゲームが通常版に戻っている場合は、保存しておいた見本（reference/）を使う
-        refs = sorted(glob.glob(os.path.join(ROOT, "reference", "lang-experimental-*")))
-        if not refs:
-            sys.exit(f"ExampleLanguage が見つかりません: {example}\nlang-experimental ブランチに切り替えてください。")
-        a.game = refs[-1]
-        example = os.path.join(a.game, "ExampleLanguage")
-        print(f"ゲームに ExampleLanguage が無いため、保存版を使います: {a.game}")
-
-    mod_out = os.path.join(a.out, "QudJA")
-    rep_out = os.path.join(a.out, "report")
-    for d in (mod_out, rep_out):
-        if os.path.isdir(d):
-            shutil.rmtree(d)
-    shutil.copytree(os.path.join(ROOT, "legacy", "QudJA"), mod_out)
-    loc_out = os.path.join(mod_out, "Localization")
-
-    print("QudJP 辞書を読み込み中...")
-    qdict = load_qudjp_dict(a.qudjp)
-    QDICT.update(qdict)
-    qnorm = {}
-    for k, v in qdict.items():
-        qnorm.setdefault(norm_key(k), v)
-    overrides = load_overrides()
-    print(f"  辞書 {len(qdict)} 件 / 手動訳 {len(overrides[1])} 件")
-
-    print("会話の対応表を作成中...")
-    conv_map = build_conversation_map(a.game, a.qudjp)
-    print(f"  会話 {len(conv_map)} 件")
-
-    report = []
-    missing_all = []
-    for name in ("Strings.example.xml", "Strings.appendix.example.xml", "Strings.Conversations.example.xml"):
-        p = os.path.join(example, name)
-        if os.path.exists(p):
-            extra = conv_map if "Conversations" in name else None
-            miss = build_strings(p, os.path.join(loc_out, name.replace(".example.", ".ja.")),
-                                 overrides, qdict, qnorm, extra, report)
-            missing_all += [(name, c, i) for c, i in miss]
-
-    print("データ XML を変換中...")
-    qroots = load_qudjp_roots(a.qudjp)
-    for p in sorted(glob.glob(os.path.join(example, "*.example.xml"))):
-        name = os.path.basename(p)
-        if name.startswith("Strings") or name in SKIP_DATA:
-            continue
-        build_data(p, os.path.join(loc_out, name.replace(".example.", ".ja.")), qroots, report)
-
-    shutil.copy(os.path.join(a.qudjp, "LICENSE"), os.path.join(mod_out, "LICENSE-QudJP.txt"))
-
-    os.makedirs(rep_out, exist_ok=True)
-    with open(os.path.join(rep_out, "coverage.tsv"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("file\ttranslated\ttotal\n")
-        for n, d, t in report:
-            f.write(f"{n}\t{d}\t{t}\n")
-    with open(os.path.join(rep_out, "untranslated_strings.tsv"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("file\tContext\tID\n")
-        for n, c, i in missing_all:
-            f.write(f"{n}\t{c}\t{i.replace(chr(10), '\\n')}\n")
-    with open(os.path.join(rep_out, "rejected_broken_vars.tsv"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("where\tenglish\tjapanese\n")
-        for w, e, j in REJECTED:
-            f.write("\t".join(x.replace("\n", "\\n").replace("\t", " ") for x in (w, e, j)) + "\n")
-    print(f"変数が壊れていて不採用にした訳: {len(REJECTED)} 件 (report/rejected_broken_vars.tsv)")
-
-    print("\n訳文カバー率:")
-    td = tt = 0
-    for n, d, t in report:
-        td += d
-        tt += t
-        print(f"  {n:<40} {d:>6} / {t:<6} ({(d * 100 // t) if t else 0}%)")
-    print(f"  {'合計':<40} {td:>6} / {tt:<6} ({td * 100 // tt}%)")
-    print(f"\n出力: {mod_out}")
+    build_lang_pack(a.game, a.pack_in, a.pack_out, a.pack_report, a.pack_ui_dict)
 
 
 if __name__ == "__main__":

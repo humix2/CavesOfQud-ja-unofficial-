@@ -53,19 +53,20 @@ v0.1.0（2026-12-20、ゲームのビルド 2.0.213.26）の時点で、22,145 �
 
 ## このリポジトリの中身
 
-DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入りました。翻訳は XML で渡します。このリポジトリでは、その仕組みを使う日本語言語パック **QudJP Lang** を主に作っています。
+DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入りました。翻訳は XML で渡します。このリポジトリは、その仕組みを使う日本語言語パック **QudJP Lang** と、それを作る道具です。訳はすべて自作で、ほかの MOD は要りません。
 
-| 版 | 対象 | 状態 | 場所 |
-|---|---|---|---|
-| **QudJP Lang** | DLC Diaspora 以降のブランチ | **主力・作業中** | [QudJPLang/](QudJPLang/)、[deploy.ps1](deploy.ps1)、[tools/](tools/) |
-| QudJP Lite | 通常版（多言語対応のないビルド） | 保守のみ | [legacy/](legacy/) |
-| QudJA | 旧 `lang-experimental` ブランチ | 終了（記録用） | [legacy/](legacy/) |
+| 場所 | 中身 |
+|---|---|
+| [QudJPLang/](QudJPLang/) | MOD 本体（C# と、手で書いた XML） |
+| [tools/](tools/) | 訳のデータと、XML を作るスクリプト |
+| [docs/](docs/) | 訳の文体・用語集、導入方法 |
+| [deploy.ps1](deploy.ps1) / [release.ps1](release.ps1) | 組み立てて Mods フォルダに置く / Release 用の zip を作る |
 
-QudJP Lang の訳はすべて自作で、ほかの MOD は要りません（2026-12-20 から）。通常版用の QudJP Lite だけは、今もワークショップの日本語化 MOD「QudJP」（MIT License）の翻訳データを使います。
+対象は Diaspora 以降のビルドだけです。通常版用の QudJP Lite と、旧 `lang-experimental` 用の QudJA は終了しました。最後の状態はタグ [`legacy-final`](https://github.com/humix2/CavesOfQud-ja-unofficial-/tree/legacy-final/legacy) に残しています。
 
 ---
 
-## QudJP Lang（DLC 版・日本語言語パック）
+## 作り方と仕組み
 
 ### 自分で組み立てる
 
@@ -78,7 +79,7 @@ QudJP Lang の訳はすべて自作で、ほかの MOD は要りません（2026
 
    - 出力を `| Select-Object` などで途中で切らないでください。スクリプトごと止まります
    - .NET SDK（`dotnet`）があれば、配置の前に C# のコンパイル確認をします（[tools/compile-check/](tools/compile-check/)）。エラーがあれば配置しません
-2. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする（「QudJP Lite」「QudJP」は無効）
+2. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする（ほかの日本語化 MOD は無効）
 3. メインメニューの **Language** で「日本語」を選ぶ
 
 訳を直したら `./deploy.ps1` を再実行して、ゲームを再起動すると反映されます。
@@ -102,9 +103,9 @@ QudJP Lang の訳はすべて自作で、ほかの MOD は要りません（2026
 | DLC で増えたデータ | DLC 側のデータ（`StreamingAssets/DLC/Diaspora`）には雛形がありません。build_ja.py の `make_dlc_examples` が、Base の雛形から「どのタグのどの属性を訳すか」を読み取り、DLC の XML から雛形もどき（`tools/report/dlc-examples/DLC.<フォルダ>.<ファイル>.example.xml`）を作ります。訳は [tools/data/DLC.tsv](tools/data/DLC.tsv) の手訳で埋めます。雛形に乗らないもの（遺伝型の説明文・移動手段・スキル）は [QudJPLang/Localization/](QudJPLang/Localization/) に手訳の XML を置きます（例: [Skills.Diaspora.ja.xml](QudJPLang/Localization/Skills.Diaspora.ja.xml)、[Strings.Diaspora.ja.xml](QudJPLang/Localization/Strings.Diaspora.ja.xml)）。同じ名前の手訳 XML があれば、生成したものより優先します |
 | クエストの経験値 | 訳の XML を読むとクエストの定義が読み直され、経験値などが消えます。[tools/fix_quests_xml.py](tools/fix_quests_xml.py) が、元の Quests.xml から訳さない属性を `Quests.ja.xml` に写します |
 | アビリティ欄の能力名 | [QudJPLang/AbilityNamePatch.cs](QudJPLang/AbilityNamePatch.cs)。セーブに英語で保存された能力名を、表示のときだけ UI 辞書で訳します |
-| 本の折り返し | [QudJPLang/BookWrap.cs](QudJPLang/BookWrap.cs)。ゲームは本の文章を空白でしか折り返さないので、日本語を含む段落にだけ、ページを作る前に 1 行の文字数で改行を入れます（QudJP Lite から移植） |
+| 本の折り返し | [QudJPLang/BookWrap.cs](QudJPLang/BookWrap.cs)。ゲームは本の文章を空白でしか折り返さないので、日本語を含む段落にだけ、ページを作る前に 1 行の文字数で改行を入れます |
 | マップに浮かぶ文字 | [QudJPLang/MapTextJa.cs](QudJPLang/MapTextJa.cs)。叫び声やダメージ表示など、マップ上に浮かぶ文字を日本語フォントで出します |
-| 取りこぼし対策 | [QudJPLang/Fallback.cs](QudJPLang/Fallback.cs)。多言語対応を通らずコードで英語のまま組み立てられる文（行動のメッセージ・メニュー・ポップアップ・防具の耐性の行など）を、表示の直前に UI 辞書・メッセージのパターン（Data/ui-*.tsv）で訳します。QudJP Lite から移植したものです |
+| 取りこぼし対策 | [QudJPLang/Fallback.cs](QudJPLang/Fallback.cs)。多言語対応を通らずコードで英語のまま組み立てられる文（行動のメッセージ・メニュー・ポップアップ・防具の耐性の行など）を、表示の直前に UI 辞書・メッセージのパターン（Data/ui-*.tsv）で訳します |
 | コードの中の文（メニュー・メッセージ・ポップアップなど） | 文字列テーブル `Strings.ja.xml` を生成します（下記） |
 
 #### 文字列テーブル（Strings.ja.xml）
@@ -112,7 +113,7 @@ QudJP Lang の訳はすべて自作で、ほかの MOD は要りません（2026
 ゲームのコードの中の英文は、文字列テーブルで訳します。訳す対象は、ゲームに入っている雛形 `StreamingAssets/Base/ExampleLanguage/Strings*.example.xml` の約5,400件です。[tools/build_strings_ja.py](tools/build_strings_ja.py) が、雛形の ID（英文）を次の順で引いて訳を埋めます。
 
 1. [tools/strings/strings-ja-*.tsv](tools/strings/)：手訳（最優先）
-2. [tools/overrides/*.xml](tools/overrides/)：旧 QudJA で作った訳
+2. [tools/overrides/*.xml](tools/overrides/)：早い時期に作った訳
 3. UI 辞書：[tools/ui-overrides.tsv](tools/ui-overrides.tsv) と `tools/ui-dict-*.tsv`。数値・変数入りの文は、[tools/ui-templates*.tsv](tools/ui-templates.tsv) の型や [tools/ui-messages.tsv](tools/ui-messages.tsv) のパターンでも引きます
 
 どれにもない文は英語のまま残り、[tools/strings/untranslated.tsv](tools/strings/untranslated.tsv) に一覧が出ます（配置のたびに作り直されます）。
@@ -126,7 +127,7 @@ QudJP Lang の訳はすべて自作で、ほかの MOD は要りません（2026
 | `tools/strings/strings-ja-NN.tsv` | 文字列テーブルの手訳。`untranslated.tsv` の行をコピーして訳を書く | `英語の ID<TAB>訳`（改行は `\n`）。変数 `=...=` と色指定 `{{W|...}}` は原文のまま残す |
 | `tools/conv/*.txt` | 会話の自作訳 | `### 会話ID \| 場所` / `> 英語原文` / 訳 |
 | [tools/terms.tsv](tools/terms.tsv) | 全訳文の一括置換（訳語の統一） | `置換前<TAB>置換後` |
-| [tools/ui-overrides.tsv](tools/ui-overrides.tsv) | UI 辞書の上書き（Lite と共用） | `英語<TAB>訳` |
+| [tools/ui-overrides.tsv](tools/ui-overrides.tsv) | UI 辞書の上書き（最優先） | `英語<TAB>訳` |
 | `tools/data/<名前>.tsv` | データの手訳。`<名前>` は雛形のファイル名（`Books`・`Liquids`・`Manual` など）、DLC 分は `DLC` | `英語<TAB>訳`（改行は `\n`）。▶ と前後の空白を無視して引く |
 
 訳の文体・用語集は [docs/translation-style.md](docs/translation-style.md) にあります。チュートリアルは「です・ます」、メッセージログは「だ・である」です。
@@ -152,27 +153,6 @@ python tools/check_strings_ja.py "<Mods>\QudJPLang\Localization\Strings.ja.xml" 
 
 ---
 
-## legacy/（通常版用・旧版）
-
-DLC 版の言語パックに直接関わらないものは [legacy/](legacy/) に移しました。
-
-| 場所 | 内容 |
-|---|---|
-| [legacy/QudJPLite/](legacy/QudJPLite/)、[legacy/deploy-lite.ps1](legacy/deploy-lite.ps1) | **QudJP Lite**：多言語対応のない通常版用の日本語化 MOD。Harmony で UI の文字列を差し替えます。DLC 版でもコンパイルは通りますが、DLC 版では QudJP Lang を使ってください |
-| [legacy/tools/](legacy/tools/) | Lite 専用の訳データ（名前の部品 `name-words.tsv`、料理 `cooking-words.tsv`、会話のコード `conv-code.tsv`）と、QudJA の生成スクリプト |
-| [legacy/compile-check/](legacy/compile-check/) | Lite のコンパイル確認用プロジェクト |
-| [legacy/QudJA/](legacy/QudJA/)、[legacy/deploy-qudja.ps1](legacy/deploy-qudja.ps1) | **QudJA**：旧 `lang-experimental` ブランチ用の言語パック（終了。訳は tools/overrides に引き継ぎ） |
-
-### QudJP Lite の使い方（通常版）
-
-1. QudJP（3718988020）をサブスクライブし、ゲーム内では無効にする（翻訳データの取得元。サブスクライブをやめると Lite は作り直せません）
-2. `./legacy/deploy-lite.ps1` を実行する（Steam の場所が違うときは `-QudJPPath` と `-GamePath` で指定）
-3. Mods 画面で「QudJP Lite」を有効にして再起動する（QudJP Lang は無効）
-
-Lite は、共用の訳データ（`tools/conv`、`tools/ui-*.tsv`、`tools/terms.tsv`）をリポジトリ直下の tools から読みます。表示のたびに走る処理は、辞書引きと、覚えておいた結果の再利用だけです。正規表現は、メッセージやポップアップが出る瞬間に1回だけ使います。
-
----
-
 ## 手元にだけ置くもの
 
 ゲーム本体のデータを含むため、次のものはリポジトリに入れていません（.gitignore 済み）。
@@ -181,7 +161,7 @@ Lite は、共用の訳データ（`tools/conv`、`tools/ui-*.tsv`、`tools/term
 |---|---|
 | `reference/` | 公式の見本（ExampleLanguage）や会話の英語原文のコピー |
 | `snapshots/` | 生成済みの MOD 一式など |
-| `dist/` | release.ps1 で作る導入用の zip、legacy/tools/build_ja.py の出力 |
+| `dist/` | release.ps1 で作る導入用の zip |
 | `jp-localization-skill/` | 他から持ってきた翻訳用の skill |
 
 ---
@@ -190,6 +170,6 @@ Lite は、共用の訳データ（`tools/conv`、`tools/ui-*.tsv`、`tools/term
 
 - このリポジトリで自作したコードと訳文は [MIT License](LICENSE)（© 2026 humix2）です。著作権表示とライセンス文を残せば、改変や再配布は自由です
 - **ゲームの英語原文・固有名・設定は MIT License の対象外です。** 権利は Freehold Games にあります。`tools/conv`・`tools/data` などに入っている英語原文は、訳と対応させるための見出しです。開発側が翻訳者向けに公開している [example language](https://github.com/gnarf/caves-of-qud-example-language) と、[公式 Wiki の翻訳の手引き](https://wiki.cavesofqud.com/wiki/Localization:Overview)の仕組みに沿って使っています（DLC の原文は example language に含まれていません）
-- QudJP Lite は、QudJP（Steam ワークショップ 3718988020、MIT License、© ToaruPen & Contributors）の翻訳データを使います。配置時に `LICENSE-QudJP.txt` を同梱します。QudJP Lang も 2026-12-19 までは同じデータを使っていました
+- 2026-12-19 までの QudJP Lang と、タグ `legacy-final` の QudJP Lite は、QudJP（Steam ワークショップ 3718988020、MIT License、© ToaruPen & Contributors）の翻訳データを使っていました。今の版には含まれていません
 - [QudJPLang/MapTextJa.cs](QudJPLang/MapTextJa.cs)の考え方（浮かぶ文字のフォントの差し替え、タイル文字の粒子の出し直し）は、「ケイブス・オブ・クアド 日本語化パッチ」（髭匠さん、MIT License）を参考にしました。コードは書き直したもので、訳文は使っていません
 - Caves of Qud は Freehold Games, LLC の作品です。このリポジトリは非公式の個人プロジェクトで、Freehold Games とは関係ありません

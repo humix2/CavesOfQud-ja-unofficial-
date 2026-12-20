@@ -1,6 +1,6 @@
 """
 訳語の一括置換。tools/terms.tsv の「置換前<TAB>置換後」を、指定フォルダ以下の .xml と .tsv すべてに適用する。
-QudJP の訳と自作訳で呼び名をそろえるために、配置の最後に実行する。
+呼び名のゆれをそろえるために、配置の最後に実行する。
 
 使い方: python -I tools/term_replace.py <tools/terms.tsv> <Localization フォルダ>
 """

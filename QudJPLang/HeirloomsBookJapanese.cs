@@ -10,7 +10,7 @@ namespace QudJPLang
     // 本「家宝目録（Heirlooms of Qud）」。派閥ごとの好みの品を点線でつないだ一覧の本で、
     // 文がコードに直に書かれている（HeirloomsBook.GetContents）ので文字列テーブルでは訳せない。
     // ゲームは半角の文字数で点線の長さを決めるので、日本語の名前が入ると行がはみ出す。
-    // 本を作るときに、文を差し替え、見た目の幅で点線を引き直す（旧 QudJPLite から移植）。
+    // 本を作るときに、文を差し替え、見た目の幅で点線を引き直す。
     [HarmonyPatch(typeof(HeirloomsBook), nameof(HeirloomsBook.GetContents))]
     public static class HeirloomsBookPatch
     {

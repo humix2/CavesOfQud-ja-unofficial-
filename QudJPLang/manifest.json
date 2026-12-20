@@ -1,7 +1,7 @@
 {
   "Id": "QudJPLang",
   "Title": "QudJP Lang (日本語言語パック・DLC 版)",
-  "Description": "DLC Diaspora 以降のゲーム本体の多言語対応を使う日本語言語パック。メインメニューの Language で「日本語」を選ぶと有効になる。Windows の日本語フォントを登録し、訳はすべて自作。通常版では QudJP Lite を使うこと（同時に有効にしない）。",
+  "Description": "DLC Diaspora 以降のゲーム本体の多言語対応を使う日本語言語パック。メインメニューの Language で「日本語」を選ぶと有効になる。Windows の日本語フォントを登録し、訳はすべて自作。ほかの日本語化 MOD とは同時に有効にしないこと。",
   "Author": "humix2",
   "Version": "0.1.0",
   "LoadAfter": ["Diaspora"],

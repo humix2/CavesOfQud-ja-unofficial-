@@ -6,7 +6,7 @@ using XRL.UI;
 
 namespace QudJPLang
 {
-    // 本の日本語を折り返す（QudJP Lite の BookWrap.cs から移植）。
+    // 本の日本語を折り返す。
     //
     // 原因: ゲームは本の文章を「空白で区切った単語」単位で折り返す（BookPage と BookUI.AutoformatPages）。
     // 日本語には空白がないので段落が丸ごと1行になり、本の画面で左右にはみ出して切れる。
