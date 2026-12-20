@@ -1,0 +1,161 @@
+### OmonporchBarathrumites | node:Start#0 | text#0
+> Live and drink.~
+> What is it?~
+> Live and drink, =player.formalAddressTerm=.
+生きて飲め。~
+どうした？~
+生きて飲め、友よ。
+
+### OmonporchBarathrumites | node:Start#0 / choice:>Spindle#0 | direct
+> Why did you come to Omonporch?
+なぜオモンポーチに？
+
+### OmonporchBarathrumites | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### OmonporchBarathrumites | node:Spindle#0 | text#0
+> To make preparations, =player.formalAddressTerm=. Barathrum instructed us here after you secured the grounds.
+支度のためだよ。あんたがここを押さえたあと、バラサラムに言われて来たんだ。
+
+### OmonporchBarathrumites | node:Spindle#0 / choice:>End#0 | direct
+> Live and drink, friend.
+生きて飲め、友よ。
+
+### Asphodel | node:Start#0 | text#0
+> Welcome to Omonporch, traveler. Enjoy your visit to my earldom. Feast your eyes upon my tall and glorious Spindle. Take in the scent of roasted musa.
+ようこそオモンポーチへ、旅のお方。わが伯爵領を存分に楽しんでいきたまえ。そびえ立つ麗しきわがスピンドルをとくと眺め、焼きバナナの香りを胸いっぱいに吸うがよい。
+
+### Asphodel | node:Start#0 / choice:WhyYours#0 | direct
+> Are you truly the Earl of Omonporch?
+あなたは本当にオモンポーチ伯なのか？
+
+### Asphodel | node:Start#0 / choice:NeedThisLand#0 | direct
+> Earl Asphodel, the Barathrumites request your permission to lease control of the Spindle. Their inquiries into the past have led them here.
+アスフォデル伯、バラサラム派がスピンドルの管理を借り受けたいと願っている。過去を調べるうちに、ここへ行き着いたそうだ。
+
+### Asphodel | node:Start#0 / choice:ByeAsphodel#0 | direct
+> Live and drink, Earl.
+生きて飲め、伯爵。
+
+### Asphodel | node:Yours#0 | text#0
+> Indubitably, for I've proclaimed it so! There was no Earl to tell me otherwise.
+疑う余地なし。私がそう宣言したのだからな！ 異を唱える伯爵など、ほかにいなかったのだよ。
+
+### Asphodel | node:Lease#0 | text#0
+> Lease control of my Spindle, you say? Well, well... That's a colossal request. There's no simple price I can assign to such a thing. Were I to grant such a request, you would owe me a great debt. You and several of your allies.
+わがスピンドルの管理を借りたい、と？ これはこれは……とてつもない頼みだ。そんなものに、簡単に値などつけられん。聞き入れるとなれば、君には大きな借りができる。君にも、君の仲間たちにもな。
+
+### Asphodel | node:Lease#0 / choice:>Council#0 | direct
+> So you say. How can I appease you?
+なるほど。どうすれば納得してもらえる？
+
+### Asphodel | node:Council#0 | text#0
+> I will convene a council. The First Council of Omonporch. Send word to four of your allied factions. Have them send delegates. Together, perhaps, you can appease me.
+会議を開こう。第一回オモンポーチ会議だ。君と親しい勢力を四つ選んで知らせ、代表を送らせたまえ。皆でかかれば、あるいは私を満足させられるかもしれん。
+
+### Asphodel | node:Council#0 / choice:>Loved#0 | text#0
+> Hear me, Asphodel. I am a dear friend to the Consortium. I ask that you reconsider.
+聞いてくれ、アスフォデル。私はコンソーシアムの親しい友だ。考え直してもらえないか。
+
+### Asphodel | node:Council#0 / choice:>End#0 | text#0
+> Convene the council, then. I am willing.
+では、会議を開いてくれ。受けて立とう。
+
+### Asphodel | node:Council#0 / choice:>End#1 | direct
+> Not today, Asphodel. Live and drink.
+今日はやめておく、アスフォデル。生きて飲め。
+
+### Asphodel | node:Loved#0 | text#0
+> Oh... oh! It's you! You are a dear friend, indeed. Of course, of course! You and your bear friends are most welcome to my Spindle.
+おや……おお！ 君だったか！ まことに親しき友ではないか。もちろん、もちろんだとも！ 君も君の熊の友人たちも、わがスピンドルに大歓迎だ。
+
+### Asphodel | node:Loved#0 / choice:>End#0 | direct
+> You are kind, Earl Asphodel. You have my thanks.
+ご親切に、アスフォデル伯。感謝する。
+
+### Asphodel | node:Start#1 | text#0
+> Greetings, my viceroy. Sit your rump on a cushion or lie your long back on a kline. Soak in the natural light.
+ごきげんよう、わが副王。クッションに尻を落ち着けるもよし、寝椅子に長々と背を伸ばすもよし。陽の光をたっぷり浴びたまえ。
+
+### Asphodel | node:Start#1 / choice:>Viceroy#0 | direct
+> Viceroy?
+副王？
+
+### Asphodel | node:Start#1 / choice:>End#0 | direct
+> Live and drink, Earl.
+生きて飲め、伯爵。
+
+### Asphodel | node:Viceroy#0 | text#0
+> That's right. I've leased your friends the Spindlegrounds and appointed you viceroy to oversee their operation.
+>
+> Welcome to court, asphodelyte. You serve at my pleasure.
+そのとおり。君の友人たちにスピンドルの敷地を貸し、その運営を見張る副王に君を任じたのだ。
+
+宮廷へようこそ、アスフォデライト。君の役目は、私の気の向くままに仕えることだ。
+
+### Asphodel | node:Viceroy#0 / choice:>End#0 | direct
+> Live and drink, Earl.
+生きて飲め、伯爵。
+
+### AsphodelArrived | node:Start#0 | text#0
+> Are you ready to begin negotiations?
+交渉を始める用意はいいかね？
+
+### AsphodelArrived | node:Start#0 / choice:>End#0 | text#0
+> Yes.
+いい。
+
+### AsphodelArrived | node:Start#0 / choice:>End#1 | direct
+> Not yet.
+まだだ。
+
+### AsphodelChaos | node:Start#0 | text#0
+> That was awful!
+ひどいありさまだったぞ！
+
+### AsphodelChaos | node:Start#0 / choice:>End#0 | direct
+> I am a servant of chaos. Live and drink.
+私は混沌に仕える者だ。生きて飲め。
+
+### AsphodelDone | node:Start#0 | text#0
+> Your friends may lease the Spindle, as we agreed.
+約束どおり、君の友人たちにスピンドルを貸そう。
+
+### AsphodelDone | node:Start#0 / choice:>End#0 | direct
+> Live and drink, Earl.
+生きて飲め、伯爵。
+
+### AsphodelWaiting | node:Start#0 | text#0
+> Delegates from your allied factions are on their way.
+君と親しい勢力の代表たちが、こちらへ向かっている。
+
+### AsphodelWaiting | node:Start#0 / choice:>End#0 | direct
+> Live and drink, Earl.
+生きて飲め、伯爵。
+
+### PhinaeHoshaiah | node:Start#0 | text#0
+> Kneel before the Rock, =player.offspringTerm=.~
+> As the flaming sun warms the empty void, so the Rock warms us.~
+> Be here, and be granted.
+岩の前にひざまずきなさい、子よ。~
+燃える太陽が虚ろな闇を温めるように、岩は私たちを温めてくださる。~
+ここに在りなさい。そうすれば与えられる。
+
+### PhinaeHoshaiah | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### TemplarDomesticant | node:Start#0 | text#0
+> Did I do well, Newfather?~
+> Newfather! Look!~
+> Are you proud, Newfather?~
+> Newfather!
+うまくできましたか、新しい父上？~
+新しい父上！ 見て！~
+誇らしいですか、新しい父上？~
+新しい父上！
+
+### TemplarDomesticant | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
