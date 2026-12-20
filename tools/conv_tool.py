@@ -26,7 +26,13 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
-CONTAINERS = ("conversation", "node", "choice", "start")
+# <part> の中に選択肢や文を書いた所がある（KithAndKinCircumstance など）。ゲームは part の Name を文脈に入れる
+CONTAINERS = ("conversation", "node", "choice", "start", "part")
+
+
+def conv_id(c):
+    """会話の ID。Name で書いた会話もある（<conversation Name="Nephilim">）"""
+    return c.get("ID") or c.get("Name") or ""
 
 
 def norm(s):
@@ -46,6 +52,8 @@ def label(el):
         return f"{el.tag}:>{el.get('GotoID')}"
     if el.get("Target"):
         return f"{el.tag}:@{el.get('Target')}"
+    if el.tag == "part" and el.get("Name"):
+        return f"part:{el.get('Name')}"
     return f"{el.tag}:"
 
 
@@ -72,7 +80,7 @@ def units(root):
     # 同じ ID の会話が複数あるとき（BaseConversation など）は、2つ目以降を「ID#n」で区別する
     seen_conv = {}
     for c in root.iter("conversation"):
-        cid = c.get("ID") or ""
+        cid = conv_id(c)
         n = seen_conv.get(cid, 0)
         seen_conv[cid] = n + 1
         walk(c, cid if n == 0 else f"{cid}#{n}", [])
@@ -133,7 +141,7 @@ def ensure(root, broot, key):
     ci = int(cn or 0)
 
     def convs_of(r):
-        return [c for c in r.iter("conversation") if (c.get("ID") or "") == cid]
+        return [c for c in r.iter("conversation") if conv_id(c) == cid]
 
     bconvs = convs_of(broot)
     convs = convs_of(root)

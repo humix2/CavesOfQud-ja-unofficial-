@@ -312,7 +312,7 @@
 
 ### Thah | node:LandingPadsCommentary#0 / choice:YdFreehold#0 | direct
 > The Yd Freehold agreed to accept the slynth as their own.
-イド・フリーホールドが、スリンスを仲間として受け入れると言ってくれた。
+イド自由領が、スリンスを仲間として受け入れると言ってくれた。
 
 ### Thah | node:LandingPadsCommentary#0 / choice:Hindren#0 | direct
 > The village of Bey Lah has agreed to accept the slynth as their own.
@@ -418,9 +418,9 @@
 > After some discussion and deliberation, we have come to consensus: the slynth shall join the Yd Freehold, remaining in the reef where our cradle lies but mingling among other sapient creatures to learn their ways and teach what we know.
 >
 > Our emigration party departs for the Freehold in the morning.
-話し合いと熟慮を重ねて、みんなの意見がまとまりました。スリンスはイド・フリーホールドに加わります。ゆりかごのある礁に留まりながら、ほかの知性ある生き物たちと交わって、その生き方を学び、私たちの知っていることを教えるのです。
+話し合いと熟慮を重ねて、みんなの意見がまとまりました。スリンスはイド自由領に加わります。ゆりかごのある礁に留まりながら、ほかの知性ある生き物たちと交わって、その生き方を学び、私たちの知っていることを教えるのです。
 
-移住の一行は、朝にフリーホールドへ発ちます。
+移住の一行は、朝に自由領へ発ちます。
 
 ### Thah | node:SlynthDecision#0 | text#8
 > After some discussion and deliberation, we have come to consensus: Bey Lah shall be the new home of the slynth. There is a familiarity to this tucked-away village, newly greeting the world; this is our gentle emergence from obscurity, and one not undertaken alone.
@@ -550,7 +550,7 @@
 > Yes, I've decided to stay. I don't disbelieve that the Yd Freehold is as safe as you say, but the fears instilled in me when I first learned to read as a fresh sprout haunt me even now. Perhaps in time I will visit, but in the meantime I can look after the cradle, as someone ought to do.
 >
 > The hydropon is even less a village now, but you're welcome to rest here whenever you like.
-ええ、残ることにしたんです。イド・フリーホールドがあなたの言うとおり安全だというのを、疑っているわけではありません。でも、芽を出したばかりのころ、字を覚えたときに植えつけられた恐怖が、今でも離れないんです。いつか訪ねるかもしれませんが、それまでは、誰かがすべきように、私がゆりかごを見守ります。
+ええ、残ることにしたんです。イド自由領があなたの言うとおり安全だというのを、疑っているわけではありません。でも、芽を出したばかりのころ、字を覚えたときに植えつけられた恐怖が、今でも離れないんです。いつか訪ねるかもしれませんが、それまでは、誰かがすべきように、私がゆりかごを見守ります。
 
 ハイドロポンは前よりもっと村らしくなくなりましたが、いつでも休みに来てくださいね。
 

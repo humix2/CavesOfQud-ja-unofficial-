@@ -1109,3 +1109,11 @@
 ### Neelahind | Node:Eskhind is dead.#0 / choice:>No. I'm sorry.#1 | direct
 > No. I'm sorry.
 いや。すまない。
+
+### Neelahind | node:KithAndKinCircumstance#0 / part:KithAndKinCircumstance#0 / choice:>KithAndKinMotive#0 | direct
+> I discovered a patch of watervine stained red with blood, a sign of recent violence.
+血で赤く染まったウォーターヴァインの茂みを見つけた。最近、暴力があったしるしだ。
+
+### Neelahind | node:KithAndKinMotive#0 / part:KithAndKinMotive#0 / choice:>KithAndKinAccusation#0 | direct
+> I discovered a patch of watervine stained red with blood, a sign of recent violence.
+血で赤く染まったウォーターヴァインの茂みを見つけた。最近、暴力があったしるしだ。

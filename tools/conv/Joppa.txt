@@ -662,7 +662,7 @@
 > Now, to screw the nut on the bolt with an explanation! I'm on the cusp, you see. A grand discovery. The Weirdwire Conduit is near assembled, and once it is, we'll be able to chat with anyone... in instant time! from here to the Yd Freehold. But before I can finish, I need wire. As much as you can find... at least two hundred feet. You should be able to scavenge it from the rust wells.
 {{emote|*アーギヴが両方の眉を上げる。*}}
 
-さて、ボルトにナットを締めるように、きっちり説明してやろう！ わしは今、大発見の一歩手前にいるんだ。奇線導管がもうすぐ組み上がる。完成すれば、誰とでも話ができるようになる……一瞬でな！ ここからイド・フリーホールドまでだ。だが仕上げるには電線がいる。見つけられるだけ……少なくとも二百フィートだ。錆の井戸を漁れば集められるはずだ。
+さて、ボルトにナットを締めるように、きっちり説明してやろう！ わしは今、大発見の一歩手前にいるんだ。奇線導管がもうすぐ組み上がる。完成すれば、誰とでも話ができるようになる……一瞬でな！ ここからイド自由領までだ。だが仕上げるには電線がいる。見つけられるだけ……少なくとも二百フィートだ。錆の井戸を漁れば集められるはずだ。
 
 ### Argyve | node:Weirdwire#0 / choice:>End#0 | direct
 > I'll fetch you your wire.

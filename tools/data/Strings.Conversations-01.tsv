@@ -84,7 +84,7 @@ Mak.Croak.Text	{{emote|*グルルッ*}}
 Krka.Apothecary.Apothecary2Choice.Text	ああ、薬屋だ。それが何か知っているか？
 Krka.Freehold.Freehold2Choice.Text	ただ……いいところ？
 Thah.LandingPadsCommentary.ThahDynamicCommentary	以前読んだ歴史書に、=village.name=のことが書いてありました。=village.sacred=をあがめ、同じくらい=village.profane=を忌み嫌っていると。\n\nその、私の同胞は=village.activity=の暮らしを受け入れるでしょうか？ みんなと相談してみます。
-Thah.LandingPadsCommentary.ThahDynamicCommentary.Dynamic.Text	=village.name=の村が、スリンスを仲間として受け入れることに同意しました。
+Thah.LandingPadsCommentary.ThahDynamicCommentary.Dynamic.Text	=village.name=の村が、スリンスを仲間として受け入れると言ってくれた。
 SlynthSettler.Start2.Text.Text8	ああ、お客さん、いいね。
 DynamicVillageMayor.Welcome.Text	=village.name=の村へようこそ、旅の方。
 DynamicVillageMayor.SlynthRequest.Text	そうなのかい？ =village.name=がそのスリンスたちを受け入れて、私たちと一緒に=village.activity=に加わらせてくれるか、ということだね。
