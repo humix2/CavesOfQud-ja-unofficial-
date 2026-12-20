@@ -1,6 +1,27 @@
-# Caves of Qud 日本語化（非公式・個人用）
+# Caves of Qud 日本語化（非公式）
 
-Caves of Qud を日本語で遊ぶための個人用 MOD とツール一式です。
+Caves of Qud を日本語で遊ぶための MOD「QudJP Lang」と、それを作るツール一式です。個人で作っている非公式のものです。
+
+## 導入方法（遊ぶ人向け）
+
+**必要なもの:** Windows 版の Caves of Qud（DLC「Diaspora」以降の、メインメニューに **Language** があるビルド）。ほかの日本語化 MOD は要りません。
+
+1. [Releases](https://github.com/humix2/CavesOfQud-ja-unofficial-/releases) から `QudJPLang-v○○.zip` をダウンロードして展開する
+2. ゲームを終了し、エクスプローラーのアドレス欄に `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud` を貼り付けて開く
+3. `QudJPLang` フォルダを丸ごと `Mods` フォルダの中に置く（`Mods` が無ければ作る。`Mods\QudJPLang\manifest.json` がある形になれば正解）
+4. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする（ほかの日本語化 MOD は無効にする）
+5. メインメニューの **Language** で「日本語」を選ぶ
+
+- **更新するとき:** 古い `QudJPLang` フォルダを消してから、新しいものを置いてください。上書きだと古いファイルが残ります
+- **やめるとき:** Language を英語に戻し、`QudJPLang` フォルダを消してください
+- **英語のままのところ:** 村のクエストの依頼文、三人称の代名詞などは英語のままです。`QUIT` など、確認のために打ち込む言葉もわざと英語のままにしています
+- **途中のセーブで使うとき:** 村や歴史の文は世界を作るときに決まるので、新しく始めたゲームから日本語になります
+
+ここから下は、訳を直したり自分で組み立てたりする人向けの説明です。
+
+---
+
+## このリポジトリの中身
 
 DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入りました。翻訳は XML で渡します。このリポジトリでは、その仕組みを使う日本語言語パック **QudJP Lang** を主に作っています。
 
@@ -16,7 +37,7 @@ QudJP Lang の訳はすべて自作で、ほかの MOD は要りません（2026
 
 ## QudJP Lang（DLC 版・日本語言語パック）
 
-### 使い方
+### 自分で組み立てる
 
 1. PowerShell で `./deploy.ps1` を実行する（Python 3 が必要）
    - ゲームのインストール先が既定と違う場合は、引数で指定します
@@ -31,6 +52,10 @@ QudJP Lang の訳はすべて自作で、ほかの MOD は要りません（2026
 3. メインメニューの **Language** で「日本語」を選ぶ
 
 訳を直したら `./deploy.ps1` を再実行して、ゲームを再起動すると反映されます。
+
+### Release 用の zip を作る
+
+`QudJPLang/manifest.json` の `Version` を上げてから `./release.ps1` を実行すると、`dist/QudJPLang-v<版>.zip` ができます。中身は `QudJPLang` フォルダと [導入方法.txt](docs/導入方法.txt) です。これを GitHub の Release に `v<版>` のタグで添付します。ゲームの配置は変わりません。
 
 ### 仕組み
 
@@ -89,7 +114,7 @@ python tools/check_strings_ja.py "<Mods>\QudJPLang\Localization\Strings.ja.xml" 
 python tools/check_strings_ja.py "<Mods>\QudJPLang\Localization\Strings.ja.xml" --short  # 短い UI 文の一覧（文脈なしで誤訳しやすい）
 ```
 
-### 現在の状況と制約（2026-12 時点、ビルド 2.0.213.19）
+### 現在の状況と制約（2026-12 時点、ビルド 2.0.213.26）
 
 - 文字列テーブルは約5,660件中、約5,570件が訳済みです。データ（アイテム・クリーチャー・書物・DLC など）は約16,500件中、約15,000件が訳済みです。残りの多くは、スルタンの歴史文（`=spice:...=` が英語の語句を差し込む）と、英語の文法に渡す動詞・冠詞・識別名で、わざと訳していません
 - **プレイヤー以外の代名詞は英語のまま**：he / she / it などはゲームの雛形に訳す場所がありません。訳文では代名詞の変数を使わずに書きます
@@ -126,7 +151,7 @@ Lite は、共用の訳データ（`tools/conv`、`tools/ui-*.tsv`、`tools/term
 |---|---|
 | `reference/` | 公式の見本（ExampleLanguage）や会話の英語原文のコピー |
 | `snapshots/` | 生成済みの MOD 一式など |
-| `dist/` | legacy/tools/build_ja.py の出力 |
+| `dist/` | release.ps1 で作る導入用の zip、legacy/tools/build_ja.py の出力 |
 | `jp-localization-skill/` | 他から持ってきた翻訳用の skill |
 
 ---

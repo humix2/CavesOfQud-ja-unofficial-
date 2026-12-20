@@ -1,0 +1,29 @@
+﻿QudJP Lang（Caves of Qud 非公式日本語化・DLC Diaspora 版）
+
+■ 必要なもの
+・Windows 版の Caves of Qud（DLC「Diaspora」以降の、メインメニューに Language があるビルド）
+・ほかの日本語化 MOD は要りません。入っている場合は、Mods 画面で無効にしてください
+
+■ 入れ方
+1. ゲームを終了する
+2. エクスプローラーのアドレス欄に次を貼り付けて開く
+     %USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud
+3. 中の Mods フォルダを開く（無ければ作る）
+4. この zip の QudJPLang フォルダを、丸ごと Mods の中に置く
+     Mods\QudJPLang\manifest.json がある形になれば正解です
+5. ゲームを起動し、Mods 画面で「QudJP Lang」を有効にする
+6. メインメニューの Language で「日本語」を選ぶ
+
+■ 更新
+Mods の中の古い QudJPLang フォルダを消してから、新しいものを置いてください（上書きだと古いファイルが残ります）。
+
+■ やめるとき
+Language を英語に戻し、Mods の中の QudJPLang フォルダを消してください。
+
+■ 知っておいてほしいこと
+・一部の文は英語のままです（村のクエストの依頼文、三人称の代名詞など）
+・村や歴史の文は世界を作るときに決まるので、新しく始めたゲームから日本語になります
+・QUIT など、確認のために打ち込む言葉は英語のままです
+
+このMODは非公式の個人制作で、Freehold Games とは関係ありません。
+https://github.com/humix2/CavesOfQud-ja-unofficial-
