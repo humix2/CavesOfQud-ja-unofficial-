@@ -1,0 +1,945 @@
+### Goek | node:Start#0 | text#0
+> Live and drink, friend. rrk come to the Yd, shared together. Feel safe and free as woodsmoke.
+生きて飲め、友よ。ルルク、イドに来た。みんなで分けあう。薪の煙のように、安全で自由、感じる。
+
+### Goek | node:Start#0 / choice:GoekGreetingsChoice#0 | direct
+> Greetings, Goek!
+やあ、ゴエク！
+
+### Goek | node:Start#0 / choice:GoekWhoChoice#0 | direct
+> Who are you?
+あなたは？
+
+### Goek | node:Start#0 / choice:GoekToweringChoice#0 | direct
+> You tower over every other frog I've seen. Are you svardym?
+今まで見たどのカエルよりも大きいな。スヴァーディムなのか？
+
+### Goek | node:Start#0 / choice:GoekPipesChoice#0 | direct
+> These shining pipes! What are they?
+この光る管！ これは何だ？
+
+### Goek | node:Start#0 / choice:GoekFreeholdChoice#0 | direct
+> What can you tell me about Yd?
+イドについて教えてくれないか？
+
+### Goek | node:Start#0 / choice:GoekEndChoice#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:SlynthRequest#0 | text#0
+> rrk knows of the glow-hats! Yd-friends see glimpses at night, about the reef.
+ルルク、光る帽子たち、知ってる！ イドの友だち、夜、礁のあたりでちらっと見る。
+
+### Goek | node:SlynthRequest#0 / choice:@SlynthRequestAccept#0 | direct
+> If you would have them, I ask that you grant them sanctuary.
+もし受け入れてくれるなら、彼らにここを安住の地として与えてほしい。
+
+### Goek | node:SlynthRequest#0 / choice:@SlynthRequestReject#0 | direct
+> If you would have them, I ask that you grant them sanctuary.
+もし受け入れてくれるなら、彼らにここを安住の地として与えてほしい。
+
+### Goek | node:SlynthRequestAccept#0 | text#0
+> Boon-friend asks a friend-boon, and what boon is friend! rrk welcome slynth to an Yd, be safe and free as woodsmoke.
+恵みの友が、友の恵みを頼む。友こそ、なんて恵み！ ルルク、スリンスをイドに歓迎。薪の煙のように、安全で自由に。
+
+### Goek | node:SlynthRequestAccept#0 / choice:@End#0 | direct
+> You have my thanks, Goek.
+感謝する、ゴエク。
+
+### Goek | node:SlynthArrived#0 | text#0
+> Greetings, =player.formalAddressTerm=! How arresting of the glow-hats arrival, much to do. rrk soothe Mak, Bep, Krka, look stores, still much slime and sweat to pool below rrk. Enjoy helpful toil!
+やあ、友よ！ 光る帽子たち、来た。目をみはる、することいっぱい。ルルク、マクとベプとクルカをなだめて、たくわえを見る。ルルクの下に、まだぬるぬると汗、いっぱいたまる。役に立つ骨折り、たのしい！
+
+### Goek | node:SlynthArrived#0 / choice:>Start#0 | direct
+> My thanks, Goek.
+感謝する、ゴエク。
+
+### Goek | node:SlynthSettled#0 | text#0
+> All is well, =name=! Trials make for overcoming, and done together.
+>
+> rrk can tell the sky dark and not know. Visit and witness! Glow-hats enliven the night, safe and free. Slynth-home is Yd.
+みんな元気、=name=！ 試練は乗りこえるためのもの。みんなで乗りこえた。
+
+ルルク、空が暗いのは分かる、でも知らない。来て、見て！ 光る帽子たち、夜をにぎやかにする。安全で、自由。スリンスの家は、イド。
+
+### Goek | node:SlynthSettled#0 / choice:>Start#0 | direct
+> My thanks again, Goek.
+重ねて感謝する、ゴエク。
+
+### Goek | node:Greetings#0 | text#0
+> {{emote|*reeeeeps joyfully*}}
+>
+> Greetings, =name=! Live and drink, friend.
+{{emote|*うれしそうにリーーーッと鳴く*}}
+
+やあ、=name=！ 生きて飲め、友よ。
+
+### Goek | node:Greetings#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:Who#0 | text#0
+> rrk is called by dwellers Goek. rrk is a dweller here, too, and before then, a builder of place. Goek, Geeub, Mak and Many Eyes build a new Yd in the reef, hundreds of years.
+ルルク、住人たちにゴエクと呼ばれる。ルルクもここの住人。その前は、ここを作った者。ゴエク、ギーブ、マク、それとメニー・アイズ、何百年かけて、礁に新しいイドを作った。
+
+### Goek | node:Who#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:Built#0 | text#0
+> rrk did before then, but rrk all build it now.
+前はルルクが作った。でも今は、ルルクたちみんなで作る。
+
+### Goek | node:Built#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:Towering#0 | text#0
+> rrk is svardym like the hatchling from the egg, but wound down the chute of years in hundreds, and grown so long and warty! rrk was a hatchling once, cries to think on it!
+ルルク、卵からかえった子と同じスヴァーディム。でも何百年も年の坂をすべり下りて、こんなに長く、いぼいぼになった！ ルルクも昔は子どもだった。思うと泣ける！
+
+### Goek | node:Towering#0 / choice:>Gyre#0 | direct
+> Aren't the svardym one of the Gyre plagues?
+スヴァーディムは、渦動の災いのひとつじゃなかったか？
+
+### Goek | node:Towering#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:Gyre#0 | text#0
+> Yes rrk was once, "plague" in the sky hundreds of years. Not so now. Longtime rrk, Geeub, Mak hide in the sponge and eat lice. When find Many Eyes, rrk and friends built the Yd. Joyful helping!
+そう、ルルク、昔はそうだった。何百年も空の「災い」。今はちがう。長いあいだ、ルルクとギーブとマク、海綿に隠れて、シラミ食べてた。メニー・アイズを見つけて、ルルクと友だち、イドを作った。たすけあい、たのしい！
+
+### Goek | node:Gyre#0 / choice:>OtherPlagues#0 | direct
+> Do you know anything of the other plagues?
+ほかの災いについて、何か知っているか？
+
+### Goek | node:Gyre#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:OtherPlagues#0 | text#0
+> Plagues bloom a thousand year then die back, shrink under the earth-sponge or move here and east. Vanta, girshling, rot die. rrk the hatchling once saw the Nephilim loom! rrk frightened and hid inside a sponge for thirty moons.
+災い、千年咲いて、それから枯れる。地の海綿の下に縮こまるか、ここや東へ移る。ヴァンタ、ギルシュリング、腐れ、死んだ。ルルク、子どものころ、ネフィリムがぬっと現れるの見た！ ルルク、こわくて、三十の月のあいだ海綿の中に隠れてた。
+
+### Goek | node:OtherPlagues#0 / choice:>OtherPlagues#0 | direct
+> Do you know anything of the other plagues?
+ほかの災いについて、何か知っているか？
+
+### Goek | node:OtherPlagues#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:Pipes#0 | text#0
+> Water and gas piped through the Yd to feed the plants, dwellers, and machines! Dwellers blew the glass in hues like the prism perch, to look pretty. Shared together. Joyful helping!
+水とガス、イドじゅうに管で通して、植物と住人と機械に届ける！ 住人たち、プリズムパーチみたいな色にガラスを吹いた。きれいに見えるように。みんなで分けあう。たすけあい、たのしい！
+
+### Goek | node:Pipes#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Goek | node:Freehold#0 | text#0
+> {{emote|*reeeeeps joyfully*}}
+>
+> Yd shared together. rrk walk and feel safe and free as woodsmoke. Here, there through the corals. Under the pipes.
+>
+> Great pond and reef air, eat starapple and drink, see pattern on the bright slugs.
+{{emote|*うれしそうにリーーーッと鳴く*}}
+
+イドは、みんなで分けあう。ルルク、歩いて、薪の煙のように安全で自由、感じる。サンゴのあいだを、ここへ、あそこへ。管の下を。
+
+大きな池と礁の空気。スターアップル食べて、飲んで、明るいナメクジの模様を見る。
+
+### Goek | node:Freehold2#0 | text#0
+> rrk read the signs and descend the stairs. rrk breathe the water smoke and sit on starfish.
+>
+> Visit hovels, meet friends Mak, Geeub, Bep, Krka, Une, Tilli, farmer Rokhas, and every rest!
+>
+> rrk rrkself.
+ルルク、しるしを読んで、階段を下りる。ルルク、水の煙を吸って、ヒトデの上に座る。
+
+小屋をたずねて、友だちに会って。マク、ギーブ、ベプ、クルカ、ウネ、ティリ、農夫のロカス、ほかのみんな！
+
+それと、ルルク自身。
+
+### Goek | node:Freehold2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Start#0 | text#0
+> What indignity have you come to heap upon the mound, whelp? Out with it.
+どんな恥を、この塚に積み上げに来た、小僧？ さっさと言え。
+
+### Mak | node:Start#0 / choice:FounderChoice#0 | direct
+> You're one of the founders of this freehold, aren't you?
+あなたはこの自由領を作ったひとりだろう？
+
+### Mak | node:Start#0 / choice:WhoChoice#0 | direct
+> Who are you?
+あなたは？
+
+### Mak | node:Start#0 / choice:StatureChoice#0 | direct
+> I've never seen a frog of your stature.
+あなたほど大きなカエルは見たことがない。
+
+### Mak | node:Start#0 / choice:FreeholdChoice#0 | direct
+> What can you tell me about the Freehold?
+自由領について教えてくれないか？
+
+### Mak | node:Start#0 / choice:PondChoice#0 | direct
+> This pond is peaceful.
+この池は穏やかだな。
+
+### Mak | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Croak#0 | text#0
+> {{emote|*crrrk*}}
+{{emote|*グルルッ*}}
+
+### Mak | node:Croak#0 / choice:#5 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Founder#0 | text#0
+> What of it? Scurry on and leave me to brood.
+それがどうした？ とっとと行って、わしをふさぎこませておけ。
+
+### Mak | node:Founder#0 / choice:>Founder2#0 | direct
+> This seems a joyful place. Why are you angry?
+楽しそうな場所なのに。どうして怒っているんだ？
+
+### Mak | node:Founder#0 / choice:>Start#0 | direct
+> I've something else to ask.
+ほかに聞きたいことがある。
+
+### Mak | node:Founder#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Founder2#0 | text#0
+> Why? A lifetime of vexation. Born to a cacophony of static ringing the ears raw. Thousands of my kinfolk cut down by that porphyric wasp fools called Lamb. A millenium of hot stinking sun and disgusting brine lice for supper.
+>
+> Misery obtains on this pond, whelp. By Chavvah if you start beaming like a sunray and yodeling at the Beetle Moon, I'll eat you where you stand.
+どうして、だと？ 一生いらだちどおしだからよ。耳がただれるほど鳴りひびく雑音の中に生まれ、何千という同胞は、愚か者どもが仔羊と呼ぶあの紫の蜂に切り倒された。千年のあいだ、焼けつく臭い太陽と、夕食には胸の悪くなる塩水シラミだ。
+
+この池には惨めさがある、小僧。チャヴァにかけて、お前が日の光みたいににこにこして、甲虫の月に向かってヨーデルでも歌いだしたら、その場で食ってやるぞ。
+
+### Mak | node:Founder2#0 / choice:>Start#0 | direct
+> ...I've more to ask.
+……まだ聞きたいことがある。
+
+### Mak | node:Founder2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Who#0 | text#0
+> Who am I? Mak. That's all you get. I'll not waste the honey of my mouth on idle inquiries.
+わしが誰か？ マクだ。それで全部だ。くだらん問いに、この口の蜜を無駄にする気はない。
+
+### Mak | node:Who#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Stature#0 | text#0
+> ...
+>
+> And? Is that the whole of your fool statement?
+……。
+
+で？ お前のばかげた言い分は、それで全部か？
+
+### Mak | node:Stature#0 / choice:>Stature2#0 | direct
+> Yes.
+そうだ。
+
+### Mak | node:Stature#0 / choice:>Croak#0 | direct
+> I'll ask something else.
+ほかのことを聞こう。
+
+### Mak | node:Stature2#0 | text#0
+> Trust what you hear of the svardym, whelp. The sky blackens at our accession and we are like to eat you.
+スヴァーディムについて聞く話は信じておけ、小僧。わしらが昇れば空は黒く染まり、お前などたぶん食われる。
+
+### Mak | node:Stature2#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Freehold#0 | text#0
+> Have the adiyy chewed the hue from your eyes? See for yourself. Free folk make a gathering here and their racket rings through the reef. One can hardly steep in his greens without being mewled to by a salt-stung baby.
+アディー虫に目の色でもかじり取られたか？ 自分で見ろ。自由の民がここに寄り集まって、その騒ぎが礁じゅうに鳴りひびいておる。藻に浸かってのんびりしようにも、塩にしみた赤ん坊にぴいぴい泣きつかれる始末だ。
+
+### Mak | node:Freehold#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Pond#0 | text#0
+> It was once.
+昔はな。
+
+### Mak | node:Pond#0 / choice:>Pond2#0 | direct
+> What happened?
+何があった？
+
+### Mak | node:Pond#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Mak | node:Pond2#0 | text#0
+> Whelp, affix your eyes to that clam right yonder. Go step inside and find your answers.
+小僧、あそこの二枚貝をよく見ろ。中に入ってみれば、答えが見つかる。
+
+### Geeub | node:Start#0 | text#0
+> {{emote|*long, smoky croak*}}
+>
+> Ah, =player.formalAddressTerm=, here at last. Sit. Smoke. Rest.
+{{emote|*けむたげに、長くゲロロと鳴く*}}
+
+ああ、お客人、ようやく来たか。座れ。吸え。休め。
+
+### Geeub | node:Start#0 / choice:GeeubFamiliarChoice#0 | direct
+> Sorry, have we already spoken?
+失礼、前に話したことがあったか？
+
+### Geeub | node:Start#0 / choice:FounderChoice#0 | direct
+> You're one of the founders of this freehold, aren't you?
+あなたはこの自由領を作ったひとりだろう？
+
+### Geeub | node:Start#0 / choice:GeeubWhoChoice#0 | direct
+> Who are you?
+あなたは？
+
+### Geeub | node:Start#0 / choice:GeeubToweringChoice#0 | direct
+> I can't help but notice your impressive stature, even in repose.
+寝そべっていても、ずいぶん大きな体なのが分かる。
+
+### Geeub | node:Start#0 / choice:GeeubFreeholdChoice#0 | direct
+> What can you tell me about Yd?
+イドについて教えてくれないか？
+
+### Geeub | node:Start#0 / choice:GeeubEndChoice#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Geeub | node:Familiar#0 | text#0
+> Ayup. But seconds ago. As only yesterday, no? Hoh hoh hoh.
+>
+> {{emote|*continued croaking laughter*}}
+あいよ。ほんの数秒前にな。まるで昨日のことのよう、だろ？ ほっほっほ。
+
+{{emote|*ゲロゲロと笑いつづける*}}
+
+### Geeub | node:Familiar#0 / choice:GeeubLaugh#0 | direct
+> *laugh*
+*笑う*
+
+### Geeub | node:Familiar#0 / choice:GeeubQuery#0 | direct
+> Ah. Well. Let's talk about something else, then.
+ああ。そうか。じゃあ、ほかの話をしよう。
+
+### Geeub | node:Familiar#0 / choice:>End#0 | direct
+> Oh, very funny. Live and drink.
+はいはい、おもしろい。生きて飲め。
+
+### Geeub | node:Query#0 | text#0
+> {{emote|*grrrk*}}
+> We ask, we answer.
+>
+> We call, we respond.
+{{emote|*グルルッ*}}
+われら、問い、われら、答える。
+
+われら、呼び、われら、応える。
+
+### Geeub | node:Whomst#0 | text#0
+> Over time, Geeub. Good as any.
+>
+> {{emote|*roooak*}}
+>
+> Names, ehh.
+いつしか、ギーブ。何でもよかろう。
+
+{{emote|*ゲローーッ*}}
+
+名前、なあ。
+
+### Geeub | node:Whomst#0 / choice:>Introduce#0 | direct
+> Greetings, Geeub. I am =name=.
+よろしく、ギーブ。私は=name=。
+
+### Geeub | node:Introduce#0 | text#0
+> {{emote|*croaking sigh*}}
+>
+> Congratulation, condolence, which ever. Mind and name slip by another.
+{{emote|*ゲロッとため息*}}
+
+めでたい、お気の毒、どちらでも。心と名前が、またひとつすべっていく。
+
+### Geeub | node:Towering#0 | text#0
+> So large? Hoh hoh. Well. Hatchlings, so rage-dense. Size diffuses, no?
+>
+> However. Mak diverges, hoh hoh. Egg-rage simmers on a greater pot. Our voice eld-feeble, close your ears to it. Hoh hoh hoh.
+そんなに大きいか？ ほっほっ。まあ。子どもは、怒りがぎっしり詰まっておる。大きくなれば薄まる、だろ？
+
+だが。マクは別でな、ほっほっ。卵のころの怒りを、もっと大きな鍋でぐつぐつ煮ておる。われらの声は年で弱っておる。耳をふさいでおけ。ほっほっほ。
+
+### Geeub | node:Freehold#0 | text#0
+> Sun we once blotted out nestles our horizon. We tend thought-seeds with algae, wrap in crysteel, bathe in arc-light. Build, live, fight.
+>
+> Here as elsewhere, grow is struggle. Fun to watch, no? Hoh. Hoh.
+かつてわれらが覆い隠した太陽が、今は地平に寄りそっておる。われらは思いの種を藻で育て、クリスティールでくるみ、アーク灯の光に浸す。作り、生き、争う。
+
+よそと同じく、ここでも育つは闘い。見ていて楽しい、だろ？ ほっ。ほっ。
+
+### Geeub | node:Laughing#0 | text#0
+> Hoh hoh hoh hoh.
+>
+> {{emote|*grrrrrk*}}
+>
+> We have fun.
+ほっほっほっほ。
+
+{{emote|*グルルルルッ*}}
+
+われら、楽しい。
+
+### Geeub | node:Founder#0 | text#0
+> 'Founder' the query. 'Founder' is water-taking, no? To be breached and sink. How cruel the judgment.
+>
+> {{emote|*rrrrroak*}}
+>
+> Hoh hoh. This voice japes -- we, witness to the birth of Yd. The query, no?
+「ファウンダー」と問うたな。「ファウンダー」とは、水をかぶることだろ？ 穴があいて沈むこと。なんとむごい言いよう。
+
+{{emote|*ゲロロロロッ*}}
+
+ほっほっ。この声の冗談よ――われらは、イドの誕生を見届けた。そういう問いだろ？
+
+### Geeub | node:Founder2#0 | text#0
+> Yes, we were present, if less active than other-bodies. But we saw, and rattle with memory-artifacts as a Consortium lockbox rattles with jewels; shards of an eon-old data disk, bits of stories and places. Kin-fleeing, louse-meals, ghastly boredom. But Fate's caprice brought us through history's footsteps. There was a machine-speaker, and her ursine apprentice with his little plant, and the Sower with a tetrad of chubby whelps, and then, at last, Many-Eyes. Our dear galgal. So many.
+そう、われらはそこにおった。ほかの体ほど働きはしなかったがな。だが見た。そして、コンソーシアムの手箱が宝石でかたかた鳴るように、われらの中では思い出の遺物がかたかた鳴っておる。永劫の昔のデータディスクのかけら、物語や場所の切れ端。同胞から逃げたこと、シラミの食事、ひどい退屈。だが運命の気まぐれが、われらを歴史の足跡に沿って運んだ。機械の語り手がおり、小さな植物を連れたその熊の弟子がおり、まるまるした四匹の子を連れた種まく者がおり、そしてついに、メニー・アイズ。われらの愛しいガルガル。たくさん、たくさん。
+
+### Geeub | node:Founder3#0 | text#0
+> But alas. Like our sea-grape friend's lockbox, these memories are not mine to retrieve at will. They come and go, and may be warped by eld.
+だが悲しいかな。海ブドウの友の手箱と同じで、この思い出は好きなときに取り出せるものではない。来ては去り、年のせいでゆがんでおるかもしれん。
+
+### Krka | node:Start#0 | text#0
+> Live and =player.formalAddressTerm=!
+>
+> {{emote|*self-conscious rkkk*}}
+>
+> Dr... drink and =player.formalAddressTerm=!
+>
+> Krka, me. Krka.
+いきて、おきゃくさん！
+
+{{emote|*気まずそうにルッククッ*}}
+
+の……のめ、おきゃくさん！
+
+クルカ、ぼく。クルカ。
+
+### Krka | node:Start#0 / choice:KrkaChoice#0 | direct
+> Krka?
+クルカ？
+
+### Krka | node:Start#0 / choice:SvardymChoice#0 | direct
+> Are you svardym?
+あなたはスヴァーディムか？
+
+### Krka | node:Start#0 / choice:ApothecaryChoice#0 | direct
+> Why are you dressed like an apothecary?
+どうして薬屋みたいな格好をしているんだ？
+
+### Krka | node:Start#0 / choice:FreeholdChoice#0 | direct
+> What do you think of the Freehold?
+自由領のこと、どう思う？
+
+### Krka | node:Start#0 / choice:KrkaEndChoice#0 | direct
+> Live and drink, Krka.
+生きて飲め、クルカ。
+
+### Krka | node:Krka#0 | text#0
+> {{emote|*gweep!*}}
+>
+> Krka, me!
+{{emote|*グイーッ！*}}
+
+クルカ、ぼく！
+
+### Krka | node:Svardym#0 | text#0
+> Vardy! Yes.
+>
+> But. Gemtle? No kill.
+ヴァーディ！ そう。
+
+でも。やしゃしい？ ころさない。
+
+### Krka | node:Svardym#0 / choice:>Svardym2#0 | direct
+> Why aren't you aggressive too?
+どうしてあなたは乱暴じゃないんだ？
+
+### Krka | node:Svardym2#0 | text#0
+> Hatchling hungry. Angry. Angry-hungry.
+>
+> Kill, eat, don't eaten. Calm down evengefully.
+こども、はらぺこ。おこる。おこりはらぺこ。
+
+ころす、たべる、たべられない。そのうち、おちちゅく。
+
+### Krka | node:Apothecary#0 | text#0
+> {{emote|*chirp!*}}
+>
+> Poth carry!
+{{emote|*チュッ！*}}
+
+くしゅりや！
+
+### Krka | node:Apothecary#0 / choice:>Apothecary2#0 | direct
+> Yes, apothecary. Do you know what those are?
+ああ、薬屋だ。それが何か知っているか？
+
+### Krka | node:Apothecary2#0 | text#0
+> Krka poth!
+>
+> {{emote|*affirmative rrk!*}}
+>
+> Eel woon a-banjage. Wikky wood, orsh room, jector! All sale, wants?
+クルカ、くしゅり！
+
+{{emote|*そうだよ、とルルッ！*}}
+
+きじゅなおし、ほうたい。うぃっちうっど、きのこ、ちゅうしゃき！ みんな、うりもの。ほしい？
+
+### Krka | node:Freehold#0 | text#0
+> {{emote|*several moments of softly creaking thought*}}
+>
+> G-good!
+{{emote|*しばらく、きしむような小声で考えこむ*}}
+
+い、いい！
+
+### Krka | node:Freehold#0 / choice:>Freehold2#0 | direct
+> Just... good?
+ただ……いいところ？
+
+### Krka | node:Freehold2#0 | text#0
+> V-very good?
+>
+> {{emote|*deflates with a long reeeeeep.*}}
+>
+> Krka not very. Words.
+と、とても、いい？
+
+{{emote|*リーーーッと長く鳴きながら、しぼむ。*}}
+
+クルカ、あんまり。ことば。
+
+### Krka | node:Freehold2#0 / choice:>Freehold3#0 | direct
+> It's all right. You seem to like it here.
+大丈夫だよ。ここが気に入っているみたいだな。
+
+### Krka | node:Freehold3#0 | text#0
+> {{emote|*krka!*}}
+>
+> Yes! To like! But... never home else. So {{emote|*reep?*}}.
+{{emote|*クルカッ！*}}
+
+うん！ すき！ でも……ほかのおうち、ない。だから{{emote|*リーッ？*}}。
+
+### Bep | node:Start#0 | text#0
+> bep see widget? Or bep see widget.
+べぷ、しかけ見る？ それとも、べぷ、しかけ見る。
+
+### Bep | node:Start#0 / choice:BepChoice#0 | direct
+> bep?
+べぷ？
+
+### Bep | node:Start#0 / choice:SvardymChoice#0 | direct
+> Are you svardym?
+あなたはスヴァーディムか？
+
+### Bep | node:Start#0 / choice:TrashChoice#0 | direct
+> So much trash! Did a goatfolk bully crash through your workshop?
+ずいぶん散らかっているな！ ヤギ人の乱暴者でも工房に突っこんできたのか？
+
+### Bep | node:Start#0 / choice:FreeholdChoice#0 | direct
+> Tell me about the Yd Freehold.
+イド自由領のことを教えてくれ。
+
+### Bep | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Bep | node:Bep#0 | text#0
+> bep is bep. good meet!
+べぷ、べぷ。あえて、よかた！
+
+### Bep | node:Bep#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Bep | node:Svardym#0 | text#0
+> bep varrrdym from the egg, once.
+べぷ、たまごから、ヴァルルディム。むかし。
+
+### Bep | node:Svardym#0 / choice:GyreChoice#0 | direct
+> What do you know of the Gyre?
+渦動について何か知っているか？
+
+### Bep | node:Svardym#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Bep | node:Gyre#0 | text#0
+> grre? bep flame and bend brass to make ring ball grre for librrry.
+うずるる？ べぷ、しんちゅう焼いて曲げて、うずるるの輪っか玉つくる。としょかるるのため。
+
+### Bep | node:Gyre#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Bep | node:Trash#0 | text#0
+> tink mess. flame bits for tink and onto floor! rrcuit snap, glass smatter, core fries and lekky spill.
+さいく、ちらかる。さいくのかけら焼いて、床にも！ かいるる、ぱちん。ガラス、ばりん。しんが焦げて、でんき、こぼれる。
+
+### Bep | node:Trash#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Bep | node:Freehold#0 | text#0
+> bep make all and anys. bep too lounge in green-gold cubby, smoke pillow and Krka and Tilli.
+べぷ、なんでも、どれでもつくる。べぷ、緑と金の小部屋でごろごろもする。けむりまくらと、クルカと、ティリと。
+
+### Bep | node:Freehold#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Une | node:Start#0 | text#0
+> Moon and Sun, =player.formalAddressTerm=. You walk the Yd Freehold and are welcome if peaceful.
+>
+> Is there aught you need from Une? Need you defending, or cybernetic wares, or are you here for the hurdy-gurdy?
+月と太陽を、旅の方。ここはイド自由領。おとなしくしているなら歓迎するわ。
+
+ウネに何か用？ 守ってほしいの、サイバネティクスの品がほしいの、それともハーディ・ガーディを聴きに来たの？
+
+### Une | node:Start#0 / choice:UneWho#0 | direct
+> Who are you?
+あなたは？
+
+### Une | node:Start#0 / choice:UneYd#0 | direct
+> Tell me about the Freehold.
+自由領のことを教えてくれ。
+
+### Une | node:Start#0 / choice:UneParts#0 | direct
+> You said you sell cybernetics?
+サイバネティクスを売っていると言ったか？
+
+### Une | node:Start#0 / choice:UneHurdy#0 | direct
+> What is a hurdy-gurdy?
+ハーディ・ガーディとは？
+
+### Une | node:Start#0 / choice:UneDying#0 | direct
+> That thing sounds like a dying animal.
+それ、死にかけの動物みたいな音がするな。
+
+### Une | node:Start#0 / choice:UneGlow#0 | direct
+> Are your eyes glowing?
+目が光っているのか？
+
+### Une | node:Start#0 / choice:UneListen#0 | direct
+> I'm just here to listen.
+聴きに来ただけだ。
+
+### Une | node:Start#0 / choice:UneBye#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Une | node:Cybernetics#0 | text#0
+> I did, and I do.
+>
+> Are you in the market?
+言ったし、売ってるわ。
+
+買う気はある？
+
+### Une | node:Cybernetics#0 / choice:>Source#0 | direct
+> Where did you get these implants?
+このインプラントはどこで手に入れた？
+
+### Une | node:Source#0 | text#0
+> I found them, here and there.
+>
+> Are you interested, or merely fatally curious?
+あちこちで見つけたの。
+
+買う気があるの？ それとも、命取りなくらい物見高いだけ？
+
+### Une | node:Source#0 / choice:>Ignore#0 | direct
+> Were they in use when you found them?
+見つけたとき、誰かが使っていたのか？
+
+### Une | node:Whomst#0 | text#0
+> I am called Une. "Warden" Une, when someone needs to wear authority for outsiders.
+>
+> And you? What's your name?
+ウネよ。よその人の前で誰かが偉そうな顔をしなきゃいけないときは、「監視官」ウネ。
+
+それで、あなたは？ 名前は？
+
+### Une | node:Whomst#0 / choice:>Whomst2#0 | direct
+> I am =name=.
+=name=だ。
+
+### Une | node:Whomst#0 / choice:>Snub#0 | direct
+> None of your business.
+あなたには関係ない。
+
+### Une | node:Whomst2#0 | text#0
+> Lovely to meet you, =name=.
+>
+> Now. Need a question answered, a tune played, a body upgraded?
+会えてうれしいわ、=name=。
+
+さて。聞きたいことがある？ 一曲弾いてほしい？ 体を強くしたい？
+
+### Une | node:Snub#0 | text#0
+> {{emote|*Warden Une tilts their head and purses their lips*}}
+>
+> Very well. Need you aught, O Nameless One?
+{{emote|*監視官ウネは首をかしげ、唇をすぼめる*}}
+
+いいわ。何かご用、名無しさま？
+
+### Une | node:Freehold#0 | text#0
+> Oh, I am hardly an unbiased observer, I'm afraid -- the Freehold is the only welcoming home I could ever have imagined for myself, and my home before was worse than most. I feel a freedom and responsibility here that I would know nowhere else. That no one else could ever know at all.
+>
+> But bias aside, you can see for yourself that we are a collective thriving without hierarchy. I'm rightly proud to defend that.
+あら、私はとても公平な見方はできないわ。自由領は、私が思い描けた中でただひとつ、私を迎え入れてくれる家なの。前の家は、たいていの家よりひどかった。ここでは、ほかのどこでも知りえない自由と責任を感じる。ほかの誰にも、決して知りえないものをね。
+
+でも、ひいき目は抜きにしても、見れば分かるでしょう。私たちは上下のない集まりで、それでうまくやっている。それを守ることを、私は誇りに思っているの。当然よ。
+
+### Une | node:Gurdy#0 | text#0
+> An old, old, old, old music machine.
+>
+> Well, I suppose this one is not so old. This one I commissioned from a wandering artisan whose life I saved. A story for another time. Surely you've business.
+古い、古い、古い、古い楽器よ。
+
+まあ、これはそんなに古くないけれど。命を助けた旅の職人に頼んで作ってもらったの。その話はまたいつか。何か用があるんでしょう？
+
+### Une | node:Dying#0 | text#0
+> Oh, so it called to you, a fellow dying animal?
+あら、じゃあ、同じ死にかけの動物として呼ばれたのかしら？
+
+### Une | node:Dying#0 / choice:>Dying2#0 | direct
+> I'm not a dying animal.
+私は死にかけの動物じゃない。
+
+### Une | node:Dying2#0 | text#0
+> You are a dying animal. So am I. We are all dying animals, scrabbling for what extra scraps of time we can grasp. Even the eons-old. We are each and every one of us a dying animal. Or plant. We all decay, is the point.
+>
+> And the hurdy-gurdy doesn't like how you sound either, for what it is worth.
+あなたは死にかけの動物よ。私もね。私たちはみんな、つかめるだけの残りの時間を必死にかき集めている、死にかけの動物なの。何万年も生きた者でさえ。ひとり残らず、死にかけの動物。それか、植物。みんな朽ちていく、ってこと。
+
+ついでに言うと、ハーディ・ガーディもあなたの声が好きじゃないそうよ。
+
+### Une | node:Dying2#0 / choice:>Dying3#0 | direct
+> Is this how you always greet visitors?
+いつもこんなふうに客を迎えているのか？
+
+### Une | node:Dying3#0 | text#0
+> Is this how you always visit settlements?
+>
+> No. Do not answer. Is there aught you need?
+あなたこそ、いつもこんなふうに村をたずねるの？
+
+いいえ。答えなくていい。何か用？
+
+### Une | node:Glowing#0 | text#0
+> Of course my eyes do not glow. You see the glint of my mask's optics.
+もちろん、目は光ってなんかいないわ。見えているのは、仮面のレンズのきらめきよ。
+
+### Une | node:Glowing#0 / choice:>Shield#0 | direct
+> Your shield bears resemblance to a Templar's Aegis.
+その盾、聖堂騎士のアイギスに似ているな。
+
+### Une | node:Shield#0 | text#0
+> If it were a Templar's Aegis, it would bear the holy rhombus.
+>
+> No knight would be caught dead carrying this blank slate.
+聖堂騎士のアイギスなら、聖なる菱形が描いてあるはずよ。
+
+こんな何も描いてない板、騎士なら死んでも持ち歩かないわ。
+
+### Une | node:Shield#0 / choice:>Ignore#0 | direct
+> Where did you get it?
+どこで手に入れた？
+
+### Une | node:Ignore#0 | text#0
+> {{emote|*one long, luminous stare*}}
+>
+> I think it best if we kept to more practical questions.
+{{emote|*光るような目で、長くじっと見つめる*}}
+
+もっと実際的な質問だけにしておいたほうがいいと思うわ。
+
+### Une | node:Ignore#0 / choice:>Sorry#0 | direct
+> I apologize for prying.
+詮索してすまなかった。
+
+### Une | node:Ignore#0 / choice:>Pushing#0 | direct
+> I insist you tell me.
+どうしても聞かせてもらう。
+
+### Une | node:Sorry#0 | text#0
+> I am not wroth with you, but I owe you no conclusions so easily grasped.
+>
+> All the same, consider yourself forgiven if you wish. Sit and listen to my hurdy-gurdy and we shall be friends.
+怒ってはいないわ。でも、そんなにたやすくつかめる答えを、あなたにあげる義理はないの。
+
+それでも、許されたと思いたいなら、そう思っていいわ。座って私のハーディ・ガーディを聴いていって。そうすれば、友だちになれる。
+
+### Une | node:Sorry#0 / choice:>End#0 | direct
+> Very well.
+分かった。
+
+### Une | node:Pushing#0 | text#0
+> I ken not why you thirst for truths not yours to consume. If I refuse, will you wrench them from my mouth as I wrench teeth from yours? What does that gain you?
+>
+> Sit down, fool. Listen to music and calm yourself.
+どうして、あなたのものでもない真実をそんなに欲しがるのか、分からないわ。断ったら、私があなたの歯を引っこ抜くように、私の口から無理やり引っぱり出す？ それで何が得られるの？
+
+座りなさい、おばかさん。音楽を聴いて、落ち着いて。
+
+### Une | node:Listen#0 | text#0
+> Then you are welcome. Make comfort as you need and I will play.
+なら、歓迎するわ。好きなようにくつろいで。弾いてあげる。
+
+### Tillifergaewicz | node:Start#0 | text#0
+> {{emote|*aloud, in a high-pitched buzzing voice*}}
+>
+> A customer? A customer! Enter, =player.formalAddressTerm=, browse, buy. The Consortium's finest, stocked and sold by Tillifergaewicz! Tilli will do, but what will Tilli do... for you?
+{{emote|*かん高い、ぶんぶんうなるような声で、口に出して*}}
+
+お客さま？ お客さまだ！ どうぞお入りを、見て、買って。コンソーシアム選りすぐりの品、仕入れも販売もティリファーゲーウィッツ！ ティリでけっこう。で、ティリは……あなたさまのために何をしましょう？
+
+### Tillifergaewicz | node:Start#0 / choice:TilliTalks#0 | direct
+> You speak aloud. You're not telepathic?
+声に出して話すんだな。テレパシーは使わないのか？
+
+### Tillifergaewicz | node:Start#0 / choice:TilliGreets#0 | direct
+> Greetings, Tilli. I am =name=.
+よろしく、ティリ。私は=name=。
+
+### Tillifergaewicz | node:Start#0 / choice:TilliFreehold#0 | direct
+> What can you tell me about the Freehold?
+自由領について教えてくれないか？
+
+### Tillifergaewicz | node:Start#0 / choice:TilliBye#0 | direct
+> I'm fine, thank you. Live and drink.
+間に合っている、ありがとう。生きて飲め。
+
+### Tillifergaewicz | node:Talking#0 | text#0
+> Ugh, ever telepathy. No requirement exists that Consortium merchants be mind-speakers, as swollen with their numbers as we are. I cannot blame you for your surprise, mind, I am simply frustrated.
+>
+> Over years, I shaped something akin to a voice-box, which you hear now. I "made do", as Rokhas might say. Now what may I "make do" for you?
+うう、いつもテレパシー。コンソーシアムの商人は心で話さねばならぬ、なんて決まりはありませんよ。たしかに、そういう者は多いですがね。驚かれるのも無理はありません。ただ、うんざりしているだけです。
+
+何年もかけて、声帯のようなものをこしらえまして。それが今お聞きのこの声です。ロカスなら「間に合わせた」とでも言うでしょう。さて、あなたさまのために何を「間に合わせ」ましょう？
+
+### Tillifergaewicz | node:Greeting#0 | text#0
+> Greetings, =name=, and welcome! In what wares may I interest you this day?
+ようこそ、=name=さま、いらっしゃいませ！ 本日はどの品をご覧になります？
+
+### Tillifergaewicz | node:Freehold#0 | text#0
+> Oh, I am joyous to reside here.
+>
+> Yd could do, mind, with some measure of hierarchy, and more infrastructure, to attract wayfarers less adventuresome than yourself. Also, Mak absolutely must cease advising that anyone enter the clam; it is not funny and someone could die.
+>
+> But... the structure of friendships here is true, and sturdy! Kindly keep this exchange between us. I was mostly kidding. Somewhat kidding.
+ああ、ここに住めてうれしいかぎりです。
+
+ただ、イドにはいくらかの上下の決まりと、もっとちゃんとした設備があってもいいと思いますね。あなたさまほど冒険好きでない旅人も呼べるように。それと、誰かれかまわず貝の中に入れと勧めるのは、マクにぜったいやめてもらわないと。笑いごとじゃありません、死人が出ますよ。
+
+でも……ここの友情の組み立ては、本物で、頑丈です！ 今の話はどうかご内密に。ほとんど冗談です。ちょっとは冗談です。
+
+### Rokhas | node:Start#0 | text#0
+> Ayuh.
+あいよ。
+
+### Rokhas | node:Start#0 / choice:>Greet#0 | direct
+> Greetings. I am =name=.
+こんにちは。私は=name=。
+
+### Rokhas | node:Start#0 / choice:>Ayuh#0 | direct
+> Ayuh.
+あいよ。
+
+### Rokhas | node:Start#0 / choice:>End#0 | direct
+> Live and drink.
+生きて飲め。
+
+### Rokhas | node:Ayuh#0 | text#0
+> {{emote|*nods*}}
+{{emote|*うなずく*}}
+
+### Rokhas | node:Ayuh#0 / choice:>Greet#0 | direct
+> =name=.
+=name=だ。
+
+### Rokhas | node:Ayuh#0 / choice:>End#0 | direct
+> *nod*
+*うなずく*
+
+### Rokhas | node:Greet#0 | text#0
+> Rokhas. I ranch these here beauts.
+ロカスだ。ここのべっぴんたちを飼ってる。
+
+### Rokhas | node:Greet#0 / choice:RokhasRanch#0 | direct
+> This is your ranch?
+ここはあなたの牧場なのか？
+
+### Rokhas | node:Greet#0 / choice:RokhasSlugs#0 | direct
+> Are those... giant slugs?
+あれは……巨大なナメクジか？
+
+### Rokhas | node:Greet#0 / choice:RokhasFreehold#0 | direct
+> What do you think of the Yd Freehold?
+イド自由領のこと、どう思う？
+
+### Rokhas | node:Greet#0 / choice:RokhasBye#0 | direct
+> Live and drink, Rokhas.
+生きて飲め、ロカス。
+
+### Rokhas | node:Ranch#0 | text#0
+> I said I ranch these here beauts.
+>
+> The Freeholders en't much for letting a body lay claim to land. En't what I'da wished for, but as the Issachari say: "Should your compass lead you to the Six Day Stilt, throw it in the well."
+ここのべっぴんたちを飼ってる、って言ったろ。
+
+自由領の連中は、誰かが土地を自分のもんにするのを好かねえ。おれの望んだもんじゃねえが、イサカリの言うとおりさ。「羅針盤がシックスデイ・スティルトを指したら、井戸に投げこんじまえ」ってな。
+
+### Rokhas | node:Ranch#0 / choice:>Hometown#0 | direct
+> Are you from the desert? How did you end up here?
+砂漠の出身なのか？ どうしてここに？
+
+### Rokhas | node:Hometown#0 | text#0
+> Lived most of m'life on a desert steppe twixt the flower fields of Qud and the M'ryee's salt pans.
+>
+> I ended up here when m'snapbrain cousin played tinker with one of them coiler doodads. The less said about all that, the better.
+人生のほとんどは、Qudの花畑とムリーの塩原のあいだの、砂漠の草原で暮らしてた。
+
+ここに来ちまったのは、おれのいとこの考えなしが、例のコイラーとかいう仕掛けで細工ごっこをしたせいさ。その話は、しねえほうがいい。
+
+### Rokhas | node:Nudibranchs#0 | text#0
+> Kaleidoslugs! Beautiful slugs, they are, lovely crooners. Love em. Big ole slugs. Heh.
+カレイドスラッグさ！ きれいなナメクジでな、いい声で歌うんだ。かわいくてたまらねえ。でっけえナメクジだよ。へへ。
+
+### Rokhas | node:Freehold#0 | text#0
+> Is what it is. Fine enough place. I've a trade, critters, and nowheres else to go.
+>
+> I en't much for grand experiments, I just got to live. Ken?
+まあ、こんなもんさ。悪くねえところだ。仕事もあるし、生き物もいるし、ほかに行くあてもねえ。
+
+でっかい試みなんてのはおれの柄じゃねえ。ただ生きてかなきゃならねえだけさ。わかるか？
