@@ -10,12 +10,14 @@ using XRL.World.Text.Delegates;
 namespace QudJPLang
 {
     // 墓碑・骨壺・銘板の枠。ゲームは1行を 31 文字と数えて枠を描き、空白のある所でだけ折り返す。
-    // 日本語は1文字が半角およそ 1.6 文字ぶんあり、空白も無いので、行が枠からはみ出して右の線がずれる。
+    // 日本語は1文字が半角5/3 文字ぶんあり、空白も無いので、行が枠からはみ出して右の線がずれる。
     // 枠を描く前に見た目の幅で折り返し、描いた後に左右の余白を、はみ出す幅だけ減らす。
+    // 全角 3 文字が半角 5 文字とちょうど同じ幅なので、全角の数が 3 の倍数になるように全角の空白を足して端数をなくす。
     [HarmonyPatch]
     public static class InscriptionBoxPatch
     {
         private const char NBSP = '\u00A0';
+        private const char WideSpace = '\u3000';
 
         // 枠の中の幅は半角 31。文章は半角 25 くらいで折る（全角 15 文字）
         private const int Columns = 15;
@@ -102,7 +104,6 @@ namespace QudJPLang
             {
                 return line;
             }
-            int extra = (int)Math.Round(wide * (BookWrap.JaWidth - 1));
             // 文の前後でいちばん近い余白のかたまり
             int leftEnd = line.LastIndexOf(NBSP, first);
             int rightStart = line.IndexOf(NBSP, last);
@@ -118,16 +119,27 @@ namespace QudJPLang
             }
             int leftRoom = leftEnd < 0 ? 0 : leftEnd - leftStart + 1;
             int rightRoom = rightStart < 0 ? 0 : rightEnd - rightStart + 1;
-            int cutLeft = Math.Min(leftRoom, extra / 2);
-            int cutRight = Math.Min(rightRoom, extra - cutLeft);
-            StringBuilder sb = new StringBuilder(line);
-            if (cutRight > 0)
+            int room = leftRoom + rightRoom;
+            int pad = (3 - wide % 3) % 3;
+            int cut = (wide + pad) * 5 / 3 - wide;
+            if (cut > room)
             {
-                sb.Remove(rightStart, cutRight);
+                // 余白が足りないほど長い行は、空白を足さずに減らせるだけ減らす
+                pad = 0;
+                cut = Math.Min(room, wide * 2 / 3);
             }
-            if (cutLeft > 0)
+            int padLeft = pad / 2;
+            int cutLeft = (int)Math.Round(wide / 3.0 + padLeft * 5 / 3.0);
+            cutLeft = Math.Max(cut - rightRoom, Math.Min(Math.Min(leftRoom, cut), cutLeft));
+            int cutRight = cut - cutLeft;
+            StringBuilder sb = new StringBuilder(line);
+            if (rightRoom > 0)
             {
-                sb.Remove(leftStart, cutLeft);
+                sb.Remove(rightStart, cutRight).Insert(rightStart, new string(WideSpace, pad - padLeft));
+            }
+            if (leftRoom > 0)
+            {
+                sb.Remove(leftStart, cutLeft).Insert(leftStart, new string(WideSpace, padLeft));
             }
             return sb.ToString();
         }
