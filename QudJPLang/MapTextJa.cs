@@ -121,6 +121,42 @@ namespace QudJPLang
             }
         }
 
+        // 英語で直書きされた浮かぶ文字（狂信者の叫び・*critical hit* など）を訳す。色は {{X|...}} で付け直す。訳せなければ同じ文字列
+        internal static string TranslateText(string text)
+        {
+            if (!Japanese.Active || string.IsNullOrEmpty(text) || text.Length < 5 || HasJapanese(text) && !HasLatinWord(text))
+            {
+                return text;
+            }
+            string markup = Markup.Transform(text);
+            string plain = ConsoleLib.Console.ColorUtility.StripFormatting(markup);
+            if (!HasLatinWord(plain))
+            {
+                return text;
+            }
+            string ja = UITranslation.Translate(plain);
+            if (ja == plain || !HasJapanese(ja))
+            {
+                return text;
+            }
+            return markup == plain ? ja : "{{" + ConsoleLib.Console.ColorUtility.ParseForegroundColor(markup) + "|" + ja + "}}";
+        }
+
+        // 英字が3つ以上続くところがあるか（火花などの記号は毎回大量に来るので、すぐ抜ける）
+        internal static bool HasLatinWord(string s)
+        {
+            int run = 0;
+            foreach (char c in s)
+            {
+                run = c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z' ? run + 1 : 0;
+                if (run >= 3)
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
+
         // ParticleManager.Add の文字を浮かぶ文字で出し直す。出し直したら true
         internal static bool Reroute(string text, float x, float y)
         {
@@ -140,7 +176,9 @@ namespace QudJPLang
             {
                 color = Color.white;
             }
-            CombatJuice.floatingText(cell, plain, color, 1.5f, 24f, 1f, true, null);
+            // 長い叫びは読み終わるまで残す
+            float duration = Mathf.Clamp(plain.Length * 0.12f, 1.5f, 5f);
+            CombatJuice.floatingText(cell, plain, color, duration, 24f, 1f, true, null);
             return true;
         }
     }
@@ -192,6 +230,22 @@ namespace QudJPLang
         }
     }
 
+    [HarmonyPatch(typeof(CombatJuice), nameof(CombatJuice.floatingText), new[] { typeof(XRL.World.Cell), typeof(string), typeof(Color), typeof(float), typeof(float), typeof(float), typeof(bool), typeof(XRL.World.GameObject) })]
+    internal static class FloatingTextPatch
+    {
+        private static void Prefix(ref string text)
+        {
+            try
+            {
+                text = ConsoleLib.Console.ColorUtility.StripFormatting(MapTextJa.TranslateText(text));
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogError("[QudJPLang] 浮かぶ文字の訳: " + e.Message);
+            }
+        }
+    }
+
     [HarmonyPatch]
     internal static class ParticleTextPatch
     {
@@ -204,10 +258,15 @@ namespace QudJPLang
 
         private static MethodBase TargetMethod() => Target;
 
-        private static bool Prefix(string Text, float x, float y)
+        private static bool Prefix(ref string Text, float x, float y)
         {
             try
             {
+                // 浮かぶ文字の設定が切ってあると日本語は描けないので、英語のまま出す
+                if (Options.UseCombatText)
+                {
+                    Text = MapTextJa.TranslateText(Text);
+                }
                 return !MapTextJa.Reroute(Text, x, y);
             }
             catch

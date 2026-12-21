@@ -11,10 +11,10 @@ Chance of becoming lost adjusted by =min.range: to #max=%. =part.statusSummary|a
 Chance of becoming lost in other terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=	その他の地形で道に迷う確率が =min.range: to #max=% 変わる。=part.statusSummary|addParens=
 Chance of becoming lost in certain terrain adjusted by =min.range: to #max=%. =part.statusSummary|addParens=	特定の地形で道に迷う確率が =min.range: to #max=% 変わる。=part.statusSummary|addParens=
 Chance of becoming lost in =skill.terrain= adjusted by =min.range: to #max=%. =part.statusSummary|addParens=	=skill.terrain=で道に迷う確率が =min.range: to #max=% 変わる。=part.statusSummary|addParens=
-Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=	=part.operationalScope=から半径 =radius.a.number= マス以内のガスを払いのける。=part.statusSummary|addParens=
+Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=	=part.operationalScope=から半径 =radius= マス以内のガスを払いのける。=part.statusSummary|addParens=
 Repels gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=	=part.operationalScope=から =radius= マス以内のガスを払いのける。=part.statusSummary|addParens=
 =chance=% chance per turn to repel gases near =part.operationalScope=. =part.statusSummary|addParens=	毎ターン =chance=% の確率で、=part.operationalScope=の近くのガスを払いのける。=part.statusSummary|addParens=
-=chance=% chance per turn to repel gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=	毎ターン =chance=% の確率で、=part.operationalScope=から半径 =radius.a.number= マス以内のガスを払いのける。=part.statusSummary|addParens=
+=chance=% chance per turn to repel gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=	毎ターン =chance=% の確率で、=part.operationalScope=から半径 =radius= マス以内のガスを払いのける。=part.statusSummary|addParens=
 =chance=% chance per turn to repel gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=	毎ターン =chance=% の確率で、=part.operationalScope=から =radius= マス以内のガスを払いのける。=part.statusSummary|addParens=
 When powered, provides =min.range#max=% reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=のクールダウンを =min.range#max=% 短縮する。
 When powered, provides =min.range#max=% reduction in the cooldowns of activated abilities other than =abilities.andList|strip=.	電力が供給されているとき、=abilities.andList|strip=以外の起動型能力のクールダウンを =min.range#max=% 短縮する。

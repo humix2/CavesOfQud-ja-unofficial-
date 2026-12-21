@@ -1,0 +1,90 @@
+using System;
+using System.Collections.Generic;
+using System.Text.RegularExpressions;
+
+namespace QudJPLang
+{
+    // 史跡の名前（「六芒星Ekadのvillage」）に英語のまま入った語。
+    // 語の表は tools/history/ja/01.txt で日本語にしたが、名前は世界を作ったときの形でセーブに残るので、表示するときに直す。
+    internal static class SiteNames
+    {
+        private static readonly Dictionary<string, string> Kinds = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "hideout", "隠れ家" },
+            { "den", "巣穴" },
+            { "shelter", "避難所" },
+            { "sanctuary", "聖域" },
+            { "refuge", "隠れ処" },
+            { "borough", "自治区" },
+            { "district", "地区" },
+            { "precinct", "管区" },
+            { "town", "町" },
+            { "village", "村" },
+            { "hamlet", "集落" },
+            { "abode", "住まい" },
+            { "seat", "座" },
+            { "region", "地方" },
+            { "quarter", "街区" },
+            { "nook", "小部屋" },
+            { "niche", "くぼみ" },
+            { "berth", "停泊地" },
+            { "field", "野" },
+            { "zone", "地帯" },
+            { "point", "岬" },
+            { "room", "間" },
+            { "site", "地" },
+            { "spot", "場所" },
+            { "fringe", "外れ" },
+            { "environs", "近郊" },
+            { "central", "中心" },
+            { "oppidan", "都市" },
+            { "dwelling", "住居" },
+        };
+
+        private static readonly Dictionary<string, string> Colors = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "red", "赤の" },
+            { "blue", "青の" },
+            { "green", "緑の" },
+            { "ivory", "象牙色の" },
+            { "silver", "銀の" },
+            { "ebony", "黒檀色の" },
+            { "amber", "琥珀色の" },
+            { "cyan", "青緑の" },
+            { "yellow", "黄色の" },
+            { "purple", "紫の" },
+            { "black", "黒の" },
+            { "white", "白の" },
+            { "brown", "茶色の" },
+        };
+
+        // 「Ekadのvillage」「Ekadの3rd」。名前（英字）のすぐ後ろの「の」に限る
+        private static readonly Regex Tail = new Regex(@"(?<=[A-Za-z]の)(?:([A-Za-z]+)|(-?\d+)(?:st|nd|rd|th))(?![A-Za-z' ]*[A-Za-z])", RegexOptions.CultureInvariant);
+
+        // 「redEkad」「3rdEkad」
+        private static readonly Regex Head = new Regex(@"(?<![A-Za-z0-9])(?:([a-z]+)|(-?\d+)(?:st|nd|rd|th))(?=[A-Z][a-z])", RegexOptions.CultureInvariant);
+
+        internal static string Fix(string text)
+        {
+            if (string.IsNullOrEmpty(text))
+            {
+                return text;
+            }
+            if (text.IndexOf('の') >= 0)
+            {
+                text = Tail.Replace(text, m => Word(m, Kinds));
+            }
+            return Head.Replace(text, m => Word(m, Colors));
+        }
+
+        private static string Word(Match m, Dictionary<string, string> words)
+        {
+            if (m.Groups[2].Success)
+            {
+                return "第" + m.Groups[2].Value + "番";
+            }
+            string ja;
+            return words.TryGetValue(m.Groups[1].Value, out ja) ? ja : m.Value;
+        }
+    }
+}

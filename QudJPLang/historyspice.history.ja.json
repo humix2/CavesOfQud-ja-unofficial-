@@ -1193,7 +1193,7 @@
     "何年も前",
     "時の淵を越えた昔",
     "ムサの実がいつも熟していたころ",
-    "最初の=spice:jaVillage.personNoun.!random=がクッドをさまようより前",
+    "最初の=spice:personNouns.!random=がクッドをさまようより前",
     "レシェフの治世が終わってまもないころ",
     "遠い昔",
     "最初の=^:larvae.!random=が=spice:placeNouns.!random=から這い出したころ"
@@ -1203,6 +1203,93 @@
     "=^:betrothed.!random=ふたり"
    ]
   },
+  "typeOfVillage=": [
+   "隠れ家",
+   "巣穴",
+   "避難所",
+   "聖域",
+   "隠れ処",
+   "自治区",
+   "地区",
+   "管区",
+   "町",
+   "村",
+   "集落",
+   "住まい",
+   "座",
+   "地方",
+   "街区",
+   "小部屋",
+   "くぼみ",
+   "停泊地",
+   "野",
+   "地帯",
+   "岬",
+   "間",
+   "地",
+   "場所",
+   "外れ",
+   "近郊",
+   "中心",
+   "都市",
+   "住居"
+  ],
+  "ordinal=": [
+   "第-1番",
+   "第0番",
+   "第1番",
+   "第2番",
+   "第3番",
+   "第4番",
+   "第5番",
+   "第6番",
+   "第7番",
+   "第8番",
+   "第9番",
+   "第10番",
+   "第11番",
+   "第12番",
+   "第13番",
+   "第14番",
+   "第15番",
+   "第16番",
+   "第17番",
+   "第18番",
+   "第19番",
+   "第20番",
+   "第21番",
+   "第22番",
+   "第23番",
+   "第24番",
+   "第25番",
+   "第26番",
+   "第27番",
+   "第28番",
+   "第29番",
+   "第30番"
+  ],
+  "basicColors=": [
+   "赤の",
+   "青の",
+   "緑の",
+   "象牙色の",
+   "銀の",
+   "黒檀色の",
+   "琥珀色の",
+   "青緑の",
+   "黄色の",
+   "紫の",
+   "黒の",
+   "白の",
+   "茶色の"
+  ],
+  "@siteModifiers1=": [
+   "2Dshapes",
+   "3Dshapes",
+   "typeOfVillage",
+   "geometricPatterns",
+   "ordinal"
+  ],
   "professions": {
    "astrologist": {
     "actions=": [
@@ -2851,7 +2938,7 @@
     "短剣の民",
     "銃の民",
     "鎚矛の民",
-    "=spice:jaVillage.personNoun.!random="
+    "=spice:personNouns.!random="
    ],
    "warriorAdj=": [
     "高潔な",
@@ -3557,12 +3644,12 @@
    "relics": {
     "names=": [
      "=spice:adjectives.!random==spice:elements.$element.nouns.!random=の=spice:itemTypes.$itemType.!random=",
-     "=spice:elements.$element.adjectives.!random==spice:jaVillage.noun.!random=の=spice:itemTypes.$itemType.!random=",
+     "=spice:elements.$element.adjectives.!random==spice:nouns.!random=の=spice:itemTypes.$itemType.!random=",
      "=spice:adjectives.!random==spice:elements.$element.nounsPlural.!random=の=spice:itemTypes.$itemType.!random=",
      "=creature.a.name's==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=",
      "=creature.a.name's|strip==spice:elements.$element.adjectives.!random==spice:itemTypes.$itemType.!random=",
      "=creature.a.name's|strip==spice:itemTypes.$itemType.!random=",
-     "=spice:jaVillage.noun.!random=・=spice:jaVillage.noun.!random="
+     "=spice:nouns.!random=・=spice:nouns.!random="
     ]
    }
   },
@@ -3874,8 +3961,8 @@
   },
   "villages": {
    "festivalName=": [
-    "=spice:adjectives.!random==spice:jaVillage.noun.!random=の=spice:commonPhrases.festival.!random=",
-    "=spice:adjectives.!random==spice:jaVillage.noun.!random==spice:commonPhrases.festival.!random="
+    "=spice:adjectives.!random==spice:nouns.!random=の=spice:commonPhrases.festival.!random=",
+    "=spice:adjectives.!random==spice:nouns.!random==spice:commonPhrases.festival.!random="
    ],
    "food": {
     "specialDishNames=": [

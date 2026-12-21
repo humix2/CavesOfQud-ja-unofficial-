@@ -143,7 +143,8 @@
 ^quest: (.+)$	クエスト: {0}
 ^You cannot equip items while stuck!$	動けない間はアイテムを装備できない！
 ^You are lost!$	道に迷った！
-^You can't auto-equip (?:[Yy]our |[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}を自動で装備できなかった。
+^You can't auto-equip (?:あなたの|[Yy]our |[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}を自動で装備できなかった。
+^(.+[。！？]) You can't auto-equip (?:あなたの|[Yy]our |[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}{1}を自動で装備できなかった。
 ^(.+?[.!?]) You can't auto-equip (?:[Yy]our |[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0} {1}を自動で装備できなかった。
 ^You sense psychic presences foreign to this place and time[.!]$	この場所と時代にそぐわない、いくつものサイキックの気配を感じた。
 ^You sense a psychic presence foreign to this place and time[.!]$	この場所と時代にそぐわない、サイキックの気配を感じた。

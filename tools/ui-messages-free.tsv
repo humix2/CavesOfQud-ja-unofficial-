@@ -204,6 +204,17 @@
 ^A loud buzz is emitted\. The unauthorized glyph flashes on the display\.$	ブーッと大きな音が鳴り、表示に「許可なし」の紋様が点滅した。
 ^You block with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)! \(\+(\d+) AV\)$	{0}で防いだ！（AV+{1}）
 ^You are carrying too much to move!$	荷物が重すぎて動けない！
+^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)に, but you find nothing\.$	{1}の{0}をあさったが、何も見つからなかった。
+^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)に, and find (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}の{0}をあさり、{2}を見つけた。
+^Somebody rifles through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)に\.$	誰かが{1}の{0}をあさっている。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:rifle|rifles) through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)に\.$	{0}は{2}の{1}をあさった。
+^You butcher (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)に\.$	{2}の{1}を解体し、{0}を取り出した。
+^You butcher (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}を解体し、{0}を取り出した。
+^You rip (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) out of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)に, but destroy (?:it|them) in the process\.$	{2}の{1}から{0}を引きはがしたが、その拍子に壊してしまった。
+^You rip (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) out of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but destroy (?:it|them) in the process\.$	{1}から{0}を引きはがしたが、その拍子に壊してしまった。
+^Something chirps (北西|北東|南西|南東|北|南|東|西|上|下|近く)に\.$	{0}で何かがさえずった。
+^You hit something (北西|北東|南西|南東|北|南|東|西|上|下|近く)に!$	{0}の何かに当たった！
+^You spot a sewage eel (北西|北東|南西|南東|北|南|東|西|上|下|近く)に!$	{0}に下水ウナギを見つけた！
 ^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but you find nothing\.$	{0}をあさったが、何も見つからなかった。
 ^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), and find (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}をあさり、{1}を見つけた。
 ^You rifle through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}をあさった。
@@ -269,3 +280,11 @@
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fall|falls) to the ground\.$	{0}は地面に落ちた。
 ^You gather whatever you can find for your meal: (.+?)\.$	食事のため、見つかる物をかき集めた: {0}。
 ^On the (.+?) of (.+?), ((?![A-Z]).+)$	{1}の{0}、{2}
+# 頭上に浮かぶ文字
+^\*(.+) reduced to dust\*$	*{0}が塵になった*
+^\*(.+) rusted\*$	*{0}がさびた*
+^\*(.+) cracked\*$	*{0}がひび割れた*
+^\*cleave \((-?\d+) AV\)\*$	*断ち割り ({0} AV)*
+^\*psionic cleave \((-?\d+) MA\)\*$	*精神の断ち割り ({0} MA)*
+^\*block \(([+-]?\d+) AV\)\*?$	*ブロック ({0} AV)*
+^You can't equip (?:あなたの|[Yy]our |[Tt]he |[Aa]n? |[Ss]ome )?(.+?), (?:it's|it is|they're|they are) badly rusted!$	{0}はひどくさびていて装備できない！

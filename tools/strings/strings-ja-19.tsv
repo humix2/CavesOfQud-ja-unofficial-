@@ -877,7 +877,7 @@ Choose a style	持ち方を選んでください
 {{Y|airfoil}}	{{Y|翼型}}
 When powered, discharges a clockwork beetle friend on hit. Drains cell power quickly.	電源が入っていると、命中時にぜんまい仕掛けの甲虫の仲間を放つ。電池の電力を急速に消費する。
 {{biomech|biomech}}	{{biomech|生体機械}}
-Whenever you're about to take avoidable damage, there's =chance.a.number=% chance you blink away instead.	避けられるダメージを受けそうになるたび、=chance.a.number=%の確率で、かわりに瞬間移動して逃れる。
+Whenever you're about to take avoidable damage, there's =chance.a.number=% chance you blink away instead.	避けられるダメージを受けそうになるたび、=chance=%の確率で、かわりに瞬間移動して逃れる。
 cleats	スパイク
 co-processor	コプロセッサー
 counterweighted	釣り合いおもり付き

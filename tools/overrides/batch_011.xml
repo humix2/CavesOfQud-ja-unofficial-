@@ -110,7 +110,7 @@
   <string Context="ModRecycling Description Without Liquid Volume" ID="Recycling: This item collects and purifies the wearer's wastewater.">リサイクル: このアイテムは着用者の排水を集めて浄化する。</string>
   <string Context="ModRefractive Description" ID="Refractive: This item has a chance to refract light-based attacks.">屈折: このアイテムは光線系の攻撃を屈折させることがある。</string>
   <string Context="ModSereneVisage Display Adjective" ID="{{Y|serene}} visage">{{Y|穏やかな}}面相</string>
-  <string Context="ModSerrated Instance Description" ID="Serrated: This weapon has =chance.a.number=% chance to dismember opponents.">鋸刃: この武器は=chance.a.number=%の確率で敵の四肢を切断する。</string>
+  <string Context="ModSerrated Instance Description" ID="Serrated: This weapon has =chance.a.number=% chance to dismember opponents.">鋸刃: この武器は=chance=%の確率で敵の四肢を切断する。</string>
   <string Context="ModSixFingered Instance Description" ID="Six-Fingered: =amount.signed= Agility">六本指: 敏捷 =amount.signed=</string>
   <string Context="ModSpiked ShieldSlamDamage ExtraDesc (default)" ID="+bleeding">+出血</string>
   <string Context="ModSuspensor Display Adjective" ID="{{watery|suspensors}}">{{watery|サスペンサー}}</string>

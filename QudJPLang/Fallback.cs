@@ -449,6 +449,11 @@ namespace QudJPLang
                     }
                 }
             }
+            string site = SiteNames.Fix(result ?? line);
+            if (site != (result ?? line))
+            {
+                result = site;
+            }
             lock (lineCache)
             {
                 if (lineCache.Count > 8192)
