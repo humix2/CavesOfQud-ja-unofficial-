@@ -39,6 +39,7 @@ namespace QudJPLang
             {
                 return name;
             }
+            name = FixOldWords(name);
             string ja;
             if (Names.TryGetValue(name, out ja))
             {
@@ -61,6 +62,7 @@ namespace QudJPLang
             {
                 return text;
             }
+            text = FixOldWords(text);
             foreach (KeyValuePair<string, string> d in Descriptions)
             {
                 if (text.StartsWith(d.Key, StringComparison.Ordinal))
@@ -74,6 +76,12 @@ namespace QudJPLang
             }
             return StatueText.Replace(text, m => Material(m.Groups[2].Value) + "で作られたこの"
                 + Kind(m.Groups[1].Value) + "は、" + m.Groups[3].Value + "を精巧に描いている:");
+        }
+
+        // 前の版の表記。アイテムの名前と説明は作られた時点の訳がセーブに残る
+        private static string FixOldWords(string text)
+        {
+            return text.Replace("イッサカリ", "イサカリ");
         }
 
         private static string Material(string word)
