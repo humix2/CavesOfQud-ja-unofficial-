@@ -390,9 +390,13 @@ namespace QudJPLang
                 return line;
             }
             string cached;
-            if (lineCache.TryGetValue(line, out cached))
+            // 説明文はゲーム側のスレッドでも訳すので、読み書きを守る
+            lock (lineCache)
             {
-                return cached ?? line;
+                if (lineCache.TryGetValue(line, out cached))
+                {
+                    return cached ?? line;
+                }
             }
             string result = null;
             string exact;
@@ -437,11 +441,14 @@ namespace QudJPLang
                     }
                 }
             }
-            if (lineCache.Count > 8192)
+            lock (lineCache)
             {
-                lineCache.Clear();
+                if (lineCache.Count > 8192)
+                {
+                    lineCache.Clear();
+                }
+                lineCache[line] = result;
             }
-            lineCache[line] = result;
             return result ?? line;
         }
 
@@ -582,6 +589,24 @@ namespace QudJPLang
             catch (Exception ex)
             {
                 Debug.LogError("[QudJPLang] タイトル画面の翻訳エラー: " + ex);
+            }
+        }
+    }
+
+    // 物の説明の小窓（装備の比較・取引・見回し）。経路によっては色指定が別の形式に変換されてから表示に渡り、
+    // 表示の直前では訳せないので、説明文を作った時点で訳す
+    [HarmonyPatch(typeof(Look), nameof(Look.GenerateTooltipInformation))]
+    public static class TooltipInformationPatch
+    {
+        public static void Postfix(ref Look.TooltipInformation __result)
+        {
+            try
+            {
+                __result.LongDescription = UITranslation.Translate(__result.LongDescription);
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError("[QudJPLang] 説明の小窓の翻訳エラー: " + ex);
             }
         }
     }
