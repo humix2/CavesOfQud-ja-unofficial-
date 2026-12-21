@@ -326,7 +326,7 @@
 
 ### Mehmet | node:Village#0 | text#0
 > Watervine farm in the lap of the marsh. You've sucked the moisture out a vinewafer, yea? We tend the plant here.
-沼地のふところにある、ウォーターヴァインの畑さ。ヴァインウェハーの汁を吸ったことはあるだろ？ あの草を、ここで育ててるんだ。
+沼地のふところにある、ウォーターヴァインの畑さ。ヴァインウエハースの汁を吸ったことはあるだろ？ あの草を、ここで育ててるんだ。
 
 ### Mehmet | node:VillageMore#0 | text#0
 > Wind off the Great Desert cools a touch and gives up moisture. Just enough. A tongue can taste a hundred kinds of wind, y'know?
