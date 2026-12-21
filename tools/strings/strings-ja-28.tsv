@@ -23,3 +23,4 @@
 @direction.short (W)	W	西
 @direction.short (U)	U	上
 @direction.short (D)	D	下
+@Faction FormattedName	=withArticle.if:the ==displayName=	=displayName=

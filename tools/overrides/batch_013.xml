@@ -35,7 +35,7 @@
   <string Context="RandomAltarBaetyl Reward List" ID="=points= mutation =points.pluralize:point=">突然変異ポイント=points=</string>
   <string Context="RandomAltarBaetyl Reward List" ID="=points= attribute =points.pluralize:point=">能力値ポイント=points=</string>
   <string Context="RandomAltarBaetyl Reward List" ID="=points= experience =points.pluralize:point=">経験値=points=</string>
-  <string Context="RandomAltarBaetyl Reward List" ID="=points= reputation with =faction.factionName=">=faction.factionName=の評判=points=</string>
+  <string Context="RandomAltarBaetyl Reward List" ID="=points= reputation with =faction.factionName=">=faction.factionName=からの評判=points=</string>
   <string Context="RandomAltarBaetyl Object Demand (only 1)" ID="=object.countable.name:onlyDirect:stripped|article=">=object.countable.name:onlyDirect:stripped|article=</string>
   <string Context="RandomAltarBaetyl Mod Demand Prefix Name" ID="=number.cardinal= =mod.name= =number.pluralize:item=">=mod.name=のアイテム=number.cardinal=個</string>
   <string Context="RandomAltarBaetyl Mod Demand Suffix Name" ID="=number.cardinal= =number.pluralize:item= =mod.name=">=mod.name=のアイテム=number.cardinal=個</string>

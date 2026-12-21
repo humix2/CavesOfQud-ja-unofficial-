@@ -346,7 +346,13 @@ namespace QudJPLang
         // コードに英語のまま書かれた形容詞・札（[rusted] など）を日本語にする（NamePartsPatch.cs）
         public override void AddAdjective(string Adjective, int OrderAdjust = 0)
         {
-            base.AddAdjective(JapaneseNameParts.Adjective(Adjective), OrderAdjust);
+            base.AddAdjective(BodyPartNames.CloseSpaces(JapaneseNameParts.Adjective(Adjective)), OrderAdjust);
+        }
+
+        // 切断された部位の名前（「〇〇の right arm」）は、切断したときの形でセーブに残っている
+        public override void AddBase(string Base, int OrderAdjust = 0, bool Secondary = false)
+        {
+            base.AddBase(BodyPartNames.SeveredName(Base), OrderAdjust, Secondary);
         }
 
         public override void AddTag(string Tag, int OrderAdjust = 0)

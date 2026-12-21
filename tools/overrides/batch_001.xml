@@ -152,8 +152,8 @@
   <string Context="AddsMutationOnEquip Short Description (with rank)" ID="Grants you =mutationName= at rank =tier=.">ランク=tier=の=mutationName=を付与する。</string>
   <string Context="AddsRep Description Faction =affected= All" ID="every faction">すべての勢力</string>
   <string Context="AddsRep Description Postfix Line" ID="=reputationDetails= =statusSummary|addParens=">=reputationDetails= =statusSummary|addParens=</string>
-  <string Context="AddsRep Description for Faction (signed)" ID="=reputation.signed= reputation with =affected=">=affected=の評判 =reputation.signed=</string>
-  <string Context="AddsRep Description for Faction (signed, color)" ID="=reputation.signed.color= reputation with =affected=">=affected=の評判 =reputation.signed.color=</string>
+  <string Context="AddsRep Description for Faction (signed)" ID="=reputation.signed= reputation with =affected=">=affected=からの評判 =reputation.signed=</string>
+  <string Context="AddsRep Description for Faction (signed, color)" ID="=reputation.signed.color= reputation with =affected=">=affected=からの評判 =reputation.signed.color=</string>
   <string Context="AddsRep Faction =affected= Old" ID="every faction that existed during the time of the sultanate">スルタン朝の時代に存在したすべての勢力</string>
   <string Context="AddsRep Description Postfix Line (when activated)" ID="When activated, =reputationDetails= =statusSummary|addParens=">起動時: =reputationDetails= =statusSummary|addParens=</string>
   <string Context="Adjusting Aura Description" ID="=details.andList= to all your followers">すべての従者に=details.andList=</string>

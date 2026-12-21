@@ -130,6 +130,8 @@ namespace QudJPLang
         private static readonly Regex Goatfolk = new Regex(@"^the Goatfolk Shaman of Clan (\S+)$", RegexOptions.CultureInvariant);
         private static readonly Regex Barathrumite = new Regex(@"^(\S+) Barathrumite (\S+)$", RegexOptions.CultureInvariant);
         private static readonly Regex Pariah = new Regex(@"^(.+) (Pariah|Iconoclast|Heretic)$", RegexOptions.CultureInvariant);
+        private static readonly Regex Godhed = new Regex(@"^(.+)[ -]Godhed$", RegexOptions.CultureInvariant);
+        private static readonly Regex GodhedOf = new Regex(@"^Godhed of (?:the )?(.+)$", RegexOptions.CultureInvariant);
         private static readonly Regex FriendTo = new Regex(@"^friend to (.+)$", RegexOptions.CultureInvariant);
         // 「the 形容詞 生き物 位」（カニ）。生き物の名前は日本語になっている
         private static readonly Regex Crab = new Regex(@"^the (\S+) (.+) (\S+)$", RegexOptions.CultureInvariant);
@@ -236,6 +238,15 @@ namespace QudJPLang
                     case "Iconoclast": return "偶像破壊者の" + who;
                     default: return "異端の" + who;
                 }
+            }
+            // ゴッドヘッド: 「見捨てられた Godhed」「見捨てられた-Godhed」「Godhed of the 〇〇」
+            if ((m = Godhed.Match(t)).Success)
+            {
+                return m.Groups[1].Value + "ゴッドヘッド";
+            }
+            if ((m = GodhedOf.Match(t)).Success)
+            {
+                return m.Groups[1].Value + "のゴッドヘッド";
             }
             if ((m = FriendTo.Match(t)).Success)
             {

@@ -158,6 +158,14 @@ namespace QudJPLang
             return sb.ToString();
         }
 
+        // UI 辞書を引くだけ。無ければ null
+        internal static string Lookup(string text)
+        {
+            Dictionary<string, string> d = table;
+            string result;
+            return d != null && text != null && d.TryGetValue(text, out result) ? result : null;
+        }
+
         public static string Translate(string text)
         {
             Dictionary<string, string> d = table;
@@ -1146,6 +1154,11 @@ namespace QudJPLang
                     {
                         return damage;
                     }
+                }
+                string severed = BodyPartNames.SeveredDescription(line);
+                if (severed != null)
+                {
+                    return severed;
                 }
                 for (int i = 0; i < list.Count; i++)
                 {

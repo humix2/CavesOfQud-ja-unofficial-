@@ -23,7 +23,7 @@
   <string Context="ModDisguise DisplayName Clause No Blueprint" ID="and disguise">と変装</string>
   <string Context="ModDisguise Disguise Appearance Description" ID="=blueprint.disguise.name#parentObject=">=blueprint.disguise.name#parentObject=</string>
   <string Context="ModDisguise Mod DisplayName" ID="a disguise=appearance.if: of :==appearance=">変装=appearance.if:（:==appearance=</string>
-  <string Context="ModDisguise Instance Description Reputation Lines" ID="=level.signed= reputation with =faction.formattedName=">=faction.formattedName=の評判 =level.signed=</string>
+  <string Context="ModDisguise Instance Description Reputation Lines" ID="=level.signed= reputation with =faction.formattedName=">=faction.formattedName=からの評判 =level.signed=</string>
   <string Context="ModDisguise DisplayName Clause" ID="and =blueprint.part:Render:DisplayName:creature= disguise">と=blueprint.part:Render:DisplayName:creature=の変装</string>
   <string Context="ModDisguise Instance Description Part1" ID="Disguise: This item makes its wearer appear to be =appearance=.">変装: このアイテムは着用者を=appearance=に見せかける。</string>
   <string Context="ModDisplacer Examine Failure" ID="=subject.Does:bump= into =object.the.name=.">=subject.T=は=object.the.name=にぶつかった。</string>
