@@ -1,3 +1,4 @@
+using System.Linq;
 using System;
 using System.Collections.Generic;
 using XRL.Language;
@@ -254,6 +255,7 @@ namespace QudJPLang
 
         public override string MakeAndList(IReadOnlyList<string> List, MakeAndListParams Params = default(MakeAndListParams))
         {
+            List = QuoteTitles(List);
             if (List.Count == 2)
             {
                 return List[0] + "と" + List[1];
@@ -276,6 +278,19 @@ namespace QudJPLang
                 return List[0] + "か" + List[1];
             }
             return Join(List, "、", List.Count - 1) + "、または" + List[List.Count - 1];
+        }
+
+        // 司書に渡した本の一覧など、'題名' の並びは『題名』にする
+        internal static IReadOnlyList<string> QuoteTitles(IReadOnlyList<string> List)
+        {
+            return List.Count > 0 && List.All(IsQuoted)
+                ? List.Select(s => "『" + s.Substring(1, s.Length - 2) + "』").ToList()
+                : List;
+        }
+
+        private static bool IsQuoted(string s)
+        {
+            return s != null && s.Length > 2 && s[0] == '\'' && s[s.Length - 1] == '\'';
         }
 
         private static string Join(IReadOnlyList<string> List, string Separator, int Count)
@@ -352,7 +367,7 @@ namespace QudJPLang
         // 切断された部位の名前（「〇〇の right arm」）は、切断したときの形でセーブに残っている
         public override void AddBase(string Base, int OrderAdjust = 0, bool Secondary = false)
         {
-            base.AddBase(BodyPartNames.SeveredName(Base), OrderAdjust, Secondary);
+            base.AddBase(HardCodedText.Name(BodyPartNames.SeveredName(Base)), OrderAdjust, Secondary);
         }
 
         public override void AddTag(string Tag, int OrderAdjust = 0)

@@ -50,7 +50,7 @@ You have no books to give.	渡せる本を持っていない。
 Choose books to give.	渡す本を選んでください。
 Remember the kindness of =name=, who patiently taught =object.name:single:withTitles|strip= to =subject.their= simple pupil, =pupil.a.name:noConfusion:baseOnly|strip=.	素朴な弟子=pupil.a.name:noConfusion:baseOnly|strip=に=object.name:single:withTitles|strip=を辛抱強く教えた、=name=の優しさを忘れるな。
 At a remote library near the Six Day Stilt, =name= met with the =pupil.creatureType= librarian Sheba Hagadias and together they wrote an exegesis on the book =object.name:single:withTitles|strip=.	シックスデイ・スティルトの近くの人里離れた図書館で、=name=は=pupil.creatureType=の司書シェバ・ハガディアスと会い、ともに本『=object.name:single:withTitles|strip=』の注解書を書いた。
-=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:provide= some insightful commentary on =listed.makeAndList=.	=subject.The.name:noConfusion:baseOnly|strip=は=listed.makeAndList=について鋭い解説を加えた。
+=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:provide= some insightful commentary on =listed.makeAndList=.	=subject.The.name:noConfusion:baseOnly|strip=は=listed.andList=について鋭い解説を加えた。
 #
 # ---- 現実安定化・グリッチ
 You feel a psychic whiff as something pushes past resistance in the structure of spacetime.	何かが時空の構造の抵抗を押し通り、サイキックのかすかな気配が伝わってきた。

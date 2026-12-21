@@ -31,6 +31,7 @@ namespace QudJPLang
             { "Wraith-Knight Templar of the Binary Honorum", "二進栄誉団の亡霊聖堂騎士" },
             { "Bridesmaid of Qas", "カスの花嫁付添人" },
             { "Bridesmaid of Qon", "コンの花嫁付添人" },
+            { "librarian of the Stilt", "スティルトの司書" },
             { "servant of Ptoh", "プトーの僕" },
             { "chosen by Shekhinah", "シェキーナに選ばれし者" },
             { "Chrome-Tauted", "クロム張り" },

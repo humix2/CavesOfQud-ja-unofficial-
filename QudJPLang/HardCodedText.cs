@@ -1,0 +1,106 @@
+using System;
+using System.Collections.Generic;
+using System.Text.RegularExpressions;
+using HarmonyLib;
+using XRL.World.Parts;
+
+namespace QudJPLang
+{
+    // ゲームのコードに英語のまま書かれた名前と説明文（データの XML には無いもの）。
+    //   MechanimistLibrarian（司書シェバ）、MoltingBasilisk（脱皮するバジリスク）、RandomStatue（像）
+    // できあがった文がセーブに残るので、表示するときに直す。
+    internal static class HardCodedText
+    {
+        private static readonly Dictionary<string, string> Names = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "Sheba Hagadias", "シェバ・ハガディアス" },
+            { "molting basilisk husk", "脱皮するバジリスクの抜け殻" },
+            { "molting basilisk", "脱皮するバジリスク" },
+        };
+
+        // 書き出し → 訳。残りは代名詞の変数だけなので、書き出しで見分ける
+        private static readonly KeyValuePair<string, string>[] Descriptions =
+        {
+            new KeyValuePair<string, string>("In the narthex of the Stilt, cloistered beneath a marble arch",
+                "スティルトの拝廊、大理石のアーチの下にこもり、銀の父祖のそば近くで、彼女はぼろぼろの写本に思いをめぐらせている。ここでは安全だが、昔からそうだったわけではない。幼いころ、同族は彼女をほとんど理解しなかった。クロマイク頌歌を一冊贈られて、彼女はようやく安らぎを、喜びを、理性を知った。スティルトへの旅には何年もかかったが、こうしてたどり着いた今、シェバはクッドの数知れぬクロームの小部屋にしまい込まれた、あらゆる時代の学問をひとつに集めようとしている。巡礼者が他者の知恵を学び、カサフェセンスの神性へと近づける住まいを、彼女はここに整えている。"),
+            new KeyValuePair<string, string>("The sloughed off skin is dull quartz",
+                "脱ぎ捨てられた皮はくすんだ石英で、彫像のようだ。"),
+            new KeyValuePair<string, string>("A lizard of quartz scales reposes",
+                "石英の鱗をもつトカゲが、芸術家の鋳型のような静けさの中で休んでいる。獲物がその生気のなさに気を許してぶらぶらと通りかかると、にわかに動きだし、雷鳴のように食らいつく。"),
+        };
+
+        private static readonly Regex StatueName = new Regex(@"^(marble|stone|wood) (statue|carving) of (?:an? |some |the )?(.+)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+        private static readonly Regex StatueText = new Regex(@"^This (statue|carving) worked from (marble|stone|wood) intricately depicts (?:an? |some |the )?(.+?):(?=\n|$)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+        internal static string Name(string name)
+        {
+            if (string.IsNullOrEmpty(name))
+            {
+                return name;
+            }
+            string ja;
+            if (Names.TryGetValue(name, out ja))
+            {
+                return ja;
+            }
+            if (name.IndexOf(" of ", StringComparison.Ordinal) > 0)
+            {
+                Match m = StatueName.Match(name);
+                if (m.Success)
+                {
+                    return m.Groups[3].Value + "の" + Material(m.Groups[1].Value) + Kind(m.Groups[2].Value);
+                }
+            }
+            return name;
+        }
+
+        internal static string Description(string text)
+        {
+            if (string.IsNullOrEmpty(text))
+            {
+                return text;
+            }
+            foreach (KeyValuePair<string, string> d in Descriptions)
+            {
+                if (text.StartsWith(d.Key, StringComparison.Ordinal))
+                {
+                    return d.Value;
+                }
+            }
+            if (!text.StartsWith("This ", StringComparison.Ordinal))
+            {
+                return text;
+            }
+            return StatueText.Replace(text, m => Material(m.Groups[2].Value) + "で作られたこの"
+                + Kind(m.Groups[1].Value) + "は、" + m.Groups[3].Value + "を精巧に描いている:");
+        }
+
+        private static string Material(string word)
+        {
+            switch (word.ToLowerInvariant())
+            {
+                case "marble": return "大理石";
+                case "wood": return "木";
+                default: return "石";
+            }
+        }
+
+        private static string Kind(string word)
+        {
+            return word.Equals("carving", StringComparison.OrdinalIgnoreCase) ? "彫り物" : "像";
+        }
+    }
+
+    [HarmonyPatch(typeof(Description), nameof(XRL.World.Parts.Description.GetShortDescription), new[] { typeof(bool), typeof(bool), typeof(string) })]
+    public static class HardCodedDescriptionPatch
+    {
+        public static void Prefix(Description __instance)
+        {
+            if (Japanese.Active)
+            {
+                __instance._Short = HardCodedText.Description(__instance._Short);
+            }
+        }
+    }
+}
