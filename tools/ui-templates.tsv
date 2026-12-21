@@ -59,3 +59,22 @@ failed energy relay x<#0>	故障したエネルギー中継器 x<#0>
 fried processing core x<#0>	焼き切れた処理コア x<#0>
 cracked robotics housing x<#0>	ひびの入ったロボットの外殻 x<#0>
 Choose an item	アイテムを選んでください
+When eaten, each activated ability's cooldown is refreshed.	食べると、すべての発動型アビリティのクールダウンが回復する。
+When eaten, there's <#0> chance that each activated ability's cooldown is refreshed.	食べると、発動型アビリティのクールダウンがそれぞれ<#0>の確率で回復する。
+This item's AV and DV bonuses are being averaged across all body parts of the same type.	このアイテムの AV と DV のボーナスは、同じ種類の部位すべてで平均される。
+This item's AV and DV penalties are being averaged across all body parts of the same type.	このアイテムの AV と DV のペナルティは、同じ種類の部位すべてで平均される。
+This item's AV and DV modifiers are being averaged across all body parts of the same type.	このアイテムの AV と DV の修正は、同じ種類の部位すべてで平均される。
+This item's AV bonus is being averaged across all body parts of the same type.	このアイテムの AV のボーナスは、同じ種類の部位すべてで平均される。
+This item's AV penalty is being averaged across all body parts of the same type.	このアイテムの AV のペナルティは、同じ種類の部位すべてで平均される。
+This item's DV bonus is being averaged across all body parts of the same type.	このアイテムの DV のボーナスは、同じ種類の部位すべてで平均される。
+This item's DV penalty is being averaged across all body parts of the same type.	このアイテムの DV のペナルティは、同じ種類の部位すべてで平均される。
+Stops cardiac arrest.	心停止を止める。
+<#0> chance to stop cardiac arrest.	<#0>の確率で心停止を止める。
+For mutants, the first communications interlock allows the use of Rebuke Robot at a level of ability comparable to that of a True Kin with no communications interlock.	変異体の場合、最初の通信インターロックで、通信インターロックを持たない真人と同じくらいの力で「ロボットを叱責」を使えるようになる。
+Compute power on the local lattice increases this item's range.	周囲の格子の演算力が多いほど、このアイテムの範囲が広がる。
+Compute power on the local lattice reduces this item's cooldown.	周囲の格子の演算力が多いほど、このアイテムのクールダウンが短くなる。
+<#0> AV to occupant.	中にいる者の AV <#0>。
+<#0> DV to occupant.	中にいる者の DV <#0>。
+<#0> To-Hit	命中 <#0>
+Legendary: This weapon is <#0> more likely to score critical hits (standard chance is <#1>).	伝説の: この武器はクリティカルヒットの確率が<#0>高い（ふつうは<#1>）。
+Legendary: This weapon is <#0> less likely to score critical hits (standard chance is <#1>).	伝説の: この武器はクリティカルヒットの確率が<#0>低い（ふつうは<#1>）。

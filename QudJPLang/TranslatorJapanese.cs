@@ -343,6 +343,21 @@ namespace QudJPLang
             base.AddEpithet(JapaneseTitles.Translate(Epithet), OrderAdjust);
         }
 
+        // コードに英語のまま書かれた形容詞・札（[rusted] など）を日本語にする（NamePartsPatch.cs）
+        public override void AddAdjective(string Adjective, int OrderAdjust = 0)
+        {
+            base.AddAdjective(JapaneseNameParts.Adjective(Adjective), OrderAdjust);
+        }
+
+        public override void AddTag(string Tag, int OrderAdjust = 0)
+        {
+            base.AddTag(JapaneseNameParts.TagText(Tag), OrderAdjust);
+        }
+
+        public override void AddWithClause(string Clause, int OrderAdjust = 0)
+        {
+            base.AddWithClause(Clause == "gearbox" ? "ギアボックス" : Clause, OrderAdjust);
+        }
         protected override bool ShouldAddSpaceBetween(ReadOnlySpan<char> Building, string Adding)
         {
             char last = LastVisible(Building);

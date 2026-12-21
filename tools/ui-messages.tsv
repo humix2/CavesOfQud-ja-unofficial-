@@ -361,3 +361,37 @@
 ^(.+?) \w+ past (.+) (\S*から\S*)!$	{2}飛んできた{0}が、{1}をかすめていった！
 ^(.+?) \w+ past (\S*から\S*)\.$	{1}飛んできた{0}が、かすめていった。
 ^(.+?) \w+ past (.+)!$	{0}が{1}をかすめていった！
+^Does (\S+) damage per application\.$	1回使うごとに{0}のダメージを与える。
+^Does (\S+) electric damage per application\.$	1回使うごとに{0}の電気ダメージを与える。
+^Does (\S+) (.+?) damage per application\.$	1回使うごとに{0}の{1}ダメージを与える。
+^Requires training in (.+) to use\.$	使うには「{0}」の習得が必要。
+^\{\{rules\|Satellite broadcast power is currently occluded by \{\{R\|(.+?)\}\}\.\}\}\}\}$	{{rules|衛星からの送電は、いま{{R|{0}}}にさえぎられている。}}}}
+^Integrated power: When equipped, (.+) can be powered by (?:your )?(.+?)\.$	内蔵電源: 装備すると、{0}に{1}から電力を供給できる。
+^Entering may not succeed, and is a task dependent on (.+)\.$	入れないことがある（{0}で判定）。
+^Exiting may not succeed, and is a task dependent on (.+)\.$	出られないことがある（{0}で判定）。
+^Must be completely filled with (.+) to be fully functional\.$	完全に働かせるには、{0}で満たす必要がある。
+^Grants you (.+) at level (\d+)\.$	{0}（レベル{1}）が使えるようになる。
+^Grants you (.+)\.$	{0}が使えるようになる。
+^.+?, unusually, able to function in (.+)\.$	めずらしく、{0}でも使える。
+^.+? ([+-]\d+) to .*armor value\.$	ふつうのものより AV が高い（{0}）。
+^.+? ([+-]\d+) to .*dodge value\.$	ふつうのものより DV が高い（{0}）。
+^.+? ([+-]\d+) to .*speed penalty\.$	移動速度のペナルティが修正されている（{0}）。
+^.+? (\S+) fewer license points? than usual to install\.$	取り付けに必要なライセンスポイントが、ふつうより{0}少ない。
+^.+? (\S+) pounds? less than usual\.$	ふつうより{0}ポンド軽い。
+^Pounder: Receives \+1 to its to-hit and penetration rolls for every (\S+) .*? next to .+? target\. \(currently ([+-]?\d+)\)(.*)$	連打: 目標の隣に{0}ターンいるごとに、命中と貫通の判定に+1（現在{1}）。{2}
+^Increases the (.+) of anyone who reads .+\.$	読んだ者の{0}を上げる。
+^Teaches (.+) to anyone who reads .+\.$	読んだ者に「{0}」を教える。
+^This object has a broadcast power receiver that can pick up electrical charge either from satellites if not too far underground or from a nearby broadcast power transmitter\.(.*)$	送信電力の受信機が付いていて、（地下深くでなければ）衛星か、近くの送電機から電気を受け取れる。{0}
+^This object has a broadcast power receiver that can pick up electrical charge from a nearby broadcast power transmitter\.(.*)$	送信電力の受信機が付いていて、近くの送電機から電気を受け取れる。{0}
+^Chance of becoming lost in certain terrain reduced by (\S+)%\.(.*)$	特定の地形で道に迷う確率が{0}%下がる。{1}
+^Chance of becoming lost in (.+) reduced by (\S+)%\.(.*)$	{0}で道に迷う確率が{1}%下がる。{2}
+^Chance of becoming lost in (.+) increased by (\S+)%\.(.*)$	{0}で道に迷う確率が{1}%上がる。{2}
+^Chance of becoming lost reduced by (\S+)%\.(.*)$	道に迷う確率が{0}%下がる。{1}
+^Chance of becoming lost increased by (\S+)%\.(.*)$	道に迷う確率が{0}%上がる。{1}
+^Chance of interesting encounters while traveling through (.+?) on the world map ?increased by (\S+)%\.(.*)$	ワールドマップで{0}を旅するとき、面白い遭遇の確率が{1}%上がる。{2}
+^Chance of interesting encounters while traveling increased by (\S+)%\.(.*)$	旅の途中の面白い遭遇の確率が{0}%上がる。{1}
+^Chance of encountering (.+?) while traveling through other terrain on the world map increased by (\S+)%\.(.*)$	ワールドマップでほかの地形を旅するとき、{0}に出会う確率が{1}%上がる。{2}
+^Chance of encountering (.+?) while traveling on the world map increased by (\S+)%\.(.*)$	ワールドマップを旅するとき、{0}に出会う確率が{1}%上がる。{2}
+^Speed while traveling on the world map in (.+) increased by (\S+)%\.(.*)$	ワールドマップで{0}を旅する速さが{1}%上がる。{2}
+^Speed while traveling on the world map increased by (\S+)%\.(.*)$	ワールドマップを旅する速さが{0}%上がる。{1}
+^Regains charge when worn(?: or |か)held in hand, much more quickly while in combat\.$	身につけるか手に持っていると充電され、戦闘中はずっと速く充電される。
