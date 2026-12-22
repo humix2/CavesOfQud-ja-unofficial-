@@ -200,7 +200,7 @@
 ^sultans they admire or despise$	彼らが好悪を抱くスルタンたち
 ^You put (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) in (?:[Aa]n? |[Tt]he )?(.+?) to the (.+?)\.$	{2}の{1}に{0}を入れた。
 ^You put (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) in (?:[Aa]n? |[Tt]he )?(.+?)\.$	{1}に{0}を入れた。
-^Your ([^\x00-\x7F].*)$	{0}
+^Your (?!.* [a-z]{2,}[ .!;,])([^\x00-\x7F].*)$	{0}
 ^(.*[^\x00-\x7F].*) Embassy$	{0}の大使館
 ^(.*[^\x00-\x7F].*) Homestead$	{0}の農園
 ^(.*[^\x00-\x7F].*) tent$	{0}の天幕

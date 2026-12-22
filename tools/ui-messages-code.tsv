@@ -1,0 +1,197 @@
+# ゲームのプログラムが英語の部品をつないで作る文の型（手訳、12-22 に調べた残り約190件）
+# ui-messages-free.tsv より先に読まれる。1行に「正規表現<TAB>訳」。上から順に、先に当たったものを使う
+
+# 射撃の命中
+^You critically hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but your mental attack has no effect\.$	{1}で{0}に会心の一撃を与えたが、精神攻撃は効かなかった。
+^You hit (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but your mental attack has no effect\.$	{1}で{0}に命中したが、精神攻撃は効かなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but your mental attack has no effect\.$	{0}は{2}で{1}に会心の一撃を与えたが、精神攻撃は効かなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but your mental attack has no effect\.$	{0}は{2}で{1}に命中させたが、精神攻撃は効かなかった。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? something (北西|北東|南西|南東|北|南|東|西|上|下|近く)に!$	{0}が{1}の何かに当たった！
+^(?!You |Something )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? (?!you )(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{2}で{1}に会心の一撃を与えた。
+^(?!You |Something )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? (?!you )(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{2}で{1}に命中させた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? you \(x(\d+)\) (北西|北東|南西|南東|北|南|東|西|上|下|近く)から for (\d+) damage!$	{2}から飛んできた{0}が会心の一撃となり、あなたは{3}ダメージを受けた！ (x{1})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? you \(x(\d+)\) (北西|北東|南西|南東|北|南|東|西|上|下|近く)から for (\d+) damage!$	{2}から飛んできた{0}があなたに命中し、{3}ダメージを受けた！ (x{1})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) (北西|北東|南西|南東|北|南|東|西|上|下|近く)から for (\d+) damage!$	{3}から飛んできた{0}が{1}に会心の一撃、{4}ダメージを与えた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) (北西|北東|南西|南東|北|南|東|西|上|下|近く)から for (\d+) damage!$	{3}から飛んできた{0}が{1}に{4}ダメージを与えた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? (?:hits? )?(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) (北西|北東|南西|南東|北|南|東|西|上|下|近く)から!$	{3}から飛んできた{0}が{1}に命中し、会心の一撃となった！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? (?:hits? )?(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) \(x(\d+)\) (北西|北東|南西|南東|北|南|東|西|上|下|近く)から!$	{3}から飛んできた{0}が{1}に命中した！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? you (北西|北東|南西|南東|北|南|東|西|上|下|近く)(?:から|に)(?:, but your mental attack has no effect)?\.$	{1}から飛んできた{0}があなたに命中し、会心の一撃となった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? you (北西|北東|南西|南東|北|南|東|西|上|下|近く)(?:から|に)(?:, but your mental attack has no effect)?\.$	{1}から飛んできた{0}があなたに命中した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)(?:から|に)\.$	{2}から飛んできた{0}が{1}に命中し、会心の一撃となった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (北西|北東|南西|南東|北|南|東|西|上|下|近く)(?:から|に)\.$	{2}から飛んできた{0}が{1}に命中した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? you (北西|北東|南西|南東|北|南|東|西|上|下|近く)(?:から|に)! \(x(\d+)\)$	{1}から飛んできた{0}があなたに命中し、会心の一撃となった！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? you (北西|北東|南西|南東|北|南|東|西|上|下|近く)(?:から|に)! \(x(\d+)\)$	{1}から飛んできた{0}があなたに命中した！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? you\.$	{0}があなたに命中し、会心の一撃となった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? you\.$	{0}があなたに命中した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically hits? you! \(x(\d+)\)$	{0}の会心の一撃があなたに命中した！ (x{1})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hits? you! \(x(\d+)\)$	{0}の攻撃があなたに命中した！ (x{1})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) critically you with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)! \(x(\d+)\)$	{0}は{1}であなたに会心の一撃を与えた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) you with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)! \(x(\d+)\)$	{0}は{1}であなたに命中させた！ (x{2})
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)の ?suppressive fire locks +(?:you|あなた) in place\.$	{0}の制圧射撃であなたはその場に釘付けになった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)の ?suppressive fire locks +(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in place\.$	{0}の制圧射撃で{1}はその場に釘付けになった。
+^Your suppressive fire locks +(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in place\.$	あなたの制圧射撃で{0}はその場に釘付けになった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)の ?flattening fire drops +(?:you|あなた) to the ground!$	{0}のなぎ倒し射撃であなたは地面に倒れた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)の ?flattening fire drops +(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to the ground!$	{0}のなぎ倒し射撃で{1}は地面に倒れた！
+^Your flattening fire drops +(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to the ground!$	あなたのなぎ倒し射撃で{0}は地面に倒れた！
+
+# 水の儀式
+^You share your (.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and begin the water ritual\.$	{1}と{0}を分かち合い、水の儀式を始めた。
+^You are too far from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to perform the water ritual\.$	{0}から遠すぎて水の儀式を行えない。
+^You don't have enough (.+?) to begin the ritual\.$	儀式を始めるには{0}が足りない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) gifts? you (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}から{1}を贈られた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) shares? a recipe with you\.$	{0}が製法を教えてくれた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) shares? the location of \{\{[^|{}]*\|(?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\}\}\.$	{0}が{1}の場所を教えてくれた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) shares? the location of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}が{1}の場所を教えてくれた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) shares? an event from the life of a sultan with you\.$	{0}がスルタンの生涯の出来事を語ってくれた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:has|have) no more secrets to share\.$	{0}には、もう分かち合う秘密がない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) shares? the recipe for (.+?)!$	{0}が{1}のレシピを教えてくれた！
+^Despite your genetic limitations, (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) teach(?:es)? you to improvise (.+?)!$	遺伝的な限界があるにもかかわらず、{0}から{1}をまねる術を教わった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) teach(?:es)? you to craft the item modification (.+?)\.$	{0}からアイテム改造{1}の作り方を教わった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) joins? you!$	{0}が仲間に加わった！
+^You can't gain physical mutations\.$	肉体変異は得られない。
+^You can't gain mental mutations\.$	精神変異は得られない。
+^You can't gain (.+?) mutations\.$	{0}の変異は得られない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) can't grant you any more reputation\.$	{0}からは、もうこれ以上の評判を得られない。
+^Talking to (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) rouses in you an inert truth\. You once wore the frock of a child\. You poured salt through the cracks of your fingers, and you watched worlds form\. Can it be all so simple still\?$	{0}と話すうち、眠っていた真実が胸の内で目を覚ます。かつてあなたは子どもの服を着ていた。指のすき間から塩をこぼし、いくつもの世界が形づくられるのを眺めていた。今もまだ、すべてはそれほど単純なのだろうか？
+^You gained \{\{C\|(\d+)\}\} skill points!$	スキルポイントを{{C|{0}}}獲得した！
+^You bothered (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) again\.$	また{0}をわずらわせた。
+
+# 能力値・名付け・成長
+^Your ([A-Za-z]+|[^\x00-\x7F]+) is increased by \{\{G\|(\d+)\}\}!$	{0}が{{G|{1}}}上がった！
+^Your ([A-Za-z]+|[^\x00-\x7F]+) is decreased by \{\{R\|(\d+)\}\}!$	{0}が{{R|{1}}}下がった！
+^Your ([A-Za-z]+|[^\x00-\x7F]+) is \{\{C\|(\d+)\}\}\.$	{0}は{{C|{1}}}。
+^Your base ([A-Za-z]+|[^\x00-\x7F]+) is \{\{C\|(\d+)\}\}, modified to \{\{([GR])\|(\d+)\}\}\.$	{0}は基本値{{C|{1}}}、修正後{{{2}|{3}}}。
+^You have all available (?:mutations|突然変異|変異)\.$	得られる変異はすべて持っている。
+^You have all available defects\.$	得られる欠陥はすべて持っている。
+^You have all available (.+?)\.$	得られる{0}はすべて持っている。
+^You have no physical (?:defects|欠陥) to rapidly advance!$	急成長させられる身体の欠陥がない！
+^You have no physical (?:mutations|突然変異|変異) to rapidly advance!$	急成長させられる身体変異がない！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:doesn't|don't) want a new name\.$	{0}は新しい名前を望んでいない。
+^You start calling (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) by the name '(.+?)'\.$	{0}を「{1}」と呼ぶことにした。
+^You stop calling this location '(.+?)' and start calling it '(.+?)'\.$	この場所を「{0}」と呼ぶのをやめ、「{1}」と呼ぶことにした。
+^You start calling this location '(.+?)'\.$	この場所を「{0}」と呼ぶことにした。
+^(?:Your|あなたの) ?(.+?) ability cannot be toggled at this time\.$	今は{0}を切り替えられない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|'|の) ?(.+?) ability cannot be toggled at this time\.$	今は{0}の{1}を切り替えられない。
+^You toggle (.+?) オン\.$	{0}をオンにした。
+^You toggle (.+?) オフ\.$	{0}をオフにした。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) can't hear you!$	{0}にはあなたの声が届かない！
+^Are you sure you want to target (?:yourself|あなた自身|自分自身|自分)\?$	本当に自分を対象にしますか？
+^You realize (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (?:is|are|was|were) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}の正体は{1}だとわかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) seems? to have taken on new qualities\.$	{0}は新たな性質を帯びたようだ。
+^You are already at (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	すでに{0}にいる。
+^Somehow there seems to be no location for (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	どういうわけか、{0}の場所が見当たらない。
+^You have failed the quest (.+?)!$	クエスト「{0}」に失敗した！
+^You have failed the step, (.+?), of the quest (.+?)!$	クエスト「{1}」の段階「{0}」に失敗した！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) asks? about its location and +(?:is|are) no longer lost\.$	{0}は現在地を尋ねた。もう迷っていない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) asks? about (?:your|his|her|their|hir|xer) location and +(?:is|are) no longer lost\.$	{0}は現在地を尋ねた。もう迷っていない。
+^You have no ammunition to supply (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with\. (?:[A-Za-z]+|[^\x00-\x7F]+) may be ineffective unless stocked\.$	{0}に補給する弾薬がない。補充しないと役に立たないかもしれない。
+^You've discovered a way to conceal (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+)\. For now\.$	身を隠す方法を見つけた。今のところは。
+^You've discovered a way to conceal (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+) from extradimensional watchers\. For now\.$	異次元の監視者から身を隠す方法を見つけた。今のところは。
+^You are being watched\.\n\nIt's a familiar feeling\. When someone has watched you in the past, [^\n]+ you know nothing of them\.$	誰かに見られている。\n\n覚えのある感覚だ。これまでは、誰かに見られていても、光に居場所を暴かれたのなら、闇を味方につけた。帽子のつばを目深に下ろし、茅葺きの壁の陰に身を潜めた。だが今あなたを見ている者たちは、そんな単純な遮りをものともしない。その視覚を仲立ちするのは、輝く星やたいまつの光ではなく、はるかに古い何かだ。この見通す目から身を隠すすべがあるとしても、味方にできる新たな闇があるとしても、あなたはそれについて何も知らない。
+^You cannot give (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}を渡せない！
+^At the moment of victory, your swelling ego curves the psychic aether and causes the psyche of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to collide with your own\. As the weaker of the two, its binding energy is exceeded and it explodes\. Would you like to encode its psionic bits on the holographic boundary of your own psyche\?$	勝利の瞬間、膨れ上がる自我が精神のエーテルを歪ませ、{0}の精神があなたの精神に衝突する。より弱い相手の精神は、結合エネルギーを超えて砕け散る。そのサイオニックなビットを、自分の精神のホログラフィックな境界に書き込みますか？
+^You encode the psyche of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and gain (\+\{\{C\|\d+\}\}) \{\{Y\|(?:Ego|自我)\}\}!$	{0}の精神を書き込み、{{Y|自我}}が{1}上がった！
+^You pause as the psyche of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) radiates into nothingness\.$	{0}の精神が虚無へと放散していくあいだ、あなたは立ち尽くした。
+^Did you mean (.+?)\?$	「{0}」のことですか？
+
+# 囲い込み・呑み込み
+^You cannot do that while engulfed by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に飲み込まれているあいだは、それはできない。
+^You cannot do that while enclosed by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の中にいるあいだは、それはできない。
+^You cannot do that while (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (?:is|are) in (?:its|your|his|her|their|hir) present situation\.$	{0}が今の状態では、それはできない。
+^You cannot enter (?:yourself|自分|自分自身|あなた自身)\.$	自分の中には入れない。
+^You are too large to enter (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	体が大きすぎて{0}に入れない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|'|の) ?socket is sealed\.$	{0}のソケットは封じられている。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) sealed\.$	{0}は封じられている。
+^You are already in (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	すでに{0}の中にいる。
+^You fail to get (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に入り込めなかった。
+^It is not (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) that you are enclosed by\.$	あなたが入っているのは{0}ではない。
+^You fail to extricate (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}から抜け出せなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) too large for you to engulf\.$	{0}は大きすぎて飲み込めない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:&y)? engulfing you melts through the floor! You fall to the level below\.$	あなたを飲み込んでいる{0}が床を溶かして抜けた！ あなたは下の階へ落ちた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) releases? you\.$	{0}があなたを放した。
+
+# 修理・分解
+^You cannot reach (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to repair (?:it|them|him|her|hir)\.$	{0}に手が届かず、修理できない。
+^You are out of phase with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and cannot repair (?:it|them|him|her|hir)\.$	{0}と位相がずれているので修理できない。
+^You cannot repair (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) until you understand (?:it|them|him|her|hir)\.$	{0}が何なのかわかるまでは修理できない。
+^You cannot repair (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は修理できない。
+^You don't have <(.+?)> to repair (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\. You have:$	{1}の修理に必要な <{0}> を持っていない。手持ち:
+^Do you want to spend <(.+?)> to repair (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\? You have:$	<{0}> を使って{1}を修理しますか？ 手持ち:
+^You repair (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を修理した。
+^You make some progress repairing (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の修理が少し進んだ。
+^You can't figure out how to fix (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の直し方がわからない。
+^You need be near (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in order to disassemble (?:it|them|him|her|hir)\.$	{0}を分解するには近くにいる必要がある。
+^You cannot seem to affect (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) in any way\.$	{0}には何の影響も与えられないようだ。
+^Some sticky goop passes through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	ねばねばしたものが{0}をすり抜けた。
+^Some sticky goop mixes in with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	ねばねばしたものが{0}に混ざった。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) covered in sticky goop!$	{0}はねばねばしたものにまみれた！
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) covered in (.+?)!$	{0}は{1}にまみれた！
+
+# 昇降・乗り物
+^You don't have the capacity to ascend (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	あなたには{0}を昇る力がない。
+^You can't safely ascend (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) right now\.$	今は{0}を安全に昇れない。
+^You don't have the capacity to descend (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	あなたには{0}を降りる力がない。
+^You can't safely descend (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) right now\.$	今は{0}を安全に降りられない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:has|have) left your party\.$	{0}は一行を離れた。
+
+# 装置・道具・生き物
+^You imbue (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with life\.$	{0}に命を吹き込んだ。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) extinguished by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}で消えた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|'|の) ?(?:clockwork|ぜんまい仕掛け) tears itself apart!$	{0}のぜんまい仕掛けがばらばらに壊れた！
+^You do not have 1 dram of (.+?)\.$	{0}を1ドラム持っていない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) locks? firmly into the socket, preventing removal\.$	{0}はソケットにがっちりはまり、外せなくなった。
+^(?:Your|あなたの) ?(.+?) discharges (\d+) drams? of (.+?) all over you\.$	{0}から{2}が{1}ドラム、あなたの全身にぶちまけられた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|'|の) ?(.+?) discharges (\d+) drams? of (.+?) all over (?:it|them|him|her|hir)\.$	{0}の{1}から{3}が{2}ドラム、{0}の全身にぶちまけられた。
+^You slot (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を{1}に差し込んだ。
+^You eject the injectors from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}から注射器を取り出した。
+^You eject (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}から{0}を取り出した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) busy dancing!$	{0}は踊るのに忙しい！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) drops? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), and by sheer chance .+? quantum tunnels? and +fully +materializes? in this dimension\.$	{0}は{1}を落とした。それはまったくの偶然で量子トンネルを抜け、この次元に完全に実体化した。
+^You try to (?:wind|巻く) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but .+? unresponsive\.$	{0}を巻こうとしたが、反応しない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to (?:wind|巻く) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but .+? unresponsive\.$	{0}は{1}を巻こうとしたが、反応しない。
+^You try to (\S+) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but .+? unresponsive\.$	{1}を動かそうとしたが、反応しない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) unresponsive\.$	{0}は反応しない。
+^(?:Your|あなたの) ?(.+?) (?:has|have) consumed all of (?:its|their|his|her|hir) (.+?)\.$	{0}は{1}を使い切った。
+^You can't aggressively lunge through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を突き抜けて攻めの突進突きをすることはできない。
+^Your lunge passes through (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	あなたの突進は{0}をすり抜けた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) loses? its magnetic charge and crumbles to powder\.$	{0}は磁力を失い、砕けて粉になった。
+^A sphere of light in the chord of (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) radiates away\.$	{0}の和音をなす光の球が、放散して消えた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) slouch(?:es)? in pacification and radiates a chord of light\.$	{0}は鎮まってうなだれ、光の和音を放った。
+^There's no magnetic containment inside (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\. Pour anyway\?$	{0}の中には磁気封じ込めがない。それでも注ぎますか？
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) beeps? loudly and +(?:flash|flashes) a warning glyph\. Do you want to stop travelling\?$	{0}が大きな警告音を鳴らし、警告の印を点滅させている。旅をやめますか？
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) beeps? loudly and +(?:flash|flashes) a warning glyph\.$	{0}が大きな警告音を鳴らし、警告の印を点滅させている。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) beats? (?:its|his|her|their|hir) wings, and the shattered voices of a trillion worlds ride the current of air and harmonize into one, revealing the following wisdom:$	{0}が羽ばたくと、一兆の世界の砕けた声が気流に乗り、ひとつの調べに重なって、次の知恵を明かした。
+^The location of (?:the |an? )?([^.]+?)$	{0}の場所
+^The dance ended in failure! \[(.*?)\]$	踊りは失敗に終わった！ [{0}]
+^The dance ended in success! \[(.*?)\]$	踊りは成功に終わった！ [{0}]
+^The polygel morphs into another (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	ポリジェルがもうひとつの{0}に姿を変えた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) collapses? under the pressure of normality and +implodes?\.$	{0}は正常さの圧力につぶれ、内側へ崩れ落ちた。
+^(?:Your|あなたの) ?(.+?) stops? operating; you unequip (?:it|them|him|her|hir)\.$	{0}が動かなくなったので、装備から外した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:needs?|does not need) no supplies\.$	{0}に補給は必要ない。
+^You have no supplies that (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) needs?\.$	{0}に必要な補給品を持っていない。
+^There is no (.+?) at the destination to receive you\.$	行き先に、あなたを受け入れる{0}がない。
+^A grotesque protuberance swells from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)(?:の ?背中|の ?back|'s back|' back) as .+? begins? to bud!$	{0}は出芽を始め、背中からグロテスクなこぶが膨れ上がった！
+^A grotesque protuberance swells from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) as .+? begins? to bud!$	{0}は出芽を始め、体からグロテスクなこぶが膨れ上がった！
+^The protuberance on (?:your|あなたの) ?(?:back|背中) shrinks\.$	背中のこぶが縮んだ。
+^The protuberance on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)(?:'s|'|の) ?(?:back|背中) shrinks\.$	{0}の背中のこぶが縮んだ。
+^The protuberance on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) shrinks\.$	{0}のこぶが縮んだ。
+^You name (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) '(.+?)'\.$	{0}を「{1}」と名付けた。
+^You drop (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を{1}に落とした。
+^You eat (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を食べた。
+^You are now \{\{\|(.+?)\}\} and \{\{\|(.+?)\}\}\.$	今の状態は{{|{0}}}、{{|{1}}}。
+^(?:Some |A set of |An? )?(.+?) sprouts? from your (.+?)!$	{1}から{0}が生えてきた！
+^You must wait (\d+) more turns? to work up the willpower to drop something!$	物を手放す決心がつくまで、あと{0}ターン待たなければならない！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:does|do) not budge\.$	{0}はびくともしない。
+^The infected crust of skin on your (.+?) loosens and breaks away\.$	{0}をおおう感染した皮のかさぶたがゆるみ、はがれ落ちた。
+
+# 画面まわり
+^There was an error saving: (.+)$	保存中にエラーが起きました: {0}
+^Can not remove the last binding for (.+?)\.$	{0}の最後の割り当ては外せません。
+^Are you sure you want to clear this binding for (.+?)\?$	{0}のこの割り当てを消しますか？
+^Should your (?:gender|性別) be treated as fully plural, with you being addressed as a multiple subject in all circumstances\?$	あなたの性別を完全な複数形として扱い、どんなときも複数の主語として呼ばれるようにしますか？
+^Should your (?:gender|性別) be treated as conditionally plural, with you being addressed as a multiple subject only following a pronoun, as with with singular \"they\"\?$	あなたの性別を条件つきの複数形として扱い、単数の they のように、代名詞に続くときだけ複数の主語として呼ばれるようにしますか？
+^Is an entity with this (?:gender|性別) treated grammatically as a person, such that it would be improper to say \"look at (.+?)\" in reference to (.+?) -- one would say \"look at (.+?)\" or \"look at (.+?)\" instead\?$	この性別の者を文法上「人」として扱いますか？（「look at {0}」とは言わず、「look at {2}」または「look at {3}」と言う場合は「はい」）
+^Should your (?:pronoun set|代名詞の組|代名詞) be treated as fully plural, with you being addressed as a multiple subject in all circumstances\?$	あなたの代名詞を完全な複数形として扱い、どんなときも複数の主語として呼ばれるようにしますか？
+^Should your (?:pronoun set|代名詞の組|代名詞) be treated as conditionally plural, with you being addressed as a multiple subject only following a pronoun, as with with singular \"they\"\?$	あなたの代名詞を条件つきの複数形として扱い、単数の they のように、代名詞に続くときだけ複数の主語として呼ばれるようにしますか？
+^Is an entity with this (?:pronoun set|代名詞の組|代名詞) treated grammatically as a person, such that it would be improper to say \"look at (.+?)\" in reference to (.+?) -- one would say \"look at (.+?)\" or \"look at (.+?)\" instead\?$	この代名詞の者を文法上「人」として扱いますか？（「look at {0}」とは言わず、「look at {2}」または「look at {3}」と言う場合は「はい」）
+^Inventory quick keys\s+&WCtrl\+D&y - Drop\s+&WCtrl\+A&y - Eat\s+&WCtrl\+E&y - Auto-equip\s+&WCtrl\+R&y - Drink\s+&WCtrl\+P&y - Apply\s+&WCtrl\+F or ,&y - Filter$	持ち物の簡易キー\n\n&WCtrl+D&y - 置く\n&WCtrl+A&y - 食べる\n&WCtrl+E&y - 自動装備\n&WCtrl+R&y - 飲む\n&WCtrl+P&y - 使う\n&WCtrl+F か ,&y - 絞り込み

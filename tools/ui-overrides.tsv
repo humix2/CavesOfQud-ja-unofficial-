@@ -239,3 +239,27 @@ Tactile Pad	触覚パッド
 *critical hit*	*クリティカル*
 *stuck*	*はまった*
 En garde!	構え！
+
+# プログラムに直に書かれた文（12-22 に調べた残り）
+You must switch to the 'diaspora' Steam branch to access the expansion content. Would you like to switch now?	拡張コンテンツを遊ぶには、Steam のブランチを「diaspora」に切り替える必要があります。今すぐ切り替えますか？
+Are you sure you want to delete this?	本当にこれを削除しますか？
+An error has occurred, would you like to retry?	エラーが起きました。もう一度試しますか？
+Your tombstone file was saved:	墓碑のファイルを保存しました:
+You may not raise an attribute above 100.	能力値は100より上げられない。
+You have no attribute points to raise this attribute.	この能力値を上げる能力値ポイントがない。
+Matching quest target not found.	条件に合うクエストの対象が見つからない。
+(+1 Ego permanently)	（自我が永久に+1）
+It doesn't seem to do anything.	何も起きないようだ。
+You must have a long blade equipped in your primary hand to lunge.	突進突きをするには、利き手に長剣を装備している必要がある。
+You must have a long blade equipped in your primary hand to swipe.	薙ぎ払いをするには、利き手に長剣を装備している必要がある。
+You feel it absorbed elsewhere.	それがどこかほかの場所で吸収されたのを感じる。
+You lack the means to do that.	それをする手段がない。
+That is out of range! (8 squares)	射程の外だ！（8マス）
+You can't leave the golem while it is ascending.	昇っているあいだはゴーレムから出られない。
+You can't pilot the golem while it is ascending.	昇っているあいだはゴーレムを操縦できない。
+orbital debris	軌道上のごみ
+a glass storm	ガラスの嵐
+a flock of birds	鳥の群れ
+acid rain	酸の雨
+drift film	漂う膜
+an unidentified anomaly	正体不明の異常
