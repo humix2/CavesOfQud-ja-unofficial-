@@ -299,3 +299,23 @@
 ^(\S+)をやめた。you are in the path of (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}の進路に入っている！
 ^(\S+)をやめた。you are near the path of (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}の進路の近くにいる！
 ^(\S+)をやめた。you chose not to enter (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}には入らないことにした。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to penetrate your armor!$	{0}はあなたの装甲を貫けなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor!$	{0}は{1}の装甲を貫けなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to penetrate your armor, but your mental attack has no effect!$	{0}はあなたの装甲を貫けず、精神攻撃も効かなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:fail|fails) to penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor, but your mental attack has no effect!$	{0}は{1}の装甲を貫けず、精神攻撃も効かなかった！
+^Contains wiring enabling (?:it|them) to function as part of (?:an? )?power grid, consuming electrical charge\.$	配線が組み込まれ、電力網の一部として電力を消費する。
+^Contains wiring enabling (?:it|them) to function as part of (?:an? )?power grid, producing electrical charge\.$	配線が組み込まれ、電力網の一部として電力を生み出す。
+^Contains wiring enabling (?:it|them) to function as part of (?:an? )?power grid, conducting electrical charge between locations\.$	配線が組み込まれ、電力網の一部として電力を別の場所へ伝える。
+^Functions as part of (?:an? )?power grid, conducting electrical charge between locations\.$	電力網の一部として、電力を別の場所へ伝える。
+^Contains plumbing enabling (?:it|them) to function as part of (?:an? )?hydraulic transmission system, consuming hydraulic power\.$	配管が組み込まれ、水圧式の動力伝達系の一部として水圧の動力を消費する。
+^Contains plumbing enabling (?:it|them) to function as part of (?:an? )?hydraulic transmission system, producing hydraulic power\.$	配管が組み込まれ、水圧式の動力伝達系の一部として水圧の動力を生み出す。
+^Contains plumbing enabling (?:it|them) to function as part of (?:an? )?hydraulic transmission system, carrying hydraulic power between locations\.$	配管が組み込まれ、水圧式の動力伝達系の一部として水圧の動力を別の場所へ伝える。
+^Functions as part of (?:an? )?hydraulic transmission system, carrying hydraulic power between locations\.$	水圧式の動力伝達系の一部として、水圧の動力を別の場所へ伝える。
+^Contains machinery enabling (?:it|them) to function as part of (?:an? )?mechanical transmission system, consuming mechanical power\.$	機械部品が組み込まれ、機械式の動力伝達系の一部として機械の動力を消費する。
+^Contains machinery enabling (?:it|them) to function as part of (?:an? )?mechanical transmission system, producing mechanical power\.$	機械部品が組み込まれ、機械式の動力伝達系の一部として機械の動力を生み出す。
+^Contains machinery enabling (?:it|them) to function as part of (?:an? )?mechanical transmission system, carrying mechanical power between locations\.$	機械部品が組み込まれ、機械式の動力伝達系の一部として機械の動力を別の場所へ伝える。
+^Functions as part of (?:an? )?mechanical transmission system, carrying mechanical power between locations\.$	機械式の動力伝達系の一部として、機械の動力を別の場所へ伝える。
+^Contains biomachinery enabling (?:it|them) to function as part of (?:an? )?biomechanical transmission system, consuming biomechanical power\.$	生体機械が組み込まれ、生体機械式の動力伝達系の一部として生体機械の動力を消費する。
+^Contains biomachinery enabling (?:it|them) to function as part of (?:an? )?biomechanical transmission system, producing biomechanical power\.$	生体機械が組み込まれ、生体機械式の動力伝達系の一部として生体機械の動力を生み出す。
+^Contains biomachinery enabling (?:it|them) to function as part of (?:an? )?biomechanical transmission system, carrying biomechanical power between locations\.$	生体機械が組み込まれ、生体機械式の動力伝達系の一部として生体機械の動力を別の場所へ伝える。
+^Functions as part of (?:an? )?biomechanical transmission system, carrying biomechanical power between locations\.$	生体機械式の動力伝達系の一部として、生体機械の動力を別の場所へ伝える。

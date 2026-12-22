@@ -17,6 +17,16 @@ namespace QudJPLang
             { "molting basilisk husk", "脱皮するバジリスクの抜け殻" },
             { "molting basilisk", "脱皮するバジリスク" },
             { "pool", "池" },
+            // 武器を据えつけた砲塔。武器のタグ TurretName に英語のまま書かれている（Items.xml）
+            { "flamethrower turret", "火炎放射砲塔" },
+            { "sixgun turret", "六連発銃の砲塔" },
+            { "miniature chaingun turret", "小型チェーンガン砲塔" },
+            { "low-light laser turret", "低光量レーザー砲塔" },
+            { "low-dimensionality eigenturret", "低次元固有砲塔" },
+            { "di-thermo beam turret", "二温光線砲塔" },
+            { "blood-gradient vacuum turret", "血の勾配の吸引砲塔" },
+            { "low-vibe spaser turret", "低振動スペーサー砲塔" },
+            { "space inverter turret", "空間反転砲塔" },
         };
 
         // 書き出し → 訳。残りは代名詞の変数だけなので、書き出しで見分ける
@@ -45,6 +55,11 @@ namespace QudJPLang
             if (Names.TryGetValue(name, out ja))
             {
                 return ja;
+            }
+            // タグの無い武器は「武器の名前 + turret」になる
+            if (name.EndsWith(" turret", StringComparison.Ordinal) && JapaneseWrap.HasJapanese(name))
+            {
+                return name.Substring(0, name.Length - " turret".Length) + "砲塔";
             }
             if (name.IndexOf(" of ", StringComparison.Ordinal) > 0)
             {
