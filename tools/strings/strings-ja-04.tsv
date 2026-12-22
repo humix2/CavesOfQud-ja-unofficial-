@@ -64,10 +64,10 @@ You cannot alter spacetime through either the normality lattice in your local re
 Is ended by attacking in melee, by effects that interfere with movement, and by most other actions that have action costs, other than using physical mutations.	近接攻撃、移動を妨げる効果、身体変異の使用以外の行動時間のかかるほとんどの行動で解除される。
 =subject.name's= dream collapsed	=subject.name=の夢が崩れ去った
 see	見る
-=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles=がいるので、=autoActDescription=のを控えた。
-=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= and stop =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles=がいるので、=autoActDescription=のをやめた。
-=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles:notvisible=がいるので、=autoActDescription=のを控えた。
-=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= and stop =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles:notvisible=がいるので、=autoActDescription=のをやめた。
+=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles=がいるので、=autoActDescription=を控えた。
+=subject.Does#verb= =object.an:withTitles= =subject.generalDirection:noHere#object= and stop =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles=がいるので、=autoActDescription=をやめた。
+=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object=, so you refrain from =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles:notvisible=がいるので、=autoActDescription=を控えた。
+=subject.Does#verb= =object.an:withTitles:notvisible= =subject.generalDirection:noHere#object= and stop =autoActDescription=.	=subject.generalDirection:noHere#object==object.an:withTitles:notvisible=がいるので、=autoActDescription=をやめた。
 =items.AndList:definiteArticles:asPossessed= =items.pluralize:was:were= unequipped.	=items.AndList:definiteArticles:asPossessed=の装備が外れた。
 =subject.The.name's= mind starts to fluctuate in and out of coherence.	=subject.The.name=の心は、まとまったり乱れたりし始めた。
 You appeased a baetyl with =demand= and in return received =reward=.	=demand=でベテルをなだめ、見返りに=reward=を受け取った。

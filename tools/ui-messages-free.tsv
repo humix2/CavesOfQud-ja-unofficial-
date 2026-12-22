@@ -288,3 +288,14 @@
 ^\*psionic cleave \((-?\d+) MA\)\*$	*精神の断ち割り ({0} MA)*
 ^\*block \(([+-]?\d+) AV\)\*?$	*ブロック ({0} AV)*
 ^You can't equip (?:あなたの|[Yy]our |[Tt]he |[Aa]n? |[Ss]ome )?(.+?), (?:it's|it is|they're|they are) badly rusted!$	{0}はひどくさびていて装備できない！
+^(\S+)をやめた。you are under attack by (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}に攻撃されている！
+^(\S+)をやめた。something is shooting at you。$	{0}をやめた。何かに撃たれている！
+^(\S+)をやめた。something is shooting at you or (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。何かが自分か{1}を撃っている！
+^(\S+)をやめた。you see something shooting at (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}が何かに撃たれているのが見えた。
+^(\S+)をやめた。you hear something shooting at (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}が何かに撃たれている音がした。
+^(\S+)をやめた。you see (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) fighting。$	{0}をやめた。{1}が戦っているのが見えた。
+^(\S+)をやめた。you hear (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) fighting(?: .+?)?。$	{0}をやめた。{1}が戦っている音がした。
+^(\S+)をやめた。you hear a cry of distress from (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}の悲鳴が聞こえた。
+^(\S+)をやめた。you are in the path of (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}の進路に入っている！
+^(\S+)をやめた。you are near the path of (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}の進路の近くにいる！
+^(\S+)をやめた。you chose not to enter (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)。$	{0}をやめた。{1}には入らないことにした。

@@ -98,7 +98,7 @@ You need =hasAny.if:another:a= free =slotType= slot to equip that!	それを装�
 You need another =shortBy.cardinal= free =slotType= slots to equip that!	それを装備するには、空いた=slotType=枠があと=shortBy=つ必要だ！
 You need another free =bodyPartType.type= slot to equip that!	それを装備するには、空いた=bodyPartType.type=枠がもう1つ必要だ！
 You need another =shortBy.cardinal= free =bodyPartType.type= slots to equip that!	それを装備するには、空いた=bodyPartType.type=枠があと=shortBy=つ必要だ！
-You stop =autoActDescription= because =because=.	=because=ので、=autoActDescription=のをやめた。
+You stop =autoActDescription= because =because=.	=autoActDescription=をやめた。=because=。
 you cannot keep =object.the.name= open	=object.the.name=を開けたままにできない
 you cannot open =object.the.name=	=object.the.name=を開けられない
 =subject.does:are= in the way	=subject.T=が邪魔をしている

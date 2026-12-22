@@ -7,12 +7,12 @@
 ^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:chirp|chirps)\.$	{0}はさえずった。
 ^You place (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を置いた。
 ^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:place|places) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}を置いた。
-^You begin ([a-z]+ing) from another wound!$	別の傷からも{0}が始まった！
-^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:begin|begins) ([a-z]+ing) from another wound!$	{0}は別の傷からも{1}が始まった！
-^You begin ([a-z]+ing)!$	{0}が始まった！
-^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:begin|begins) ([a-z]+ing)!$	{0}は{1}が始まった！
-^You stop ([a-z]+ing)\.$	{0}が止まった。
-^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:stop|stops) ([a-z]+ing)\.$	{0}は{1}が止まった。
+^You begin ([a-z]+ing|[^\x00-\x7F]\S*) from another wound!$	別の傷からも{0}が始まった！
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:begin|begins) ([a-z]+ing|[^\x00-\x7F]\S*) from another wound!$	{0}は別の傷からも{1}が始まった！
+^You begin ([a-z]+ing|[^\x00-\x7F]\S*)!$	{0}が始まった！
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:begin|begins) ([a-z]+ing|[^\x00-\x7F]\S*)!$	{0}は{1}が始まった！
+^You stop ([a-z]+ing|[^\x00-\x7F]\S*)\.$	{0}が止まった。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:stop|stops) ([a-z]+ing|[^\x00-\x7F]\S*)\.$	{0}は{1}が止まった。
 ^You look less stricken\.$	苦しみが和らいだように見える。
 ^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:look|looks) less stricken\.$	{0}は苦しみが和らいだように見える。
 ^You go into another cardiac arrest!$	ふたたび心停止に陥った！

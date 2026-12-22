@@ -16,6 +16,7 @@ namespace QudJPLang
             { "Sheba Hagadias", "シェバ・ハガディアス" },
             { "molting basilisk husk", "脱皮するバジリスクの抜け殻" },
             { "molting basilisk", "脱皮するバジリスク" },
+            { "pool", "池" },
         };
 
         // 書き出し → 訳。残りは代名詞の変数だけなので、書き出しで見分ける
@@ -108,6 +109,19 @@ namespace QudJPLang
             if (Japanese.Active)
             {
                 __instance._Short = HardCodedText.Description(__instance._Short);
+            }
+        }
+    }
+
+    // 「血まじりの 塩気のある水」のように、並べた液体の形容詞の間に残る空白を取る
+    [HarmonyPatch(typeof(XRL.World.Text.Delegates.ListReplacers), "Join", new[] { typeof(XRL.World.Text.Delegates.VariableContext), typeof(IReadOnlyList<string>) })]
+    public static class JoinedWordsPatch
+    {
+        public static void Postfix(ref string __result)
+        {
+            if (Japanese.Active)
+            {
+                __result = BodyPartNames.CloseSpaces(__result);
             }
         }
     }

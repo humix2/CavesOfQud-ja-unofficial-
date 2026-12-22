@@ -38,9 +38,9 @@
   <string Context="AutoAct Pathfind Error" ID="You cannot find a path to =object.the.name=.">=object.the.name=への経路が見つからない。</string>
   <string Context="AutoAct Wait Resting until morning..." ID="Resting until morning... (=num.things:turn=)">朝まで休息中…（=num.things:turn=）</string>
   <string Context="AutoAct interrupt 'because' clause" ID="you tried to move but stayed in the same place">移動しようとしたが同じ場所に留まった</string>
-  <string Context="AutoAct Interrupt Message" ID="You stop =autoActDescription= because =because=.">=because=ため、=autoActDescription=のをやめた。</string>
+  <string Context="AutoAct Interrupt Message" ID="You stop =autoActDescription= because =because=.">=autoActDescription=をやめた。=because=。</string>
   <string Context="AutoAct attack interrupt message" ID="You can't find a way to navigate to =target.the.name=.">=target.the.name=へ移動する方法が見つからない。</string>
-  <string Context="AutoAct interrupt 'because' (clause)" ID="of =object.the.name= =subject.to.its.direction#object=">=subject.to.its.direction#object=見える=object.the.name=</string>
+  <string Context="AutoAct interrupt 'because' (clause)" ID="of =object.the.name= =subject.to.its.direction#object=">=subject.to.its.direction#object==object.the.name=が見える</string>
   <string Context="AutoAct attack interrupt message" ID="You can't seem to find a way to reach =target.the.name=.">=target.the.name=に辿り着く方法が見つからないようだ。</string>
   <string Context="AutoAct interrupt 'because' (clause)" ID="the direction you seem to be trying to go makes no sense">進もうとしている方向が意味をなさない</string>
   <string Context="AutoAct Pathfind Error" ID="You cannot find a path toward the =direction.expandedDirection=.">=direction.expandedDirection=への経路が見つからない。</string>

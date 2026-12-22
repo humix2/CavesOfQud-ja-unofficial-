@@ -655,7 +655,7 @@ You must have a long blade equipped to effectively yell out 'En garde!'	「い�
 You must have a long blade equipped to switch stances.	構えを切り替えるには長剣を装備している必要がある。
 You must have an axe equipped in your primary hand to go berserk.	狂戦士化するには、利き手に斧を装備している必要がある。
 You recognize the area and stop being lost!	見覚えのある場所だ。もう迷っていない！
-You regain your bearings.	方角を取り戻した。
+You regain your bearings.	現在地がわかった。もう迷っていない。
 You swell with the inspiration to name an item.	アイテムに名前を付けたいというひらめきが湧いてきた。
 Your bilge sphincter is missing.	ビルジの括約筋がない。
 Your genome enters an excited state!	ゲノムが励起状態に入った！
@@ -1123,7 +1123,7 @@ Doubles the chance of interesting encounters while traveling through the hills a
 Doubles the chance of interesting encounters while traveling through the jungles on the world map. Reduces the chance of getting lost in the jungles from base 12% to 1%. On the world map, you travel through the jungles twice as quickly.	ワールドマップで密林を旅するとき、興味深い出来事に出会う確率が2倍になる。密林で道に迷う確率が基本の12%から1%に下がる。ワールドマップで密林を2倍の速さで移動する。
 Doubles the chance of interesting encounters while traveling through the salt dunes on the world map. Reduces the chance of getting lost in the salt dunes from base 10% to 1%. On the world map, you travel through the salt dunes twice as quickly.	ワールドマップで塩の砂丘を旅するとき、興味深い出来事に出会う確率が2倍になる。塩の砂丘で道に迷う確率が基本の10%から1%に下がる。ワールドマップで塩の砂丘を2倍の速さで移動する。
 Doubles the chance of interesting encounters while traveling through the salt marshes and watervine fields on the world map. Reduces the chance of getting lost in the salt marshes and watervine fields from base 12% to 1%. On the world map, you travel through the salt marshes and watervine fields twice as quickly.	ワールドマップで塩性湿地とウォーターヴァイン畑を旅するとき、興味深い出来事に出会う確率が2倍になる。塩性湿地とウォーターヴァイン畑で道に迷う確率が基本の12%から1%に下がる。ワールドマップで塩性湿地とウォーターヴァイン畑を2倍の速さで移動する。
-Doubles the chance of regaining your bearings when you are lost. Reduces chance of getting lost by about 15%. You travel on the world map twice as quickly.	道に迷ったとき、方角を取り戻す確率が2倍になる。道に迷う確率が約15%下がる。ワールドマップを2倍の速さで移動する。
+Doubles the chance of regaining your bearings when you are lost. Reduces chance of getting lost by about 15%. You travel on the world map twice as quickly.	道に迷ったとき、現在地を突き止める確率が2倍になる。道に迷う確率が約15%下がる。ワールドマップを2倍の速さで移動する。
 While at a campfire, you can cook from recipes, choose up to two ingredients to cook with, and preserve fresh foods. Meals cooked from recipes bestow special status effects. Meals cooked with selected ingredients bestow dynamically-generated status effects. Preserved foods are used as meal ingredients.	焚き火のそばで、レシピから料理したり、材料を2つまで選んで料理したり、生の食べ物を保存食にしたりできる。レシピの料理は特別な効果をもたらす。材料を選んで作った料理は、その場で生成される効果をもたらす。保存食は料理の材料に使う。
 You gain access to two stances. Aggressive stance: With a long blade in your primary hand, your long blade and short blade attacks gain +1 to your penetration roll but -2 to hit. Defensive stance: While wielding a long blade in your primary hand, you gain +2 DV.	2つの構えを使えるようになる。攻めの構え：利き手に長剣を持つと、長剣と短刀の攻撃は貫通ロールに +1、命中に -2。守りの構え：利き手に長剣を持っているあいだ、DVに +2。
 You hunger and thirst at one-half the normal rate. Metabolic effects from meals last twice as long.	飢えと渇きの進み方が通常の半分になる。食事による代謝の効果が2倍長く続く。

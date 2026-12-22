@@ -67,7 +67,7 @@
   <string Context="Liquid Volume - Stain with liquid" ID="=volume.liquid.stain.name#primary=-stained">=volume.liquid.stain.name#primary=まみれの</string>
   <string Context="Liquid Volume - Description tag (sealed, visible liquid, hide amount, show seal)" ID="{{y|[=volume.liquid.name=, {{c|sealed}}]}}">{{y|[=volume.liquid.name=、{{c|密封}}]}}</string>
   <string Context="Liquid Volume - Collect error" ID="You have nowhere available to collect that.">それを収集できる場所がない。</string>
-  <string Context="Liquid Volume - Get compound name" ID="=adjectives.join: |spaceAfter==primaryNoun=">=adjectives.join: |spaceAfter==primaryNoun=</string>
+  <string Context="Liquid Volume - Get compound name" ID="=adjectives.join: |spaceAfter==primaryNoun=">=adjectives.join: ==primaryNoun=</string>
   <string Context="Liquid Volume - Auto collecting description tag (nocolor)" ID="[auto-collecting =volume.liquid.name|strip=]">[=volume.liquid.name|strip=を自動収集中]</string>
   <string Context="Liquid Volume - Cooking effects description appendix" ID="Adds =types.orList= effects to cooked meals.">料理に=types.orList=の効果を加える。</string>
   <string Context="Liquid Volume - pour menu title" ID="Where do you want to pour =object.the.name=?">=object.the.name=をどこに注ぐ？</string>
