@@ -22,4 +22,5 @@
 ^You froze\.$	凍りついた。
 ^You crossed into Brightsheol\.$	ブライトシェオルへ渡った。
 ^このゲームは(Classic|Daily|Roleplay|Wander|Tutorial)モードでプレイされた。$	このゲームは{0}モードでプレイされた。
+^You discovered the location of (?:the )?(.+?)\.$	{0}の場所を発見した。
 ^You discovered (?:[Aa]n? |[Ss]ome |[Tt]he )?(.+?)\.$	{0}を発見した。
