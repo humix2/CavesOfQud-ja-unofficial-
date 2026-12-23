@@ -182,7 +182,7 @@ Skills	技能
 {{K|[none]}}	{{K|[なし]}}
 {{K|You don't have any schematics.}}	{{K|設計図を持っていない。}}
 <no applicable items>	<使えるアイテムがありません>
-Tinkering	ティンカリング
+Tinkering	工作
 Offer	差し出す
 Add One	1つ足す
 Remove One	1つ減らす
@@ -375,7 +375,7 @@ Unset	未設定
 Choose color	色を選ぶ
 Factions	勢力
 -or-	-または-
-You can't tinker with hostiles nearby!	近くに敵がいるあいだは細工できない！
+You can't tinker with hostiles nearby!	近くに敵がいるあいだは工作できない！
 You cannot use the ingredient!	その材料は使えない！
 Loading Compat.xml	Compat.xml を読み込み中
 None	なし

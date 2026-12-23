@@ -732,7 +732,7 @@ toggle all	すべて切り替える
 toggle sort	並べ替えを切り替える
 vendor actions	商人の行動
 Initialize liquids	液体を初期化
-Initialize tinkering	ティンカリングを初期化
+Initialize tinkering	工作を初期化
 Loading HistorySpice.json	HistorySpice.json を読み込み中
 Loading PronounSets.xml	PronounSets.xml を読み込み中
 Loading Quests.xml	Quests.xml を読み込み中

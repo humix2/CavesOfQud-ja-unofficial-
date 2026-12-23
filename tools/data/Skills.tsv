@@ -352,9 +352,9 @@ kicking back	蹴り返し
 Juke	すり抜け
 Activated; cooldown 40. You move one square at no action cost. You may swap squares with a hostile opponent.	発動型。クールダウン40。行動コストなしで1マス動く。敵対する相手と場所を入れ替わることもできる。
 juking	すり抜け
-Tinkering	細工
+Tinkering	工作
 You are skilled at examining, building, repairing and modding artifacts.	遺物を調べ、作り、直し、改造することに長けている。
-tinkering	細工
+tinkering	工作
 Gadget Inspector	機械鑑定
 You are much more successful at examining artifacts, and you can deploy wiring.	遺物を調べるのがずっとうまくいき、配線を敷ける。
 inspecting gadgets	機械鑑定
@@ -376,14 +376,14 @@ deploying turrets	タレット設置
 Lay Mine / Set Bomb	地雷設置／爆弾設置
 You may lay down grenades as mines or set them as bombs.	グレネードを地雷として置いたり、爆弾として仕掛けたりできる。
 laying mines and setting bombs	地雷と爆弾の設置
-Tinker I	細工I
+Tinker I	工作I
 You may build items from low-tier schematics and you get 1 free schematic. You can also recharge energy cells and capacitors.	低ティアの設計図からアイテムを作れ、設計図を1つ無料で得る。エネルギーセルとコンデンサーの充電もできる。
-Tinker II	細工II
+Tinker II	工作II
 You may build items from medium-tier schematics and you get 1 free schematic.	中ティアの設計図からアイテムを作れ、設計図を1つ無料で得る。
-advanced tinkering	高度な細工
-Tinker III	細工III
+advanced tinkering	高度な工作
+Tinker III	工作III
 You may build items from high-tier schematics and you get 1 free schematic.	高ティアの設計図からアイテムを作れ、設計図を1つ無料で得る。
-masterful tinkering	熟練の細工
+masterful tinkering	熟練の工作
 Wayfaring	野外行動
 You are skilled at wilderness survival.	荒野で生き延びることに長けている。
 wayfaring	野外行動

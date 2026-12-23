@@ -15,7 +15,7 @@
   <string Context="Saving Throw Vs Move" ID="forced movement">強制移動</string>
   <string Context="Saving Throw Vs Lithofex" ID="Lithofex attacks">リソフェクスの攻撃</string>
   <string Context="Saving Throw Vs Restraint" ID="being restrained">拘束</string>
-  <string Context="Saving Throw Vs Tinkering" ID="Tinkering effects">ティンカリングの効果</string>
+  <string Context="Saving Throw Vs Tinkering" ID="Tinkering effects">工作の効果</string>
   <string Context="Saving Throw Vs Fungal" ID="fungal infestation">菌類の寄生</string>
   <string Context="Saving Throw Vs LatchOn" ID="being latched onto">食らいつき</string>
   <string Context="Saving Throw Vs LongBlades" ID="Long Blades skills">長剣スキル</string>

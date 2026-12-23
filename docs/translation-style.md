@@ -161,11 +161,11 @@
 | Short Blade / Long Blade / Cudgel / Axe | 短刀 / 長剣 / 棍棒 / 斧 | スキル名 |
 | Bow and Rifle / Pistol / Heavy Weapon / Shield | 弓とライフル / 拳銃 / 重火器 / 盾 | スキル名 |
 | Acrobatics / Endurance / Physic / Persuasion | 曲芸 / 持久 / 医術 / 説得 | スキル名 |
-| Self-discipline / Tactics / Tinkering / Wayfaring | 自己鍛錬 / 戦術 / 細工 / 野外行動 | スキル名 |
+| Self-discipline / Tactics / Tinkering / Wayfaring | 自己鍛錬 / 戦術 / 工作 / 野外行動 | スキル名 |
 | Customs and Folklore / Cooking and Gathering | 慣習と伝承 / 料理と採集 | スキル名 |
 | Single Weapon Fighting / Multiweapon Fighting | 単一武器戦闘 / 多武器戦闘 | スキル名 |
 | Juke / Charge / Lunge / Swipe | すり抜け / 突撃 / 突進突き / 薙ぎ払い | |
-| bits / schematic / mod | ビット / 設計図 / 改造 | 細工 |
+| bits / schematic / mod | ビット / 設計図 / 改造 | 工作（Tinkering） |
 | Wilderness Lore | 荒野の知恵 | |
 | water ritual | 水の儀式 | |
 

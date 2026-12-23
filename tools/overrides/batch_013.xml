@@ -103,7 +103,7 @@
   <string Context="Remove body part from current equipment set" ID="Remove body part from current equipment set">現在の装備セットから部位を外す</string>
   <string Context="Repair Success" ID="You repair =object.the.name:single=.">=object.the.name:single=を修理した。</string>
   <string Context="Repair CriticalFailure Broke" ID="You think you broke =object.them=...">=object.them=を壊してしまった気がする…</string>
-  <string Context="Repair ExceptionalSuccess" ID="You receive tinkering bits &lt;=bittype.bits=&gt;">ティンカリング用のビット&lt;=bittype.bits=&gt;を手に入れた</string>
+  <string Context="Repair ExceptionalSuccess" ID="You receive tinkering bits &lt;=bittype.bits=&gt;">工作用のビット&lt;=bittype.bits=&gt;を手に入れた</string>
   <string Context="Repair CriticalFailure Destroy" ID="=subject.Doesly:accidentally:destroy= =object.the.name=!">=subject.T=はうっかり=object.the.name=を壊してしまった！</string>
   <string Context="Repair Failure" ID="You can't figure out how to fix =object.the.name:single=.">=object.the.name:single=の直し方が分からない。</string>
   <string Context="Repair Success" ID="You make some progress repairing =object.the.name:single=.">=object.the.name:single=の修理が少し進んだ。</string>

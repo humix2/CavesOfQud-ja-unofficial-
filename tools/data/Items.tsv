@@ -1033,7 +1033,7 @@ Broken crystal narrows to a hateful razor at the shard seams. It cracked at the 
 Attacks MA instead of AV.	AVではなくMAを攻撃する。
 {{K-K-K-K-K-c-C-Y sequence|Nacham's}} {{C-c-K-K-K-K sequence|ribbon}}	{{K-K-K-K-K-c-C-Y sequence|ナカム}}の{{C-c-K-K-K-K sequence|帯}}
 A curtain of thrumming cables make a mantle for hunched shoulders. They pitch at neuronal frequencies long dormant.	うなる電線の幕が、丸まった肩の肩掛けになっている。長く眠っていた神経の周波数で鳴っている。
-When powered, this item grants a 40% chance that a tinkered item will have a random item modification. This may include item modifications that aren't normally tinkerable.	電力があるとき、細工で作ったアイテムに40%の確率でランダムな改造が付く。普通は細工で付けられない改造が付くこともある。
+When powered, this item grants a 40% chance that a tinkered item will have a random item modification. This may include item modifications that aren't normally tinkerable.	電力があるとき、工作で作ったアイテムに40%の確率でランダムな改造が付く。普通は工作で付けられない改造が付くこともある。
 {{K-K-K-K-c-C-Y sequence|Va'am's}} {{C-c-K-K sequence|lens}}	{{K-K-K-K-c-C-Y sequence|ヴァアム}}の{{C-c-K-K sequence|レンズ}}
 An ocean drum of unknown zircon cleans itself of dust down to the mote by electrostatic cancelling. The center cross affords a wielder's grip.	正体の知れないジルコンの海鳴り太鼓で、静電気の打ち消しで塵ひと粒まで自分で払い落とす。中央の十字を握って持つ。
 {{K-K-K-K-c-C-Y-C-c sequence|Dagasha's}} {{K sequence|spur}}	{{K-K-K-K-c-C-Y-C-c sequence|ダガシャ}}の{{K sequence|蹴爪}}
@@ -1476,7 +1476,7 @@ Activated. Cooldown 100.\nYou teleport to a random, explored space on the map.	�
 You gain an additional left and right missile weapon slot.\nYou cannot wear equipment on your back.	左右の射撃武器の欄がひとつずつ増える。\n背中に装備できなくなる。
 You fabricate force knives in unoccupied hand or thrown weapon slots.\nIf you throw a force knife, another one immediately materializes in your thrown weapon slot.\nForce knives deal 1d8 damage, have penetration value equal to their target's armor value, and have +6 throwing range.\nForce knives disappear after losing contact with you or becoming unequipped.\nIf you have a force modulator implant installed, force knives can be thrown through forcefields.\n	空いている手と投擲武器の欄に力場のナイフを作り出す。\n力場のナイフを投げると、すぐに投擲武器の欄に次のナイフが現れる。\n力場のナイフのダメージは1d8、貫通値は目標の防御値と同じで、投げられる距離+6。\n力場のナイフは、体から離れるか装備から外れると消える。\n力場変調器を埋め込んでいれば、力場のナイフを力場越しに投げられる。\n
 You gain an extra thrown weapon slot.\nWhen you perform a throw, you throw from all your thrown weapon slots at once.	投擲武器の欄がひとつ増える。\n投げるときは、すべての投擲武器の欄から一度に投げる。
-You can tinker and repair in combat at the action cost of one turn.\nReduces the action cost of other tinker skills by 40%.\nGrants a bonus to identifying artifacts as if your Intelligence score were increased by 8.\n+10% chance to recover bits from disassembling artifacts.	戦闘中でも1ターンの行動コストで細工と修理ができる。\nほかの細工の技能の行動コストが40%減る。\n遺物の鑑定に、知力が8上がったのと同じボーナスを得る。\n遺物を分解してビットを取り出す確率+10%。
+You can tinker and repair in combat at the action cost of one turn.\nReduces the action cost of other tinker skills by 40%.\nGrants a bonus to identifying artifacts as if your Intelligence score were increased by 8.\n+10% chance to recover bits from disassembling artifacts.	戦闘中でも1ターンの行動コストで工作と修理ができる。\nほかの工作の技能の行動コストが40%減る。\n遺物の鑑定に、知力が8上がったのと同じボーナスを得る。\n遺物を分解してビットを取り出す確率+10%。
 Activated. Cooldown 100.\nCreates up to 6 contiguous squares of stasis field that last for about 5 rounds.	発動型。クールダウン100。\nつながった最大6マスに、5ラウンドほど続く停滞の場を作る。
 +200 reputation with a faction you choose when you install this implant\nYou can activate this implant to change the chosen faction.	この埋め込み部品を取り付けるときに選んだ勢力との評判+200\n起動すると、選んだ勢力を変えられる。
 You gain access to the precise hit point, armor, and dodge values of robotic creatures, biological creatures, and structures.\nYou automatically identify artifacts.\nStaircases and other up/down map transitions are always revealed to you.	機械のクリーチャー、生物のクリーチャー、構造物の正確なHP・防御値・回避値が分かるようになる。\n遺物を自動で鑑定する。\n階段など、上下の階へ移る場所がいつも分かる。
@@ -1558,10 +1558,10 @@ low-quality replacement head	質の悪い交換用の頭
 A glass tube and hype needle deliver a tonic directly to the bloodstream.	ガラスの管と皮下注射の針で、強壮剤をじかに血流へ送る。
 {{c|[Tool]}}	{{c|[道具]}}
 {{c|basic toolkit}}	{{c|基本の道具箱}}
-An array of tinkering utensils clang against tin: tweezers, a tiny hammer, pliers, inverted pliers, glass marbles, and three wrenches.	細工の道具がブリキに当たってがちゃがちゃ鳴る。ピンセット、小さなハンマー、ペンチ、逆ペンチ、ガラス玉、レンチ三本。
+An array of tinkering utensils clang against tin: tweezers, a tiny hammer, pliers, inverted pliers, glass marbles, and three wrenches.	工作の道具がブリキに当たってがちゃがちゃ鳴る。ピンセット、小さなハンマー、ペンチ、逆ペンチ、ガラス玉、レンチ三本。
 This item increases the chance of recovering additional bits when you disassemble an artifact.	遺物を分解したとき、ビットを余分に取り出せる確率が上がる。
 {{C|advanced toolkit}}	{{C|上級の道具箱}}
-An array of tinkering utensils clang against carbide: voltmeter, polyjack, soldering knife, ion shield, circuitboard, and three spare vacuum tubes.	細工の道具がカーバイドに当たってがちゃがちゃ鳴る。電圧計、多口ジャック、はんだナイフ、イオンの盾、回路基板、予備の真空管三本。
+An array of tinkering utensils clang against carbide: voltmeter, polyjack, soldering knife, ion shield, circuitboard, and three spare vacuum tubes.	工作の道具がカーバイドに当たってがちゃがちゃ鳴る。電圧計、多口ジャック、はんだナイフ、イオンの盾、回路基板、予備の真空管三本。
 When powered, this item greatly increases the chance of identifying artifacts and recovering additional bits when you disassemble artifacts. When unpowered, it functions as a basic toolkit, mildly increasing the chance of recovering additional bits.	電力があるとき、遺物を鑑定する確率と、遺物を分解したときにビットを余分に取り出せる確率が大きく上がる。電力がないときは基本の道具箱として働き、ビットを余分に取り出せる確率が少し上がる。
 {{c|pickaxe}}	{{c|つるはし}}
 Its head is a shard of grinded metal, pointed on one end and flat on the other. Dust is stuck in its hairline nicks and shines across the opalescent spectrum of rock possibility.	頭は研いだ金属のかけらで、片方が尖り、もう片方が平たい。細い刃こぼれに粉がこびりつき、岩がとりうるあらゆるオパール色にわたって光っている。

@@ -1035,10 +1035,10 @@ This zone isn't building properly. Do you want to force it to stop and build imm
 Thrown Weapons	投擲武器
 Time Dilation	時間の遅延
 Tinker	細工師
-Tinker I	細工I
-Tinker II	細工II
-Tinker III	細工III
-Tinkering	細工
+Tinker I	工作I
+Tinker II	工作II
+Tinker III	工作III
+Tinkering	工作
 Tishru i Ux	ティシュル・イ・ウクス
 Tishru ii Ux	ティシュル・イイ・ウクス
 To know I cannot stay, and you can't leave	私は残れず、あなたは去れないと知って
@@ -1263,7 +1263,7 @@ You can't repair with hostile creatures nearby.	敵対する生き物が近く�
 You can't scintillate again so soon.	そんなにすぐまた明滅することはできない。
 You can't switch primary limbs in combat.	戦闘中は主に使う手足を切り替えられない。
 You can't teleport with hostiles nearby!	近くに敵がいるあいだはテレポートできない！
-You can't tinker with hostiles nearby!	近くに敵がいるあいだは細工できない！
+You can't tinker with hostiles nearby!	近くに敵がいるあいだは工作できない！
 You cannot access someone else's precognitive vision.	他人の予知には入り込めない。
 You cannot autoattack while you are confused.	混乱しているあいだは自動攻撃できない。
 You cannot do that from here.	ここからはそれはできない。

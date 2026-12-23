@@ -108,7 +108,7 @@
   <string Context="TinkerData MakesABatchOf" ID="Makes a batch of =nummade.cardinal=.">一度に=nummade.cardinal=個作る。</string>
   <string Context="Tinkering ConsoleUI Bit Locker" ID="Bit Locker">ビット保管庫</string>
   <string Context="Tinkering ConsoleUI Mod and Cost" ID="=modname= &lt;=cost=&gt;">=modname= &lt;=cost=&gt;</string>
-  <string Context="Tinkering ConsoleUI Header" ID="[ {{W|Tinkering}} ]">[ {{W|ティンカリング}} ]</string>
+  <string Context="Tinkering ConsoleUI Header" ID="[ {{W|Tinkering}} ]">[ {{W|工作}} ]</string>
   <string Context="Tinkering ConsoleUI Bitcost" ID="=bit= =description=">=bit= =description=</string>
   <string Context="Tinkering ChooseSchematic" ID="Choose a schematic.">設計図を選んでください。</string>
   <string Context="Tinkering ConsoleUI HostilesNearby" ID="{{R|hostiles nearby}}">{{R|敵が近くにいる}}</string>
@@ -116,7 +116,7 @@
   <string Context="Tinkering ConsoleUI Build/Mod picker ModSelected" ID="{{w|Build}}  {{Y|&gt;}} {{W|Mod}}">{{w|作成}}  {{Y|&gt;}} {{W|改造}}</string>
   <string Context="Tinkering ConsoleUI Build/Mod picker BuildSelected" ID="{{Y|&gt;}} {{W|Build}}    {{w|Mod}}">{{Y|&gt;}} {{W|作成}}    {{w|改造}}</string>
   <string Context="Tinkering ConsoleUI NoModdableItems" ID="You don't have any moddable items.">改造できるアイテムを持っていない。</string>
-  <string Context="Tinkering ConsoleUI DontHaveSkill" ID="You don't have the Tinkering skill.">ティンカリングのスキルを持っていない。</string>
+  <string Context="Tinkering ConsoleUI DontHaveSkill" ID="You don't have the Tinkering skill.">工作のスキルを持っていない。</string>
   <string Context="Tinkering ConsoleUI NoItemSchematics" ID="You don't have any item schematics.">アイテムの設計図を持っていない。</string>
   <string Context="Tinkering FakeIngredient" ID="You can't craft with that =object=.">その=object=では作れない。</string>
   <string Context="Tinkering Can'tUnequip" ID="You can't unequip =object.the.name=.">=object.the.name=を外せない。</string>

@@ -189,5 +189,5 @@
   <string Context="Disassembly InterruptBecause" ID="you can no longer move your extremities">手足が動かせなくなった</string>
   <string Context="Disassembly InterruptBecause" ID="the item you were working on disappeared">作業中のアイテムが消えた</string>
   <string Context="Disassembly learned message" ID="Eureka! You may now =fragments.andList=.">エウレカ！ =fragments.andList=ことができるようになった。</string>
-  <string Context="Disassembly BitMessage (fragment)" ID="You receive tinkering bits &lt;=bits.bits=&gt;.">ティンカリング用のビット&lt;=bits.bits=&gt;を手に入れた。</string>
+  <string Context="Disassembly BitMessage (fragment)" ID="You receive tinkering bits &lt;=bits.bits=&gt;.">工作用のビット&lt;=bits.bits=&gt;を手に入れた。</string>
 </strings>

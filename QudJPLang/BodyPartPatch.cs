@@ -134,6 +134,19 @@ namespace QudJPLang
         }
     }
 
+    // 装備欄の部位名。同じ名前の部位が複数あると「Right Hand (2)」のように番号が付き、辞書をそのまま引けない
+    [HarmonyPatch(typeof(BodyPart), nameof(BodyPart.GetCardinalDescription))]
+    public static class BodyPartCardinalDescriptionPatch
+    {
+        public static void Postfix(ref string __result)
+        {
+            if (Japanese.Active)
+            {
+                __result = BodyPartNames.Translate(__result);
+            }
+        }
+    }
+
     [HarmonyPatch(typeof(GameObjectReplacers), nameof(GameObjectReplacers.BleedLiquid))]
     public static class BleedLiquidPatch
     {

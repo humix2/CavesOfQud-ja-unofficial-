@@ -148,7 +148,7 @@
   <string Context="WaterRitualDiscount Types Mutation" ID="gaining mutations">突然変異の獲得</string>
   <string Context="WaterRitualDiscount Types Join" ID="recruiting creatures">クリーチャーの勧誘</string>
   <string Context="WaterRitualDiscount Types CookingRecipe" ID="learning cooking recipes">料理レシピの習得</string>
-  <string Context="WaterRitualDiscount Types TinkerRecipe" ID="learning tinker blueprints">ティンカリング設計図の習得</string>
+  <string Context="WaterRitualDiscount Types TinkerRecipe" ID="learning tinker blueprints">工作の設計図の習得</string>
   <string Context="WaterRitualDiscount Rulespostfix" ID="=percent.signed=% reputation cost for =types.andList= via the water ritual">水の儀式での=types.andList=の評判コスト =percent.signed=%</string>
   <string Context="Wings Failure (EMPed robot wings)" ID="=subject.Poss#wingsBlueprint|strip= will not move!">=subject.Poss#wingsBlueprint|strip=が動かない！</string>
   <string Context="Wire DisplayName Clause" ID="(=count=')">(=count=')</string>

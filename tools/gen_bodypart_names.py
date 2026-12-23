@@ -126,6 +126,19 @@ def main():
         else:
             ja = "".join(x + "の" for x in (ja_pre, io) if x) + ja_base
         add(en, ja, prefix.get(typ))
+    # 手ごとに付く欄（射撃武器）は、手の左右・上下を引き継ぐ（Right Missile Weapon など）。Bodies.xml の体には直接書かれていない
+    lats = {p.get("Laterality") for p in root.iter("part") if p.get("Laterality")}
+    for t in root.iter("bodyparttype"):
+        if not t.get("ImpliedBy") or t.get("ImpliedPer") != "1":
+            continue
+        d = desc[t.get("Type")]
+        ja_base = PLURAL_BASE.get(d) or dic.get(d) or dic.get(d.lower())
+        for lat in sorted(lats):
+            words = set(lat.replace(",", " ").split())
+            if not ja_base or words - set(SIDE) - set(VERT) - set(FB) - set(IO) - {"Mid"}:
+                continue
+            en, ja_pre, io, _ = english_name(words, d)
+            add(en, "".join(x + "の" for x in (ja_pre, io) if x) + ja_base, prefix.get(t.get("Type")))
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write("# 左右・上下などの付いた体の部位名（gen_bodypart_names.py で Bodies.xml から生成）\n")
         for en in sorted(names):

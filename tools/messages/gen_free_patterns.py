@@ -262,7 +262,7 @@ PATTERNS = [
     # 罠の解除
     (r"You disarm <O>\.", "{0}を解除した。"),
     (r"You make some progress disarming <O>\.", "{0}の解除が少し進んだ。"),
-    (r"You receive tinkering bits <\{\{\|(.+?)\}\}>", "細工用のビットを受け取った <{{|{0}}}>"),
+    (r"You receive tinkering bits <\{\{\|(.+?)\}\}>", "工作用のビットを受け取った <{{|{0}}}>"),
     # 移動
     (r"You cannot go that way\.", "そちらへは進めない。"),
     (r"You are stopped short by <O>\.", "{0}に阻まれて止まった。"),

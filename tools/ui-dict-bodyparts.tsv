@@ -23,6 +23,8 @@ Fine Roots	細根
 fine roots	細根
 Footbones	足の骨
 footbones	足の骨
+Fore Missile Weapon	前の射撃武器
+fore missile weapon	前の射撃武器
 Forefeet	前足
 forefeet	前足
 Forelegs	前脚
@@ -41,18 +43,28 @@ Handles	取っ手
 handles	取っ手
 Hands	手
 hands	手
+Hind Missile Weapon	後の射撃武器
+hind missile weapon	後の射撃武器
 Hindfeet	後足
 hindfeet	後足
 Hindlegs	後脚
 hindlegs	後脚
 Inner Lower Eye	下の内側の目
 inner lower eye	下の内側の目
+Inner Lower Missile Weapon	下の内側の射撃武器
+inner lower missile weapon	下の内側の射撃武器
+Inner Mid Missile Weapon	中の内側の射撃武器
+inner mid missile weapon	中の内側の射撃武器
 Inner Mideye	中の内側の目
 inner mideye	中の内側の目
 Inner Upper Eye	上の内側の目
 inner upper eye	上の内側の目
+Inner Upper Missile Weapon	上の内側の射撃武器
+inner upper missile weapon	上の内側の射撃武器
 Inside Knob	内側のつまみ
 inside knob	内側のつまみ
+Inside Missile Weapon	内側の射撃武器
+inside missile weapon	内側の射撃武器
 Knobs	つまみ
 knobs	つまみ
 Lateral Hyphae	側方の菌糸
@@ -87,6 +99,8 @@ Left Fine Root	左の細根
 left fine root	左の細根
 Left Foot	左足
 left foot	左足
+Left Fore Missile Weapon	左前の射撃武器
+left fore missile weapon	左前の射撃武器
 Left Forefoot	左前足
 left forefoot	左前足
 Left Foreleg	左前脚
@@ -103,6 +117,8 @@ Left Handle	左の取っ手
 left handle	左の取っ手
 Left Hardpoint	左のハードポイント
 left hardpoint	左のハードポイント
+Left Hind Missile Weapon	左後の射撃武器
+left hind missile weapon	左後の射撃武器
 Left Hindfoot	左後足
 left hindfoot	左後足
 Left Hindleg	左後脚
@@ -117,14 +133,22 @@ Left Lobe	左の葉
 left lobe	左の葉
 Left Manipulator	左のマニピュレーター
 left manipulator	左のマニピュレーター
+Left Mid Missile Weapon	左中の射撃武器
+left mid missile weapon	左中の射撃武器
+Left Mid-Fore Missile Weapon	左中前の射撃武器
+left mid-fore missile weapon	左中前の射撃武器
 Left Mid-Foreleg	左中前脚
 left mid-foreleg	左中前脚
+Left Mid-Hind Missile Weapon	左中後の射撃武器
+left mid-hind missile weapon	左中後の射撃武器
 Left Mid-Hindleg	左中後脚
 left mid-hindleg	左中後脚
 Left Midfoot	左中足
 left midfoot	左中足
 Left Midleg	左中脚
 left midleg	左中脚
+Left Missile Weapon	左の射撃武器
+left missile weapon	左の射撃武器
 Left Opening	左の開口部
 left opening	左の開口部
 Left Pincer	左のはさみ
@@ -179,8 +203,12 @@ Lower Left Hardpoint	左下のハードポイント
 lower left hardpoint	左下のハードポイント
 Lower Left Manipulator	左下のマニピュレーター
 lower left manipulator	左下のマニピュレーター
+Lower Left Missile Weapon	左下の射撃武器
+lower left missile weapon	左下の射撃武器
 Lower Manipulators	下のマニピュレーター
 lower manipulators	下のマニピュレーター
+Lower Missile Weapon	下の射撃武器
+lower missile weapon	下の射撃武器
 Lower Pipe	下のパイプ
 lower pipe	下のパイプ
 Lower Right Armature	右下の骨組み
@@ -189,6 +217,8 @@ Lower Right Hardpoint	右下のハードポイント
 lower right hardpoint	右下のハードポイント
 Lower Right Manipulator	右下のマニピュレーター
 lower right manipulator	右下のマニピュレーター
+Lower Right Missile Weapon	右下の射撃武器
+lower right missile weapon	右下の射撃武器
 Lower Shelf	下の棚
 lower shelf	下の棚
 Lower Small Crack	下の小さなひび
@@ -201,8 +231,14 @@ Manipulators	マニピュレーター
 manipulators	マニピュレーター
 Membrane	膜
 membrane	膜
+Mid Missile Weapon	中の射撃武器
+mid missile weapon	中の射撃武器
+Mid-Fore Missile Weapon	中前の射撃武器
+mid-fore missile weapon	中前の射撃武器
 Mid-Forelegs	中前脚
 mid-forelegs	中前脚
+Mid-Hind Missile Weapon	中後の射撃武器
+mid-hind missile weapon	中後の射撃武器
 Mid-Hindlegs	中後脚
 mid-hindlegs	中後脚
 Midfeet	中足
@@ -219,12 +255,20 @@ Openings	開口部
 openings	開口部
 Outer Lower Eye	下の外側の目
 outer lower eye	下の外側の目
+Outer Lower Missile Weapon	下の外側の射撃武器
+outer lower missile weapon	下の外側の射撃武器
+Outer Mid Missile Weapon	中の外側の射撃武器
+outer mid missile weapon	中の外側の射撃武器
 Outer Mideye	中の外側の目
 outer mideye	中の外側の目
 Outer Upper Eye	上の外側の目
 outer upper eye	上の外側の目
+Outer Upper Missile Weapon	上の外側の射撃武器
+outer upper missile weapon	上の外側の射撃武器
 Outside Knob	外側のつまみ
 outside knob	外側のつまみ
+Outside Missile Weapon	外側の射撃武器
+outside missile weapon	外側の射撃武器
 Pincers	はさみ
 pincers	はさみ
 Pinnules	小羽片
@@ -267,6 +311,8 @@ Right Fine Root	右の細根
 right fine root	右の細根
 Right Foot	右足
 right foot	右足
+Right Fore Missile Weapon	右前の射撃武器
+right fore missile weapon	右前の射撃武器
 Right Forefoot	右前足
 right forefoot	右前足
 Right Foreleg	右前脚
@@ -283,6 +329,8 @@ Right Handle	右の取っ手
 right handle	右の取っ手
 Right Hardpoint	右のハードポイント
 right hardpoint	右のハードポイント
+Right Hind Missile Weapon	右後の射撃武器
+right hind missile weapon	右後の射撃武器
 Right Hindfoot	右後足
 right hindfoot	右後足
 Right Hindleg	右後脚
@@ -297,14 +345,22 @@ Right Lobe	右の葉
 right lobe	右の葉
 Right Manipulator	右のマニピュレーター
 right manipulator	右のマニピュレーター
+Right Mid Missile Weapon	右中の射撃武器
+right mid missile weapon	右中の射撃武器
+Right Mid-Fore Missile Weapon	右中前の射撃武器
+right mid-fore missile weapon	右中前の射撃武器
 Right Mid-Foreleg	右中前脚
 right mid-foreleg	右中前脚
+Right Mid-Hind Missile Weapon	右中後の射撃武器
+right mid-hind missile weapon	右中後の射撃武器
 Right Mid-Hindleg	右中後脚
 right mid-hindleg	右中後脚
 Right Midfoot	右中足
 right midfoot	右中足
 Right Midleg	右中脚
 right midleg	右中脚
+Right Missile Weapon	右の射撃武器
+right missile weapon	右の射撃武器
 Right Opening	右の開口部
 right opening	右の開口部
 Right Pincer	右のはさみ
@@ -379,8 +435,12 @@ Upper Left Hardpoint	左上のハードポイント
 upper left hardpoint	左上のハードポイント
 Upper Left Manipulator	左上のマニピュレーター
 upper left manipulator	左上のマニピュレーター
+Upper Left Missile Weapon	左上の射撃武器
+upper left missile weapon	左上の射撃武器
 Upper Manipulators	上のマニピュレーター
 upper manipulators	上のマニピュレーター
+Upper Missile Weapon	上の射撃武器
+upper missile weapon	上の射撃武器
 Upper Pipe	上のパイプ
 upper pipe	上のパイプ
 Upper Right Armature	右上の骨組み
@@ -389,6 +449,8 @@ Upper Right Hardpoint	右上のハードポイント
 upper right hardpoint	右上のハードポイント
 Upper Right Manipulator	右上のマニピュレーター
 upper right manipulator	右上のマニピュレーター
+Upper Right Missile Weapon	右上の射撃武器
+upper right missile weapon	右上の射撃武器
 Upper Shelf	上の棚
 upper shelf	上の棚
 Upper Small Crack	上の小さなひび

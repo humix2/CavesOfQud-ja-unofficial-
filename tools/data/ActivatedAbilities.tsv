@@ -245,7 +245,7 @@ spaces	マス
 You deploy a missile weapon as a static turret and supply it with ammo.	射撃武器を据え置きのタレットとして設置し、弾薬を補給する。
 You deploy a grenade as a mine.	グレネードを地雷として設置する。
 You deploy a grenade as a timed bomb.	グレネードを時限爆弾として設置する。
-You recharge an energy cell or capacitor with tinkering bits.	細工用のビットで、エネルギーセルかコンデンサーを充電する。
+You recharge an energy cell or capacitor with tinkering bits.	工作用のビットで、エネルギーセルかコンデンサーを充電する。
 You exit the pilot seat of the vehicle you're in.	乗っている乗り物の操縦席から降りる。
 You and your seated companions are forcefully ejected out of the vehicle you're in.	自分と、席に着いている仲間が、乗っている乗り物から強制的に放り出される。
 # 2026-12-18 版で欄の形が変わった説明（単位や欄の付き方だけの違い）
