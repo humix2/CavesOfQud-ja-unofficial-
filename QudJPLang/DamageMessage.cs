@@ -20,6 +20,8 @@ namespace QudJPLang
             { "tiny spines", "小さな棘" }, { "failed assault on the structure of spacetime", "時空の構造への攻撃の失敗" },
             { "mental assault", "精神攻撃の積もった傷" }, { "falling rocks", "落石" }, { "sitting", "座ったこと" }, { "device", "装置" },
             { "{{G|hulk}} {{w|honey}}", "{{G|ハルク}}{{w|ハニー}}" },
+            { "{{G|drinking acid}}", "{{G|酸を飲んだこと}}" }, { "{{K|drinking asphalt}}", "{{K|アスファルトを飲んだこと}}" },
+            { "{{lava|drinking lava}}", "{{lava|溶岩を飲んだこと}}" }, { "{{G|acid}}", "{{G|酸}}" },
         };
 
         private static readonly Regex Whole = new Regex(
@@ -30,6 +32,9 @@ namespace QudJPLang
             @"^(.+?) takes? (no damage|(\d+) (.+?)) ((?:\{\{[^|{}]+\|\(x\d+\)\}\} )?)(\S*[\u3040-\u9FFF].*)。$", RegexOptions.CultureInvariant);
 
         private static readonly Regex Wall = new Regex(@"^being slammed into (?:a wall|\{\{W\|(\d+)\}\} walls) by (.*?) ?charge$", RegexOptions.CultureInvariant);
+
+        // 「the fire 〇〇が起こした」。起こした者の部分は文字列表（=object.startedBy=）で先に日本語になっている
+        private static readonly Regex Fire = new Regex(@"^the fire (?:(自然発生|自分で起こした)|(.+?)が起こした)$", RegexOptions.CultureInvariant);
 
         private const string Shock = "an {{electrical|electrical shock}} delivered by ";
 
@@ -82,6 +87,11 @@ namespace QudJPLang
             {
                 return Owner(wall.Groups[2].Value, name) + "突進で"
                     + (wall.Groups[1].Success ? "{{W|" + wall.Groups[1].Value + "}}枚の" : "") + "壁に叩きつけられた衝撃";
+            }
+            Match fire = Fire.Match(s);
+            if (fire.Success)
+            {
+                return fire.Groups[1].Value == "自然発生" ? "自然発生の火" : fire.Groups[1].Success ? "あなたが起こした火" : name(fire.Groups[2].Value) + "が起こした火";
             }
             if (s.StartsWith(Shock, StringComparison.Ordinal))
             {

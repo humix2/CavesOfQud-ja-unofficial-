@@ -294,3 +294,40 @@
 ^\(dense\) -(\d+)% Quickness$	（濃い）クイックネス-{0}%
 ^\(light\) -(\d+)% Quickness$	（薄い）クイックネス-{0}%
 ^\+(\d+)% XP gained$	得られる経験値+{0}%
+
+# 機械の音・掘り出し・落下など、データが動詞を決めている文
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) beeps?\.$	{0}がピッと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) clicks?\.$	{0}がカチッと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) bloops?\.$	{0}がブブッと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) buzz(?:es)?\.$	{0}がブーンと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) whirls?\.$	{0}がくるくると回った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) coughs?\.$	{0}が咳き込むような音を立てた。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) whines?\.$	{0}が甲高い音を立てた。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) hums?\.$	{0}が低くうなった。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) pops?\.$	{0}がポンと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) whirs?\.$	{0}がウィーンと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) fwoosh(?:es)?\.$	{0}がボッと音を立てた。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) clacks?\.$	{0}がカタッと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) sputters?\.$	{0}がプスプスと音を立てた。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) thunks?\.$	{0}がゴトッと鳴った。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) deploys?!$	{0}が展開した！
+^You excavates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:the substance of )?your body\.$	自分の体から{0}を掘り出した。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) excavates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:the substance of )?(?:its|his|her|their|\S+) body\.$	{0}は自分の体から{1}を掘り出した。
+^You excavates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}から{0}を掘り出した。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) excavates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{2}から{1}を掘り出した。
+^You fabricates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:the substance of )?your body\.$	自分の体から{0}を作り出した。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) fabricates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:the substance of )?(?:its|his|her|their|\S+) body\.$	{0}は自分の体から{1}を作り出した。
+^You fabricates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}から{0}を作り出した。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) fabricates? (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{2}から{1}を作り出した。
+^You break down (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}をほぐして{1}にした。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) breaks? down (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}をほぐして{2}にした。
+^You fall (?:through|down) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に落ちた。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) falls? (?:through|down) (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}に落ちた。
+^You take (\d+) damage slamming into a (?:\{\{\S+\|)?walls?(?:\}\})?!$	壁に叩きつけられて{0}ダメージを受けた！
+^You take (\d+) damage slamming into (.+?) walls!$	{1}枚の壁に叩きつけられて{0}ダメージを受けた！
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) takes? (\d+) damage slamming into a (?:\{\{\S+\|)?walls?(?:\}\})?!$	{0}は壁に叩きつけられて{1}ダメージを受けた！
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) takes? (\d+) damage slamming into (.+?) walls!$	{0}は{2}枚の壁に叩きつけられて{1}ダメージを受けた！
+^You were slammed into a (?:\{\{\S+\|)?walls?(?:\}\})? by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の{1}で壁に叩きつけられた。
+^You were slammed into a (?:\{\{\S+\|)?walls?(?:\}\})? by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}によって壁に叩きつけられた。
+^You were slammed into (.+?) walls by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}の{2}で{0}枚の壁に叩きつけられた。
+^You were slammed into (.+?) walls by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}によって{0}枚の壁に叩きつけられた。

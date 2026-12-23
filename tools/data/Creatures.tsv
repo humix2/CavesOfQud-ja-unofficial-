@@ -1727,3 +1727,10 @@ verdurous bearing,labyrinth of fingers,sensuality	緑豊かな振る舞い,指�
 # 村の壁の説明などに出る、体の硬い部分の材料名
 chitin	キチン
 membrane	膜
+# ---- 機械の状態表示の名前（NameForStatus）
+MunitionsFab	弾薬製造
+ParticulateRepulsion	微粒子排斥
+VibroTeeth	振動歯
+TrackingDataProcessor	追尾データ処理装置
+PowerUplink	電力アップリンク
+GammaLensing	ガンマ線レンズ

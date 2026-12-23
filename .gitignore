@@ -16,3 +16,6 @@ jp-localization-skill/
 tools/compile-check/bin/
 tools/compile-check/obj/
 tools/report/
+
+# 訳の無い項目の一覧（ゲームの英文を含む。配置のたびに作られ、tools/coverage.py が読む）
+tools/strings/untranslated-data.tsv

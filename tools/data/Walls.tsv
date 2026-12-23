@@ -233,3 +233,6 @@ mainframe monitor	メインフレームのモニター
 Scanlines paint the lune in cathode amber.	走査線が、陰極の琥珀色で三日月形を描いている。
 mainframe control panel	メインフレームの操作盤
 Springfoam keys push back against fingers in the course of flirtatious coupling between machine and folk.	機械と人との戯れのような結びつきのなかで、スプリングフォームのキーが指を押し返してくる。
+# ---- 機械の状態表示の名前（NameForStatus）
+StorageSystem	保管システム
+Display	表示装置

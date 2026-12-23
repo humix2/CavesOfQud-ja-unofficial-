@@ -1783,3 +1783,47 @@ Gouge, spoon, punch, chisel, blade, and shear. These tools were made by a master
 in the energy cost to apply an injector	注射器を打つとき
 wiring	配線
 ' of wire	フィートのワイヤー
+# ---- 機械の状態表示の名前（NameForStatus）
+Edge	刃
+ServoAssist	サーボ補助
+ProjectileDock	発射体ドック
+LoadingMechanism	装填機構
+LinearAccelerator	線形加速器
+PowerUplink	電力アップリンク
+VitalityTransferSystem	生命力移送システム
+ExsanguinationMicrotubules	吸血微小管
+BiodynamicExtractor	生体力学抽出器
+BiodynamicPsychalProjector	生体力学精神投射器
+CirculatoryGraft	循環系移植片
+StentSystem	ステントシステム
+DriveTrain	駆動系
+PsychodyneCircuitry	サイコダイン回路
+Magnification	拡大鏡
+Techscanning	技術スキャン
+ScanSystems	スキャンシステム
+DazzleCamouflageSystem	眩惑迷彩システム
+HypnoticGenerator	催眠発生器
+Compass	方位磁針
+RotaryMotor	回転モーター
+Bioscanning	生体スキャン
+StructuralScanning	構造スキャン
+Database	データベース
+Screen	画面
+NavigationSystems	航法システム
+NanonOptimization	ナノン最適化
+LeyHarmonicCircuitry	レイ調和回路
+TemporalSheathing	時間被覆
+MagSoles	磁気靴底
+EmissionsControl	放出制御
+AntiGravitySystem	反重力システム
+ProbabilityField	確率場
+LightWarpingSystem	光歪曲システム
+SpaceWarpingSystem	空間歪曲システム
+ProximitySensor	近接センサー
+KineticAcceleration	運動加速
+NavigationModule	航法モジュール
+ManualStentSystem	手動ステントシステム
+TraumaInterventionSystem	外傷処置システム
+PlanckEdge	プランクの刃
+DiagnosticSensors	診断センサー
+KineticConvertor	運動エネルギー変換器

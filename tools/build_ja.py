@@ -398,8 +398,22 @@ def ui_lookup(ex, k, v):
     return UIDICT.get(strip_mark(v))
 
 
-def convert_element(ex, stats):
+# 訳の無い項目の一覧（ファイル, 場所, 項目, 英文）。わざと英語のまま残すものかどうかは tools/coverage.py が見分ける
+MISSING = []
+BASE_MISSING = []
+
+
+def element_label(ex):
+    for k in ("Name", "ID", "Context"):
+        v = ex.get(k)
+        if v is not None:
+            return f"{ex.tag}[{strip_mark(v) if is_tr(v) else v}]"
+    return ex.tag
+
+
+def convert_element(ex, stats, path=""):
     """見本要素 ex から、日本語訳だけを持つ要素を作る。訳が無ければ None"""
+    path = path + "/" + element_label(ex)
     out = ET.Element(ex.tag, {k: v for k, v in ex.attrib.items() if not is_tr(v)})
     has = False
     for k, v in ex.attrib.items():
@@ -420,6 +434,8 @@ def convert_element(ex, stats):
                 out.set(k, qv)
                 stats[0] += 1
                 has = True
+            else:
+                MISSING.append((path, k, strip_mark(v)))
         elif v is not None and "|" + MARK in v:
             # 設定の選択肢 Values="Fit|▶Fit,Cover|▶Cover"（値|表示名）。表示名だけを手訳で置き換える
             parts, hit = [], False
@@ -457,10 +473,12 @@ def convert_element(ex, stats):
         if done:
             stats[0] += 1
             has = True
+        else:
+            MISSING.append((path, "(text)", english))
         if len(ex):  # 混在コンテンツ（<p> など）は丸ごと扱ったので子は見ない
             return out if has else None
     for c in ex:
-        r = convert_element(c, stats)
+        r = convert_element(c, stats, path)
         if r is not None:
             out.append(r)
             has = True
@@ -488,7 +506,9 @@ def build_data(example_path, out_path, report):
     for k, v in HAND.items():
         HAND_NORM.setdefault(norm_mixed(k), v)
     stats = [0, 0]
+    MISSING.clear()
     out = convert_element(ex, stats)
+    BASE_MISSING.extend((os.path.basename(example_path),) + m for m in MISSING)
     report.append((os.path.basename(example_path), stats[0], stats[1]))
     if out is None:
         return
@@ -703,9 +723,11 @@ def build_lang_pack(game, loc_in, loc_out, report_path, ui_dict=None):
     conv_map = build_conversation_map(game, loc_in)
     add_conv_overrides(conv_map, os.path.join(os.path.dirname(os.path.abspath(__file__)), "conv"))
     report = []
-    build_strings(os.path.join(example, "Strings.Conversations.example.xml"),
-                  os.path.join(loc_out, "Strings.Conversations.ja.xml"),
-                  overrides, conv_map, report)
+    missing = [("Strings.Conversations.example.xml", ctx, "ID", sid or "") for ctx, sid in
+               build_strings(os.path.join(example, "Strings.Conversations.example.xml"),
+                             os.path.join(loc_out, "Strings.Conversations.ja.xml"),
+                             overrides, conv_map, report)]
+    BASE_MISSING.extend(missing)
     for p in sorted(glob.glob(os.path.join(example, "*.example.xml"))):
         name = os.path.basename(p)
         if name.startswith("Strings") or name in SKIP_DATA:
@@ -726,6 +748,11 @@ def build_lang_pack(game, loc_in, loc_out, report_path, ui_dict=None):
         f.write("file\ttranslated\ttotal\n")
         for n, d, t in report:
             f.write(f"{n}\t{d}\t{t}\n")
+    with open(os.path.join(os.path.dirname(report_path), "untranslated-data.tsv"), "w",
+              encoding="utf-8", newline="\n") as f:
+        f.write("# ファイル\t場所\t項目\t英語\n")
+        for m in BASE_MISSING:
+            f.write("\t".join(x.replace("\n", "\\n").replace("\t", " ") for x in m) + "\n")
     # 変数が壊れていて採用しなかった訳の一覧（直すときの手がかり）
     with open(os.path.join(os.path.dirname(report_path), "rejected-vars-data.tsv"), "w",
               encoding="utf-8", newline="\n") as f:

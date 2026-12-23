@@ -4,7 +4,7 @@ ActivatedAbilities.example.xml	186	187
 Biomes.example.xml	21	21
 Books.example.xml	251	263
 ChiliadFactions.example.xml	77	77
-Creatures.example.xml	2026	2257
+Creatures.example.xml	2037	2257
 DamageTypes.example.xml	92	97
 Data.example.xml	175	194
 EffectsDetails.example.xml	67	68
@@ -14,14 +14,14 @@ Foods.example.xml	306	327
 Furniture.example.xml	843	972
 Genotypes.example.xml	2	2
 HiddenMutations.example.xml	179	179
-HiddenObjects.example.xml	567	657
+HiddenObjects.example.xml	590	657
 InventoryActions.example.xml	201	413
-Items.example.xml	1926	2122
+Items.example.xml	1972	2122
 Liquids.example.xml	244	282
 Manual.example.xml	22	24
 Mods.example.xml	145	145
 Mutations.example.xml	344	344
-Options.example.xml	388	434
+Options.example.xml	392	434
 Origins.example.xml（手作り）	0	0
 PhysicalPhenomena.example.xml	81	87
 PronounSets.example.xml（手作り）	0	0
@@ -33,7 +33,7 @@ Statistics.example.xml	140	198
 Subtypes.example.xml	31	31
 Templates.example.xml	2	2
 TutorialStaging.example.xml	1	1
-Walls.example.xml	277	333
+Walls.example.xml	283	333
 Widgets.example.xml	13	18
 WorldTerrain.example.xml	94	163
 Worlds.example.xml	412	503
@@ -63,9 +63,9 @@ DLC.Genotypes.MutatedVine.example.xml	4	4
 DLC.Mutations.AnimalMutations.example.xml	36	36
 DLC.Mutations.Mutations.example.xml	4	4
 DLC.Mutations.PlantMutations.example.xml	34	34
-DLC.Objects.Creatures.example.xml	32	37
+DLC.Objects.Creatures.example.xml	33	37
 DLC.Objects.Data.example.xml	4	4
-DLC.Objects.Items.example.xml	100	107
+DLC.Objects.Items.example.xml	105	107
 DLC.Objects.MutationEquipment.example.xml	41	42
 DLC.Skills.Polearm.example.xml	4	4
 DLC.Skills.Pounce.example.xml	2	2

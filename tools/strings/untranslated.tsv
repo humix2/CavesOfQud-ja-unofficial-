@@ -1,4 +1,4 @@
-# Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
+# 全体 5679 件。Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
 HistoricEvent InitializeRegion orgPrincipleStash	nothing
 HistoricEvent FakedDeath gospel search for e'ntropic'	ntropic
 QudHistoryFactory article chance	the
@@ -25,32 +25,15 @@ FabricateFromSelf Default FabricateVerb	fabricate
 Grabber Default StuckAdjective	grabbed
 Grabber Default StuckPreposition	by
 hostile perception verb	detect
-CyberneticsSocialCoprocessor Tech-Scanning Status Name	SocialCoprocessor
 Examiner Partial Success snapshotDoesSeem	=item.It.does:seem=
 TeleportGate DisplayName Base	secant
 TeleportGate DisplayName Base	=n=-ring
 Inventory CommandEquipObject Error	Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)
-AccelerativeTeleporter Techscan Failure	NoGroundContact
 BootSequence Default VerbOnBootInitialized	beep
 BootSequence Default VerbOnBootDone	click
 BootSequence Default VerbOnBootAborted	bloop
-GasTumbler NameForStatus TechScanning	GasDensifier
-HologramProjector NameForStatus TechScanning	Holography
-ITeleporter FailureDescription FAIL_WORLD	RelativityCompensationFailure
-ITeleporter FailureDescription FAIL_PLANE	QuantumPhaseMismatch
-ITeleporter FailureDescription FAIL_PROTOCOL	ProtocolMismatch
-MultiIntPropertyChanger NameForStatus TechScanning	ActiveSystems
-PartsGas NameForStatus Techscanning	GasDispersal
-PointDefense NameForStatus TechScanning	PointDefenseTracking
-PoweredFloating NameForStatus TechScanning	HoverSystems
-RecoilOnDeath NameForStatus TechScanning	EmergencyMedEvac
 ReflectProjectiles DefaultVerb	reflect
-ElectricalDischargeLoader NameForStatus TechScanning	ElectricalDischargeSystem
-EnergyAmmoLoader NameForStatus TechScanning	EnergyWeaponSystem
-LiquidAmmoLoader NameForStatus TechScanning	LiquidProjector
-MagazineAmmoLoader NameForStatus TechScanning	FiringMechanism
 Projectile Default PassByVerb	whiz
-Smartgun Local Failure Status	DataProviderNotFound
 IModification Wish No Modification	No modification specified.
 SensePsychic hostile perception verb	sense
 HeightenedHearing hostile perception verb	hear

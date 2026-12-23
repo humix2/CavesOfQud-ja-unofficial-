@@ -1,5 +1,5 @@
 # 設定画面の手訳。英文<TAB>訳（説明文は空白を詰めて 1 行で書ける）
-# 検索語（SearchKeywords）は英語のまま
+# 検索語（SearchKeywords）は英語を残し、日本語の語を後ろに足す
 Main menu background art	メインメニューの背景画
 Main menu logo art	メインメニューのロゴ画
 Imposter text tiles	代用テキストタイル
@@ -279,3 +279,8 @@ Disable conflict checking when rebinding controls	操作を割り当て直すと
 Enable workaround for Steam Deck shift key bug	Steam DeckのShiftキーの不具合への対処を有効にする
 Strip color formatting from UI text	UIの文字から色の書式を取り除く
 Auto	自動
+# ---- 検索語（英語の語を残して日本語の語を足す）
+Fit Cover Pixel Perfect	Fit Cover Pixel Perfect 全体表示 画面を埋める ドット 等倍 拡大 縮小 表示倍率
+equip equipment loadout loadouts gear set sets experimental	equip equipment loadout loadouts gear set sets experimental 装備 装備セット 一式 着替え 持ち替え 実験的
+autoact autoexplore framerate	autoact autoexplore framerate 自動行動 自動探索 速さ 速度 フレームレート
+autoact autoexplore framerate options	autoact autoexplore framerate options 自動行動 自動探索 速さ 速度 フレームレート 設定

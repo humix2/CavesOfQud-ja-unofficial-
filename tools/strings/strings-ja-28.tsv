@@ -24,3 +24,21 @@
 @direction.short (U)	U	上
 @direction.short (D)	D	下
 @Faction FormattedName	=withArticle.if:the ==displayName=	=displayName=
+# ---- 機械の状態表示の名前
+SocialCoprocessor	社交コプロセッサ
+NoGroundContact	接地なし
+GasDensifier	ガス濃縮装置
+Holography	ホログラフィー
+RelativityCompensationFailure	相対性補正の失敗
+QuantumPhaseMismatch	量子位相の不一致
+ProtocolMismatch	プロトコルの不一致
+ActiveSystems	作動システム
+GasDispersal	ガス散布
+PointDefenseTracking	近接防御追尾
+HoverSystems	浮遊システム
+EmergencyMedEvac	緊急医療搬送
+ElectricalDischargeSystem	放電システム
+EnergyWeaponSystem	エネルギー兵器システム
+LiquidProjector	液体投射器
+FiringMechanism	発射機構
+DataProviderNotFound	データ供給元が見つからない

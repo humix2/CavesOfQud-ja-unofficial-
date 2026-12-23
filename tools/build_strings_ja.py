@@ -283,7 +283,7 @@ def main():
     with open(out_path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
     with open(miss_path, "w", encoding="utf-8", newline="\n") as f:
-        f.write("# Context\tID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く\n")
+        f.write("# 全体 %d 件" % (sum(stats.values()) + len(misses)) + "。Context\tID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く\n")
         for ctx, sid in misses:
             f.write("%s\t%s\n" % (ctx, sid.replace("\n", "\\n")))
     total = sum(stats.values()) + len(misses)

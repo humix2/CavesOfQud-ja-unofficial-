@@ -1,6 +1,6 @@
 # DLC Diaspora のデータ（StreamingAssets/DLC/Diaspora）の手訳。英文<TAB>訳
 # 雛形はゲームに無いので build_ja.py の make_dlc_examples が作る（tools/report/dlc-examples）。
-# 訳さないもの: 英語の文法に渡す語（PassByVerb・adjunctNoun・RefractLight の Verb）、NameForStatus、スキル（Skills.Diaspora.ja.xml で手作り）
+# 訳さないもの: 英語の文法に渡す語（PassByVerb・adjunctNoun・RefractLight の Verb）、スキル（Skills.Diaspora.ja.xml で手作り）
 #
 # ---- 能力（Abilities）
 <p>Change the orientation of your domecast astrolabe.</p><br /><switch Name="EastWestMode"><case Value="true"><p>Current Orientation: East/West</p></case><default><p>Current Orientation: North/South</p></default></switch>	<p>ドーム投影アストロラーベの向きを切り替える。</p><br /><switch Name="EastWestMode"><case Value="true"><p>現在の向き: 東西</p></case><default><p>現在の向き: 南北</p></default></switch>
@@ -200,7 +200,7 @@ sea sphinx	海のスフィンクス
 jungle sphinx	密林のスフィンクス
 moon sphinx	月のスフィンクス
 Axiothea	アクシオテア
-There was a day, after a caravan of camelfolk and strangers from the great sockets of earth clipped the edge of the salt marsh, then shrank to dreamscale on the horizon, when the village cat pricked its ears. The moisture farmers are trained in the art of noticing, and they walked the creature's eyeline to a pile of baskets blown over by an unfelt wind. Under one such, in the long shadows of Hindsun, a pup with ears full of salt slept quiet. =pronouns.Subjective= woke (eventually), and then ate, and barked, and joyfully bounced. Then came the sleeping again. The farmers smiled, knowing the skin chill of a new life rhythym is felt but a handful of times before all feeling is memory.	ラクダ族と大地の大きな窪みから来た異邦人の隊商が塩沼のへりをかすめ、地平線の上で夢ほどの大きさに縮んでいったあとのある日、村の猫が耳をぴんと立てた。湿気農家は気づく術を心得ており、猫の視線をたどって、感じられない風に吹き倒された籠の山へ行き着いた。そのひとつの下、ハインドサンの長い影の中で、耳に塩を詰まらせた子犬が静かに眠っていた。子犬は（やがて）目を覚まし、食べ、吠え、うれしそうに跳ね回った。それからまた眠りについた。農夫たちは微笑んだ。新しい命の律動に肌がぞくりとするのは、あらゆる感覚が思い出に変わるまでのうちにほんの数えるほどしかないと知っていたから。
+There was a day, after a caravan of camelfolk and strangers from the great sockets of earth clipped the edge of the salt marsh, then shrank to dreamscale on the horizon, when the village cat pricked its ears. The moisture farmers are trained in the art of noticing, and they walked the creature's eyeline to a pile of baskets blown over by an unfelt wind. Under one such, in the long shadows of Hindsun, a pup with ears full of salt slept quiet. =pronouns.Subjective= woke (eventually), and then ate, and barked, and joyfully bounced. Then came the sleeping again. The farmers smiled, knowing the skin chill of a new life rhythm is felt but a handful of times before all feeling is memory.	ラクダ族と大地の大きな窪みから来た異邦人の隊商が塩沼のへりをかすめ、地平線の上で夢ほどの大きさに縮んでいったあとのある日、村の猫が耳をぴんと立てた。湿気農家は気づく術を心得ており、猫の視線をたどって、感じられない風に吹き倒された籠の山へ行き着いた。そのひとつの下、ハインドサンの長い影の中で、耳に塩を詰まらせた子犬が静かに眠っていた。子犬は（やがて）目を覚まし、食べ、吠え、うれしそうに跳ね回った。それからまた眠りについた。農夫たちは微笑んだ。新しい命の律動に肌がぞくりとするのは、あらゆる感覚が思い出に変わるまでのうちにほんの数えるほどしかないと知っていたから。
 #
 # ---- 体の部位など（Objects/Data）
 tail wrap	尾の覆い
@@ -271,7 +271,7 @@ A hunk of carbide sits secured across the lower tail for lashing and smashing.	�
 vanity mirror	化粧鏡
 The grooved handle (for wrapping a tail around) allows for pivots on the overhead angle. Marginalia in the codices of the Great Library at Nanru gave the first animal fashioners the idea. It's unknown whether the illustrators of the deep past were documenting a contemporary trend or imagining a more fashionable future.	溝の入った柄（尾を巻きつけるためのもの）で、頭上の角度を変えられる。ナンルの大図書館の写本の余白の書き込みが、最初の動物の仕立て屋にこの着想を与えた。遠い昔の挿絵画家が当時の流行を記録したのか、もっとおしゃれな未来を思い描いたのかはわからない。
 rubber sheath	ゴムの鞘
-A 'gutted worm' of insulation keeps the imperiled animal grounded.	「はらわたを抜いた虫」のような絶縁体が、危うい動物を接地させておく。
+A 'gutted worm' of insulation keeps the imperiled animal free of charge.	「はらわたを抜いた虫」のような絶縁体が、危うい動物を帯電から守っている。
 electric kite sail	電動の凧の帆
 Cleverer lizards across from Irisveld took the fan-and-pole design of the honeycombed Sunderlies and attached a wingbeat motor. The innovation is likely a result of their proximity to the thousand-bird flocks of the Bowl.	アイリスヴェルドの対岸に住むもっと賢いトカゲたちは、蜂の巣状のサンダリーズの扇と竿の作りに、羽ばたきのモーターを取りつけた。この工夫はおそらく、彼らが盆地の千羽の鳥の群れの近くに住んでいたことから生まれたのだろう。
 When powered, this item increases Jump distance by 3 and allows the wearer to Jump over creatures.	電力があると、このアイテムはジャンプの距離を3増やし、着用者はクリーチャーを跳び越えられる。
@@ -374,3 +374,8 @@ pouncing	飛びかかり
 You pounce to a square or creature within range 3.	距離3以内のマスかクリーチャーへ飛びかかる。
 scrounging	あさり
 Scrounge around for food when you are hungry.	空腹のとき、あたりをあさって食べ物を探す。
+# ---- 機械の状態表示の名前（NameForStatus）
+RotaryMotor	回転モーター
+ArrowNav	矢の誘導
+ProjectileDock	発射体ドック
+PrecisionArrowNav	矢の精密誘導
