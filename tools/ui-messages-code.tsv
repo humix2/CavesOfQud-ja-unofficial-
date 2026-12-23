@@ -195,3 +195,102 @@
 ^Should your (?:pronoun set|代名詞の組|代名詞) be treated as conditionally plural, with you being addressed as a multiple subject only following a pronoun, as with with singular \"they\"\?$	あなたの代名詞を条件つきの複数形として扱い、単数の they のように、代名詞に続くときだけ複数の主語として呼ばれるようにしますか？
 ^Is an entity with this (?:pronoun set|代名詞の組|代名詞) treated grammatically as a person, such that it would be improper to say \"look at (.+?)\" in reference to (.+?) -- one would say \"look at (.+?)\" or \"look at (.+?)\" instead\?$	この代名詞の者を文法上「人」として扱いますか？（「look at {0}」とは言わず、「look at {2}」または「look at {3}」と言う場合は「はい」）
 ^Inventory quick keys\s+&WCtrl\+D&y - Drop\s+&WCtrl\+A&y - Eat\s+&WCtrl\+E&y - Auto-equip\s+&WCtrl\+R&y - Drink\s+&WCtrl\+P&y - Apply\s+&WCtrl\+F or ,&y - Filter$	持ち物の簡易キー\n\n&WCtrl+D&y - 置く\n&WCtrl+A&y - 食べる\n&WCtrl+E&y - 自動装備\n&WCtrl+R&y - 飲む\n&WCtrl+P&y - 使う\n&WCtrl+F か ,&y - 絞り込み
+
+# 警告つきの確認・行動できない理由・文字入力
+^Your path would take you into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\. Are you sure you want to do this\?$	この道筋では{0}に入ることになる。本当に進みますか？
+^It looks like a long way down (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) you're above\. Are you sure you want to stop flying\?$	真下の{0}はかなり深そうだ。本当に飛ぶのをやめますか？
+^What subjective pronoun \((.+?), etc\.\) should be used for this (?:gender|性別)\?$	この性別で使う主格の代名詞は？（{0} など）
+^What objective pronoun \((.+?), etc\.\) should be used for this (?:gender|性別)\?$	この性別で使う目的格の代名詞は？（{0} など）
+^What possessive adjective \((.+?), etc\.\) should be used for this (?:gender|性別)\?$	この性別で使う所有格の代名詞は？（{0} など）
+^What substantive possessive \((.+?), etc\.\) should be used for this (?:gender|性別)\?$	この性別で使う所有代名詞は？（{0} など）
+^What reflexive pronoun \((.+?), etc\.\) should be used for this (?:gender|性別)\?$	この性別で使う再帰代名詞は？（{0} など）
+^What term should be used for a mature person of this (?:gender|性別)\? \(.+\)$	この性別の大人を指す言葉は？（Man、woman、person など）
+^What term should be used for an immature person of this (?:gender|性別)\? \(.+\)$	この性別の子どもを指す言葉は？（Boy、girl、child など）
+^What term should be used to formally address a person of this (?:gender|性別)\? \(.+\)$	この性別の人への改まった呼びかけは？（Sir、madam、friend など）
+^What term should be used to address a person of this (?:gender|性別) as an offspring\? \(.+\)$	この性別の人を子として呼ぶ言葉は？（Son、daughter、child など）
+^What term should be used to address a person of this (?:gender|性別) as a sibling\? \(.+\)$	この性別の人をきょうだいとして呼ぶ言葉は？（Brother、sister、sib など）
+^What term should be used to address a person of this (?:gender|性別) as a parent\? \(.+\)$	この性別の人を親として呼ぶ言葉は？（Father、mother、progenitor など）
+^What name should be used for your (?:gender|性別)\? \(.+\)$	あなたの性別の名前は？（Male、female など）
+^What subjective pronoun \((.+?), etc\.\) should be used for this (?:pronoun set|代名詞の組|代名詞)\?$	この代名詞で使う主格の代名詞は？（{0} など）
+^What objective pronoun \((.+?), etc\.\) should be used for this (?:pronoun set|代名詞の組|代名詞)\?$	この代名詞で使う目的格の代名詞は？（{0} など）
+^What possessive adjective \((.+?), etc\.\) should be used for this (?:pronoun set|代名詞の組|代名詞)\?$	この代名詞で使う所有格の代名詞は？（{0} など）
+^What substantive possessive \((.+?), etc\.\) should be used for this (?:pronoun set|代名詞の組|代名詞)\?$	この代名詞で使う所有代名詞は？（{0} など）
+^What reflexive pronoun \((.+?), etc\.\) should be used for this (?:pronoun set|代名詞の組|代名詞)\?$	この代名詞で使う再帰代名詞は？（{0} など）
+^What term should be used for a mature person of this (?:pronoun set|代名詞の組|代名詞)\? \(.+\)$	この代名詞の大人を指す言葉は？（Man、woman、person など）
+^What term should be used for an immature person of this (?:pronoun set|代名詞の組|代名詞)\? \(.+\)$	この代名詞の子どもを指す言葉は？（Boy、girl、child など）
+^What term should be used to formally address a person of this (?:pronoun set|代名詞の組|代名詞)\? \(.+\)$	この代名詞の人への改まった呼びかけは？（Sir、madam、friend など）
+^What term should be used to address a person of this (?:pronoun set|代名詞の組|代名詞) as an offspring\? \(.+\)$	この代名詞の人を子として呼ぶ言葉は？（Son、daughter、child など）
+^What term should be used to address a person of this (?:pronoun set|代名詞の組|代名詞) as a sibling\? \(.+\)$	この代名詞の人をきょうだいとして呼ぶ言葉は？（Brother、sister、sib など）
+^What term should be used to address a person of this (?:pronoun set|代名詞の組|代名詞) as a parent\? \(.+\)$	この代名詞の人を親として呼ぶ言葉は？（Father、mother、progenitor など）
+^What name should be used for your (?:pronoun set|代名詞の組|代名詞)\? \(.+\)$	あなたの代名詞の名前は？（Male、female など）
+^Enter a new name for (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の新しい名前を入力してください。
+^Choose a random name from (?:your|あなたの) ?culture\.$	あなたの文化から名前をランダムに選ぶ。
+^Choose a random name from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)(?:'s|'|の) ?culture\.$	{0}の文化から名前をランダムに選ぶ。
+^You are ([^\x00-\x7F]+)!$	{0}！
+^You don't know how to use (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の使い方がわからない。
+^There is no one there to use (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) on\.$	そこには{0}を使う相手がいない。
+^There is no one there you can use (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) on\.$	そこには{0}を使える相手がいない。
+^Your onboard systems are out of (.+?)\.$	内蔵システムの{0}が切れている。
+^You cannot make contact with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に触れられない。
+^You cannot clone (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}のクローンは作れない。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) cannot be cloned\.$	{0}のクローンは作れない。
+^You fail to clone (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}のクローンを作れなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) full\.$	{0}はいっぱいだ。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) empty\.$	{0}は空だ。
+^You cannot fly while engulfing (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を飲み込んでいるあいだは飛べない。
+^You fail to engulf (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を飲み込めなかった。
+^The sealing mechanisms inside this sarcophagus will certainly kill you if you close (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+) inside\. Are you sure you want to enter the sarcophagus\?$	この石棺の中に閉じこもれば、内側の封印のからくりで必ず命を落とす。本当に石棺に入りますか？
+^Type '([A-Z]+)' to confirm\.$	確定するには「{0}」と入力してください。
+^(?:It's|They're|It is|They are|[^\x00-\x7F]\S*) broken\.\.\.$	壊れている……
+^(?:It's|They're|It is|They are|[^\x00-\x7F]\S*) rusted\.\.\.$	錆びている……
+^You are out of phase with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}と位相がずれている。
+^There is no one there you can feed (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to\.$	そこには{0}を食べさせられる相手がいない。
+^There is no one there you can apply (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to\.$	そこには{0}を使える相手がいない。
+^If you want to eat (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+), you can do so through the eat action\.$	自分で{0}を食べるときは、「食べる」を使ってください。
+^If you want to apply (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+), you can do so through the apply action\.$	自分に{0}を使うときは、「使う」を選んでください。
+^To perform Death From Above from the ground, you must select a target at least (\d+) squares? away\.$	地上から「天からの死」を行うには、{0}マス以上離れた相手を選ぶ必要がある。
+^To perform Death From Above from the ground, you must select a target no more than (\d+) squares? away\.$	地上から「天からの死」を行うには、{0}マス以内の相手を選ぶ必要がある。
+^You cannot perform Death From Above on (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+)\.$	自分に「天からの死」は行えない。
+
+# 効果の名前と説明
+^time-dilated \((.+?) Quickness\)$	時間遅延（クイックネス{0}）
+^lying on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}に横たわっている
+^marked by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}に狙いをつけられている
+^cleaved \((.+?)\)$	装甲が裂けている（{0}）
+^psionically cleaved \((.+?)\)$	精神装甲が裂けている（{0}）
+^([+-]?[\dd+-]+) life drained per turn\.$	毎ターン生命力を{0}吸われる。
+^(\S+) damage per turn\.( Internal\.)( Has been bandaged\.)$	毎ターン{0}ダメージ。体内の出血。包帯が巻かれている。
+^(\S+) damage per turn\. Internal\.$	毎ターン{0}ダメージ。体内の出血。
+^(\S+) damage per turn\. Has been bandaged\.$	毎ターン{0}ダメージ。包帯が巻かれている。
+^(\S+) damage per turn\.$	毎ターン{0}ダメージ。
+^([+-]?\d+) move speed\.$	移動速度{0}。
+^([+-]?\d+) move speed due to missing or broken limbs$	肢の欠損や骨折により移動速度{0}
+^Natural healing reduced by (\d+)%\.$	自然回復が{0}%減る。
+^External healing reduced by (\d+)%\.$	外からの回復が{0}%減る。
+^Cannot move until \S+ breaks? free\.$	抜け出すまで移動できない。
+^([+-]?\d+) to all mental attributes$	精神系の能力値すべて{0}
+^\+(\d+) ranks? to physical mutations$	肉体変異のランク+{0}
+^Has been latched onto by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に食いつかれている。
+^Covered in (\d+) drams? of (.+?)\.?$	{0}ドラムの{1}にまみれている。
+^Stained by (.+?)\.$	{0}で汚れている。
+^\+(\d+) to your penetration roll and -(\d+) to hit while wielding a long blade in the primary hand\.$	利き手に長剣を持っているあいだ、貫通の判定+{0}、命中-{1}。
+^\+(\d+) DV while wielding a long blade in the primary hand\.$	利き手に長剣を持っているあいだ、DV+{0}。
+^\+(\d+) to hit while wielding a long blade in the primary hand\.$	利き手に長剣を持っているあいだ、命中+{0}。
+^(?:Radiates|Casts) light in radius (\d+)\.$	半径{0}を照らす。
+^Stops meditating if another action is taken or (\d+) damage is taken in a single round\.$	ほかの行動をとるか、1ラウンドに{0}ダメージを受けると瞑想が終わる。
+^(\d+)% HP healed per turn\.$	毎ターン HP が{0}%回復する。
+^Easier to hit with bows and rifles wielded by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の弓とライフルが当たりやすい。
+^\+(\d+) electric resistance$	電気耐性+{0}
+^\+(\d+) cold resistance$	冷気耐性+{0}
+^Only suffers (\d+)% damage from bludgeoning attacks\.$	打撃の攻撃から受けるダメージが{0}%になる。
+^Only suffers (\d+)% damage from falling\.$	落下で受けるダメージが{0}%になる。
+^Confuses nearby hostile creatures per Confusion (\d+)\.$	近くの敵対的な生き物を「混乱」レベル{0}で混乱させる。
+^([+-]\d+) to-hit$	命中{0}
+^([+-]\d+) DV\.$	DV{0}。
+^Lunge and Swipe have no cooldown\.$	突進突きと薙ぎ払いのクールダウンがなくなる。
+^This creature performs non-movement actions twice as slowly\.$	この生き物は移動以外の行動に2倍の時間がかかる。
+^This creature performs non-movement actions .+? as slowly\.$	この生き物は移動以外の行動がとても遅くなる。
+^This creature performs non-movement actions at ([+-]\d+%) action cost\.$	この生き物は移動以外の行動のコストが{0}になる。
+^\(dense\) -(\d+)% Quickness$	（濃い）クイックネス-{0}%
+^\(light\) -(\d+)% Quickness$	（薄い）クイックネス-{0}%
+^\+(\d+)% XP gained$	得られる経験値+{0}%

@@ -1,4 +1,6 @@
+using System.Collections.Generic;
 using System.Reflection;
+using System.Reflection.Emit;
 using HarmonyLib;
 using XRL.World;
 
@@ -40,6 +42,58 @@ namespace QudJPLang
             if (!string.IsNullOrEmpty(__result) && Japanese.Active)
             {
                 __result = UITranslation.Translate(__result);
+            }
+        }
+    }
+
+    // 画面下の「効果中:」の行。GetDescription を上書きして英語をそのまま返す効果（wading・stunned など）は
+    // 上のパッチを通らないので、行を組み立てる所で受け取った名前を訳す
+    [HarmonyPatch]
+    internal static class AbilityBarEffectsPatch
+    {
+        private static MethodBase Target => AccessTools.Method(typeof(Qud.UI.AbilityBar), "InternalUpdateActiveEffects");
+
+        private static bool Prepare() => Target != null;
+
+        private static MethodBase TargetMethod() => Target;
+
+        public static string Describe(Effect effect)
+        {
+            string s = effect.GetDescription();
+            return string.IsNullOrEmpty(s) || !Japanese.Active ? s : UITranslation.Translate(s);
+        }
+
+        public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+        {
+            MethodInfo from = AccessTools.Method(typeof(Effect), "GetDescription", new System.Type[0]);
+            MethodInfo to = AccessTools.Method(typeof(AbilityBarEffectsPatch), nameof(Describe));
+            foreach (CodeInstruction code in instructions)
+            {
+                if (from != null && code.opcode == OpCodes.Callvirt && from.Equals(code.operand))
+                {
+                    code.opcode = OpCodes.Call;
+                    code.operand = to;
+                }
+                yield return code;
+            }
+        }
+    }
+
+    // 効果の詳しい説明。能力値の画面と「効いている効果」の一覧は、ここを通してから字下げして1つの文章にまとめる
+    [HarmonyPatch]
+    internal static class EffectDetailsPatch
+    {
+        private static MethodBase Target => AccessTools.Method(typeof(XRL.World.Parts.Campfire), "ProcessEffectDescription");
+
+        private static bool Prepare() => Target != null;
+
+        private static MethodBase TargetMethod() => Target;
+
+        public static void Prefix(ref string description)
+        {
+            if (!string.IsNullOrEmpty(description) && Japanese.Active)
+            {
+                description = UITranslation.Translate(description);
             }
         }
     }

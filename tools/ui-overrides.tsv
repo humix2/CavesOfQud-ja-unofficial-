@@ -263,3 +263,70 @@ a flock of birds	鳥の群れ
 acid rain	酸の雨
 drift film	漂う膜
 an unidentified anomaly	正体不明の異常
+
+# 警告つきの確認・行動できない理由・文字入力（12-23）
+Sort by	並べ替え
+Mod Configuration Differs	MOD の構成が異なります
+Rename yourself	自分の名前を変える
+Rename your companion	仲間の名前を変える
+You can't fly underground!	地下では飛べない！
+What would you like to name?	何に名前を付けますか？
+You can't fly right now.	今は飛べない。
+You can't fly while overburdened.	荷物が重すぎて飛べない。
+You do not have an appropriate missile weapon equipped!	適した射撃武器を装備していない！
+There are no places to escape to safely!	安全に逃げられる場所がない！
+There is no one there for you to entangle.	そこにはもつれさせる相手がいない。
+You are unable to consume food.	あなたは食べ物を食べられない。
+You cannot perform Death From Above while overburdened.	荷物が重すぎて「天からの死」を行えない。
+There is nobody there to perform Death From Above on.	そこには「天からの死」を行う相手がいない。
+While flying, you can only perform Death From Above on nearby targets.	飛んでいるあいだは、近くの相手にしか「天からの死」を行えない。
+You cannot perform Death From Above on a wall.	壁に「天からの死」は行えない。
+You cannot perform Death From Above on a door.	扉に「天からの死」は行えない。
+You have no missile weapons to deploy.	設置できる射撃武器を持っていない。
+
+# 効果の説明（プログラムに直に書かれたもの、12-23）
+{{B|swimming}}	{{B|泳いでいる}}
+Moving at full speed.	移動は遅くなっていない。
+This creature is unresponsive.	この生き物は反応しない。
+Inflicts periodic damage.	定期的にダメージを受ける。
+May inflict periodic damage.	定期的にダメージを受けることがある。
+Acts semi-randomly.	半ばでたらめに行動する。
+Coruscating with the dim light of a trillion shattered suns.	砕けた一兆の太陽の淡い光にきらめいている。
+Cannot fly.	飛べない。
+Has been latched onto.	食いつかれている。
+Can't move without breaking free first.	まず振りほどかないと移動できない。
+Regenerates at thrice the normal rate.	通常の3倍の速さで再生する。
+Negative status effects wear off at thrice the normal rate.	不利な効果が通常の3倍の速さで消える。
+Mobility impaired due to missing or broken limbs.	肢の欠損や骨折により動きが鈍っている。
+In the process of mutating.	突然変異の途中だ。
+Can't physically interact with creatures and objects.	生き物や物に物理的に触れられない。
+Physically interactive with both in-phase and out-of-phase creatures and objects.	位相が合っていてもずれていても、生き物や物に物理的に触れられる。
+Unable to move.	移動できない。
+Can't move or attack.	移動も攻撃もできない。
+DV set to 0.	DV は0になる。
+Phased.	位相がずれている。
+Doesn't regenerate hit points.	HP が再生しない。
+Healing effects are only half as effective.	回復の効果が半分になる。
+Will become ill once the poison runs its course.	毒が抜けると病気になる。
+Recruited by another creature via proselytization.	ほかの生き物に改宗させられ、仲間になっている。
+Stable from implosion.	内側へ崩れることはない。
+Nothing can emerge.	何も出てこられない。
+Easier to hit with bows and rifles.	弓とライフルが当たりやすい。
+Can't be grabbed.	つかまれない。
+Cannot take actions.	行動できない。
+Blocks all incoming melee attacks.	受ける近接攻撃をすべて防ぐ。
+Improves natural healing rate.	自然回復が速くなる。
+Slightly improves natural healing rate.	自然回復が少し速くなる。
+Aids in examining and disassembling artifacts.	遺物の調査と分解がしやすくなる。
+Distracts from examining and disassembling artifacts.	気が散って、遺物の調査と分解がしにくくなる。
+Must spend a turn to stand up before moving.	移動する前に、立ち上がるのに1ターンかかる。
+Inflicts ongoing damage.	ダメージを受けつづける。
+Can see things at normal distances.	普通の距離にある物が見える。
+Sprints or power skates at thrice move speed.	3倍の移動速度で疾走またはパワースケートをする。
+Suspended in spacetime. Cannot act or be interacted with.	時空の中で静止している。行動することも、触れられることもない。
+(very dense) Can't take actions.	（とても濃い）行動できない。
+Staying underwater.	水中に潜っている。
+Can't move.	移動できない。
+Cannot be put in sleep mode.	スリープモードにできない。
+Cannot fall asleep.	眠れない。
+Getting ready to act.	行動の準備をしている。
