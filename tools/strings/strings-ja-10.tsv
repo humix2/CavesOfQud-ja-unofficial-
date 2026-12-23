@@ -18,7 +18,7 @@ There is a =chance=% chance when hit by a melee attack that the attack is absorb
 =subject.The.name's= =weapon.name= =weapon.verb:get= caught in =object.the.name's= =tangle.name=! =weapon.It.does:fail= to harm =object.objective=.	=subject.The.name=の=weapon.name=が=object.the.name=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
 =subject.The.name's= attack gets caught in =object.the.name's= =tangle.name=! It fails to harm =object.objective=.	=subject.The.name=の攻撃が=object.the.name=の=tangle.name=に絡め取られた！ 傷を負わせられなかった。
 The jolly befriend =object.a.name=!	陽気な者たちは=object.a.name=と仲良くなった！
-Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.	ふむ、お前の遺物はどうした？ 聖なる井戸のシェキナーに捧げるがいい。
+Hmm, what of your artifacts? Make an offering of them to Shekhinah at the Sacred Well.	ふむ、お前の遺物はどうした？ 聖なる井戸のシェキーナに捧げるがいい。
 Grab Target	つかむ相手
 =subject.T= =verb:take= hold of =object.t= too.	=subject.T=は=object.t=もつかんだ。
 =subject.T= =verb:part= in half and =object.t= passes through harmlessly.	=subject.T=は二つに分かれ、=object.t=は何事もなく通り抜けた。

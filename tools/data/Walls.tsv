@@ -236,3 +236,6 @@ Springfoam keys push back against fingers in the course of flirtatious coupling 
 # ---- 機械の状態表示の名前（NameForStatus）
 StorageSystem	保管システム
 Display	表示装置
+# ---- 村の壁・祠・ゴーレムの文に差し込まれる語（材料、祀る名、体の特徴。特徴の区切りは半角カンマのまま）
+texture	質感
+towering nature,gentle stillness,comforting enclosure	そびえる姿,穏やかな静けさ,安らぐ囲い

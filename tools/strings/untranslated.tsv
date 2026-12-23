@@ -26,8 +26,6 @@ Grabber Default StuckAdjective	grabbed
 Grabber Default StuckPreposition	by
 hostile perception verb	detect
 Examiner Partial Success snapshotDoesSeem	=item.It.does:seem=
-TeleportGate DisplayName Base	secant
-TeleportGate DisplayName Base	=n=-ring
 Inventory CommandEquipObject Error	Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)
 BootSequence Default VerbOnBootInitialized	beep
 BootSequence Default VerbOnBootDone	click
@@ -44,7 +42,6 @@ Campfire PreserveExotic ConfirmUseImportant verb	preserve
 Container part - default =preposition=	in
 StiltWell Verb ConfirmUseImportant	throw
 Golem Quest Mount Build Key	Backspace
-Settlements Generate Farm Name fallback nameRoot	Urist
 Settlements farm name random article prefix	the 
 keybind	{{W|Alt}}
 =intoWalls#totalWalls= replacer	into =totalWalls.a.or.cardinal.things:wall:walls|color#color=
@@ -53,14 +50,4 @@ JoppaWorldBuilder ZoneName Article - Village Outskirts Sky	the
 JoppaWorldBuilder ZoneName Article - Village Sky	the
 JoppaWorldBuilder ZoneName Article - Village underground	the
 JoppaWorldBuilder ZoneName Indefinite Article - Bey Lah outskirts	some
-RingGateBuilder GateName PrefixRoot 0	Aleph-
-RingGateBuilder GateName PrefixRoot 1	Bet-
-RingGateBuilder GateName PrefixRoot 2	Gimel-
-RingGateBuilder GateName PrefixRoot 3	Daled-
-RingGateBuilder GateName PrefixRoot 4+	He-
-RingGateBuilder GateName OrderWord 0	moon
-RingGateBuilder GateName OrderWord 1	sun
-RingGateBuilder GateName OrderWord 2	fool
-RingGateBuilder GateName OrderWord 3+	milk
-RingGateBuilder TeleportGateName	=prefixRoot==root= =orderWord= gate
 ZoneManager default zone definite article	the

@@ -1,7 +1,7 @@
 # クリーチャーの手訳。英文<TAB>訳
 # 断片 xtagTextFragments のうち村の会話に使う Activity・VillageActivity・SacredThing・ArableLand・ValuedOre・GuestActivity・NeedsItemFor は TextFragments.tsv（gen_village_spice.py が作る）
-# 英語のまま残すもの: 英雄名を組み立てる断片（HeroNameTitle*）、上記以外の xtagTextFragments（組み立てる側の文も英語）、
-# 飛び道具の擬音動詞（PassByVerb）、材料名（Plank・HardMaterial）、内部名（NameForStatus）、代名詞セット
+# 英語のまま残すもの: 英雄名を組み立てる断片（HeroNameTitle*）、ケルビムの xtagTextFragments（CherubPatch.cs が英語で引いて訳す）、
+# 飛び道具の擬音動詞（PassByVerb）、内部名（NameForStatus）、代名詞セット
 # 話しかけたとき
 {{emote|*soft growling*}}	{{emote|*低くうなっている*}}
 {{emote|*idly grazes*}}	{{emote|*のんびり草を食んでいる*}}
@@ -1734,3 +1734,18 @@ VibroTeeth	振動歯
 TrackingDataProcessor	追尾データ処理装置
 PowerUplink	電力アップリンク
 GammaLensing	ガンマ線レンズ
+# ---- 村の壁・祠・ゴーレムの文に差し込まれる語（材料、祀る名、体の特徴。特徴の区切りは半角カンマのまま）
+bone	骨
+scale	鱗
+spines	棘
+cocoon	繭
+casing	外殻
+plank	板
+wood	木材
+strip	細片
+stem	茎
+flesh	肉
+stave	棒
+mass	塊
+thatch	茅
+alabaster fur,jointed fingers,needle-point quills	雪花石膏の毛皮,節のある指,針先のような棘

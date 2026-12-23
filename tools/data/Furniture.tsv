@@ -1,5 +1,5 @@
 # 家具の手訳。英文<TAB>訳
-# 英語のまま残すもの: 崇拝対象の名前（WorshippedAs）、前置詞など
+# 英語のまま残すもの: 前置詞など
 , the Last Sultan	、最後のスルタン
 imperial sarcophagus of =sultan:1=	=sultan:1=の皇帝の石棺
 imperial sarcophagus of =sultan:2=	=sultan:2=の皇帝の石棺
@@ -626,3 +626,28 @@ sit on	に座る
 sleep in	で眠る
 sleep on	で眠る
 smoke from	で煙を吸う
+# ---- 村の壁・祠・ゴーレムの文に差し込まれる語（材料、祀る名、体の特徴。特徴の区切りは半角カンマのまま）
+panel	板
+charming moulding,oiled hinges,inviting knob	魅力的な繰形,油を差した蝶番,誘うような取っ手
+machinery	機械
+towering stature,machinic pose,rhythmic piping	そびえる巨体,機械めいた構え,律動する配管
+sheets	敷布
+reclining stature,soft surfaces,inviting flatness	横たわる姿,柔らかな表面,誘うような平らさ
+glaze	釉薬
+flat surfaces,artfulness,gentle stillness	平らな面,巧みさ,穏やかな静けさ
+spikes	棘
+towering stature,menacing spikes,suffocating enclosure	そびえる巨体,威嚇する棘,息の詰まる囲い
+Oboroqoru	オボロクル
+Keresh	ケレシュ
+Nisroch	ニスロク
+Bel	ベル
+Shekhinah	シェキーナ
+Dagon	ダゴン
+Carthax	カーサックス
+Resheph	レシェフ
+Agolgot	アゴルゴット
+Bethsaida	ベトサイダ
+Rermadon	レルマドン
+Shug'ruith	シュグルイス
+Qas	カス
+Qon	コン

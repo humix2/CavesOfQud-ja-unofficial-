@@ -42,3 +42,17 @@ EnergyWeaponSystem	エネルギー兵器システム
 LiquidProjector	液体投射器
 FiringMechanism	発射機構
 DataProviderNotFound	データ供給元が見つからない
+# ---- 転送門と農場の名前
+secant	割線
+=n=-ring	=n=連環
+Urist	ウリスト
+Aleph-	アレフ・
+Bet-	ベート・
+Gimel-	ギメル・
+Daled-	ダレット・
+He-	ヘー・
+moon	月
+sun	太陽
+fool	愚者
+milk	乳
+=prefixRoot==root= =orderWord= gate	=prefixRoot==root=の=orderWord=の門

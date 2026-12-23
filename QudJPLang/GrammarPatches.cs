@@ -170,4 +170,23 @@ namespace QudJPLang
             return false;
         }
     }
+
+    // 「the 〇〇, the 〇〇, and the 〇〇」。ゴーレムの説明に体の特徴を並べるときに使われる
+    [HarmonyPatch(typeof(Grammar), nameof(Grammar.MakeTheList))]
+    public static class MakeTheListPatch
+    {
+        [HarmonyPrefix]
+        public static bool Prefix(System.Collections.Generic.IReadOnlyList<string> Words, ref string __result)
+        {
+            foreach (string word in Words)
+            {
+                if (!JapaneseWrap.HasJapanese(word))
+                {
+                    return true;
+                }
+            }
+            __result = string.Join("、", Words);
+            return false;
+        }
+    }
 }

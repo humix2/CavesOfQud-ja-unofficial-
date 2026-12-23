@@ -1,10 +1,10 @@
 # ゾーンの地形の手訳。英文<TAB>訳
-# 英語のまま残すもの: 材料名（Plank・Fiber など。英語の名前の組み立てに使われる）
+# 材料名（Plank・Fiber など）は村の壁の説明に差し込まれる
 {{o|elcatl}}	{{o|エルカトル}}
 marble walkway	大理石の通路
 Marble rectangles tesselate the path.	大理石の長方形が敷き詰められた道。
 It looks like an awfully long fall. Are you sure you want to jump?	ひどく長い落下になりそうだ。本当に飛び降りる？
-# grass は材料名（Fiber）と同じ綴りなので訳さない
+# grass は材料名（FiberMaterial）としても使われる
 shimscale mangrove tree	シムスケールマングローブ
 Light peaks through its wet leaves in scattershot, and its roots look like a wax colonnade melted into a maze and resolidified.	濡れた葉のあいだから光がまだらに差し込み、根は、蝋の列柱が溶けて迷路になり、また固まったかのように見える。
 banana tree	バナナの木
@@ -166,3 +166,32 @@ stairs down to salon	サロンへの下り階段
 spiral stairs up	らせんの上り階段
 Smooth and cloudy frustums hover in a helix of psionic suspension.	なめらかで曇った錐台が、念動力で支えられたらせんの中に浮かんでいる。
 spiral stairs down	らせんの下り階段
+# ---- 村の壁・祠・ゴーレムの文に差し込まれる語（材料、祀る名、体の特徴。特徴の区切りは半角カンマのまま）
+plank	板
+strip	細片
+bark	樹皮
+fibre	繊維
+mass	塊
+cord	紐
+thatch	茅
+rope	縄
+vine	蔓
+bundle	束
+twine	撚り糸
+frond	葉
+flesh	肉
+colony	群体
+polyp	ポリプ
+limestone	石灰岩
+finger	指
+cluster	房
+ball	玉
+sponge	海綿
+tunnel	管
+ring	輪
+cheek	頬
+prism	角柱
+shard	破片
+crystal	水晶
+blade	葉
+grass	草

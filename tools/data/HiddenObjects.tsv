@@ -545,3 +545,6 @@ WorldGen/WorldDestruct	世界生成／世界破壊
 Amateriality	非物質性
 PrimeMover	原動機
 ParticulateRepulsion	微粒子排斥
+# ---- 村の壁・祠・ゴーレムの文に差し込まれる語（材料、祀る名、体の特徴。特徴の区切りは半角カンマのまま）
+refractive skin,prism fingers,lucent glow	光を曲げる肌,プリズムの指,澄んだ輝き
+muscled chest,spiral horns,deep grumble	たくましい胸,らせんの角,低いうなり声

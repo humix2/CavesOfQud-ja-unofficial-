@@ -21,7 +21,7 @@ ELSEWHERE = "文全体を別の所で訳しているもの（動詞、ダメー�
 SYMBOL = "記号・略語・固有の表記（「……」、UI、AV / DV、権利の表示）"
 DEV = "開発用・未使用の文"
 
-# (理由, ファイル名, 場所の最後の要素, 項目, 英文)。None は何でもよい。上から順に、先に当たったものを使う
+# (理由, ファイル名, 場所の最後の要素, 項目, 英文)。None は何でもよい。場所に「/」を書いたら道筋の全体と比べる。上から順に、先に当たったものを使う
 KEEP = [
     (INTERNAL, r"InventoryActions", r"key|preferToHighlight", None, None),
     (INTERNAL, None, r"xtagGrammar", r"Proper|massNoun", r"true|false"),
@@ -44,7 +44,7 @@ KEEP = [
     (ELSEWHERE, r"Liquids", None, r"Message|DamageMessage", None),
     (ELSEWHERE, r"DamageTypes", None, None, None),
     (ELSEWHERE, r"PhysicalPhenomena", r"part\[Render\]", r"DisplayName", r"pool"),
-    (ELSEWHERE, r"Creatures", r"xtagTextFragments", r"Skin|PoeticFeatures", None),
+    (ELSEWHERE, r"Creatures", r".*Cherub\]/xtagTextFragments", r"Skin|PoeticFeatures", None),
     (ELSEWHERE, r"Strings", r".*([Vv]erb|Adjective|VerbOnBoot\w+|=intoWalls#totalWalls= replacer|\(TODO\)).*", None, None),
 
     (SYMBOL, None, None, None, r"[^A-Za-z]*[A-Za-z]?[^A-Za-z]*"),
@@ -93,7 +93,8 @@ def reason(file, path, attr, en):
     # 会話・文字列表の文脈には「/」が入ることがあるので、データ XML だけ最後の要素を取る
     leaf = path if file.startswith("Strings") else path.rsplit("/", 1)[-1]
     for why, *pats in KEEP:
-        if all(p is None or re.fullmatch(p, v, re.S) for p, v in zip(pats, (file, leaf, attr, en))):
+        if (all(p is None or re.fullmatch(p, v, re.S) for p, v in zip(pats, (file, leaf, attr, en)))
+                or "/" in (pats[1] or "") and re.fullmatch(pats[1], path) and re.fullmatch(pats[0], file) and re.fullmatch(pats[2], attr)):
             return why
     return None
 
