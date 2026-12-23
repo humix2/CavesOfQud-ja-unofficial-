@@ -188,7 +188,7 @@
 ^The Tabula Rasae adapt to (.+?) damage\.$	タブラ・ラサたちは{0}ダメージに適応した。
 ^You disarm (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を解除した。
 ^You make some progress disarming (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の解除が少し進んだ。
-^You receive tinkering bits <\{\{\|(.+?)\}\}>$	工作用のビットを受け取った <{{|{0}}}>
+^You receive tinkering bits <\{\{\|(.+?)\}\}>$	工作用のビット「{{|{0}}}」を手に入れた。
 ^You cannot go that way\.$	そちらへは進めない。
 ^You are stopped short by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に阻まれて止まった。
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) cannot be moved\.$	{0}は動かせない。
