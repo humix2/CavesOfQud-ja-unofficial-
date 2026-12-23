@@ -68,6 +68,12 @@ $tpl = Get-ChildItem $tools -Filter 'ui-templates*.tsv' | Sort-Object Name | For
 $dataDest = Join-Path $dest 'Data'
 New-Item -ItemType Directory -Force $dataDest | Out-Null
 foreach ($n in 'ui-dictionary.tsv','ui-messages.tsv','ui-templates.tsv') { Copy-Item (Join-Path $work $n) (Join-Path $dataDest $n) }
+# 生き物の名前の対応（英語で遊んだころの冒険の記録に残る名前を訳すため）。色指定は外す
+$names = foreach ($f in 'Creatures.tsv','Data.tsv') {
+    [IO.File]::ReadAllLines((Join-Path $tools "data\$f")) | ForEach-Object { $_ -replace '\{\{[^|{}]+\||\}\}', '' } |
+        Where-Object { $_ -match "^[A-Za-z][A-Za-z ,'-]{2,50}\t[^\t=]+$" }
+}
+[IO.File]::WriteAllText((Join-Path $dataDest 'creature-names.tsv'), (((@($names) + "Elder Irudad`tイルーダッド長老", "Warden Indrix, Goatfolk Pariah`t監視官インドリクス、ヤギ人のはぐれ者") | Select-Object -Unique) -join "`n") + "`n", (New-Object Text.UTF8Encoding $false))
 
 # 会話の自作訳（tools/conv）を当てる土台。空の会話ファイルに、訳のある文だけを足していく
 New-Item -ItemType Directory -Force $convWork | Out-Null

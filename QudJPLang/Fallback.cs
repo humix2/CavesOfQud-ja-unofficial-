@@ -1160,6 +1160,11 @@ namespace QudJPLang
                         return damage;
                     }
                 }
+                string death = DeathText.Translate(line, TranslateName);
+                if (death != null)
+                {
+                    return death;
+                }
                 string severed = BodyPartNames.SeveredDescription(line);
                 if (severed != null)
                 {

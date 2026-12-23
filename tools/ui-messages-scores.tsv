@@ -1,0 +1,25 @@
+# 冒険の記録（終わった冒険の画面）。死因と日時は QudJPLang/DeathText.cs で訳す
+^You were level (.+?)\.$	あなたはレベル{0}だった。
+^You scored (.+?) points?\.$	スコアは{0}点だった。
+^You survived for (.+?) turns?\.$	{0}ターン生き延びた。
+^You found (.+?) lairs?\.$	{0}か所の巣穴を見つけた。
+^You named (\{\{C\|\d+\}\}|\d+) items?\.$	{0}個のアイテムに名前を付けた。
+^You generated (.+?) storied items?\.$	{0}個の由緒ある品を生み出した。
+^The most advanced artifact in your possession was (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+)\.$	あなたが持っていたいちばん高度な遺物は、{0}だった。
+^This game was played in (.+?) mode\.$	このゲームは{0}モードでプレイされた。
+^(\{\{C\|.\}\}) Game summary for (.+) (\{\{C\|.\}\})$	{0} {1}の冒険の記録 {2}
+^(\{\{C\|.\}\}) Chronology for (.+) (\{\{C\|.\}\})$	{0} {1}の年代記 {2}
+^(\{\{C\|.\}\}) Final [Mm]essages for (.+) (\{\{C\|.\}\})$	{0} {1}の最後のメッセージ {2}
+^(.+ :: レベル\d+ :: )(Classic|Daily|Roleplay|Wander|Tutorial)$	{0}{1}
+^You were crushed under the weight of a thousand suns\.$	千の太陽の重みに押しつぶされた。
+^You were crushed by falling rocks\.$	落石に押しつぶされた。
+^You were cancelled from existence\.$	存在を取り消された。
+^You were entombed in the burial chamber of Resheph, the Last Sultan\.$	最後のスルタン、レシェフの埋葬室に葬られた。
+^You (?:were )?(?:obliterated|destroyed)\.?$	あなたは破壊された。
+^Your mind winked out of existence\.$	あなたの心はふっと消え去った。
+^You ended the game\.$	ゲームを終えた。
+^You exploded\.$	爆発した。
+^You froze\.$	凍りついた。
+^You crossed into Brightsheol\.$	ブライトシェオルへ渡った。
+^このゲームは(Classic|Daily|Roleplay|Wander|Tutorial)モードでプレイされた。$	このゲームは{0}モードでプレイされた。
+^You discovered (?:[Aa]n? |[Ss]ome |[Tt]he )?(.+?)\.$	{0}を発見した。
