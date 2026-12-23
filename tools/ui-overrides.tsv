@@ -332,7 +332,7 @@ Cannot fall asleep.	眠れない。
 Getting ready to act.	行動の準備をしている。
 # 設定画面の見出しと、ペット DLC の設定
 {{W|OPTIONS}}	{{W|設定}}
-Include either / or in dynamic encounters, even when you didn't select them as your starting pet (restart required)	最初のペットに選ばなかったときも、「あれか」と「これか」を偶然の遭遇に登場させる（再起動が必要）
+Include either / or in dynamic encounters, even when you didn't select them as your starting pet (restart required)	最初に選ばなくても「あれか／これか」が偶然現れる（要再起動）
 # 画面の部品にあらかじめ書かれている見出し（level0）
 {{W|CONTROL MAPPING}}	{{W|操作の割り当て}}
 {{W|HELP}}	{{W|ヘルプ}}
