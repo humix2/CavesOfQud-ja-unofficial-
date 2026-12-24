@@ -109,7 +109,7 @@ Your joints stretch much further than usual.	関節がふつうよりずっと�
 You have two hearts.	心臓がふたつある。
 You can sprint for {{rules|<#0>}} longer.	スプリントを{{rules|<#0>}}長く続けられる。
 You are possessed of hulking strength.	並はずれた怪力を持つ。
-{{C|<#0>}} chance to daze your opponent on a successful melee attack for <#1>-<#2> rounds	近接攻撃が命中すると、{{C|<#0>}}の確率で相手を<#1>～<#2>ラウンドふらつかせる
+{{C|<#0>}} chance to daze your opponent on a successful melee attack for <#1>-<#2> rounds	近接攻撃が命中すると、{{C|<#0>}}の確率で相手を<#1>～<#2>ラウンド朦朧とさせる
 You may phase through solid objects for brief periods of time.	短いあいだ、固い物体をすり抜けられる。
 You replenish yourself by absorbing sunlight through your hearty green skin.	丈夫な緑の肌から日光を吸収して、体力を補う。
 You can bask in the sunlight instead of eating a meal to gain a special metabolizing effect for {{rules|<#0> day}}: +{{rules|<#1>}} to natural healing rate and +{{rules|<#2>}} Quickness	食事の代わりに日光浴をすると、{{rules|<#0>日}}のあいだ特別な代謝効果を得る: 自然回復速度 +{{rules|<#1>}}、クイックネス +{{rules|<#2>}}

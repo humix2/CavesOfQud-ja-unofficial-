@@ -41,8 +41,8 @@
 ^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:are|is) held in place by (.+?)!$	{0}は{1}にその場に押さえつけられた！
 ^You break free from (.+?)!$	{0}から抜け出した！
 ^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:break|breaks) free from (.+?)!$	{0}は{1}から抜け出した！
-^You bond with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}と絆を結んだ。
-^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:bond|bonds) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}と絆を結んだ。
+^You bond with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に取りついた。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:bond|bonds) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}に取りついた。
 ^You begin to drain life essence from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}から生命の精髄を吸いはじめた！
 ^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:begin|begins) to drain life essence from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)!$	{0}は{1}から生命の精髄を吸いはじめた！
 ^You release (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) from (.+?) life drain\.$	{0}を生命吸収から解き放った。

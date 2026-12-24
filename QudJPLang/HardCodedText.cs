@@ -50,7 +50,7 @@ namespace QudJPLang
             {
                 return name;
             }
-            name = FixOldWords(name);
+            name = SkillsoftText.Name(FixOldWords(name));
             string ja;
             if (Names.TryGetValue(name, out ja))
             {

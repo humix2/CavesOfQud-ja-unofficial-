@@ -62,7 +62,7 @@
 
 =bits=</string>
   <string Context="Dazed Effect Apply Particle Text" ID="*dazed*">*朦朧*</string>
-  <string Context="Dazed Effect Apply" ID="=subject.Does:are= dazed.">=subject.T=は朦朧とした。</string>
+  <string Context="Dazed Effect Apply" ID="=subject.Does:are= dazed.">=subject.T=は朦朧状態になった。</string>
   <string Context="DeathReason Self Kill" ID="You =accidental.if:accidentally :=killed =subject.itself=.">=subject.itself=を=accidental.if:誤って:=殺してしまった。</string>
   <string Context="DeathReason Killed By" ID="You were =accidental.if:accidentally :=killed by =object.an=.">=object.an=に=accidental.if:誤って:=殺された。</string>
   <string Context="Decapitate - Decapitated ParticleText" ID="*decapitated!*">*首を刎ねられた！*</string>

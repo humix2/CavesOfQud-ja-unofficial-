@@ -23,7 +23,7 @@ turn	ターン
 <switch Name="HasValidVolume"><case Value="true"><p>Dissolving from acid.</p><p>Taking <stat Name="MinDamage" />-<stat Name="MaxDamage" /> damage per turn.</p></case><default><p>No damage.</p></default></switch>	<switch Name="HasValidVolume"><case Value="true"><p>酸で溶けている。</p><p>1 ターンごとに <stat Name="MinDamage" />〜<stat Name="MaxDamage" /> ダメージを受ける。</p></case><default><p>ダメージなし。</p></default></switch>
 <p>Currently occupying a tile safe from the tolling teleportation of the Bell of Rest.</p>	<p>安息の鐘が鳴らす転移から逃れられるマスにいる。</p>
 <p>Electromagnetically unstable.</p>	<p>電磁的に不安定。</p>
-<p>Slam has no cooldown.</p><p>100% chance to daze with cudgels.</p>	<p>叩きつけにクールダウンがない。</p><p>棍棒で 100% の確率でふらつかせる。</p>
+<p>Slam has no cooldown.</p><p>100% chance to daze with cudgels.</p>	<p>叩きつけにクールダウンがない。</p><p>棍棒で 100% の確率で朦朧とさせる。</p>
 <p>Dashes to the nearest obstacle when moving in a direction.</p>	<p>ある方向へ移動すると、いちばん近い障害物まで駆け抜ける。</p>
 <p>-4 Agility</p><p>-4 Intelligence</p><p>-10 Move Speed</p>	<p>敏捷 -4</p><p>知力 -4</p><p>移動速度 -10</p>
 <switch Name="Appearance"><case Value=""><p>Has the appearance of another creature.</p></case><default><p>Has the appearance of <stat Name="Appearance" />.</p></default></switch>	<switch Name="Appearance"><case Value=""><p>別のクリーチャーの姿をしている。</p></case><default><p><stat Name="Appearance" />の姿をしている。</p></default></switch>
