@@ -50,7 +50,7 @@ namespace QudJPLang
             {
                 return name;
             }
-            name = SkillsoftText.Name(FixOldWords(name));
+            name = OldQuestItemName(SkillsoftText.Name(FixOldWords(name)));
             string ja;
             if (Names.TryGetValue(name, out ja))
             {
@@ -95,6 +95,24 @@ namespace QudJPLang
         }
 
         // 前の版の表記。アイテムの名前と説明は作られた時点の訳がセーブに残る
+        // 村のクエストの品の名前。2026-12-20 より前に作られた世界では、英語の型に訳語が入った形でセーブに残っている。
+        //   「ゴムの木の種 of the 慣習と伝承ic 棲み処」→「慣習と伝承の棲み処のゴムの木の種」、「慣習と伝承ic ゴムの木の種」→「慣習と伝承のゴムの木の種」
+        private const string OldAdjective = @"([^\n]*[\u3040-\u30ff\u3400-\u9fff](?:\}\})*)(?:ian|ic|-like|ary|ique) ";
+
+        private static readonly Regex OldQuestItemOf = new Regex(@"^(.+?) of the " + OldAdjective + "(.+)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+        private static readonly Regex OldQuestItem = new Regex("^" + OldAdjective + "(.+)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+        internal static string OldQuestItemName(string name)
+        {
+            Match m = OldQuestItemOf.Match(name);
+            if (m.Success)
+            {
+                return m.Groups[2].Value + "の" + m.Groups[3].Value + "の" + m.Groups[1].Value;
+            }
+            return OldQuestItem.Replace(name, "$1の$2");
+        }
+
         private static string FixOldWords(string text)
         {
             return text.Replace("イッサカリ", "イサカリ");
