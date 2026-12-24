@@ -101,7 +101,7 @@ Adds =types.orList= effects to cooked meals.	料理に=types.orList=の効果を
 Sealed: The liquid contained inside can't be accessed.	密閉: 中の液体には手を付けられない。
 You cannot seem to interact with =object.the.name= in any way.	=object.the.name=にはどうにも手出しできないようだ。
 =subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drink from =subject.them=?	=subject.IndicativeDistal=はあなたの物ではありません。それでも飲みますか？
-You are now =updates.andList=.	=updates.andList=になった。
+You are now =updates.andList=.	今の状態は=updates.commaList=。
 =object.Does:have= no drain.	=object.T=には排出口がない。
 =object.Does:are= sealed.	=object.T=は密閉されている。
 =object.Does:are= empty.	=object.T=は空っぽだ。

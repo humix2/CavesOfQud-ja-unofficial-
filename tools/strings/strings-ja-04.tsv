@@ -30,7 +30,7 @@ whenever =subject.thisCreature= =subject.verb:eat= a dreadroot tuber or lah peta
 =subject.does:become= impervious to the heat.	=subject.T=は熱をまったく受け付けなくなった。
 whenever =subject.thisCreature= =subject.verb:are= set on fire,	=subject.thisCreature=に火が付くたび、
 whenever =subject.thisCreature= =subject.verb:deal= fire damage, there's a 10% chance	=subject.thisCreature=が火炎ダメージを与えるたび、10%の確率で
-whenever =subject.thisCreature= =subject.verb:eat= an unfermented yuckwheat stem,	=subject.thisCreature=が発酵していないユックウィートの茎を食べるたび、
+whenever =subject.thisCreature= =subject.verb:eat= an unfermented yuckwheat stem,	=subject.thisCreature=が発酵していないヤックウィートの茎を食べるたび、
 whenever =subject.thisCreature= =subject.verb:drink= honey,	=subject.thisCreature=がハチミツを飲むたび、
 =tier.signed= =tier.pluralize:rank= to =mutationName=.	=mutationName=のランク =tier.signed=。
 =subject.Does:reflect= =amount= damage back at =object.the.name=	=subject.T=は=object.the.name=に=amount=ダメージを跳ね返した

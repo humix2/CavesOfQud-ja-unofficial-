@@ -116,4 +116,4 @@ you are in the path of =object.the.name's:withTitles= irisdual beam	=object.the.
 =subject.Does:stare= at =targets.andList:withTitles:definiteArticles:reflexive= menacingly.	=subject.T=は=targets.andList:withTitles:definiteArticles:reflexive=を威圧するようににらみつけた。
 =subject.Does:stare= at =targets.andList:withTitles:definiteArticles= menacingly.	=subject.T=は=targets.andList:withTitles:definiteArticles=を威圧するようににらみつけた。
 # |capitalize.if#capitalize は付けない（引数名 capitalize と取り違えられ、変数がそのまま表示される）。=faction.rankTerm= は英語の rank が入るので使わない
-You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.	ランクが「=faction.rank#rank=」に上がった。
+You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.	=faction.the.name|color:C=でのランクが「=faction.rank#rank=」に上がった。

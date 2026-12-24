@@ -454,6 +454,12 @@ namespace QudJPLang
             {
                 result = site;
             }
+            // 食べ物の感想は、文末が英語の「.!?」でないと「.」が足される（Food.cs）。「苦い。.」の余分な「.」を取る
+            string end = result ?? line;
+            if (end.EndsWith("。.", StringComparison.Ordinal) || end.EndsWith("！.", StringComparison.Ordinal) || end.EndsWith("？.", StringComparison.Ordinal))
+            {
+                result = end.Substring(0, end.Length - 1);
+            }
             lock (lineCache)
             {
                 if (lineCache.Count > 8192)
@@ -631,6 +637,20 @@ namespace QudJPLang
         public static void Prefix(UITextSkin __instance)
         {
             __instance.text = UITranslation.Translate(__instance.text);
+            StopCountingColorTags(__instance);
+        }
+
+        // 「周囲の物」などの小窓は、色指定を <color=#…> に変えた文を渡す。ゲームの折り返し（72文字）はこのタグも
+        // 文字数に数えるので、色の多い名前が数文字ごとに改行される。小窓は TextMeshPro が枠の幅で折り返すので、
+        // 文字数での折り返しは止めて、そちらに任せる
+        private static void StopCountingColorTags(UITextSkin skin)
+        {
+            if (skin.useBlockWrap && Japanese.Active && skin.text != null
+                && skin.text.IndexOf("<color=#", StringComparison.Ordinal) >= 0
+                && skin.GetComponentInParent<ModelShark.TooltipStyle>(true) != null)
+            {
+                skin.useBlockWrap = false;
+            }
         }
     }
     internal static class JapaneseWrap

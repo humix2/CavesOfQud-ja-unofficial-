@@ -177,7 +177,7 @@
 ^The protuberance on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) shrinks\.$	{0}のこぶが縮んだ。
 ^You name (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) '(.+?)'\.$	{0}を「{1}」と名付けた。
 ^You drop (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を{1}に落とした。
-^You eat (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}を食べた。
+^You eat (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) |あなたの)?(.+?)\.$	{0}を食べた。
 ^You are now \{\{\|(.+?)\}\} and \{\{\|(.+?)\}\}\.$	今の状態は{{|{0}}}、{{|{1}}}。
 ^(?:Some |A set of |An? )?(.+?) sprouts? from your (.+?)!$	{1}から{0}が生えてきた！
 ^You must wait (\d+) more turns? to work up the willpower to drop something!$	物を手放す決心がつくまで、あと{0}ターン待たなければならない！
