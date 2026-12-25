@@ -634,9 +634,9 @@ greased	油まみれ
 Your healing is interrupted!	回復が中断された！
 hooked	引っかけられている
 The poison begins to abate, but you still feel nauseous.	毒は引きはじめたが、まだ吐き気がする。
-{{g|illness}}	{{g|病気}}
-{{g|ill}}	{{g|病気}}
-You no longer feel ill.	もう具合は悪くない。
+{{g|illness}}	{{g|体調不良}}
+{{g|ill}}	{{g|体調不良}}
+You no longer feel ill.	体調不良が治った。
 immobilized	動けない
 incommunicado	音信不通
 {{C|interdicted}}	{{C|阻止}}
@@ -1148,8 +1148,8 @@ The poison affecting you is too strong to be cured by your nostrums.	あなた�
 The poison affecting you and your companions is too strong to be cured by your nostrums.	あなたと仲間を冒している毒は強すぎて、手持ちの薬では治せない。
 You are not poisoned.	毒に冒されていない。
 Neither you nor any of your nearby companions are poisoned.	あなたも、近くの仲間も、誰も毒に冒されていない。
-You are not ill.	病気ではない。
-Neither you nor any of your nearby companions are ill.	あなたも、近くの仲間も、誰も病気ではない。
+You are not ill.	体調不良ではない。
+Neither you nor any of your nearby companions are ill.	あなたも、近くの仲間も、誰も体調不良ではない。
 You are not suffering from the onset of a disease.	病気の兆しは出ていない。
 Neither you nor any of your nearby companions are suffering from the onset of a disease.	あなたも、近くの仲間も、誰も病気の兆しは出ていない。
 Butcher Corpses	死体を解体する

@@ -290,9 +290,9 @@ You lack a developed sense of pain.	痛みの感覚が発達していない。
 You only know your general state of health and not your precise number of hit points.	自分の健康状態がおおまかにしか分からず、正確な HP は分からない。
 You eat meat exclusively.	肉しか食べない。
 You get no satiation from foods that aren't meat.	肉以外の食べ物では腹が満たされない。
-If you eat raw food that isn't meat, there's a <#0> chance you become ill for <#1> hours.	肉以外の生ものを食べると、<#0>の確率で<#1>時間のあいだ具合が悪くなる。
+If you eat raw food that isn't meat, there's a <#0> chance you become ill for <#1> hours.	肉以外の生ものを食べると、<#0>の確率で<#1>時間のあいだ体調不良になる。
 You can't cook with plant or fungus ingredients.	植物やキノコの材料で料理できない。
-You don't get ill when you eat raw meat.	生肉を食べても具合が悪くならない。
+You don't get ill when you eat raw meat.	生肉を食べても体調不良にならない。
 You can eat raw meat without being famished.	飢えていなくても生肉を食べられる。
 Your bones are brittle.	骨がもろい。
 You suffer <#0> more damage from bludgeoning attacks, falling, and other sources of concussive damage.	打撃攻撃や落下など、衝撃によるダメージを<#0>多く受ける。

@@ -27,7 +27,7 @@
   <string Context="HooksForFeet BlueprintName description variable" ID="=blueprint.name=">=blueprint.name=</string>
   <string Context="Hydropon Terrain Short Description" ID="It's the hydropon.">ハイドロポンだ。</string>
   <string Context="IfThenElseQuestWidget Tau and Companion Disappearing" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=.">=subject.The.name=が=subject.directionIfAny=で消え去った。</string>
-  <string Context="Ill Effect Recuperating Message" ID="=subject.Does:are= no longer ill.">=subject.T=の病気が治った。</string>
+  <string Context="Ill Effect Recuperating Message" ID="=subject.Does:are= no longer ill.">=subject.T=の体調不良が治った。</string>
   <string Context="Immobilized Effect Apply Particle Text" ID="*immobilized*">*拘束*</string>
   <string Context="Immobilized Effect Move Failure Message" ID="You are immobilized!">動けない！</string>
   <string Context="Immobilized Effect Apply Message" ID="=subject.Does:are= immobilized!">=subject.T=は動けなくなった！</string>

@@ -75,7 +75,7 @@ whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% cha
 whenever =subject.thisCreature= =subject.verb:take= damage, there's a 12-15% chance	ダメージを受けるたびに、12～15% の確率で
 =subject.it.does:beguile= a creature as per Beguiling at rank 7-8 for the duration of this effect.	この効果の間、ランク7～8の魅了と同じように生き物を魅了する。
 =subject.does:feel= like =subject.they= might be fighting off any ailments =subject.it.does:have=.	=subject.T=は体の不調を追い払えそうな気がした。
-=subject.thisCreature= only =subject.verb:get= Ill for 1/10th the usual length of time.	病気の期間が通常の 1/10 になる。
+=subject.thisCreature= only =subject.verb:get= Ill for 1/10th the usual length of time.	体調不良の期間が通常の 1/10 になる。
 whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance =subject.they= start phasing for 8-10 turns.	ダメージを受けるたびに、=tier=% の確率で 8～10ターンの間位相がずれる。
 whenever =subject.thisCreature= =subject.verb:take= damage, there's a 15-20% chance =subject.they= start phasing for 8-10 turns.	ダメージを受けるたびに、15～20% の確率で 8～10ターンの間位相がずれる。
 Can use =mutationName= at rank =addedTier=. If =subject.they= already =subject.verb:have= =mutationName=, it's enhanced by =bonusTier= ranks.	ランク=addedTier=の=mutationName=を使える。すでに=mutationName=を持っている場合は、ランクが=bonusTier=上がる。

@@ -645,7 +645,7 @@ Natural Missile Weapon	天然の射撃武器
 Natural Weapons	天然の武器
 Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?	機械の修理か鑑定が要るかい、旅の方？ それとも、あんた自身が細工師なら、うちの設計図を見ていくかい？
 Neither you nor any of your nearby companions are bleeding.	あなたも、近くの仲間も、誰も出血していない。
-Neither you nor any of your nearby companions are ill.	あなたも、近くの仲間も、誰も病気ではない。
+Neither you nor any of your nearby companions are ill.	あなたも、近くの仲間も、誰も体調不良ではない。
 Neither you nor any of your nearby companions are poisoned.	あなたも、近くの仲間も、誰も毒に冒されていない。
 Neither you nor any of your nearby companions are suffering from the onset of a disease.	あなたも、近くの仲間も、誰も病気の兆しは出ていない。
 Neutral	中立
@@ -1063,7 +1063,7 @@ Travel to Grit Gate	グリット・ゲートへ行く
 Travel to Omonporch	オモンポーチへ行く
 Travel to Red Rock	レッドロックへ行く
 Treat disease onset.	病気のかかり始めを手当てする。
-Treat illness.	病気を手当てする。
+Treat illness.	体調不良を手当てする。
 Treat poison.	毒を手当てする。
 Trinkets	小物
 Trivial	取るに足らない
@@ -1200,7 +1200,7 @@ You are frozen solid!	凍りついて動けない！
 You are in no shape to start a conversation.	会話を始められる状態ではない。
 You are much more successful at examining artifacts, and you can deploy wiring.	遺物を調べるのがずっとうまくいき、配線を敷ける。
 You are not bleeding.	出血していない。
-You are not ill.	病気ではない。
+You are not ill.	体調不良ではない。
 You are not poisoned.	毒に冒されていない。
 You are not suffering from the onset of a disease.	病気の兆しは出ていない。
 You are shunted to another location!	別の場所へ押し出された！
@@ -1246,7 +1246,7 @@ You can disassemble scrap and artifacts for bits. You get the most significant b
 You can harvest fresh ingredients and other usable parts from plants.	植物から新鮮な材料や使える部位を収穫できる。
 You can name your character or choose Next for a random name.	キャラクターに名前を付けるか、「次へ」を選ぶとランダムな名前になります。
 You can only teleport to a place you have seen before!	テレポートできるのは、前に見たことのある場所だけだ！
-You can treat bleeding, poison, illness, and disease onset for you and your companions at a campfire.	焚き火のそばで、自分と仲間の出血・毒・病気・発病の兆しを治療できる。
+You can treat bleeding, poison, illness, and disease onset for you and your companions at a campfire.	焚き火のそばで、自分と仲間の出血・毒・体調不良・発病の兆しを治療できる。
 You can voluntarily amputate your own limbs and the limbs of infected companions.	自分の肢や、感染した仲間の肢を自ら切除できる。
 You can't animate an object that already has a brain.	すでに脳を持つ物には命を吹き込めない。
 You can't cook with hostile creatures nearby.	敵対する生き物が近くにいるあいだは料理できない。
@@ -1391,7 +1391,7 @@ You must have a short blade equipped to shank.	刺し込みをするには短剣
 You must make a selection before advancing.	先に進む前に選んでください。
 You muster your will and shake off some of your confusion.	意志を奮い起こし、混乱をいくらか振り払った。
 You muster your will and shake off your confusion.	意志を奮い起こし、混乱を振り払った。
-You no longer feel ill.	もう具合は悪くない。
+You no longer feel ill.	体調不良が治った。
 You peer into the future.	未来をのぞき込んだ。
 You persuade an intelligent creature to join you.	知性あるクリーチャーを説き伏せ、仲間にする。
 You ponder how best to sow chaos with your words.	言葉でどう混乱の種をまくのがいちばんか、思いを巡らせた。
@@ -2129,8 +2129,8 @@ yuckwheat	ヤックウィート
 {{g|algae-covered}}	{{g|藻まみれの}}
 {{g|algal}}	{{g|藻の混じった}}
 {{g|hyper-responsive}}	{{g|過敏反応}}
-{{g|illness}}	{{g|病気}}
-{{g|ill}}	{{g|病気}}
+{{g|illness}}	{{g|体調不良}}
+{{g|ill}}	{{g|体調不良}}
 {{g|phased}}	{{g|位相ずれ}}
 {{g|slime}}	{{g|スライム}}
 {{icy|icy}}	{{icy|氷の}}

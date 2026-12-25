@@ -307,7 +307,7 @@ DV set to 0.	DV は0になる。
 Phased.	位相がずれている。
 Doesn't regenerate hit points.	HP が再生しない。
 Healing effects are only half as effective.	回復の効果が半分になる。
-Will become ill once the poison runs its course.	毒が抜けると病気になる。
+Will become ill once the poison runs its course.	毒が抜けると体調不良になる。
 Recruited by another creature via proselytization.	ほかの生き物に改宗させられ、仲間になっている。
 Stable from implosion.	内側へ崩れることはない。
 Nothing can emerge.	何も出てこられない。

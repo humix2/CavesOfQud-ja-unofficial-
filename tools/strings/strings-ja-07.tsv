@@ -93,11 +93,11 @@ You try to cure the poison coursing through =object.the.name=, but your cures ar
 The poison affecting you and =object.the.name= is too strong to be cured by your nostrums.	あなたと=object.the.name=を蝕む毒は強すぎて、手持ちの薬では治せない。
 The poison affecting =list.andList= is too strong to be cured by your nostrums.	=list.andList=を蝕む毒は強すぎて、手持ちの薬では治せない。
 Neither you nor =object.the.name= are poisoned.	あなたも=object.the.name=も毒に冒されていない。
-You have no medicinal ingredients with which to treat =object.name's= illness.	=object.name=の病気を治す薬の材料がない。
-You try to cure =object.name's= illness, but your limbs pass through =object.them=.	=object.name=の病気を治そうとしたが、手足がすり抜けてしまった。
-You try to cure =object.name's= illness, but cannot affect =object.them=.	=object.name=の病気を治そうとしたが、何の効果もなかった。
-You cure =object.name's= illness with a balm made from =cure.a.name:single=.	=cure.a.name:single=から作った軟膏で、=object.name=の病気を治した。
-Neither you nor =object.the.name= are ill.	あなたも=object.the.name=も病気ではない。
+You have no medicinal ingredients with which to treat =object.name's= illness.	=object.name=の体調不良を治す薬の材料がない。
+You try to cure =object.name's= illness, but your limbs pass through =object.them=.	=object.name=の体調不良を治そうとしたが、手足がすり抜けてしまった。
+You try to cure =object.name's= illness, but cannot affect =object.them=.	=object.name=の体調不良を治そうとしたが、何の効果もなかった。
+You cure =object.name's= illness with a balm made from =cure.a.name:single=.	=cure.a.name:single=から作った軟膏で、=object.name=の体調不良を治した。
+Neither you nor =object.the.name= are ill.	あなたも=object.the.name=も体調不良ではない。
 =object.Doesly:already:have= boosted immunity from a nostrum.	=object.T=はすでに薬で免疫が高まっている。
 You have no medicinal ingredients with which to treat =object.name's= =effect.description=.	=object.name=の=effect.description=を治す薬の材料がない。
 You try to cure =object.name's= disease onset, but your limbs pass through =object.them=.	=object.name=の病気の兆候を治そうとしたが、手足がすり抜けてしまった。

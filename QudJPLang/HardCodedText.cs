@@ -17,6 +17,8 @@ namespace QudJPLang
             { "molting basilisk husk", "脱皮するバジリスクの抜け殻" },
             { "molting basilisk", "脱皮するバジリスク" },
             { "pool", "池" },
+            // クローンリングの腕の刃物。前の訳のままセーブに残っている分（「雌」に見えるので改めた）
+            { "メス", "手術メス" },
             // 武器を据えつけた砲塔。武器のタグ TurretName に英語のまま書かれている（Items.xml）
             { "flamethrower turret", "火炎放射砲塔" },
             { "sixgun turret", "六連発銃の砲塔" },
@@ -50,7 +52,7 @@ namespace QudJPLang
             {
                 return name;
             }
-            name = OldQuestItemName(SkillsoftText.Name(FixOldWords(name)));
+            name = CloneName(OldQuestItemName(SkillsoftText.Name(FixOldWords(name))));
             string ja;
             if (Names.TryGetValue(name, out ja))
             {
@@ -95,6 +97,14 @@ namespace QudJPLang
         }
 
         // 前の版の表記。アイテムの名前と説明は作られた時点の訳がセーブに残る
+        // クローンリングが作ったクローン（Cloneling.cs）: 「clone of ふたごヤツメ」→「ふたごヤツメのクローン」
+        private static readonly Regex Clone = new Regex(@"^clone of (?:an? |some |the )?(.+)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+        internal static string CloneName(string name)
+        {
+            return Clone.Replace(name, "$1のクローン");
+        }
+
         // 村のクエストの品の名前。2026-12-20 より前に作られた世界では、英語の型に訳語が入った形でセーブに残っている。
         //   「ゴムの木の種 of the 慣習と伝承ic 棲み処」→「慣習と伝承の棲み処のゴムの木の種」、「慣習と伝承ic ゴムの木の種」→「慣習と伝承のゴムの木の種」
         private const string OldAdjective = @"([^\n]*[\u3040-\u30ff\u3400-\u9fff](?:\}\})*)(?:ian|ic|-like|ary|ique) ";

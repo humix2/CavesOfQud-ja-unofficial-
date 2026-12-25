@@ -24,7 +24,7 @@
   <string Context="Campfire Cook Error" ID="=subject.Does:need= to be hung up first.">=subject.T=はまず吊るす必要がある。</string>
   <string Context="Campfire Cook Error" ID="=subject.Does:do= not seem to be working.">=subject.T=は動いていないようだ。</string>
   <string Context="Campfire CookFromRecipe Rename Unrename" ID="You rename the recipe to '=originalname='.">レシピ名を「=originalname=」に戻した。</string>
-  <string Context="Campfire NostrumsTreatIllness" ID="Neither you nor =object.the.name= are ill.">あなたも=object.the.name=も病気ではない。</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="Neither you nor =object.the.name= are ill.">あなたも=object.the.name=も体調不良ではない。</string>
   <string Context="Campfire NostrumsStopBleeding" ID="You staunch the wounds of =object.the.name=.">=object.the.name=の傷の出血を止めた。</string>
   <string Context="Campfire Extinguish" ID="=subject.Does:extinguish= =object.the.name=.">=subject.T=は=object.the.name=を消した。</string>
   <string Context="Campfire NostrumsStopBleeding" ID="=object.name's= wounds are too deep to treat.">=object.name's=傷は深すぎて治療できない。</string>
@@ -45,10 +45,10 @@
   <string Context="Campfire NostrumsTreatDiseaseOnest" ID="=object.Doesly:already:have= boosted immunity from a nostrum.">=object.T=は既に霊薬で免疫が高まっている。</string>
   <string Context="Campfire CookFromIngredients - select ingredients cook action" ID="{{W|Cook with the {{=color=|=n=}} selected ingredients.}}=remaining=">{{W|選んだ{{=color=|=n=}}種類の食材で料理する。}}=remaining=</string>
   <string Context="Campfire CookFromRecipe Rename" ID="Enter a new recipe name, or leave blank to return to its original name.">新しいレシピ名を入力してください。空欄にすると元の名前に戻ります。</string>
-  <string Context="Campfire NostrumsTreatIllness" ID="You try to cure =object.name's= illness, but cannot affect =object.them=.">=object.name's=病気を治そうとしたが、効果がなかった。</string>
-  <string Context="Campfire NostrumsTreatIllness" ID="You cure =object.name's= illness with a balm made from =cure.a.name:single=.">=cure.a.name:single=から作った軟膏で=object.name's=病気を治した。</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You try to cure =object.name's= illness, but cannot affect =object.them=.">=object.name's=体調不良を治そうとしたが、効果がなかった。</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You cure =object.name's= illness with a balm made from =cure.a.name:single=.">=cure.a.name:single=から作った軟膏で=object.name's=体調不良を治した。</string>
   <string Context="Campfire NostrumsTreatDiseaseOnset" ID="Neither you nor =object.the.name= are suffering from the onset of a disease.">あなたも=object.the.name=も病気の兆候はない。</string>
-  <string Context="Campfire NostrumsTreatIllness" ID="You have no medicinal ingredients with which to treat =object.name's= illness.">=object.name's=病気を治療できる薬効のある食材を持っていない。</string>
+  <string Context="Campfire NostrumsTreatIllness" ID="You have no medicinal ingredients with which to treat =object.name's= illness.">=object.name's=体調不良を治療できる薬効のある食材を持っていない。</string>
   <string Context="Campfire NostrumsTreatDiseaseOnset" ID="You boost =object.name's= immunity with a balm made from =cure.a.name:single=.">=cure.a.name:single=から作った軟膏で=object.name's=免疫を高めた。</string>
   <string Context="Campfire NostrumsStopBleeding" ID="You staunch the wounds of =object.the.name=, though some are too deep to treat.">=object.the.name=の傷の出血を止めたが、深すぎて処置できない傷もある。</string>
   <string Context="Campfire NostrumsTreatPoison" ID="The poison affecting =list.andList= is too strong to be cured by your nostrums.">=list.andList=を冒す毒は強すぎて、あなたの霊薬では治せない。</string>
