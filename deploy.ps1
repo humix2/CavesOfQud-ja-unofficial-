@@ -44,6 +44,19 @@ if ($SkipCompileCheck) {
     Write-Host "コンパイル確認: OK"
 }
 
+# ワークショップの作品情報（作品番号の入った workshop.json と紹介画像）は、ゲームが配置先のフォルダに書く。
+# 消すと次の更新が別の作品になってしまうので、先に workshop/ へ控えておき、組み立てたあとで戻す。
+# ゲームの Mods フォルダに置くときだけ行う（release.ps1 の zip や試しの組み立てには入れない）
+$workshop = Join-Path $PSScriptRoot 'workshop'
+$gameMods = "$env:USERPROFILE\AppData\LocalLow\Freehold Games\CavesOfQud\Mods"
+$forGame = [IO.Path]::GetFullPath($ModsPath).TrimEnd('\') -eq [IO.Path]::GetFullPath($gameMods).TrimEnd('\')
+if ($forGame) {
+    foreach ($n in 'workshop.json', 'preview.png') {
+        $f = Join-Path $dest $n
+        if (Test-Path $f) { Copy-Item $f (Join-Path $workshop $n) -Force }
+    }
+}
+
 # 古い配置を消してから作り直す（このフォルダは本スクリプト専用）
 if (Test-Path $dest) { Remove-Item $dest -Recurse -Force }
 New-Item -ItemType Directory -Force $dest | Out-Null
@@ -110,6 +123,26 @@ if ($LASTEXITCODE -ne 0) {
 
 # 原文と訳の比較表（tools/report/compare.html。未訳・英語のままの項目を見比べる）
 Invoke-Py '比較表の作成' (Join-Path $tools 'compare_xml.py') (Join-Path $base 'ExampleLanguage') $locDest $compareHtml
+
+# 控えておいた作品情報を戻す。題名・説明は workshop/ の title.txt・description.txt が正（ゲーム画面で直しても上書きする）
+if ($forGame) {
+    Copy-Item (Join-Path $PSScriptRoot 'LICENSE') (Join-Path $dest 'LICENSE.txt')
+    $image = Join-Path $workshop 'preview.png'
+    if (Test-Path $image) { Copy-Item $image $dest }
+    $info = Join-Path $workshop 'workshop.json'
+    if (Test-Path $info) {
+        $w = [IO.File]::ReadAllText($info) | ConvertFrom-Json -AsHashtable
+        if (-not $w['WorkshopId']) { throw "workshop/workshop.json に作品番号（WorkshopId）がありません" }
+        $w['Title'] = [IO.File]::ReadAllText((Join-Path $workshop 'title.txt')).Trim()
+        $w['Description'] = [IO.File]::ReadAllText((Join-Path $workshop 'description.txt')).Replace("`r`n", "`n").Trim()
+        if (-not $w['Tags']) { $w['Tags'] = 'Localization,Japanese' }
+        if (-not $w['Visibility']) { $w['Visibility'] = '0' }   # 0 = 非公開（初めは非公開で上げて確かめる）
+        if (Test-Path $image) { $w['ImagePath'] = 'preview.png' }
+        $json = ($w | ConvertTo-Json) + "`n"
+        foreach ($p in $info, (Join-Path $dest 'workshop.json')) { [IO.File]::WriteAllText($p, $json, (New-Object Text.UTF8Encoding $false)) }
+        Write-Host "ワークショップの作品情報を戻しました（作品番号 $($w['WorkshopId'])）"
+    }
+}
 
 Write-Host "配置完了: $dest（翻訳 XML $((Get-ChildItem $locDest -Filter *.xml).Count) ファイル、すべて自作の訳）"
 Write-Host "Mods 画面で 「Caves of Qud 日本語化（Diaspora 版）」を有効にし（ほかの日本語化 MOD は無効）、メインメニューの Language で「日本語」を選んでください。"

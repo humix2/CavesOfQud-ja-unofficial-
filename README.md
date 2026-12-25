@@ -90,6 +90,7 @@ DLC「Diaspora」以降のゲーム本体には、公式の多言語対応が入
 | [QudJPLang/](QudJPLang/) | MOD 本体（C# と、手で書いた XML） |
 | [tools/](tools/) | 訳のデータと、XML を作るスクリプト |
 | [docs/](docs/) | 訳の文体・用語集、導入方法 |
+| [workshop/](workshop/) | Steam ワークショップの題名・説明文と、上げる手順 |
 | [deploy.ps1](deploy.ps1) / [release.ps1](release.ps1) | 組み立てて Mods フォルダに置く / Release 用の zip を作る |
 
 対象は Diaspora 以降のビルドだけです。通常版用の QudJP Lite と、旧 `lang-experimental` 用の QudJA は終了しました。最後の状態はタグ [`legacy-final`](https://github.com/humix2/CavesOfQud-ja-unofficial-/tree/legacy-final/legacy) に残しています。

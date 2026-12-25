@@ -19,3 +19,6 @@ tools/report/
 
 # 訳の無い項目の一覧（ゲームの英文を含む。配置のたびに作られ、tools/coverage.py が読む）
 tools/strings/untranslated-data.tsv
+
+# ワークショップの紹介画像（ゲームの画面を含む。手元にだけ置く）
+workshop/preview.png
