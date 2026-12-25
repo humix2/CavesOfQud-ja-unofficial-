@@ -6,6 +6,21 @@ Caves of Qud を日本語で遊ぶための MOD と、それを作るツール�
 
 **必要なもの:** Windows 版の Caves of Qud（DLC「Diaspora」以降の、メインメニューに **Language** があるビルド）。ほかの日本語化 MOD は要りません。
 
+入れ方は2つあります。**両方を入れると二重になるので、どちらか片方だけにしてください。**
+
+### Steam ワークショップから入れる（おすすめ）
+
+更新は自動で届きます。
+
+1. [ワークショップの作品ページ](https://steamcommunity.com/sharedfiles/filedetails/?id=3863148307)で「サブスクライブ」を押す
+2. ゲームを起動し、Mods 画面で「Caves of Qud 日本語化（Diaspora 版）」を有効にする（ほかの日本語化 MOD は無効にする）
+3. メインメニューの **Language** で「日本語」を選ぶ
+
+- **zip 版から乗り換えるとき:** 先に `Mods` フォルダの中の `QudJPLang` フォルダを消してください
+- **やめるとき:** Language を英語に戻し、サブスクライブを解除してください
+
+### zip から入れる
+
 1. [Releases](https://github.com/humix2/CavesOfQud-ja-unofficial-/releases) から `QudJPLang-v○○.zip` をダウンロードして展開する
 2. ゲームを終了し、エクスプローラーのアドレス欄に `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud` を貼り付けて開く
 3. `QudJPLang` フォルダを丸ごと `Mods` フォルダの中に置く（`Mods` が無ければ作る。`Mods\QudJPLang\manifest.json` がある形になれば正解）
@@ -14,6 +29,9 @@ Caves of Qud を日本語で遊ぶための MOD と、それを作るツール�
 
 - **更新するとき:** 古い `QudJPLang` フォルダを消してから、新しいものを置いてください。上書きだと古いファイルが残ります
 - **やめるとき:** Language を英語に戻し、`QudJPLang` フォルダを消してください
+
+### 知っておいてほしいこと
+
 - **英語のままのところ:** 三人称の代名詞などは英語のままです（v0.1.1 までは、村のクエストの依頼文も英語です）。`QUIT` など、確認のために打ち込む言葉もわざと英語のままにしています
 - **途中のセーブで使うとき:** 村や歴史の文は世界を作るときに決まるので、新しく始めたゲームから日本語になります
 
