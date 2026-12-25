@@ -331,7 +331,7 @@ PATTERNS = [
     (r"You recovered the historic relic, (.+?)\.", "歴史的な遺物、{0}を取り戻した。"),
     (r"Your larva gestated and you gained the (.+?) mutation\.", "幼生が育ち、変異「{0}」を得た。"),
     (r"You contracted (.+?) on your (.+?), endearing <R> to fungi across Qud\.",
-     "{1}に{0}を患い、クッドじゅうの菌類に好かれるようになった。"),
+     "{1}に{0}を患い、Qud じゅうの菌類に好かれるようになった。"),
     (r"You convinced <O> to join your cause\.", "{0}を説き伏せて仲間に加えた。"),
     (r"You had the feeling of being watched, and learned that there's a sight older than sight\.",
      "見られている感覚を覚え、視覚よりも古い視覚があることを知った。"),

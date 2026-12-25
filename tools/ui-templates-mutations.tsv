@@ -357,7 +357,7 @@ Mental attack versus creature with a mind	心を持つ生き物への精神攻�
 Success roll: {{rules|mutation rank}} or Ego mod (whichever is higher) + character level + <#0> VS. Defender MA + character level	成功判定: {{rules|変異のランク}}か自我修正値（高いほう）＋キャラクターレベル＋<#0> 対 相手の MA＋キャラクターレベル
 You sunder spacetime, sending things nearby careening through a tear in the cosmic fabric.	時空を引き裂き、近くの物を宇宙の織物の裂け目へと吹き飛ばす。
 Summons a vortex that swallows everything in its path.	通り道のものすべてを飲み込む渦を呼び出す。
-You may enter the vortex to teleport to a random location in Qud.	渦に入ると、クッドのランダムな場所へテレポートできる。
+You may enter the vortex to teleport to a random location in Qud.	渦に入ると、Qud のランダムな場所へテレポートできる。
 Bonus duration: {{rules|<#0>}} rounds	追加の持続時間: {{rules|<#0>}}ラウンド
 You distort time around your person in order to slow down your enemies.	身のまわりの時間をゆがめて、敵の動きを遅くする。
 Creatures within <#0> tiles are slowed according to how close they are to you.	<#0>マス以内の生き物は、自分に近いほど遅くなる。

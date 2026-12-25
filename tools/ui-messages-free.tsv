@@ -248,7 +248,7 @@
 ^(.+?) provided you with insightful commentary on (.+?)\.$	{0}が{1}について鋭い解説をしてくれた。
 ^You recovered the historic relic, (.+?)\.$	歴史的な遺物、{0}を取り戻した。
 ^Your larva gestated and you gained the (.+?) mutation\.$	幼生が育ち、変異「{0}」を得た。
-^You contracted (.+?) on your (.+?), endearing (?:itself|himself|herself|themselves|themself|hirself|yourself) to fungi across Qud\.$	{1}に{0}を患い、クッドじゅうの菌類に好かれるようになった。
+^You contracted (.+?) on your (.+?), endearing (?:itself|himself|herself|themselves|themself|hirself|yourself) to fungi across Qud\.$	{1}に{0}を患い、Qud じゅうの菌類に好かれるようになった。
 ^You convinced (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to join your cause\.$	{0}を説き伏せて仲間に加えた。
 ^You had the feeling of being watched, and learned that there's a sight older than sight\.$	見られている感覚を覚え、視覚よりも古い視覚があることを知った。
 ^You learned a cosmic truth, early among truths, about the locality of space and time as you knew them and an aether vaster than both\.$	数ある真理の中でも早くに知るべき宇宙の真理を知った。あなたの知る空間と時間の局所性と、その両方よりも広大なエーテルについての真理を。

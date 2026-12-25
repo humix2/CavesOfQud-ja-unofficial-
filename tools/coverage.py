@@ -52,6 +52,7 @@ KEEP = [
     (SYMBOL, r"Statistics", None, None, r"[A-Z][A-Za-z]{1,2}"),
     (SYMBOL, r"Creatures", r"part\[Render\]", None, r"1-FF"),
     (SYMBOL, r"Worlds", None, r"Name", r"vqvtl 3"),
+    (SYMBOL, r"Worlds", None, r"DisplayName", r"Qud"),
     (SYMBOL, r"Strings", r"keybind", None, None),
     (SYMBOL, r"Strings.*", None, None, r"(=[^= ]+=)+"),
     (SYMBOL, None, None, r"\(text\)", r"(\\n|\s)*<(stat|saveline) [^>]*/>(\\n|\s)*"),

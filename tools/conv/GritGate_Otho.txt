@@ -4,7 +4,7 @@
 > You demonstrate tremendous promise to have returned from Golgotha with such inexperience. Take this firearm as your reward. It bears the mark of our finest gunsmith, Sparafucile. Take this bracelet, as well.
 >
 > Return when you are ready to discuss the signal.
-グリット・ゲートへようこそ。私はオソ、バラサラムの執事だ。あのような出迎えになったことはわびよう。だが、用心は欠かせないのでね。クッドは、まことに容赦のない土地だ。
+グリット・ゲートへようこそ。私はオソ、バラサラムの執事だ。あのような出迎えになったことはわびよう。だが、用心は欠かせないのでね。Qud は、まことに容赦のない土地だ。
 
 それほど経験も浅いのに、ゴルゴタから戻ってくるとは。君には大いに見込みがある。褒美としてこの銃を受け取りたまえ。我らが誇る銃職人、スパラフチーレの銘入りだ。この腕輪も持っていくといい。
 
@@ -24,7 +24,7 @@
 > I am pleased to see that you've returned with the waydroid, though you still know little of the dangers you bear. Take this firearm as your reward. It bears the mark of our finest gunsmith, Sparafucile.
 >
 > Return when you are ready to discuss the signal.
-グリット・ゲートへようこそ。私はオソ、バラサラムの執事だ。あのような出迎えになったことはわびよう。だが、用心は欠かせないのでね。クッドは、まことに容赦のない土地だ。
+グリット・ゲートへようこそ。私はオソ、バラサラムの執事だ。あのような出迎えになったことはわびよう。だが、用心は欠かせないのでね。Qud は、まことに容赦のない土地だ。
 
 ウェイドロイドを連れて戻ってくれて何よりだ。もっとも、君は自分が抱えている危険について、まだほとんど知らないだろうが。褒美としてこの銃を受け取りたまえ。我らが誇る銃職人、スパラフチーレの銘入りだ。
 
@@ -40,7 +40,7 @@
 > You are worthy to study with us. Take these.
 >
 > Return when you are ready to discuss the signal.
-グリット・ゲートへようこそ。私はオソ、バラサラムの執事だ。あのような出迎えになったことはわびよう。だが、用心は欠かせないのでね。クッドは、まことに容赦のない土地だ。
+グリット・ゲートへようこそ。私はオソ、バラサラムの執事だ。あのような出迎えになったことはわびよう。だが、用心は欠かせないのでね。Qud は、まことに容赦のない土地だ。
 
 君には、我らと共に学ぶ資格がある。これを受け取りたまえ。
 
@@ -88,7 +88,7 @@
 > The Mechanimists worship this one as an idol, and they will protect it at all costs. You will need to find a way through their host to the baetyl itself.
 >
 > Do you believe you can accomplish this task?
-クッドの洞窟の奥深く、決まった場所に置かれている古い石だ。我々は、喰らう者たちが造った、きわめて高度な機械の一種だと考えている。自分には心がある、と言い張るものも多い。だが、造られてから途方もない年月がたち、ほとんどは狂ってしまった。回路がまったく錆びていないものを見つけるのは、実にまれなことだ。
+Qud の洞窟の奥深く、決まった場所に置かれている古い石だ。我々は、喰らう者たちが造った、きわめて高度な機械の一種だと考えている。自分には心がある、と言い張るものも多い。だが、造られてから途方もない年月がたち、ほとんどは狂ってしまった。回路がまったく錆びていないものを見つけるのは、実にまれなことだ。
 
 メカニマス教団はこのベテルを偶像として崇めていて、何としてでも守ろうとするだろう。君は信徒の群れを抜けて、ベテルのもとへたどり着く道を見つけなければならない。
 
@@ -172,7 +172,7 @@
 > Be careful on your approach to Omonporch, =factionaddress:Barathrumites=. So far east into the reaches of Qud, the Putus Templar lie in wait.
 バラサラムは、きわめて重要な企てに君の力を必要としている。はるか北の{{C|オモンポーチ}}へ向かってくれ。あそこでは、スピンドルが大地から天まで伸びている。困ったことに、フィタ・コンソーシアムの厄介な商人がそこへ移り住み、オモンポーチ伯を名乗っている。スピンドルの管理権を借り受けられるよう、話をつけてきてほしい。それが無理なら、自称伯爵には消えてもらうしかない。
 
-オモンポーチへ近づくときは用心したまえ。クッドの東の奥では、プトゥス聖堂騎士団が待ち構えている。
+オモンポーチへ近づくときは用心したまえ。Qud の東の奥では、プトゥス聖堂騎士団が待ち構えている。
 
 ### Otho | node:Overripe#0 / choice:>Ripe1#0 | direct
 > Who are the Putus Templar?
@@ -194,7 +194,7 @@
 > The Putus Templar, or the Sons and Daughters, as they call themselves, are an order of knights who claim descendancy from the Eaters, the ancient folk who wrought the chrome halls of Qud. Beware them, for while they despise all mutants, they harbor a special malice for Barathrum.
 >
 > Take care that you do not find =player.reflexive= inside one of their slave pens.
-プトゥス聖堂騎士団――自分たちでは「息子たち」「娘たち」と名乗っている――は、クッドのクロームの広間を築いた古の民、喰らう者たちの末裔を自称する騎士団だ。気をつけたまえ。彼らはあらゆる変異者をさげすんでいるが、バラサラムには格別の憎しみを抱いている。
+プトゥス聖堂騎士団――自分たちでは「息子たち」「娘たち」と名乗っている――は、Qud のクロームの広間を築いた古の民、喰らう者たちの末裔を自称する騎士団だ。気をつけたまえ。彼らはあらゆる変異者をさげすんでいるが、バラサラムには格別の憎しみを抱いている。
 
 気づいたら連中の奴隷囲いの中にいた、などということにならないようにな。
 
@@ -648,7 +648,7 @@
 
 つまり、我らのもとで学びたいというのだな。あいにくだが、心意気だけでは足りない。
 
-クッドは=villageZeroName=とは違う。我らの時間と手間を無駄にさせないと、力を示してもらおう。北にある大洞窟ゴルゴタへ行け。その中に、壊れたウェイドロイドがしまい込まれている場所がある。
+Qud は=villageZeroName=とは違う。我らの時間と手間を無駄にさせないと、力を示してもらおう。北にある大洞窟ゴルゴタへ行け。その中に、壊れたウェイドロイドがしまい込まれている場所がある。
 
 一体を持ち出し、直して、ここへ戻ってこい。その仕事ぶりに満足すれば、団に迎え入れよう。そうでなければ、それまでだ。
 
@@ -704,7 +704,7 @@
 
 どうやら、お前は本当にアーギヴの弟子のようだな。あの男は、お前を我らのもとで学ばせたいらしい。あいにくだが、心意気だけでは足りない。
 
-クッドはジョッパとは違う。我らの時間と手間を無駄にさせないと、力を示してもらおう。北にある大洞窟ゴルゴタへ行け。その中に、壊れたウェイドロイドがしまい込まれている場所がある。
+Qud はジョッパとは違う。我らの時間と手間を無駄にさせないと、力を示してもらおう。北にある大洞窟ゴルゴタへ行け。その中に、壊れたウェイドロイドがしまい込まれている場所がある。
 
 一体を持ち出し、直して、ここへ戻ってこい。その仕事ぶりに満足すれば、団に迎え入れよう。そうでなければ、それまでだ。
 

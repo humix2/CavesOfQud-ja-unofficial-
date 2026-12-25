@@ -404,7 +404,7 @@
 > There's nowhere like Grit Gate in the whole of Qud, =player.formalAddressTerm=. I've journeyed in my comparatively short time, but I always return here. The very air buzzes with knowledge, as well as quite a few other things.
 なんと、ここはグリット・ゲートさ！ ああ、丸天井の広間、クロームのきらめき、連鎖砲台のやさしいうなり！
 
-クッドじゅう探したって、グリット・ゲートみたいな所はないよ。私も、比べれば短い生涯のうちにあちこち旅をしたけど、いつもここへ帰ってくる。空気そのものが知識でぶんぶんうなっているんだ。ほかにも、いろんなものでうなっているけどね。
+Qud じゅう探したって、グリット・ゲートみたいな所はないよ。私も、比べれば短い生涯のうちにあちこち旅をしたけど、いつもここへ帰ってくる。空気そのものが知識でぶんぶんうなっているんだ。ほかにも、いろんなものでうなっているけどね。
 
 ### Mafeo | node:GritGate#0 / choice:>End#0 | direct
 > Live and drink, Mafeo.

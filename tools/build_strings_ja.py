@@ -122,6 +122,7 @@ def leftover_english(ja):
     t = VAR_RE.sub("", ja)
     t = MARKUP_RE.sub("", t)
     t = re.sub(r"<[^>]*>", "", t)
+    t = re.sub(r"\bQud\b", "", t)  # 地名の Qud は訳でも英語の綴りのまま
     return re.search(r"[a-z]{2,}", t) is not None
 
 

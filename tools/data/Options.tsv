@@ -229,7 +229,7 @@ Garbage collect after each zone flush (for low memory environments)	ゾーンを
 Do not generate floor texture objects	床のテクスチャのオブジェクトを生成しない
 Throttle animations (for low CPU environments)	アニメーションを間引く（CPUの弱い環境向け）
 Show advanced options	詳細な設定を表示する
-Keep Caves of Qud active in background	バックグラウンドでもCaves of Qudを動かし続ける
+Keep Caves of Qud active in background	バックグラウンドでも Caves of Qud を動かし続ける
 Number of rolling backup saves	ローリングバックアップの保存数
 When you load a save from the main menu rolling backups of loaded saves will be maintained in your data folder (<...>/CavesOfQud/Local/Session) up to this number.	メインメニューからセーブを読み込むと、読み込んだセーブのローリングバックアップをこの数までデータフォルダー（&lt;...&gt;/CavesOfQud/Local/Session）に残します。
 Send anonymous gameplay statistics	匿名のプレイ統計を送る

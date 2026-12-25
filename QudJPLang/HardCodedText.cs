@@ -35,7 +35,7 @@ namespace QudJPLang
         private static readonly KeyValuePair<string, string>[] Descriptions =
         {
             new KeyValuePair<string, string>("In the narthex of the Stilt, cloistered beneath a marble arch",
-                "スティルトの拝廊、大理石のアーチの下にこもり、銀の父祖のそば近くで、彼女はぼろぼろの写本に思いをめぐらせている。ここでは安全だが、昔からそうだったわけではない。幼いころ、同族は彼女をほとんど理解しなかった。クロマイク頌歌を一冊贈られて、彼女はようやく安らぎを、喜びを、理性を知った。スティルトへの旅には何年もかかったが、こうしてたどり着いた今、シェバはクッドの数知れぬクロームの小部屋にしまい込まれた、あらゆる時代の学問をひとつに集めようとしている。巡礼者が他者の知恵を学び、カサフェセンスの神性へと近づける住まいを、彼女はここに整えている。"),
+                "スティルトの拝廊、大理石のアーチの下にこもり、銀の父祖のそば近くで、彼女はぼろぼろの写本に思いをめぐらせている。ここでは安全だが、昔からそうだったわけではない。幼いころ、同族は彼女をほとんど理解しなかった。クロマイク頌歌を一冊贈られて、彼女はようやく安らぎを、喜びを、理性を知った。スティルトへの旅には何年もかかったが、こうしてたどり着いた今、シェバは Qud の数知れぬクロームの小部屋にしまい込まれた、あらゆる時代の学問をひとつに集めようとしている。巡礼者が他者の知恵を学び、カサフェセンスの神性へと近づける住まいを、彼女はここに整えている。"),
             new KeyValuePair<string, string>("The sloughed off skin is dull quartz",
                 "脱ぎ捨てられた皮はくすんだ石英で、彫像のようだ。"),
             new KeyValuePair<string, string>("A lizard of quartz scales reposes",

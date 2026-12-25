@@ -308,7 +308,7 @@
 
 ### Thah | node:LandingPadsCommentary#0 / choice:Pariahs#0 | direct
 > If the slynth choose to wander Qud, the Pariahs have agreed to look after them.
-スリンスがクッドをさすらう道を選ぶなら、はぐれ者たちが面倒を見てくれるそうだ。
+スリンスが Qud をさすらう道を選ぶなら、はぐれ者たちが面倒を見てくれるそうだ。
 
 ### Thah | node:LandingPadsCommentary#0 / choice:YdFreehold#0 | direct
 > The Yd Freehold agreed to accept the slynth as their own.
@@ -386,7 +386,7 @@
 > After some discussion and deliberation, we have come to consensus: Kyakukya shall be the new home of the slynth. There are many ways to grow when one is planted in the very heart of Qud.
 >
 > Our emigration party departs for the river in the morning.
-話し合いと熟慮を重ねて、みんなの意見がまとまりました。スリンスの新しい住まいは、キャクキャです。クッドのまさに中心に植えられれば、育ち方はいくらでもありますから。
+話し合いと熟慮を重ねて、みんなの意見がまとまりました。スリンスの新しい住まいは、キャクキャです。Qud のまさに中心に植えられれば、育ち方はいくらでもありますから。
 
 移住の一行は、朝に川へ向けて発ちます。
 
@@ -410,7 +410,7 @@
 > After some discussion and deliberation, we have come to consensus: The new home of the slynth is no home at all, but the floating fellowship of Qud's Pariahs. We were blessed with roots that need not fix themselves to the soil and have opted to use them accordingly.
 >
 > We will split into parties and leave to meet with other wayfarers come morning.
-話し合いと熟慮を重ねて、みんなの意見がまとまりました。スリンスの新しい住まいは、住まいなどではありません。クッドのはぐれ者たちの、漂う仲間の輪です。私たちは、土に縛られなくてもいい根を授かりました。だから、その根をそのとおりに使うことにしたのです。
+話し合いと熟慮を重ねて、みんなの意見がまとまりました。スリンスの新しい住まいは、住まいなどではありません。Qud のはぐれ者たちの、漂う仲間の輪です。私たちは、土に縛られなくてもいい根を授かりました。だから、その根をそのとおりに使うことにしたのです。
 
 朝になったら、いくつかの組に分かれて、ほかのさすらい人たちに会いに出かけます。
 

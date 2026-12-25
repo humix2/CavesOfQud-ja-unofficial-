@@ -330,7 +330,7 @@ k-ゴニノンは、古く、あがめられてきたゼラチン質の丸屋根
 > The Tomb of the Eaters consisteth of twelve strata, or ten, once =ifplayerplural:ye account:thou accounteth= for transitional levels: the Folk Catacombs (in which =ifplayerplural:ye currently stand:thou currently standeth=), the Crematory and Columbarium, the Two Crypts, and the Six Tombs of Qud's Sultans above.
 >
 > An =ifplayerplural:ye seek:thou seekest= fortune here, gird =ifplayerplural:thyselves:thyself= for disappointment. The tomb playeth host to objects wondrous and profane alike, but little of what surface-dwellers considereth treasure.
-喰らう者の墓所は十二の層から成る。つなぎの層を数えに入れねば十だ。民の地下墓地（今そなたが立っておるところだ）、火葬場と納骨堂、ふたつの地下霊廟、そしてその上に、Qudのスルタンたちの六つの墓。
+喰らう者の墓所は十二の層から成る。つなぎの層を数えに入れねば十だ。民の地下墓地（今そなたが立っておるところだ）、火葬場と納骨堂、ふたつの地下霊廟、そしてその上に、Qud のスルタンたちの六つの墓。
 
 ここで富を探すのならば、がっかりする覚悟をしておくがよい。墓所には、驚くべきものも、汚らわしいものも眠っておる。だが、地上の者が宝と呼ぶものはほとんどない。
 

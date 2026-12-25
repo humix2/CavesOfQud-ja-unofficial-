@@ -420,15 +420,15 @@
 
 ### Barathrum | node:Old#0 | text#0
 > So I am, nestling. For a millennium now I've watched the river of Time turn the gears of Qud. I even played my part in diverting the river where I could. Oh, but there have been so many players through the years! So many players.
-そうとも、雛よ。千年ものあいだ、私は時の川がクッドの歯車を回すのを見てきた。できるところでは、川の流れを変えるのに一役買いもした。ああ、だが、この長い年月に、なんと多くの役者が舞台に上がったことか！ 本当に、多くの役者がな。
+そうとも、雛よ。千年ものあいだ、私は時の川が Qud の歯車を回すのを見てきた。できるところでは、川の流れを変えるのに一役買いもした。ああ、だが、この長い年月に、なんと多くの役者が舞台に上がったことか！ 本当に、多くの役者がな。
 
 ### Barathrum | node:Old#0 / choice:>Before#0 | direct
 > And before Qud? Beyond the 1,000 years?
-クッドに来る前は？ 千年より前は？
+Qud に来る前は？ 千年より前は？
 
 ### Barathrum | node:Before#0 | text#0
 > Little do I remember now, for I was but a cub, a nestling, when my kin and I crossed the Homs Delta into Qud. We were urged on by the flooding of a glacial river that flowed through our hearth-cave. The world was just unthawing then, and I recall the roar of the freezing water as it rushed through the grotto, and the frigid spray on my face as I watched in awe.
-今ではほとんど覚えておらん。一族と共にホムス・デルタを渡ってクッドへ来たとき、私はほんの子熊、雛にすぎなかったのでな。我らの住む洞窟を流れていた氷河の川があふれて、追い立てられるように旅立ったのだ。そのころ、世界はちょうど解け始めたところだった。凍える水が岩屋を駆け抜けるとどろきと、立ちすくんで見とれていた私の顔にかかった、冷たいしぶきを覚えておるよ。
+今ではほとんど覚えておらん。一族と共にホムス・デルタを渡って Qud へ来たとき、私はほんの子熊、雛にすぎなかったのでな。我らの住む洞窟を流れていた氷河の川があふれて、追い立てられるように旅立ったのだ。そのころ、世界はちょうど解け始めたところだった。凍える水が岩屋を駆け抜けるとどろきと、立ちすくんで見とれていた私の顔にかかった、冷たいしぶきを覚えておるよ。
 
 ### Barathrum | node:Euclid#0 | text#0
 > That's my dear friend, Euclid. It's a prattleplant. It stores every phrase it hears in its neuroot network, and it mimics speech by flicking its leaves against one another. What comes out is gibberish as often as not, but even so, it's agreeable company for my nights spent tinkering. It is old, perhaps older than I am, and it hasn't yet run out of things to say.

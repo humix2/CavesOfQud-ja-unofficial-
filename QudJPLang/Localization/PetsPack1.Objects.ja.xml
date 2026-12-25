@@ -106,7 +106,7 @@
   </object>
   <object Name="Man Opener" Load="MergeIfExists">
     <part Name="Render" DisplayName="{{M|マン・オープナー}}" />
-    <part Name="Description" Short="今ではほとんど絶滅したが、ほんの数十年のあいだ、穴蟲は山賊の砦や殺しの洞窟には欠かせない持ち物だった。関節のある一対の角をもち、根気強い穴蟲は大好きな仕事にかけては右に出るものがない。鎧をはがし、中身をむさぼることだ。愛情深いのと同じくらい猛烈に忠実なマン・オープナーは、その種の鑑だ。いまは新しい飼い主を、せめて友を求めて、クッドをさまよっている。" />
+    <part Name="Description" Short="今ではほとんど絶滅したが、ほんの数十年のあいだ、穴蟲は山賊の砦や殺しの洞窟には欠かせない持ち物だった。関節のある一対の角をもち、根気強い穴蟲は大好きな仕事にかけては右に出るものがない。鎧をはがし、中身をむさぼることだ。愛情深いのと同じくらい猛烈に忠実なマン・オープナーは、その種の鑑だ。いまは新しい飼い主を、せめて友を求めて、Qud をさまよっている。" />
     <tag Name="PetResponse" Value="=subject.T=はあなたの手に頭を押しつけた。,=subject.T=は愛情をこめてクルルと鳴いた。,=subject.T=はあなたの脇腹に鼻をすり寄せた。,=subject.T=はその場で跳ね回った。,=subject.T=は嬉しそうにくるりと回った。,=subject.T=は楽しげにキチキチ鳴いた。,=subject.T=はふざけてあなたを押した。,=subject.T=はもっととせがんでクルルと鳴いた。" />
   </object>
   <object Name="ManOpenersManOpeners" Load="MergeIfExists">

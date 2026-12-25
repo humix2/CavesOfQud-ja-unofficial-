@@ -72,13 +72,13 @@
 > -this? The oasis-hamlet. 'Neath the shelf of the world. A million breaths of salt the wind heaves over the Great Salt Desert Moghra'yi. And to the east, the rotting jungles of Qud.
 >
 > Here in the crack between the two, watervine can grow, and we grow it. mmm, =player.formalAddressTerm=.
-……ここかね？ オアシスの小さな村だよ。世界の棚の下にある。西では、大塩砂漠モグラヤイの上を、風が塩まじりの息を百万回も吹きつける。そして東には、腐りかけたクッドの密林が広がっておる。
+……ここかね？ オアシスの小さな村だよ。世界の棚の下にある。西では、大塩砂漠モグラヤイの上を、風が塩まじりの息を百万回も吹きつける。そして東には、腐りかけた Qud の密林が広がっておる。
 
 そのふたつのすき間でなら、ウォーターヴァインが育つ。だから、わしらはそれを育てておるのさ。んむ。
 
 ### Irudad | node:Joppa#0 / choice:@Qud#0 | direct
 > Can you tell me about Qud?
-クッドについて教えてくれないか？
+Qud について教えてくれないか？
 
 ### Irudad | node:Qud#0 | text#0
 > -mm, there? Land slopes up and is toothed in chrome steeples, ageless things. Looming over the old-earth tunnels, pillowed in rotting jungle and fungus groves. And broken against the mounts of the north, they are, in the shadow of the Spindle...
@@ -432,7 +432,7 @@
 
 ### WardenYrame | node:Warden#0 | text#0
 > Nigh every settlement a-Qud keeps a Warden. We snuff threats to the peace.
-クッドの村なら、たいてい監視官を置いてる。平和を乱すやつを始末するのが役目だ。
+Qud の村なら、たいてい監視官を置いてる。平和を乱すやつを始末するのが役目だ。
 
 ### WardenYrame | node:Rustwells#0 | text#0
 > Out East? Uegh. Wouldn't go, I. Git ta Qudzu. Like as rust the pauldrons right off a-shoulders.
@@ -456,7 +456,7 @@
 > Time and rest are the surest way to dress a wound, but my wares can help if you're in a hurry.~
 > The Fates watch you, =player.formalAddressTerm=.~
 > Don't let your nostrums run dry on the road. I have what you need.
-あら、見ない顔ね。私はニマ・ルーダ、この村の薬屋よ。クッドへ向かうつもりなら、出かける前に私の薬をいくつか持っていったほうがいいわ。~
+あら、見ない顔ね。私はニマ・ルーダ、この村の薬屋よ。Qud へ向かうつもりなら、出かける前に私の薬をいくつか持っていったほうがいいわ。~
 生きて飲め、旅の人。~
 傷を治すいちばん確かな方法は、時間と休息。でも急ぐなら、私の薬が助けになるわ。~
 運命があなたを見守っているわ。~
@@ -718,7 +718,7 @@
 
 ### Argyve | node:Canticle1#0 | text#0
 > -yes. You must seek out Barathrum the Old, the eldest and wisest tinker alive. He lives with his followers the Barathrumites under the arch of Grit Gate to the northeast, in the jungle-strangled ruins of Qud. He will know what to make of the signal.
-……うむ。老バラサラムを探し出すんだ。生きているからくり職人の中で、いちばん年寄りで、いちばん賢い男だ。北東のクッドの、密林に締めつけられた廃墟、グリット・ゲートのアーチの下で、弟子のバラサラム派と暮らしている。あの男なら、この信号をどう読めばいいか分かるはずだ。
+……うむ。老バラサラムを探し出すんだ。生きているからくり職人の中で、いちばん年寄りで、いちばん賢い男だ。北東の Qud の、密林に締めつけられた廃墟、グリット・ゲートのアーチの下で、弟子のバラサラム派と暮らしている。あの男なら、この信号をどう読めばいいか分かるはずだ。
 
 ### Argyve | node:Canticle1#0 / choice:@WhoBarathrumites#0 | direct
 > Who are these Barathrumites?
@@ -730,7 +730,7 @@
 
 ### Argyve | node:WhoBarathrumites#0 | text#0
 > Disciples of Barathrum. Mostly urshiib, like their mentor- quilled albino bears who prefer their candle-dim caves to the sun-salted surface of the jungle. A thousand years ago Barathrum and his kin crossed the Homs Delta into the rusting heart of Qud. He has spent centuries peeling the chrome shells off time's artifacts in his workshop. If he cannot decipher the signal, no one can.
-バラサラムの弟子たちだ。師匠と同じで、ほとんどがウルシーブ――針の毛をもつ白い熊でな、日に焼けて塩をふいた密林の地上より、ろうそくの灯る薄暗い洞窟を好む連中だ。千年前、バラサラムは一族を連れてホムス・デルタを渡り、錆びゆくクッドの中心へやって来た。それから何百年も、工房で古の遺物からクロームの殻をはがし続けている。あの男に解読できん信号なら、誰にもできん。
+バラサラムの弟子たちだ。師匠と同じで、ほとんどがウルシーブ――針の毛をもつ白い熊でな、日に焼けて塩をふいた密林の地上より、ろうそくの灯る薄暗い洞窟を好む連中だ。千年前、バラサラムは一族を連れてホムス・デルタを渡り、錆びゆく Qud の中心へやって来た。それから何百年も、工房で古の遺物からクロームの殻をはがし続けている。あの男に解読できん信号なら、誰にもできん。
 
 ### Argyve | node:WhoBarathrumites#0 / choice:@CanticleAccept1#0 | direct
 > I accept the task, Argyve.

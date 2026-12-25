@@ -12,7 +12,7 @@
 裏切り者の
 
 @@@ commonPhrases.crowned
-# 「〜をクッドのスルタンとして〜。」
+# 「〜を Qud のスルタンとして〜。」
 戴いた
 推戴した
 迎えた
@@ -271,7 +271,7 @@
 @@@ commonPhrases.itWasDiscovered
 明らかになった
 人々の知るところとなった
-クッドの人々の知るところとなった
+Qud の人々の知るところとなった
 
 @@@ commonPhrases.killed
 # 「〜は〜。」（受け身）
@@ -863,7 +863,7 @@
 何年も前
 時の淵を越えた昔
 ムサの実がいつも熟していたころ
-最初の=spice:personNouns.!random=がクッドをさまようより前
+最初の=spice:personNouns.!random=が Qud をさまようより前
 レシェフの治世が終わってまもないころ
 遠い昔
 最初の=^:larvae.!random=が=spice:placeNouns.!random=から這い出したころ
