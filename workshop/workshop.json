@@ -1,0 +1,8 @@
+{
+  "WorkshopId": 3863148307,
+  "Title": "Caves of Qud 日本語化（Diaspora 版） / Japanese Translation",
+  "Description": "[b]Caves of Qud を日本語で遊ぶための、非公式の日本語化 MOD です。[/b]\nUnofficial Japanese translation. Requires a \"Diaspora\" or later build, with [b]Language[/b] in the main menu.\n\n[h1]必要なもの[/h1]\n[list]\n[*]Windows 版の Caves of Qud（DLC「Diaspora」以降の、メインメニューに [b]Language[/b] があるビルド）\n[*]ほかの日本語化 MOD は要りません。入っている場合は無効にしてください\n[/list]\nLanguage の項目がないビルドでは動きません。\n\n[h1]使い方[/h1]\n[olist]\n[*]この MOD をサブスクライブして、ゲームを起動する\n[*]Mods 画面で「Caves of Qud 日本語化（Diaspora 版）」を有効にする\n[*]メインメニューの [b]Language[/b] で「日本語」を選ぶ\n[/olist]\n[b]GitHub 版を入れている方へ:[/b] 二重に入ってしまうので、先に Mods フォルダの中の QudJPLang フォルダを消してください。\n\n[h1]訳している範囲[/h1]\n会話、アイテム、生き物、変異、スキル、本、クエスト、地名、設定・操作メニュー、DLC「Diaspora」のデータなど、ゲームが翻訳用に用意している項目のうち、訳す必要のあるものはすべて訳しています。\n\n[h1]知っておいてほしいこと[/h1]\n[list]\n[*]プログラムに直に書かれた文には、まだ英語で出るものが残っている可能性があります\n[*]he / she / it などの三人称の代名詞は、英語のままです\n[*]QUIT など、確認のために打ち込む言葉は、わざと英語のままにしています\n[*]村や歴史の文は世界を作るときに決まるので、新しく始めたゲームから日本語になります\n[/list]\n\n[h1]配布元・ライセンス[/h1]\n英語の残りや誤訳を見つけたら、画面写真を添えてコメントで教えてください。\nソースと更新履歴: [url=https://github.com/humix2/CavesOfQud-ja-unofficial-]GitHub[/url]\n\n自作のコードと訳文は MIT License です。ゲームの原文の権利は Freehold Games にあります。\nこの MOD は humix2 による個人制作で、Freehold Games とは関係ありません。",
+  "Tags": "Localization,Japanese",
+  "Visibility": "0",
+  "ImagePath": "preview.png"
+}
