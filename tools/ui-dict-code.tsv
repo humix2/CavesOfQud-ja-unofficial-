@@ -1,5 +1,5 @@
 # コードに直に書かれ、多言語対応を通らずに出る文（12-26 にコード全体から洗い出した分）。英語<TAB>訳。複数行の文は1行ずつ
-Must have at least one arm.	腕が1本以上必要。
+Must have at least one arm.	腕が必要（前足は腕に数えない）。
 Must have at least one body.	胴体が1つ以上必要。
 Must have at least one face.	顔が1つ以上必要。
 Must have at least one head.	頭が1つ以上必要。
