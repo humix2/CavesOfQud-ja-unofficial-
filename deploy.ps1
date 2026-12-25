@@ -121,6 +121,9 @@ if ($LASTEXITCODE -ne 0) {
     throw "文字列テーブルの訳に、ID に無い変数があります（上の一覧）"
 }
 
+# キャラクター作成の説明行に訳の抜けがないか（DLC の分は手書きの表で訳すので、ほかの集計に出ない）
+Invoke-Py 'キャラクター作成の説明行の検査' (Join-Path $tools 'check_chargen.py') (Join-Path $GamePath 'CoQ_Data\StreamingAssets') $locDest
+
 # 原文と訳の比較表（tools/report/compare.html。未訳・英語のままの項目を見比べる）
 Invoke-Py '比較表の作成' (Join-Path $tools 'compare_xml.py') (Join-Path $base 'ExampleLanguage') $locDest $compareHtml
 
