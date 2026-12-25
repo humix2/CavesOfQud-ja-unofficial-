@@ -35,7 +35,7 @@ You strain to part the veil of time in order to use psychometry on =object.the.n
 Your concentration slips and the channel between you and =object.the.name= dissipates into aether.	集中が途切れ、=object.the.name=との間の通い路は霊気の中に消えた。
 You burrow a channel through the psychic aether to =object.the.name= and begin to sunder =object.its= mind!	サイキックの霊気を掘り進んで=object.the.name=への通い路を開き、その精神を引き裂きはじめた！
 =subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!	=subject.to.the.direction=いる=subject.The.name=がサイキックの霊気を掘り進んで通い路を開き、あなたの精神を引き裂きはじめた！
-=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!	=subject.T=は=object.the.name:withTitles=の精神を引き裂き=pens.pens=、%d のダメージを与えた！
+=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!	=subject.T=は=object.the.name:withTitles=の精神を引き裂き=pens.pens=、%dダメージを与えた！
 =subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.	=subject.T=はサイキックの霊気を掘り進んで=object.the.name=の精神を引き裂こうとしたが、効果はなかった。
 Teleport Others	他者テレポート
 =subject.Does:are= too tenuously anchored in this time to be temporally duplicated in it.	=subject.T=はこの時にあまりにかすかにしか繋ぎ留められておらず、時間的に複製できない。

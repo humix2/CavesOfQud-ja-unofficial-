@@ -92,7 +92,7 @@
   <string Context="PlayerStatusBar Temperature" ID="T:=temperature==glyph.strip:Degree=">T:=temperature==glyph.strip:Degree=</string>
   <string Context="PlayerStatusBar XPBar Text" ID="LVL: =level= Exp: =xp= / =xpForNextLevel=">LVL: =level= Exp: =xp= / =xpForNextLevel=</string>
   <string Context="PlayerStatusBar Weight and Water" ID="=totalWeight=/=weightLimit=# {{blue|=water=$}}">=totalWeight=/=weightLimit=# {{blue|=water=$}}</string>
-  <string Context="PluckablePolyp Display With Clause" ID="coral growth">サンゴの生長</string>
+  <string Context="PluckablePolyp Display With Clause" ID="coral growth">サンゴ</string>
   <string Context="PluckablePolyp Reveal Message" ID="=subject.Does:reveal= =object.a.name=.">=subject.T=は=object.a.name=を露わにした。</string>
   <string Context="PointDefense Intercept Success" ID="=subject.Does:intercept= =object.the.name=!">=subject.T=は=object.the.name=を迎撃した！</string>
   <string Context="PointedAsteriskBuilder AsteriskWish DisplayName" ID="{{paisley|The 10-Pointed Asterisk of the Ensemble}}">{{paisley|合奏の十芒星}}</string>

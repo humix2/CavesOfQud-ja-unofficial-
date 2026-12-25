@@ -379,6 +379,24 @@ namespace QudJPLang
         {
             base.AddWithClause(Clause == "gearbox" ? "ギアボックス" : Clause, OrderAdjust);
         }
+
+        // 「door with piping」の with 以下。訳は「パイピング付きの」なので、名前（順番 10）のすぐ前に置く。
+        // 短い名前を求められて with 以下が省かれるとき（Cutoff）は、英語と同じように省く
+        protected override void ResolvedWithClauses(string WithClauseJoined)
+        {
+            int order = 600 + GetWithClausesJoinedOrder();
+            if (!BaseOnly && order < Cutoff)
+            {
+                Add(WithClause(WithClauseJoined), 5);
+            }
+        }
+
+        // 「恐ろしい面相付きの」は「恐ろしい面相の」にする
+        internal static string WithClause(string text)
+        {
+            const string Visage = "面相付きの";
+            return text.EndsWith(Visage, StringComparison.Ordinal) ? text.Substring(0, text.Length - Visage.Length) + "面相の" : text;
+        }
         protected override bool ShouldAddSpaceBetween(ReadOnlySpan<char> Building, string Adding)
         {
             char last = LastVisible(Building);

@@ -31,7 +31,7 @@
   <string Context="ModFactionSlayer Short Description" ID="=chance=% chance to behead =faction.formattedName= on hit.">命中時=chance=%の確率で=faction.formattedName=の首を刎ねる。</string>
   <string Context="ModFateCaller Short Description" ID="=chance=% of the time, the Fates have their way.">=chance=%の確率で運命が思いのままに振る舞う。</string>
   <string Context="ModFeathered Short Description" ID="Feathered: This item grants the wearer =amount.signed= reputation with birds.">羽飾り: このアイテムは着用者に鳥類からの評判=amount.signed=を与える。</string>
-  <string Context="ModFilters Display Adjective" ID="{{Y|filters}}">{{Y|フィルター付き}}</string>
+  <string Context="ModFilters Display Adjective" ID="{{Y|filters}}">{{Y|フィルター}}</string>
   <string Context="ModFlexiweaved Display Adjective" ID="flexiweaved(=modLevel=)">フレキシウィーブ(=modLevel=)</string>
   <string Context="ModFlexiweaved Description Tier Zero" ID="Flexiweaved: This item's DV penalty is reduced.">フレキシウィーブ: このアイテムのDVペナルティが軽減される。</string>
   <string Context="ModFlexiweaved Description Tier&gt;0" ID="Flexiweaved: This item's DV penalty is reduced by =modLevel=.">フレキシウィーブ: このアイテムのDVペナルティが=modLevel=軽減される。</string>

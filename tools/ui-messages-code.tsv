@@ -252,9 +252,16 @@
 ^To perform Death From Above from the ground, you must select a target no more than (\d+) squares? away\.$	地上から「天からの死」を行うには、{0}マス以内の相手を選ぶ必要がある。
 ^You cannot perform Death From Above on (?:yourself|itself|himself|herself|themselves|themself|自分|あなた自身|[^ ]+)\.$	自分に「天からの死」は行えない。
 
+# 地面から突き出すトゲ（Impaler.cs）。{1} は「北に」「ここに」
+^(?:(?:[Tt]he|[Aa]n?|[Ss]ome) )?(.+?) strikes? (\S*に)!$	{0}が{1}突き出した！
+
 # 効果の名前と説明
 ^time-dilated \((.+?) Quickness\)$	時間遅延（クイックネス{0}）
 ^lying on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}に横たわっている
+^sitting on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}に座っている
+^enclosed in (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}の中にいる
+^engulfed by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}に包まれている
+^piloting (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}を操縦している
 ^marked by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)$	{0}に狙いをつけられている
 ^cleaved \((.+?)\)$	装甲が裂けている（{0}）
 ^psionically cleaved \((.+?)\)$	精神装甲が裂けている（{0}）

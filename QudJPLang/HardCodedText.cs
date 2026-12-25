@@ -17,6 +17,13 @@ namespace QudJPLang
             { "molting basilisk husk", "脱皮するバジリスクの抜け殻" },
             { "molting basilisk", "脱皮するバジリスク" },
             { "pool", "池" },
+            { "open air", "空中" },
+            { "craggy ledge", "ごつごつした岩棚" },
+            // ヒューマーとゼリーの仮足。属性を選んだあとで名前を付け直す（Panhumor.cs、ElementalJelly.cs）
+            { "{{R|flaming pseudopod}}", "{{R|炎の仮足}}" },
+            { "{{C|hoary pseudopod}}", "{{C|霜の仮足}}" },
+            { "{{G|acidic pseudopod}}", "{{G|酸の仮足}}" },
+            { "{{W|sparking pseudopod}}", "{{W|火花の仮足}}" },
             // クローンリングの腕の刃物。前の訳のままセーブに残っている分（「雌」に見えるので改めた）
             { "メス", "手術メス" },
             // 武器を据えつけた砲塔。武器のタグ TurretName に英語のまま書かれている（Items.xml）
@@ -57,6 +64,11 @@ namespace QudJPLang
             if (Names.TryGetValue(name, out ja))
             {
                 return ja;
+            }
+            // 自分の墓の壁画（PlayerMuralController.cs）
+            if (name.StartsWith("mural of ", StringComparison.Ordinal) && JapaneseWrap.HasJapanese(name))
+            {
+                return name.Substring("mural of ".Length) + "の壁画";
             }
             // タグの無い武器は「武器の名前 + turret」になる
             if (name.EndsWith(" turret", StringComparison.Ordinal) && JapaneseWrap.HasJapanese(name))

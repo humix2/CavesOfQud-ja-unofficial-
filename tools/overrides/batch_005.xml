@@ -128,7 +128,7 @@
   <string Context="DescriptionBuilder Single Title Clause With Epithets" ID=", =title.toString=">、=title.toString=</string>
   <string Context="DescriptionBuilder Epithets Join" ID="=epithets.commaList=">=epithets.commaList=</string>
   <string Context="DescriptionBuilder Single Title Clause" ID="and =title.toString=">、=title.toString=</string>
-  <string Context="DescriptionBuilder Multiple With Clause" ID="with =withClauses.andList=">=withClauses.andList=を持つ</string>
+  <string Context="DescriptionBuilder Multiple With Clause" ID="with =withClauses.andList=">=withClauses.andList=付きの</string>
   <string Context="DescriptionBuilder Multiple Titles Clause" ID=", =titles.andList:noSerial=">、=titles.andList:noSerial=</string>
   <string Context="DestroyOnUnequip Default Message" ID="The mote of light is extinguished.">光の粒が消えた。</string>
   <string Context="DetonateOnHit RulesPostfix Always" ID="Melee attacks cause a small explosion">近接攻撃で小爆発を起こす</string>
