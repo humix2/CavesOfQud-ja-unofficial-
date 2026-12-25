@@ -1,0 +1,217 @@
+# 操作の割り当て画面の名前。ID<TAB>英語<TAB>訳（@ で始まるものは分類）。CommandNamesPatch.cs が使う
+@Basic Move / Attack	Basic Move / Attack	基本の移動・攻撃
+CmdMoveNW	Move northwest	北西へ移動
+CmdMoveN	Move north	北へ移動
+CmdMoveNE	Move northeast	北東へ移動
+CmdMoveW	Move west	西へ移動
+CmdMoveE	Move east	東へ移動
+CmdMoveSW	Move southwest	南西へ移動
+CmdMoveS	Move south	南へ移動
+CmdMoveSE	Move southeast	南東へ移動
+CmdMoveU	Move up	上の階へ移動
+CmdMoveD	Move down	下の階へ移動
+CmdMoveTo	Move to cell	指定したマスへ移動
+CmdAttackNW	Force attack northwest	北西を強制攻撃
+CmdAttackN	Force attack north	北を強制攻撃
+CmdAttackNE	Force attack northeast	北東を強制攻撃
+CmdAttackW	Force attack west	西を強制攻撃
+CmdAttackE	Force attack east	東を強制攻撃
+CmdAttackSW	Force attack southwest	南西を強制攻撃
+CmdAttackS	Force attack south	南を強制攻撃
+CmdAttackSE	Force attack southeast	南東を強制攻撃
+CmdAttackU	Force attack up	上を強制攻撃
+CmdAttackD	Force attack down	下を強制攻撃
+CmdAttackDirection	Force attack in a direction	方向を選んで強制攻撃
+CmdAttackCell	Choose cell to force attack	マスを選んで強制攻撃
+IndicateDirection	Indicate direction 	方向を示す
+IndicateDirection/up	Indicate north	北を示す
+IndicateDirection/down	Indicate south	南を示す
+IndicateDirection/left	Indicate west	西を示す
+IndicateDirection/right	Indicate east	東を示す
+Take A Step	Take a step after indicating direction	示した方向へ1歩進む
+ForceAttack	Force attack after indicating direction + highlight with no direction	示した方向を強制攻撃（方向なしなら強調表示）
+@Menus	Menus	メニュー
+Accept	Accept	決定
+Cancel	Cancel	キャンセル
+UI:Navigate	Navigate	項目を移動
+UI:Navigate/up	Navigate up	項目を上へ
+UI:Navigate/down	Navigate down	項目を下へ
+UI:Navigate/left	Navigate left	項目を左へ
+UI:Navigate/right	Navigate right	項目を右へ
+UI:DetailsNavigate	Navigate details	詳細欄を移動
+UI:DetailsNavigate/up	Navigate details up	詳細欄を上へ
+UI:DetailsNavigate/down	Navigate details down	詳細欄を下へ
+UI:DetailsNavigate/left	Navigate details left	詳細欄を左へ
+UI:DetailsNavigate/right	Navigate details right	詳細欄を右へ
+Page Up	Page up	1ページ上へ
+Page Down	Page down	1ページ下へ
+Page Right	Next page	次のページ
+Page Left	Previous page	前のページ
+Category Right	Next category	次の分類
+Category Left	Previous category	前の分類
+CmdInsert	Insert	挿入
+CmdDelete	Delete	削除
+V Positive	Increase value	値を増やす
+V Negative	Decrease value	値を減らす
+CmdFilter	Filter/Search	絞り込み・検索
+Submit	Submit text	入力した文字を決定
+CmdHelp	Help	ヘルプ
+CmdOptions	View options	設定を開く
+Toggle	Toggle	切り替え
+GamepadAlt	Gamepad Alt	ゲームパッドの Alt
+Take All	Take all	すべて取る
+Take Auto	Autoget	自動で拾う
+Store Items	Store items	アイテムをしまう
+@Adventuring	Adventuring	冒険
+CmdUse	Use	使う
+CmdTalk	Talk	話す
+CmdLook	Look	見る
+LookDirection	Look in a direction	方向を選んで見る
+CmdGet	Get	拾う
+CmdMoveToPointOfInterest	Move to point of interest	注目地点へ移動
+CmdMoveToEdge	Move to edge of zone	区域の端へ移動
+CmdGetFrom	Interact nearby	近くのものに触れる
+CmdOpen	Open	開ける
+CmdFire	Fire missile weapon	射撃武器を撃つ
+CmdReload	Reload missile weapon	射撃武器を装填する
+CmdReplaceCell	Replace energy cell	エネルギーセルを交換する
+CmdThrow	Throw	投げる
+CmdTarget	Choose target	目標を選ぶ
+CmdAttackNearest	Melee attack nearest enemy	最も近い敵を近接攻撃
+CmdWait	Wait / Pat at flames	待つ・炎をはたく
+CmdWait20	Wait 20 turns	20ターン待つ
+CmdWait100	Wait 100 turns	100ターン待つ
+CmdWaitN	Wait a number of turns	指定したターン数だけ待つ
+CmdWaitUntilHealed	Rest until healed	回復するまで休む
+CmdWaitUntilPartyHealed	Rest until party is healed	仲間が回復するまで休む
+CmdWaitUntilMorning	Rest until morning	朝まで休む
+CmdWaitMenu	Bring up wait menu	待機メニューを開く
+CmdMoveMenu	Bring up move menu	移動メニューを開く
+CmdAutoExplore	Autoexplore	自動探索
+CmdWalk	Walk in a direction	方向を選んで歩き続ける
+CmdAutoAttack	Autoattack in melee	自動で近接攻撃
+CmdCompanions	Interact with companions	仲間に指示や働きかけをする
+CmdStartTrade	Start trade from conversation	会話から取引を始める
+Highlight	Bring up overlay / tooltip	重ね表示・説明を出す
+LookDirection/up	Look north	北を見る
+LookDirection/down	Look south	南を見る
+LookDirection/left	Look west	西を見る
+LookDirection/right	Look east	東を見る
+Navigate Vertical	Move north / south (navigate menus up / down in Legacy UI)	北・南へ移動（旧画面ではメニューの上下）
+Navigate Horizontal	Move west / east (navigate menus left / right in Legacy UI)	西・東へ移動（旧画面ではメニューの左右）
+@Advanced Adventuring	Advanced Adventuring	冒険（上級）
+CmdMoveFarNW	Move to northwestern corner	北西の角へ移動
+CmdMoveFarN	Move to northern edge	北の端へ移動
+CmdMoveFarNE	Move to northeastern corner	北東の角へ移動
+CmdMoveFarW	Move to western edge	西の端へ移動
+CmdMoveFarE	Move to eastern edge	東の端へ移動
+CmdMoveFarSW	Move to southwestern corner	南西の角へ移動
+CmdMoveFarS	Move to southern edge	南の端へ移動
+CmdMoveFarSE	Move to southeastern corner	南東の角へ移動
+CmdMoveCenter	Move to center	中央へ移動
+CmdWhereAmI	Highlight your location on the map	地図で現在地を強調する
+@Targeting	Targeting	狙い
+CmdMissileWeaponMenu	Open missile weapon menu	射撃武器のメニューを開く
+CmdTargetSelf	Target self	自分を狙う
+CmdMarkTarget	Mark target	目標に印を付ける
+CmdLockUnlock	Toggle target lock	目標の固定を切り替える
+CmdAltFire1	Alternate missile fire 1	特殊射撃1
+CmdAltFire2	Alternate missile fire 2	特殊射撃2
+CmdAltFire3	Alternate missile fire 3	特殊射撃3
+CmdAltFire4	Alternate missile fire 4	特殊射撃4
+CmdAltFire5	Alternate missile fire 5	特殊射撃5
+@Ability Bar	Ability Bar	アビリティバー
+CmdAbility1	Use ability 1	アビリティ1を使う
+CmdAbility2	Use ability 2	アビリティ2を使う
+CmdAbility3	Use ability 3	アビリティ3を使う
+CmdAbility4	Use ability 4	アビリティ4を使う
+CmdAbility5	Use ability 5	アビリティ5を使う
+CmdAbility6	Use ability 6	アビリティ6を使う
+CmdAbility7	Use ability 7	アビリティ7を使う
+CmdAbility8	Use ability 8	アビリティ8を使う
+CmdAbility9	Use ability 9	アビリティ9を使う
+CmdAbility10	Use ability 10	アビリティ10を使う
+CmdAbilityBar1	Switch to ability bar 1	アビリティバー1に切り替え
+CmdAbilityBar2	Switch to ability bar 2	アビリティバー2に切り替え
+CmdAbilityBar3	Switch to ability bar 3	アビリティバー3に切り替え
+CmdAbilityBar4	Switch to ability bar 4	アビリティバー4に切り替え
+CmdAbilityBar5	Switch to ability bar 5	アビリティバー5に切り替え
+Ability Page Up	Ability bar page up	アビリティバーの前のページ
+Ability Page Down	Ability bar page down	アビリティバーの次のページ
+Next Ability	Next ability	次のアビリティ
+Previous Ability	Previous ability	前のアビリティ
+Use Ability	Use selected ability	選んだアビリティを使う
+@Shortcuts to Character Sheet	Shortcuts to Character Sheet	キャラクター画面を直接開く
+CmdAbilities	Open abilities	アビリティを開く
+CmdInventory	Open inventory	持ち物を開く
+CmdEquipment	Open equipment	装備を開く
+CmdSkillsPowers	Open skills	スキルを開く
+CmdCharacter	Open attributes	能力値を開く
+CmdQuests	Open quests	クエストを開く
+CmdFactions	Open reputation	評判を開く
+CmdTinkering	Open tinkering	工作を開く
+CmdJournal	Open journal	日誌を開く
+CmdActiveEffects	Open status effects	状態の一覧を開く
+CmdLastStatusPage	Open most recent page on character sheet	最後に見たキャラクター画面を開く
+CmdMessageHistory	Show message history	メッセージの履歴を見る
+@Character Sheet	Character Sheet	キャラクター画面
+InventoryQuickDrop	Inventory: drop item	持ち物: アイテムを捨てる
+InventoryQuickEat	Inventory: eat item	持ち物: アイテムを食べる
+InventoryQuickDrink	Inventory: drink from container	持ち物: 容器から飲む
+InventoryQuickApply	Inventory: apply item	持ち物: アイテムを使う
+CmdStatusBuyMutation	Attributes screen: buy new mutation	能力値: 新しい突然変異を買う
+CmdStatusShowEffects	Attributes screen: show status effects	能力値: 状態の一覧を見る
+CmdEquipmentToggleSet	Equipment: toggle in/out of active equipment set	装備: 使用中の装備セットに入れる・外す
+CmdEquipmentNewSet	Equipment: create new equipment set	装備: 新しい装備セットを作る
+@Trade	Trade	取引
+CmdTradeAdd	Add one of an item	アイテムを1つ加える
+CmdTradeRemove	Remove one of an item	アイテムを1つ外す
+CmdTradeAllItems	Add / remove a whole stack of items	アイテムをまとめて加える・外す
+CmdTradeToggleAll	Add / remove whole inventory	持ち物をすべて加える・外す
+CmdTradeOffer	Offer	取引を申し出る
+CmdVendorActions	Interact with item	アイテムを操作する
+CmdVendorLook	Look at item	アイテムを見る
+CmdVendorRead	Read a book	本を読む
+CmdVendorRepair	Ask vendor to repair	商人に修理を頼む
+CmdVendorRecharge	Ask vendor to recharge	商人に充電を頼む
+CmdVendorExamine	Ask vendor to identify	商人に鑑定を頼む
+@Character Creation	Character Creation	キャラクター作成
+CmdChargenRandom	Make a random selection	ランダムに選ぶ
+CmdChargenReset	Reset selections	選択を元に戻す
+CmdChargenItemOptions	Choose option for selected item	選んだ項目の内容を変える
+CmdChargenMutationVariant	Choose a mutation variant	突然変異の種類を選ぶ
+CmdDebugQuickstart	Quickstart (requires debug option enabled)	すぐに始める（デバッグ設定が必要）
+@UI	UI	画面表示
+CmdZoomIn	Zoom in	拡大
+CmdZoomOut	Zoom out	縮小
+CmdShowSidebar	Toggle sidebar	サイドバーの表示を切り替える
+CmdShowSidebarMessages	Cycle sidebar mode	サイドバーの種類を切り替える
+CmdToggleMessageVerbosity	Toggle terse messages	簡潔なメッセージを切り替える
+@System	System	システム
+CmdQuit	Quit	終了
+CmdLoad	Load game	ゲームを読み込む
+CmdSave	Save game	ゲームを保存する
+CmdSystemMenu	System menu	システムメニュー
+@Mouse-specific	Mouse-specific	マウス専用
+AdventureMouseContextAction	Mouse smart use	マウス: 状況に合わせて使う
+AdventureMouseInteract	Mouse interact	マウス: 触れる
+AdventureMouseInteractAll	Mouse interact All	マウス: すべてに触れる
+AdventureMouseLook	Mouse look	マウス: 見る
+AdventureMouseQuickLook	Mouse quick look	マウス: すばやく見る
+AdventureMouseForceAttack	Mouse force attack	マウス: 強制攻撃
+AdventureMouseForceMove	Mouse force move	マウス: 強制移動
+AdventureNavMouseLeftClick	Mouse target left click	マウス: 狙うときの左クリック
+AdventureNavMouseRightClick	Mouse targeting right click	マウス: 狙うときの右クリック
+@Debug	Debug	デバッグ
+CmdShowReachability	Show reachability map	到達できる範囲を表示
+CmdShowFPS	Show FPS	FPS を表示
+CmdToggleAnimation	Toggle animation	アニメーションを切り替える
+CmdShowBrainlog	Show brainlog	思考ログを表示
+CmdWish	Wish	ウィッシュ
+CmdWishMenu	Wish Menu	ウィッシュメニュー
+CmdXP	Gain 250,000 XP	経験値を250,000得る
+CmdExplore	Reveal the whole map	地図をすべて明かす
+CmdNoclipD	Noclip down	壁を無視して下へ
+CmdNoclipU	Noclip up	壁を無視して上へ
+CmdDismemberLimb	Dismember limb	手足を切断する
+CmdRegenerateLimb	Regenerate limb	手足を再生する
