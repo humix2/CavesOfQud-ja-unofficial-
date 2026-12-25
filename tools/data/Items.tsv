@@ -1467,7 +1467,7 @@ Your chance of becoming lost in ruins is reduced by 30%.\nYour chance of becomin
 +6 heat resistance\n+6 cold resistance\n+6 electrical resistance\n+6 acid resistance	熱耐性+6\n冷気耐性+6\n電撃耐性+6\n酸耐性+6
 Your throw range is increased by 2.\nWhen you throw something at a target inside your throw range, your throwing accuracy is 100%.	投げられる距離が2伸びる。\n投げられる距離の中の目標に物を投げると、命中率が100%になる。
 Activated. Cooldown 100.\nYou gain +40 quickness for 10 rounds, then you become sluggish for 10 rounds (-10 quickness).	発動型。クールダウン100。\n10ラウンドのあいだクイックネス+40を得て、そのあと10ラウンド鈍くなる（クイックネス-10）。
-+10% to natural healing rate during the day.\nOnce per night, you can Prowl, gaining +6 agility and +10 movespeed for 100 rounds.	昼のあいだ自然回復の速さ+10%。\n夜に一度「徘徊」でき、100ラウンドのあいだ敏捷+6、移動速度+10を得る。
++10% to natural healing rate during the day.\nOnce per night, you can Prowl, gaining +6 agility and +10 movespeed for 100 rounds.	昼のあいだ自然回復の速さ+10%。\n夜に一度「忍び歩き」でき、100ラウンドのあいだ敏捷+6、移動速度+10を得る。
 Reduces the action cost of applying injectors by 80%.\nCan be loaded with up to 8 injectors, which the medassist module AI will automatically apply when appropriate (at its own discretion) for no action cost.	注射器を使う行動コストが80%減る。\n注射器を8本まで装填でき、医療補助モジュールのAIが、ふさわしいときに（自分の判断で）行動コストなしで自動で使う。
 Provides 20 units of compute power on the local lattice.\n+2 Intelligence if implanted in a head.	周囲の格子に計算力を20単位提供する。\n頭に埋め込むと知力+2。
 +9 heat resistance\n+9 cold resistance\n+9 electrical resistance\n+9 acid resistance	熱耐性+9\n冷気耐性+9\n電撃耐性+9\n酸耐性+9

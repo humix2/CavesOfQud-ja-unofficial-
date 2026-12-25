@@ -30,7 +30,7 @@ namespace QudJPLang
         private static readonly Dictionary<string, string> Liquids = new Dictionary<string, string>(StringComparer.Ordinal)
         {
             { "acid", "酸" }, { "algae", "藻" }, { "asphalt", "アスファルト" }, { "blood", "血" }, { "brainbrine", "脳髄汁" },
-            { "cider", "サイダー" }, { "cloning", "クローン薬液" }, { "convalessence", "コンバレセンス" }, { "gel", "ゲル" },
+            { "cider", "サイダー" }, { "cloning", "クローン薬液" }, { "convalessence", "コンヴァレッセンス" }, { "gel", "ゲル" },
             { "goo", "緑の粘液" }, { "honey", "ハチミツ" }, { "ink", "インク" }, { "lava", "溶岩" },
             { "neutronflux", "中性子フラックス" }, { "oil", "油" }, { "ooze", "黒い粘液" }, { "proteangunk", "原始スープ" },
             { "putrid", "腐敗液" }, { "salt", "塩" }, { "sap", "樹液" }, { "slime", "スライム" }, { "sludge", "茶色いヘドロ" },

@@ -76,6 +76,8 @@
 ^You gain (?:\{\{\w+\|)?(\d+)(?:\}\})? XP[!.]$	経験値を{0}獲得した！
 ^Cooldown reduced by (\d+%?) due to high Willpower\.$	意志力が高いため、クールダウンが{0}短縮されている。
 ^Cooldown increased by (\d+%?) due to low Willpower\.$	意志力が低いため、クールダウンが{0}延長されている。
+^Cooldown reduced by (\d+%?) due to (.+?が[高低]い)\.$	{1}ため、クールダウンが{0}短縮されている。
+^Cooldown increased by (\d+%?) due to (.+?が[高低]い)\.$	{1}ため、クールダウンが{0}延長されている。
 ^Cooldown reduced by (\d+%?) due to (.+?)\.$	{1}により、クールダウンが{0}短縮されている。
 ^Cooldown increased by (\d+%?) due to (.+?)\.$	{1}により、クールダウンが{0}延長されている。
 ^Cooldown is not affected by Willpower\.$	クールダウンは意志力の影響を受けない。

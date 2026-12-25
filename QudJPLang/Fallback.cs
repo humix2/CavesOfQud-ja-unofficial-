@@ -390,6 +390,42 @@ namespace QudJPLang
             }
         }
 
+        // 複数行をまとめて {{R|…}} で囲んだ文は、行に分けると「{{R|1行目」「最後の行}}」のように色指定が途中で切れる。
+        // 切れた色指定を外して訳し、付け直す（変異を選べない理由など）。1行だけの {{R|…}} もここで中身を引く。訳せなければ null
+        private static string TranslateOpenColor(string line)
+        {
+            int opens = 0;
+            int closes = 0;
+            for (int i = 0; i + 1 < line.Length; i++)
+            {
+                if (line[i] == '{' && line[i + 1] == '{') { opens++; i++; }
+                else if (line[i] == '}' && line[i + 1] == '}') { closes++; i++; }
+            }
+            int start = 0;
+            int end = line.Length;
+            if (opens >= closes && line.StartsWith("{{", StringComparison.Ordinal))
+            {
+                int bar = line.IndexOf('|');
+                if (bar < 3 || bar > 16)
+                {
+                    return null;
+                }
+                start = bar + 1;
+            }
+            if (closes >= opens && closes > 0 && line.EndsWith("}}", StringComparison.Ordinal))
+            {
+                end -= 2;
+            }
+            // 囲みが1組で、全体を囲むか、片方だけのものに限る
+            if (opens > 1 || closes > 1 || start == 0 && end == line.Length || end <= start || opens == closes && (start == 0 || end == line.Length))
+            {
+                return null;
+            }
+            string inner = line.Substring(start, end - start);
+            string ja = TranslateLine(inner);
+            return ReferenceEquals(ja, inner) || ja == inner ? null : line.Substring(0, start) + ja + line.Substring(end);
+        }
+
         // 1行を訳す。訳せなければ同じ参照を返す
         private static string TranslateLine(string line)
         {
@@ -448,6 +484,10 @@ namespace QudJPLang
                         result = r;
                     }
                 }
+            }
+            if (result == null)
+            {
+                result = TranslateOpenColor(line);
             }
             string site = SiteNames.Fix(result ?? line);
             if (site != (result ?? line))
@@ -1001,7 +1041,7 @@ namespace QudJPLang
         {
             { "water", "水" }, { "fresh water", "真水" }, { "salt", "塩" }, { "acid", "酸" }, { "algae", "藻" },
             { "asphalt", "アスファルト" }, { "blood", "血" }, { "brain brine", "脳髄汁" }, { "cider", "サイダー" },
-            { "cloning draught", "クローン薬液" }, { "convalessence", "コンバレセンス" }, { "gel", "ゲル" },
+            { "cloning draught", "クローン薬液" }, { "convalessence", "コンヴァレッセンス" }, { "gel", "ゲル" },
             { "green goo", "緑の粘液" }, { "honey", "ハチミツ" }, { "ink", "インク" }, { "lava", "溶岩" },
             { "neutron flux", "中性子フラックス" }, { "oil", "油" }, { "black ooze", "黒い粘液" },
             { "primordial soup", "原始スープ" }, { "putrescence", "腐敗液" }, { "sap", "樹液" }, { "slime", "スライム" },
@@ -1012,7 +1052,7 @@ namespace QudJPLang
         private static readonly Dictionary<string, string> LiquidAdjectives = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
         {
             { "acidic", "酸" }, { "algal", "藻" }, { "tarry", "タール" }, { "bloody", "血" }, { "nervous", "脳髄汁" },
-            { "spiced", "サイダー" }, { "homogenized", "クローン薬液" }, { "luminous", "コンバレセンス" }, { "unctuous", "ゲル" },
+            { "spiced", "サイダー" }, { "homogenized", "クローン薬液" }, { "luminous", "コンヴァレッセンス" }, { "unctuous", "ゲル" },
             { "gooey", "粘液" }, { "honeyed", "ハチミツ" }, { "inky", "インク" }, { "magmatic", "溶岩" },
             { "neutronic", "中性子" }, { "oily", "油" }, { "oozing", "黒い粘液" }, { "soupy", "原始スープ" },
             { "putrid", "腐敗液" }, { "salty", "塩" }, { "brackish", "塩" }, { "sugary", "樹液" }, { "slimy", "スライム" },

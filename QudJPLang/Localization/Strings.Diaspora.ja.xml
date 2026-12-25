@@ -36,7 +36,7 @@
   <string Context="genotype.Mutated Ape.extrainfo" ID="+15 hitpoints" Value="HP +15" />
   <string Context="genotype.Mutated Bear.extrainfo" ID="Species trait: Broad Paws rank 2 with fast progression." Value="種族特性: 幅広の前足（ランク2、成長速い）" />
   <string Context="genotype.Mutated Bear.extrainfo" ID="Species trait: Muzzle rank 2 with medium progression." Value="種族特性: 鼻づら（ランク2、成長普通）" />
-  <string Context="genotype.Mutated Bear.extrainfo" ID="Species traits: Tail, Night Vision, and Thick Fur." Value="種族特性: 尾、暗視、密毛" />
+  <string Context="genotype.Mutated Bear.extrainfo" ID="Species traits: Tail, Night Vision, and Thick Fur." Value="種族特性: 尾、暗視、厚い毛皮" />
   <string Context="genotype.Mutated Bear.extrainfo" ID="6 mutation points" Value="突然変異ポイント 6" />
   <string Context="genotype.Mutated Bear.extrainfo" ID="+2 Strength" Value="筋力 +2" />
   <string Context="genotype.Mutated Bear.extrainfo" ID="+1 Toughness" Value="頑健 +1" />
@@ -60,13 +60,13 @@
   <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Claws rank 2 with fast progression." Value="種族特性: 爪（ランク2、成長速い）" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Muzzle with fast progression." Value="種族特性: 鼻づら（成長速い）" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Species trait: Tail rank 2 with fast progression." Value="種族特性: 尾（ランク2、成長速い）" />
-  <string Context="genotype.Mutated Cat.extrainfo" ID="Species traits: Night Vision, Thick Fur, and Carnivorous." Value="種族特性: 暗視、密毛、肉食" />
+  <string Context="genotype.Mutated Cat.extrainfo" ID="Species traits: Night Vision, Thick Fur, and Carnivorous." Value="種族特性: 暗視、厚い毛皮、肉食" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="8 mutation points" Value="突然変異ポイント 8" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="+2 Agility" Value="敏捷 +2" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Agility-tilted attribute progression." Value="敏捷寄りの能力値の成長" />
   <string Context="genotype.Mutated Cat.extrainfo" ID="Can pounce over creatures and attack on landing." Value="クリーチャーを跳び越えて飛びかかり、着地と同時に攻撃できる" />
   <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Tail rank 3 with fast progression." Value="種族特性: 尾（ランク3、成長速い）" />
-  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Sticky Tongue with medium progression." Value="種族特性: 粘着舌（成長普通）" />
+  <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Sticky Tongue with medium progression." Value="種族特性: ねばつく舌（成長普通）" />
   <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Rostrum with medium progression." Value="種族特性: 吻（成長普通）" />
   <string Context="genotype.Mutated Chameleon.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
   <string Context="genotype.Mutated Chameleon.extrainfo" ID="8 mutation points" Value="突然変異ポイント 8" />
@@ -81,7 +81,7 @@
   <string Context="genotype.Mutated Crab.extrainfo" ID="Can rifle through trash for a chance at a random item." Value="ごみをあさって、ランダムなアイテムを見つけられることがある" />
   <string Context="genotype.Mutated Dog.extrainfo" ID="Species trait: Muzzle rank 2 with fast progression." Value="種族特性: 鼻づら（ランク2、成長速い）" />
   <string Context="genotype.Mutated Dog.extrainfo" ID="Species trait: Tail rank 2 with fast progression." Value="種族特性: 尾（ランク2、成長速い）" />
-  <string Context="genotype.Mutated Dog.extrainfo" ID="Species traits: Night Vision and Thick Fur." Value="種族特性: 暗視、密毛" />
+  <string Context="genotype.Mutated Dog.extrainfo" ID="Species traits: Night Vision and Thick Fur." Value="種族特性: 暗視、厚い毛皮" />
   <string Context="genotype.Mutated Dog.extrainfo" ID="10 mutation points" Value="突然変異ポイント 10" />
   <string Context="genotype.Mutated Dog.extrainfo" ID="+1 Agility" Value="敏捷 +1" />
   <string Context="genotype.Mutated Dog.extrainfo" ID="Balanced attribute progression." Value="バランスの取れた能力値の成長" />
@@ -96,7 +96,7 @@
   <string Context="genotype.Mutated Equine.extrainfo" ID="Can deliver a powerful kick." Value="強烈な蹴りを放てる" />
   <string Context="genotype.Mutated Equine.extrainfo" ID="Can shove enemies aside while sprinting." Value="全力疾走中に敵を押しのけられる" />
   <string Context="genotype.Mutated Equine.extrainfo" ID="+20 move speed" Value="移動速度 +20" />
-  <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Sticky Tongue rank 4 with fast progression." Value="種族特性: 粘着舌（ランク4、成長速い）" />
+  <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Sticky Tongue rank 4 with fast progression." Value="種族特性: ねばつく舌（ランク4、成長速い）" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Snout with medium progression." Value="種族特性: 鼻先（成長普通）" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Species trait: Night Vision." Value="種族特性: 暗視" />
   <string Context="genotype.Mutated Frog.extrainfo" ID="Species defect: Amphibious." Value="種族の欠点: 両生" />

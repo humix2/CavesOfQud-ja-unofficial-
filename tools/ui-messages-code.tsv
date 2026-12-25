@@ -331,3 +331,30 @@
 ^You were slammed into a (?:\{\{\S+\|)?walls?(?:\}\})? by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}によって壁に叩きつけられた。
 ^You were slammed into (.+?) walls by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}の{2}で{0}枚の壁に叩きつけられた。
 ^You were slammed into (.+?) walls by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{1}によって{0}枚の壁に叩きつけられた。
+
+# アビリティの説明に付く増減（StatCollector.cs）。「〇〇 increased by N due to 理由.」
+^(?![+-] )(?!.* (?:is|are) (?:increased|reduced) by)(.+?) increased by (\d+(?:-\d+)?%?) due to (.+?が[高低]い)\.$	{2}ため、{0}が{1}増えている。
+^(?![+-] )(?!.* (?:is|are) (?:increased|reduced) by)(.+?) reduced by (\d+(?:-\d+)?%?) due to (.+?が[高低]い)\.$	{2}ため、{0}が{1}減っている。
+^(?![+-] )(?!.* (?:is|are) (?:increased|reduced) by)(.+?) increased by (\d+(?:-\d+)?%?) due to (.+?)\.$	{2}により、{0}が{1}増えている。
+^(?![+-] )(?!.* (?:is|are) (?:increased|reduced) by)(.+?) reduced by (\d+(?:-\d+)?%?) due to (.+?)\.$	{2}により、{0}が{1}減っている。
+^Cooldown cannot be reduced below (\d+) rounds\.$	クールダウンは{0}ラウンドより短くできない。
+
+# 変異を選べない理由・状態の説明など
+^Must have at least (\d+) Floating Nearby slots\.$	「近くに浮遊」の装備枠が{0}つ以上必要。
+^([^\x00-\x7F].*?) is invalid\.$	{0}は選べない。
+^Has been latched onto by (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}に食らいつかれている。
+^-1 to every attribute per turn \(current: (-?\d+)\)\.$	毎ターン、すべての能力値 -1（現在: {0}）。
+^Unable to progress until all hearts have stopped \(current:\s?(\d+)\)\.$	すべての心臓が止まるまで進行しない（現在: {0}）。
+^Enter a new name for (.+?)\.$	{0}の新しい名前を入力してください。
+^A \{\{W\|ribbon of electricity\}\} leaps from (?:(?:[Tt]he|[Aa]n?|[Ss]ome) )?(.+?) into the air\.$	{0}から{{W|電気の帯}}が宙へ走った。
+^A \{\{W\|ribbon of electricity\}\} leaps from (?:(?:[Tt]he|[Aa]n?|[Ss]ome) )?(.+?) to (?:(?:[Tt]he|[Aa]n?|[Ss]ome) )?(.+?)\.$	{0}から{1}へ{{W|電気の帯}}が走った。
+^この祠には、古のスルタンReshephの生涯における重要な出来事が描かれている:$	この祠には、古のスルタン、レシェフの生涯における重要な出来事が描かれている:
+^この祠には、古のスルタン([A-Za-z].*?)の生涯における重要な出来事が描かれている:$	この祠には、古のスルタン{0}の生涯における重要な出来事が描かれている:
+^Difficulty (\d+) (.+?) save each turn to recover\.$	毎ターン、{1}のセーブ（難易度{0}）に成功すると回復する。
+^\{\{C\|Rejuvenation status: \}\}(.+)$	{{C|回復の状態: }}{0}
+^\{\{C\|Limb regeneration status: \}\}(.+)$	{{C|部位の再生の状態: }}{0}
+^insufficient ([a-z][a-z '-]*)$	{0}が足りない
+^A normality lattice prevents you from altering spacetime in both your local region and the local region you're trying to interact with\. You can try to push through at some risk\. You estimate about a (\{\{\w+\|\d+%\}\})\w* chance of success\. Do you want to try\?$	正常性の格子に阻まれ、自分のいる領域でも、働きかけようとしている領域でも、時空を変えられません。危険を冒せば、押し破れるかもしれません。成功の見込みはおよそ{0}です。試しますか？
+^A normality lattice prevents you from altering spacetime in both your local region and the local region you're trying to interact with\. You can try to push through at some risk\. You estimate less than a (\{\{\w+\|\d+%\}\})\w* chance of success\. Do you want to try\?$	正常性の格子に阻まれ、自分のいる領域でも、働きかけようとしている領域でも、時空を変えられません。危険を冒せば、押し破れるかもしれません。成功の見込みは{0}未満です。試しますか？
+^A normality lattice prevents you from altering spacetime in (?:the|that) local region\. You can try to push through at some risk\. You estimate about a (\{\{\w+\|\d+%\}\})\w* chance of success\. Do you want to try\?$	正常性の格子に阻まれ、この領域の時空を変えられません。危険を冒せば、押し破れるかもしれません。成功の見込みはおよそ{0}です。試しますか？
+^A normality lattice prevents you from altering spacetime in (?:the|that) local region\. You can try to push through at some risk\. You estimate less than a (\{\{\w+\|\d+%\}\})\w* chance of success\. Do you want to try\?$	正常性の格子に阻まれ、この領域の時空を変えられません。危険を冒せば、押し破れるかもしれません。成功の見込みは{0}未満です。試しますか？

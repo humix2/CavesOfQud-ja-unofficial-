@@ -64,6 +64,9 @@ namespace QudJPLang
         // 「redEkad」「3rdEkad」
         private static readonly Regex Head = new Regex(@"(?<![A-Za-z0-9])(?:([a-z]+)|(-?\d+)(?:st|nd|rd|th))(?=[A-Z][a-z])", RegexOptions.CultureInvariant);
 
+        // 「レシェフの祠、最後のスルタン」。英語は「shrine to 名前, 称号」の順でつなぐので（SultanShrine.cs）、称号を前に出す
+        private static readonly Regex Shrine = new Regex(@"^([^、。\n]+)の祠、([^、。\n]+)$|(レシェフ)の祠、(最後のスルタン)", RegexOptions.CultureInvariant);
+
         internal static string Fix(string text)
         {
             if (string.IsNullOrEmpty(text))
@@ -73,6 +76,10 @@ namespace QudJPLang
             if (text.IndexOf('の') >= 0)
             {
                 text = Tail.Replace(text, m => Word(m, Kinds));
+                if (text.IndexOf("の祠、", StringComparison.Ordinal) >= 0)
+                {
+                    text = Shrine.Replace(text, m => m.Groups[3].Success ? "最後のスルタン、レシェフの祠" : m.Groups[2].Value + "、" + m.Groups[1].Value + "の祠");
+                }
             }
             return Head.Replace(text, m => Word(m, Colors));
         }

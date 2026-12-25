@@ -1,0 +1,118 @@
+# コードに直に書かれ、多言語対応を通らずに出る文（12-26 にコード全体から洗い出した分）。英語<TAB>訳。複数行の文は1行ずつ
+Must have at least one arm.	腕が1本以上必要。
+Must have at least one body.	胴体が1つ以上必要。
+Must have at least one face.	顔が1つ以上必要。
+Must have at least one head.	頭が1つ以上必要。
+Must have at least one hand or foot.	手か足が1つ以上必要。
+Must have at least one pair of feet.	足が1組以上必要。
+Must have legs or feet.	脚か足が必要。
+Must have Tail rank 2.	「尾」のランク2が必要。
+Must have a Floating Nearby slot.	「近くに浮遊」の装備枠が必要。
+quadruped body	四足の体
+springing effect	ばねの効果
+compute power	演算能力
+wings	翼
+Move speed multiplier	移動速度の倍率
+Move speed bonus	移動速度ボーナス
+Quickness bonus	クイックネスボーナス
+Agility bonus	敏捷ボーナス
+Penetration bonus	貫通ボーナス
+To-hit penalty	命中ペナルティ
+To-hit bonus	命中ボーナス
+DV bonus	DVボーナス
+Radius	半径
+Squares of stasis field	停滞場のマス数
+Knockdown save	転倒のセーブ
+Improved Agressive Stance	攻めの構え・改
+A giant centipede crawls out of the nest.	巣から巨大ムカデが這い出してきた。
+The nest collapses.	巣が崩れ落ちた。
+Attack in what direction?	どの方向を攻撃しますか？
+Move in what direction?	どの方向へ移動しますか？
+Extend your tongue where?	どこへ舌を伸ばしますか？
+It is already daytime.	もう昼だ。
+Can carry more.	より多くの物を運べる。
+Can only use most equipment if it is gigantic.	ほとんどの装備は、巨大なものしか使えない。
+Cannot enter small spaces.	狭い場所には入れない。
+Heavier.	体が重くなる。
+You are unusually large.	並外れて体が大きい。
+Can use Burrowing Claws at rank 5-6. If you already have Burrowing Claws, it's enhanced by 3-4 ranks.	「掘削爪」をランク5～6で使える。すでに「掘削爪」を持っていれば、ランクが3～4上がる。
+Whenever you identify an artifact, you gain +6 AV for 50 turns.	アーティファクトを鑑定するたび、50ターンのあいだ AV +6。
+Can use Psychometry at level 4-5.	「サイコメトリー」をランク4～5で使える。
+Whenever you take damage, there's a 12-15% chance you teleport all creatures surrounding you.	ダメージを受けるたび、12～15%の確率で、周りのクリーチャーをすべて転送する。
+Can use Sticky Tongue at rank 4-5.	「ねばつく舌」をランク4～5で使える。
+Whenever you jump, you beguile a creature as per Beguiling at rank 7-8 for the duration of this effect.	跳躍するたび、この効果が続くあいだ、ランク7～8の「魅惑」と同じようにクリーチャーを魅惑する。
+Confuses nearby hostile creatures per Confusion 7.	近くの敵対的なクリーチャーを、ランク7の「混乱」と同じように混乱させる。
+Choose a piece of furniture or other viable object to animate.	命を吹き込む家具などを選んでください。
+Dies when any attribute reaches zero.	いずれかの能力値が0になると死ぬ。
+Electrical damage has a percentage chance to cause recovery equal to the damage taken.	電撃のダメージを受けると、そのダメージと同じ値（%）の確率で回復する。
+Will become ill upon recovery for 5 turns per attribute penalty point.	回復すると、能力値の減少1につき5ターンのあいだ体調不良になる。
+Do you still wish to try to load this save?	それでもこのセーブを読み込みますか？
+Do you want to do so now?	今すぐ再起動しますか？
+An error occurred while posting to the leaderbaord, would you like to try again?	ランキングへの送信中にエラーが発生しました。もう一度試しますか？
+Enter a name for this location.	この場所の名前を入力してください。
+Gain a level as this creature to wake pleasantly.	このクリーチャーとしてレベルが上がると、心地よく目覚める。
+Die or abandon character to wake fitfully.	死ぬか、キャラクターを放棄すると、うなされて目覚める。
+It tastes salty. Your mind starts to swim.	塩辛い。頭がくらくらしてきた。
+Molting beams of prismatic light.	虹色の光線を脱ぎ落としている。
+True kin cannot digest this meal.	トゥルーキンはこの料理を消化できない。
+Only true kin can digest this meal.	この料理を消化できるのはトゥルーキンだけだ。
+Mutants cannot digest this meal.	ミュータントはこの料理を消化できない。
+Only mutants can digest this meal.	この料理を消化できるのはミュータントだけだ。
+Please supply a replacement.	代わりのものを用意してください。
+Please uninstall an implant or upgrade your license.	インプラントを取り外すか、ライセンスを更新してください。
+Please uninstall existing implant.	今あるインプラントを取り外してください。
+Your cybernetic implant was successfully uninstalled.	サイバネティクスの取り外しに成功しました。
+Congratulations! Your cybernetic implant was successfully uninstalled.	おめでとうございます！ サイバネティクスの取り外しに成功しました。
+Rejuvenates health and regenerates lost body parts.	体力を回復し、失った体の部位を再生する。
+Must be filled with at least 100 drams of a liquid mixture that's at least 2/3rds convalessence to be fully functional.	完全に機能させるには、コンヴァレッセンスを3分の2以上含む液体を、100ドラム以上満たす必要がある。
+Spacetime gurgles in the local region.	周囲の時空がごぼごぼと音を立てた。
+Spray fire: This item can be fired while adjacent to multiple enemies without risk of the shot going wild.	掃射: 複数の敵に隣接していても、弾がそれる心配なく撃てる。
+The experience is fleeting.	その体験は、はかなく消えた。
+The following factions have agreed to provide sanctuary for the slynth.	次の勢力が、スリンスに避難先を提供することに同意した。
+The reputations of your former life are a mere memory and no longer relevant.	前の人生での評判は、ただの記憶にすぎず、もう意味を持たない。
+Whenever you would have taken cold damage, you heal for 0.	冷気のダメージを受けるはずのとき、代わりに0回復する。
+You already know this recipe.	この設計図はすでに知っている。
+You are a wall-dwelling creature and may only move onto walls.	あなたは壁に棲む生き物なので、壁の上にしか移動できない。
+You are an aquatic creature and may not move onto land!	あなたは水に棲む生き物なので、陸には上がれない！
+You are not a mobile creature.	あなたは移動できない生き物だ。
+You can only prowl at night.	忍び歩きは夜にしかできない。
+You've already prowled tonight.	今夜はもう忍び歩きをした。
+You gain +6 agility and +10 movespeed for 100 turns. Can only be activated at night.	100ターンのあいだ、敏捷 +6、移動速度 +10。夜にしか使えない。
+You cooled into a block of shale.	あなたは冷えて頁岩の塊になった。
+You experienced a lack of existential support.	あなたは存在の支えを失った。
+You fell apart.	あなたはばらばらに崩れた。
+You were reduced to dust.	あなたは塵になった。
+Your mind winks out of existence.	あなたの精神は、ふっと消え失せた。
+You ate it!	食べた！
+You got it!	手に入れた！
+You had a dream, which was not all a dream. The bright sun was extinguish'd, and the stars did wander darkling in the eternal space.	夢を見た。だが、すべてが夢だったわけではない。明るい太陽は消え、星々は永遠の虚空を暗くさまよっていた。
+You have learned no recipes.	覚えたレシピはない。
+You have made no observations.	記録した見聞はない。
+You have no history. That's pretty weird to be honest.	あなたには歴史がない。正直、かなり変だ。
+You hear inaudible mumbling.	聞き取れないつぶやきが聞こえる。
+You sense a shadowy presence nearby.	近くに影のような気配を感じる。
+It's shadow you.	影のあなただ。
+You spot a {{w|dromad}} caravan.	{{w|ドロマド}}の隊商を見つけた。
+You taste life as it was distilled by the Eaters, Qud's primordial masons.	クッドの始まりの石工、喰らう者たちが蒸留した生命を味わった。
+You left the dance early!	踊りを途中で抜けてしまった！
+Your opponent perished!	相手が死んだ！
+No high scores!	記録はまだありません！
+# Resheph は載せない。文字列テーブルの同じ見出し（世界の歴史に使う名前）まで訳され、綴りで見分けるコードと合わなくなる
+Range	射程
+Difficulty	難易度
+Error: Condition inadequate for installation	エラー: 取り付けできる状態ではありません
+Insufficent license points to install:	ライセンスのポイントが足りず、取り付けできません:
+Cybernetics already present:	すでに取り付けてあるサイバネティクスです:
+.....Complete!	.....完了！
+Interfacing with nervous system...................	神経系に接続中...................
+{{K|tank not full}}	{{K|液体が足りない}}
+{{R|improper mixture}}	{{R|配合が合わない}}
+{{R|improper subject}}	{{R|対象が合わない}}
+{{K|unknown failure}}	{{K|原因不明の故障}}
+{{G|ready}}	{{G|準備完了}}
+If 1+ dram of cloning draught is present in the mixture, all lost body parts are regenerated over time and 1 dram of cloning draught is consumed. Excess cloning draught is not consumed.	液体にクローン薬液が1ドラム以上含まれていると、失った体の部位がすべて時間をかけて再生し、クローン薬液が1ドラム消費される。余ったクローン薬液は消費されない。
+Must be entered and waited inside for regeneration to take effect.	再生させるには、中に入って待つ必要がある。
+A giant beetle crawls out of the nest.	巣から巨大甲虫が這い出してきた。
+A mirror bug crawls out of the mirror.	鏡から鏡虫が這い出してきた。
+The mirror shatters.	鏡が砕け散った。
+Congratulations! Your cybernetic implant was successfully installed.	おめでとうございます！ サイバネティクスの取り付けに成功しました。

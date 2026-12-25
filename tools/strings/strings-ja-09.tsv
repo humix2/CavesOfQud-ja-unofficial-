@@ -94,7 +94,7 @@ Crystalform! Crystalform! On the =day= of =month=, in the year =year=, =subject.
 =subject.it.does:have= a 50% chance to Dismember or Slam =subject.their= opponent.	50% の確率で相手を切断するか叩きつける。
 Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's =tier.a.number=% chance =subject.it.does:teleport= to a random space on the map instead.	回避できるダメージを受けるたびに、=tier=% の確率で代わりにマップ上のランダムな場所へテレポートする。
 Whenever =subject.thisCreature= =subject.verb:take= avoidable damage, there's a 20-25% chance =subject.it.does:teleport= to a random space on the map instead.	回避できるダメージを受けるたびに、20～25% の確率で代わりにマップ上のランダムな場所へテレポートする。
-=subject.it.does:shoot= out up to three sticky tongues per Sticky Tongue at rank 10.	ランク10の粘着舌と同じように、粘つく舌を最大3本まで伸ばす。
+=subject.it.does:shoot= out up to three sticky tongues per Sticky Tongue at rank 10.	ランク10の「ねばつく舌」と同じように、舌を最大3本まで伸ばす。
 You contracted =object.name= on your =part.ordinalName=, endearing =subject.reflexive= to fungi across Qud.	=part.ordinalName=に=object.name=がうつり、クッド中の菌類に好かれるようになった。
 Bless the =day= of =month=, when =name= cemented a historic alliance with fungi by contracting =object.name= on =player.their= =part.ordinalName=!	=month=の=day=を祝福せよ。この日=name=は=part.ordinalName=に=object.name=を宿し、菌類と歴史的な同盟を結んだ！
 While traveling around =player.terrain.t=, =name= discovered =player.landmark.nearest=. There =player.subjective= befriended fungi and contracted =object.name= on =player.their= =part.ordinalName=.	=player.terrain.t=を旅する途中、=name=は=player.landmark.nearest=を見つけた。そこで菌類と親しくなり、=part.ordinalName=に=object.name=を宿した。
