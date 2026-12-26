@@ -306,7 +306,7 @@ PATTERNS = [
     (r"Your regenerative metabolism cures you of (.+?)\.", "再生する代謝が{0}を治した。"),
     (r"<S> cures you of a malady\.", "{0}が病を治した。"),
     (r"<S> cures you of (.+?)\.", "{0}が{1}を治した。"),
-    # ジャーナルの実績（JournalAPI.AddAccomplishment に生の英文で渡すもの）
+    # 日誌の実績（JournalAPI.AddAccomplishment に生の英文で渡すもの）
     (r"You slew <O> and watched their psyche radiate into nothingness\.",
      "{0}を倒し、その精神が虚無へと放射されていくのを見届けた。"),
     (r"You slew <O> and encoded their psyche's psionic bits on the holographic boundary of your own psyche\.",

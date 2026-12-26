@@ -13,7 +13,7 @@ namespace QudJPLang
     {
         private static readonly Dictionary<string, string> English = new Dictionary<string, string>(StringComparer.Ordinal)
         {
-            { "オボロクル", "Oboroqoru" }, { "ケレシュ", "Keresh" }, { "ニスロク", "Nisroch" }, { "ベル", "Bel" },
+            { "オボロコル", "Oboroqoru" }, { "オボロ" + "クル", "Oboroqoru" }, { "ケレシュ", "Keresh" }, { "ニスロク", "Nisroch" }, { "ベル", "Bel" },
             { "シェキーナ", "Shekhinah" }, { "ダゴン", "Dagon" }, { "カーサックス", "Carthax" }, { "レシェフ", "Resheph" },
             { "アゴルゴット", "Agolgot" }, { "ベトサイダ", "Bethsaida" }, { "レルマドン", "Rermadon" },
             { "シュグルイス", "Shug'ruith" }, { "カス", "Qas" }, { "コン", "Qon" },

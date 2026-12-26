@@ -53,6 +53,8 @@ namespace QudJPLang
 
         private static readonly Regex StatueText = new Regex(@"^This (statue|carving) worked from (marble|stone|wood) intricately depicts (?:an? |some |the )?(.+?):(?=\n|$)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
 
+        private const string DeathPilgrim = " and death pilgrim of the ";
+
         internal static string Name(string name)
         {
             if (string.IsNullOrEmpty(name))
@@ -69,6 +71,12 @@ namespace QudJPLang
             if (name.StartsWith("mural of ", StringComparison.Ordinal) && JapaneseWrap.HasJapanese(name))
             {
                 return name.Substring("mural of ".Length) + "の壁画";
+            }
+            // スルタンの墓の巡礼者（TombCultistTemplate.cs）
+            int pilgrim = name.IndexOf(DeathPilgrim, StringComparison.Ordinal);
+            if (pilgrim > 0)
+            {
+                return name.Substring(0, pilgrim) + "にして" + name.Substring(pilgrim + DeathPilgrim.Length) + "の死の巡礼者";
             }
             // タグの無い武器は「武器の名前 + turret」になる
             if (name.EndsWith(" turret", StringComparison.Ordinal) && JapaneseWrap.HasJapanese(name))
@@ -137,7 +145,7 @@ namespace QudJPLang
 
         private static string FixOldWords(string text)
         {
-            return text.Replace("イッサカリ", "イサカリ");
+            return text.Replace("イッサカリ", "イサカリ").Replace("イッサカル", "イサカリ").Replace("オボロ" + "クル", "オボロコル");
         }
 
         private static string Material(string word)

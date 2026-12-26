@@ -20,7 +20,7 @@
   <string ID="=subject.T= cannot be closed.">=subject.T=は閉じられない。</string>
   <string ID="=subject.Does:flip= polarity.">=subject.T=は極性を反転させた。</string>
   <string ID="=villagename=, goatfolk haunt">=villagename=、ゴートフォークの棲み処</string>
-  <string ID="the lair of Oboroqoru, Ape God">類人猿の神オボロコルの巣穴</string>
+  <string ID="the lair of Oboroqoru, Ape God">猿神オボロコルの巣穴</string>
   <string ID="=subject.Does:dig= a passage up.">=subject.T=は上へ通路を掘った。</string>
   <string ID="the cradle of {{M|Girsh Agolgot}}">{{M|ギルシュ・アゴルゴット}}の揺籃</string>
   <string ID="=subject.Does:dig= a passage down.">=subject.T=は下へ通路を掘った。</string>
@@ -30,7 +30,7 @@
   <string ID="You cannot budge =object.the.name=.">=object.the.name=はびくともしない。</string>
   <string ID="the cradle of {{M|Girsh Bethsaida}}">{{M|ギルシュ・ベスサイダ}}の揺籃</string>
   <string ID="You cannot close =object.t==reason=.">=object.t=を閉じられない=reason=。</string>
-  <string ID="the lair of {{M|Oboroqoru, Ape God}}">{{M|類人猿の神オボロコル}}の巣穴</string>
+  <string ID="the lair of {{M|Oboroqoru, Ape God}}">{{M|猿神オボロコル}}の巣穴</string>
   <string ID="Add how many =subject.name= to trade.">取引に加える=subject.name=の数は？</string>
   <string ID="You are out of phase with =object.t=.">=object.t=とは位相がずれている。</string>
   <string ID="=subject.Does:swim= before your eyes!">=subject.T=が目の前で泳ぐように揺らぐ！</string>

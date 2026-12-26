@@ -1,4 +1,4 @@
-# 文字列テーブルの手訳 03: 画面の操作案内・ジャーナル・セーブ一覧・クエスト・派閥・睡眠など
+# 文字列テーブルの手訳 03: 画面の操作案内・日誌・セーブ一覧・クエスト・派閥・睡眠など
 [=commandKeyShort:CmdMoveN=-Up =commandKeyShort:CmdMoveS=-Down =commandKeyShort:CmdMoveW=-Collapse =commandKeyShort:CmdMoveE=-Expand =commandKeyShort:Accept=-Buy]	[=commandKeyShort:CmdMoveN=-上 =commandKeyShort:CmdMoveS=-下 =commandKeyShort:CmdMoveW=-たたむ =commandKeyShort:CmdMoveE=-広げる =commandKeyShort:Accept=-買う]
  [=navLeft=]-Previous Page [=navRight=]-Next Page [=commandKey:Cancel=]-Exit 	 [=navLeft=]-前のページ [=navRight=]-次のページ [=commandKey:Cancel=]-終了
 [ Page {{C|=page=}} of {{C|=pagecount=}} ]	[ {{C|=page=}} / {{C|=pagecount=}} ページ ]
@@ -13,7 +13,7 @@ You cannot select more than =amount.cardinal= options!	選べるのは=amount=�
 [Yes] [No] [ESC-Cancel]	[はい] [いいえ] [ESC-キャンセル]
 [{{W|Y}}es] [{{W|N}}o] [{{W|ESC}}-Cancel]	[{{W|Y}}:はい] [{{W|N}}:いいえ] [{{W|ESC}}-キャンセル]
 There =errorCount.ifPlural:were:was= =errorCount.things:error= while loading this =loadable=.	この=loadable=の読み込み中に=errorCount=件のエラーがあった。
-< =commandKeyConsole:Page Left|color:W= Journal | Skills =commandKeyConsole:Page Right|color:W= >	< =commandKeyConsole:Page Left|color:W= ジャーナル | スキル =commandKeyConsole:Page Right|color:W= >
+< =commandKeyConsole:Page Left|color:W= Journal | Skills =commandKeyConsole:Page Right|color:W= >	< =commandKeyConsole:Page Left|color:W= 日誌 | スキル =commandKeyConsole:Page Right|color:W= >
 =commandKeyConsole:Accept= Mod Item  =commandKeyConsole:CmdInsert= List Mods  =commandKeyConsole:Cancel= Exit	=commandKeyConsole:Accept= 品物を改造  =commandKeyConsole:CmdInsert= 改造の一覧  =commandKeyConsole:Cancel= 終了
 =commandKeyConsole:Accept= Build  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= Scroll  =commandKeyConsole:Cancel= Exit	=commandKeyConsole:Accept= 製作  =commandKeyConsole:V Positive=/=commandKeyConsole:V Negative= スクロール  =commandKeyConsole:Cancel= 終了
 You can't craft with that =object=.	その=object=では製作できない。
@@ -25,19 +25,19 @@ You mod =oldname= to be =modtype|color:C=.	=oldname=を=modtype|color:C=に改�
 You don't have the required skill: =skill=!	必要なスキルを持っていない: =skill=！
 The location of =note.text|lowerArticles=	=note.text|lowerArticles=の場所
 Last visited on =time.day= of =time.month=	最後に訪れた日: =time.month= =time.day=
-You note the location of =note.text= in the {{W|=locationPath= > Artifacts}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > アーティファクト}}に記録した。
-You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Historic Sites}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|場所 > 史跡}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Lairs}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 巣穴}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Merchants}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 商人}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Natural Features}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 自然の地形}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Oddities}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 奇妙なもの}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Baetyls}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > ベテル}}に記録した。
-You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|場所 > 遺跡}}に記録した。
-You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|場所 > 遺跡}}に記録した。
-You note the location of =note.text= in the {{W|=locationPath= > Settlements}} section of your journal.	=note.text=の場所をジャーナルの{{W|場所 > 集落}}に記録した。
-You note the location of =note.text.plain= in the {{W|=locationPath= > Named Locations}} section of your journal.	=note.text.plain=の場所をジャーナルの{{W|場所 > 名のある場所}}に記録した。
-You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	忘れられた遺跡の場所をジャーナルの{{W|場所 > 生成の小部屋のある遺跡}}に記録した。
-You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所をジャーナルの{{W|場所 > 生成の小部屋のある遺跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Artifacts}} section of your journal.	=note.text=の場所を日誌の{{W|場所 > アーティファクト}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Historic Sites}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所を日誌の{{W|場所 > 史跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Lairs}} section of your journal.	=note.text=の場所を日誌の{{W|場所 > 巣穴}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Merchants}} section of your journal.	=note.text=の場所を日誌の{{W|場所 > 商人}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Natural Features}} section of your journal.	=note.text=の場所を日誌の{{W|場所 > 自然の地形}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Oddities}} section of your journal.	=note.text=の場所を日誌の{{W|場所 > 奇妙なもの}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Baetyls}} section of your journal.	=note.text=の場所を日誌の{{W|場所 > ベテル}}に記録した。
+You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins}} section of your journal.	忘れられた遺跡の場所を日誌の{{W|場所 > 遺跡}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所を日誌の{{W|場所 > 遺跡}}に記録した。
+You note the location of =note.text= in the {{W|=locationPath= > Settlements}} section of your journal.	=note.text=の場所を日誌の{{W|場所 > 集落}}に記録した。
+You note the location of =note.text.plain= in the {{W|=locationPath= > Named Locations}} section of your journal.	=note.text.plain=の場所を日誌の{{W|場所 > 名のある場所}}に記録した。
+You note the location of some forgotten ruins in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	忘れられた遺跡の場所を日誌の{{W|場所 > 生成の小部屋のある遺跡}}に記録した。
+You note the location of =note.text.plain|title|initLowerIfArticle= in the {{W|=locationPath= > Ruins with Becoming Nooks}} section of your journal.	=note.text.plain|title|initLowerIfArticle=の場所を日誌の{{W|場所 > 生成の小部屋のある遺跡}}に記録した。
 While on fire, =text|initLower=	燃えている間、=text|initLower=
 While frozen solid, =text|initLower=	凍りついている間、=text|initLower=
 Total size: =size=mb	合計サイズ: =size=MB

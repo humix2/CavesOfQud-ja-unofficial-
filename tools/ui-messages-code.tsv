@@ -368,3 +368,4 @@
 ^Multiple ammo used per shot: (\d+)$	1射で使う弾薬: {0}
 ^Multiple projectiles per shot: (\d+)$	1射で飛ぶ弾数: {0}
 ^([+-]\d+) move speed$	移動速度{0}
+^Tread in peace at the tomb of (.+)\.$	{0}の墓所を、安らかに歩め。

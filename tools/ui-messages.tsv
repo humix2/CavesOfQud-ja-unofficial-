@@ -209,15 +209,15 @@
 ^Where do you want to pour your (.+?)\?$	{0}をどこに注ぐ？
 ^(.*)\[(\d+) drams? of (.+?)\](.*)$	{0}[{2} {1}ドラム]{3}
 ^You discover (.+?)!$	{0}を発見した！
-^You note the location of (.+?) in the (?:\{\{\w+\|)?([^{}>]+?)(?:\}\})? > (?:\{\{\w+\|)?([^{}]+?)(?:\}\})? section of your journal\.$	{0}の場所をジャーナルの「{1} > {2}」に記録した。
-^You note the location of (.+?) in the (.+?) section of your journal\.$	{0}の場所をジャーナルの「{1}」に記録した。
+^You note the location of (.+?) in the (?:\{\{\w+\|)?([^{}>]+?)(?:\}\})? > (?:\{\{\w+\|)?([^{}]+?)(?:\}\})? section of your journal\.$	{0}の場所を日誌の「{1} > {2}」に記録した。
+^You note the location of (.+?) in the (.+?) section of your journal\.$	{0}の場所を日誌の「{1}」に記録した。
 ^You have gained the activated ability (.+?)\.$	アビリティ「{0}」が使えるようになった。
 ^Until (.+)$	{0}まで
 ^Eat (.+)$	{0}を食べる
 ^You collect (\d+) drams? of (.+?) from the (.+?) to the (\w+) in your (.+?)\.$	{3}の{2}から{1}を{0}ドラム、{4}に汲んだ。
 ^You collect (\d+) drams? of (.+?) from the (.+?) in your (.+?)\.$	{2}から{1}を{0}ドラム、{3}に汲んだ。
-^You note this piece of information in the (?:\{\{\w+\|)?([^{}>]+?)(?:\}\})? > (?:\{\{\w+\|)?([^{}]+?)(?:\}\})? section of your journal\.$	この情報をジャーナルの「{0} > {1}」に記録した。
-^You note this piece of information in the (.+?) section of your journal\.$	この情報をジャーナルの「{0}」に記録した。
+^You note this piece of information in the (?:\{\{\w+\|)?([^{}>]+?)(?:\}\})? > (?:\{\{\w+\|)?([^{}]+?)(?:\}\})? section of your journal\.$	この情報を日誌の「{0} > {1}」に記録した。
+^You note this piece of information in the (.+?) section of your journal\.$	この情報を日誌の「{0}」に記録した。
 ^(.+?) provides some insightful commentary on '(.+?)'\.$	{0}が『{1}』について鋭い解説をしてくれた。
 ^You identify your (.+?) as (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?)\.$	{0}の正体が分かった。{1}だ。
 ^You hear (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) to the (north|south|east|west|northeast|northwest|southeast|southwest) and stop (moving|resting|digging|gathering|attacking|acting|auto-exploring|exploring|waiting|disassembling)[.!]?$	{1}から{0}の物音が聞こえたので{2}をやめた。

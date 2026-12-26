@@ -37,6 +37,12 @@ namespace QudJPLang
             { "Chrome-Tauted", "クロム張り" },
             { "Favorite of the Argent Fathers", "銀の父祖の寵児" },
             { "Baetyl Boy", "ベテルの子" },
+            // 改宗者・追放された者など、ゲームのコードに英語で書かれた役割（ConvertSpawner.cs、HindrenQuestOutcome.cs、JollyWalkerSystem.cs）
+            { "Mechanimist convert", "メカニマス教団への改宗者" },
+            { "worshipper of Oboroqoru", "オボロコルの信徒" },
+            { "denizen of the Yd Freehold", "イド自由領の住人" },
+            { "Hindren Pariah", "ヒンドレンのはぐれ者" },
+            { "jollyfriend", "陽気な友" },
             // 敬称（Honorific。名前の前に付く）
             { "Mayor", "村長" },
             { "Elder", "長老" },
@@ -131,6 +137,8 @@ namespace QudJPLang
         private static readonly Regex Goatfolk = new Regex(@"^the Goatfolk Shaman of Clan (\S+)$", RegexOptions.CultureInvariant);
         private static readonly Regex Barathrumite = new Regex(@"^(\S+) Barathrumite (\S+)$", RegexOptions.CultureInvariant);
         private static readonly Regex Pariah = new Regex(@"^(.+) (Pariah|Iconoclast|Heretic)$", RegexOptions.CultureInvariant);
+        // 「pariah to his people」（Pariah.cs）
+        private static readonly Regex PariahTo = new Regex(@"^pariah to .+ people$", RegexOptions.CultureInvariant);
         private static readonly Regex Godhed = new Regex(@"^(.+)[ -]Godhed$", RegexOptions.CultureInvariant);
         private static readonly Regex GodhedOf = new Regex(@"^Godhed of (?:the )?(.+)$", RegexOptions.CultureInvariant);
         private static readonly Regex FriendTo = new Regex(@"^friend to (.+)$", RegexOptions.CultureInvariant);
@@ -229,6 +237,10 @@ namespace QudJPLang
             if ((m = Barathrumite.Match(t)).Success && TryWords(m.Groups[1].Value, m.Groups[2].Value, out a, out n))
             {
                 return a + "バラサラム派の" + n;
+            }
+            if (PariahTo.IsMatch(t))
+            {
+                return "同胞を追われた者";
             }
             if ((m = Pariah.Match(t)).Success)
             {
