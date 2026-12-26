@@ -365,3 +365,6 @@
 ^A normality lattice prevents you from altering spacetime in both your local region and the local region you're trying to interact with\. You can try to push through at some risk\. You estimate less than a (\{\{\w+\|\d+%\}\})\w* chance of success\. Do you want to try\?$	正常性の格子に阻まれ、自分のいる領域でも、働きかけようとしている領域でも、時空を変えられません。危険を冒せば、押し破れるかもしれません。成功の見込みは{0}未満です。試しますか？
 ^A normality lattice prevents you from altering spacetime in (?:the|that) local region\. You can try to push through at some risk\. You estimate about a (\{\{\w+\|\d+%\}\})\w* chance of success\. Do you want to try\?$	正常性の格子に阻まれ、この領域の時空を変えられません。危険を冒せば、押し破れるかもしれません。成功の見込みはおよそ{0}です。試しますか？
 ^A normality lattice prevents you from altering spacetime in (?:the|that) local region\. You can try to push through at some risk\. You estimate less than a (\{\{\w+\|\d+%\}\})\w* chance of success\. Do you want to try\?$	正常性の格子に阻まれ、この領域の時空を変えられません。危険を冒せば、押し破れるかもしれません。成功の見込みは{0}未満です。試しますか？
+^Multiple ammo used per shot: (\d+)$	1射で使う弾薬: {0}
+^Multiple projectiles per shot: (\d+)$	1射で飛ぶ弾数: {0}
+^([+-]\d+) move speed$	移動速度{0}

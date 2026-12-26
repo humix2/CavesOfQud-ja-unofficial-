@@ -151,7 +151,7 @@
 ^You sense psychic presences foreign to this place and time[.!]$	この場所と時代にそぐわない、いくつものサイキックの気配を感じた。
 ^You sense a psychic presence foreign to this place and time[.!]$	この場所と時代にそぐわない、サイキックの気配を感じた。
 ^Strength Bonus Cap: (.+)$	筋力ボーナス上限: {0}
-^Weapon Class: (.+)$	武器カテゴリ: {0}
+^Weapon Class: (.+)$	武器種別: {0}
 ^Weight: (.+)$	重量: {0}
 ^([+-]\d+) reputation with (.+)$	{1}との評判 {0}
 ^Painted: This item is painted with a scene from the life of the ancient sultan (.+?):$	彩色: 古代のスルタン{0}の生涯の一場面が描かれている:

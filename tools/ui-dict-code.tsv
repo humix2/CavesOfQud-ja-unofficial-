@@ -125,3 +125,13 @@ camouflaged	迷彩中
 hemorrhaging	大出血
 nasally bleeding	鼻から出血
 cerebrally bleeding	脳から出血
+Weapon Class: Bows && Rifles	武器種別: 弓とライフル
+Weapon Class: Bows & Rifles	武器種別: 弓とライフル
+Accuracy: Very High	命中精度: とても高い
+Accuracy: High	命中精度: 高い
+Accuracy: Medium	命中精度: 普通
+Accuracy: Low	命中精度: 低い
+Accuracy: Very Low	命中精度: とても低い
+Projectiles fired with this weapon receive bonus penetration based on the wielder's Strength.	この武器で撃った弾は、使い手の筋力に応じて貫通にボーナスを得る。
+Weapon Class: Pistol	武器種別: 拳銃
+Weapon Class: Heavy Weapon	武器種別: 重火器
