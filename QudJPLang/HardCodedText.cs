@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Text.RegularExpressions;
 using HarmonyLib;
 using XRL.World.Parts;
@@ -55,6 +56,42 @@ namespace QudJPLang
 
         private const string DeathPilgrim = " and death pilgrim of the ";
 
+        // ペット DLC の名前と説明。訳が当たっていなかった版で仲間になったペットは、英語のままセーブに残っている。
+        // 英語の全文が一致したときだけ直す（表は tools/petspack/gen_petspack.py が作る）
+        private static Dictionary<string, string> savedPets;
+
+        private static Dictionary<string, string> SavedPets
+        {
+            get
+            {
+                if (savedPets == null)
+                {
+                    savedPets = new Dictionary<string, string>(StringComparer.Ordinal);
+                    try
+                    {
+                        string dir = UITranslation.ModDirectory();
+                        string path = dir == null ? null : Path.Combine(dir, "Data", "petspack-saved.tsv");
+                        if (path != null && File.Exists(path))
+                        {
+                            foreach (string line in File.ReadAllLines(path))
+                            {
+                                int tab = line.IndexOf('\t');
+                                if (tab > 0)
+                                {
+                                    savedPets[line.Substring(0, tab)] = line.Substring(tab + 1);
+                                }
+                            }
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        UnityEngine.Debug.LogError("[QudJPLang] ペットの表の読み込みエラー: " + ex);
+                    }
+                }
+                return savedPets;
+            }
+        }
+
         internal static string Name(string name)
         {
             if (string.IsNullOrEmpty(name))
@@ -63,7 +100,7 @@ namespace QudJPLang
             }
             name = CloneName(OldQuestItemName(SkillsoftText.Name(FixOldWords(name))));
             string ja;
-            if (Names.TryGetValue(name, out ja))
+            if (Names.TryGetValue(name, out ja) || SavedPets.TryGetValue(name, out ja))
             {
                 return ja;
             }
@@ -99,6 +136,11 @@ namespace QudJPLang
             if (string.IsNullOrEmpty(text))
             {
                 return text;
+            }
+            string pet;
+            if (SavedPets.TryGetValue(text, out pet))
+            {
+                return pet;
             }
             text = FixOldWords(text);
             foreach (KeyValuePair<string, string> d in Descriptions)

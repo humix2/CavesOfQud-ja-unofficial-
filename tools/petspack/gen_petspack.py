@@ -201,6 +201,15 @@ def main():
             ET.SubElement(o, tag, {"Name": name, **attrs})
     p1 = write_xml(root, "PetsPack1.Objects.ja.xml")
 
+    # 訳が当たる前に仲間になったペットは、英語の名前と説明がセーブに残っている。表示のときに直すための対応表（HardCodedText.cs）
+    with open(os.path.join(ROOT, "QudJPLang", "Data", "petspack-saved.tsv"), "w", encoding="utf-8", newline="\n") as f:
+        for bp, els in objects.items():
+            for (tag, name), attrs in els.items():
+                for attr, ja in attrs.items():
+                    en = en_objs[(bp, tag, name, attr)]
+                    if (name, attr) in (("Render", "DisplayName"), ("Description", "Short")) and en != ja:
+                        f.write(f"{en}\t{ja}\n")
+
     root = ET.Element("books", {"Lang": "ja", "Encoding": "utf-8"})
     for bid, got in books.items():
         attrs = {"ID": bid}
