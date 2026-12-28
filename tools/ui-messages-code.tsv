@@ -380,3 +380,13 @@
 ^Shining metallic veins pulse beneath .*?skin\.$	皮膚の下で、輝く金属の血管が脈打っている。
 ^.{1,20}? ?skin is tesselated in tiny chrome scales\.$	皮膚は、小さなクロームの鱗で隙間なく覆われている。
 ^(.+?) ?は ?interested in the resources necessary for building new societies: ?(.+?)。$	{0}は、新しい社会を築くのに必要な資源（{1}）に関心がある。
+# アビリティ名「Fly (機械の翼)」（Flight.AbilitySetup）
+^Fly \(Cathedra\)$	飛ぶ（カテドラ）
+^Fly \((.+)\)$	飛ぶ（{0}）
+# フロンジーの挑発（PetFrondzie.taunt。形容は12種類あるが、どれも「ひどい」の意味）
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) puns? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどい駄じゃれを叫んだ。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) jokes? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいジョークを叫んだ。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) double entendres? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいきわどい冗談を叫んだ。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) japes? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいおふざけを叫んだ。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) goofs? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいばか話を叫んだ。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) tall tales? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいほら話を叫んだ。

@@ -4,6 +4,6 @@
   "Description": "非公式の日本語化 MOD。DLC Diaspora 以降のゲーム本体の多言語対応を使う日本語言語パック。メインメニューの Language で「日本語」を選ぶと有効になる。Windows の日本語フォントを登録し、訳はすべて自作。ほかの日本語化 MOD とは同時に有効にしないこと。",
   "Author": "humix2",
   "Version": "0.1.7",
-  "LoadAfter": ["Diaspora"],
+  "LoadAfter": ["Diaspora", "FreeholdGames_DLC_PetsPack1"],
   "Tags": ["Localization", "Japanese"]
 }
