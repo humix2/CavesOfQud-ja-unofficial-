@@ -369,3 +369,14 @@
 ^Multiple projectiles per shot: (\d+)$	1射で飛ぶ弾数: {0}
 ^([+-]\d+) move speed$	移動速度{0}
 ^Tread in peace at the tomb of (.+)\.$	{0}の墓所を、安らかに歩め。
+^You widen your mouth in preparation to move (.+?)\.$	{0}動こうと、口を大きく開けた。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|'|の) ?mouth widens and extrudes a mountain of stomach!$	{0}の口が大きく開き、山のような胃袋がせり出した！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|'|の) ?crystalline rind splits in fractals!$	{0}の水晶の外皮がフラクタル状に裂けた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) extrudes? through the mirror of .*?crystalline rind!$	{0}が、水晶の外皮の鏡を抜けてせり出してきた！
+^The crystalline eggs of (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) swell and pop!$	{0}の水晶の卵がふくらみ、はじけた！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) dissipates? into a cloud of reproductive spores\.$	{0}は繁殖胞子の雲になって散った。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) barks?! Spacetime gurgles in the local region\.$	{0}が吠えた！ あたりの時空がごぼごぼと鳴る。
+^Twining metallic musculature has been grotesquely merged with .*?body\.$	絡み合う金属の筋肉が、グロテスクに体と融合している。
+^Shining metallic veins pulse beneath .*?skin\.$	皮膚の下で、輝く金属の血管が脈打っている。
+^.{1,20}? ?skin is tesselated in tiny chrome scales\.$	皮膚は、小さなクロームの鱗で隙間なく覆われている。
+^(.+?) ?は ?interested in the resources necessary for building new societies: ?(.+?)。$	{0}は、新しい社会を築くのに必要な資源（{1}）に関心がある。

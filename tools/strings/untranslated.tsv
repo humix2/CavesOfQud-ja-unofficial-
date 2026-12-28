@@ -1,4 +1,4 @@
-# 全体 5679 件。Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
+# 全体 5680 件。Context	ID（英文）。訳を足すには tools/strings/strings-ja-NN.tsv に「ID<TAB>訳」で書く
 HistoricEvent InitializeRegion orgPrincipleStash	nothing
 HistoricEvent FakedDeath gospel search for e'ntropic'	ntropic
 QudHistoryFactory article chance	the

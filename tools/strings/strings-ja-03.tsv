@@ -126,3 +126,4 @@ You can't figure out how to wake =object.the.name=.	=object.the.name=の起こ�
 =subject.Does:ogle= =object.the.name= lovingly.	=subject.T=は=object.the.name=をうっとりと見つめた。
 =beguiled.A.name= ogled you lovingly after you employed your charm.	あなたが魅力を振りまくと、=beguiled.A.name=はうっとりとあなたを見つめた。
 The storied eroticism of =player.name= became intimately known to =beguiled.a.name=.	=player.name=の名高い色香を、=beguiled.a.name=は身をもって知った。
+=faction.FormattedName|rules= =faction.ifPlural:are:is= =buyDescription= =buy.andList=.	=faction.FormattedName|rules=は=buyDescription==buy.andList=。
