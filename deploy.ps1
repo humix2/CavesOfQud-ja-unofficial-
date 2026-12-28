@@ -137,7 +137,8 @@ if ($forGame) {
     if (Test-Path $image) { Copy-Item $image $dest }
     $info = Join-Path $workshop 'workshop.json'
     if (Test-Path $info) {
-        $w = [IO.File]::ReadAllText($info) | ConvertFrom-Json -AsHashtable
+        # ゲームは前より短い内容を書くとき、古い末尾を残す（File.OpenWrite）。最初の {…} だけを読む
+        $w = [regex]::Match([IO.File]::ReadAllText($info), '(?s)^\s*\{.*?\n\}').Value | ConvertFrom-Json -AsHashtable
         if (-not $w['WorkshopId']) { throw "workshop/workshop.json に作品番号（WorkshopId）がありません" }
         $w['Title'] = [IO.File]::ReadAllText((Join-Path $workshop 'title.txt')).Trim()
         $w['Description'] = [IO.File]::ReadAllText((Join-Path $workshop 'description.txt')).Replace("`r`n", "`n").Trim()
