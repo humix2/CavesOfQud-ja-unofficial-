@@ -1,0 +1,509 @@
+# 料理名に出る語（ゲームの HistorySpice.jsonc の cooking.recipeNames）。
+# 英語（小文字、ハイフンは空白）<TAB>名前の最後に来たときの訳（無ければ -）<TAB>前に付くときの訳（空なら「訳＋の」）
+# 料理
+baklava	バクラヴァ
+borscht	ボルシチ
+bread	パン
+brisket	ブリスケット
+broth	だし汁
+cake	ケーキ
+casserole	キャセロール
+compote	コンポート
+cookies	クッキー
+couscous	クスクス
+dip	ディップ
+dolma	ドルマ
+doughnut	ドーナツ
+dumpling	団子
+fillet	切り身
+flatbread	平焼きパン
+goulash	グーラッシュ
+hash	ハッシュ
+hummus	フムス
+kebab	ケバブ
+knish	クニッシュ
+kugel	クーゲル
+latkes	ラトケス
+loaf	ローフ
+matz	マッツァ
+meatballs	肉団子
+pancake	パンケーキ
+pastry	焼き菓子
+porridge	おかゆ
+rice	ライス
+roast	ロースト	ローストした
+schnitzel	シュニッツェル
+shawarma	シャワルマ
+slaw	コールスロー
+soup	スープ
+stew	シチュー
+tajine	タジン
+yogurt	ヨーグルト
+leaves	葉
+bush	低木
+shrubs	灌木
+grass	草
+root	根
+seeds	種
+thorns	とげ
+hay	干し草
+berries	ベリー
+figs	イチジク
+stems	茎
+shoots	若芽
+bugs	虫
+larvae	幼虫
+bark	樹皮
+scrap	くず鉄
+alloy	合金
+wire	針金
+diodes	ダイオード
+circuitry	回路
+marrow	髄
+bones	骨
+clams	ハマグリ
+mussels	ムール貝
+snails	カタツムリ
+algae	藻
+worms	ミミズ
+rocks	岩
+gravel	砂利
+pebbles	小石
+boulder	大岩
+humus	腐植土
+rot	腐敗物
+corpse	死体
+# 調理のしかた（foodAdj）
+fried	-	揚げた
+breaded	-	パン粉をまぶした
+stuffed	-	詰め物をした
+herbed	-	ハーブで香りづけした
+mashed	-	つぶした
+herb	ハーブ
+issachari	-	イサカリ風の
+naphtaali	-	ナフタリ風の
+baked	-	オーブンで焼いた
+shredded	-	細く裂いた
+sliced	-	薄切りの
+chopped	-	ぶつ切りの
+minced	-	みじん切りの
+crumbled	-	砕いた
+diced	-	さいの目切りの
+dried	-	干した
+marinated	-	マリネした
+aged	-	熟成させた
+boiled	-	ゆでた
+flaky	-	さくさくの
+glazed	-	照り焼きの
+grilled	-	網焼きの
+mild	-	まろやかな
+rich	-	濃厚な
+sauteed	-	ソテーした
+savory	-	香ばしい
+sizzling	-	じゅうじゅう焼けた
+smothered	-	たっぷりソースをかけた
+thick	-	とろりとした
+tossed	-	あえた
+velvety	-	なめらかな
+# 材料
+abyssal	-	深淵の
+acid	酸
+acidic	-	酸っぱい
+acrid	-	鼻をつく
+air	空気
+algal	-	藻の
+all	-	全部入りの
+anodyne	痛み止め
+ant	アリ
+appendage	付属肢
+apple	りんご
+apples	りんご
+apple jam	りんごのジャム
+apple juice	りんご果汁
+asphalt	アスファルト
+balm	軟膏
+balsamic	-	バルサミコの
+banana	バナナ
+bananas	バナナ
+big	-	大きな
+bitter	-	苦い
+black	-	黒い
+blaze	ブレイズ
+blazed	-	燃え立つ
+blink	-	瞬間移動の
+blinking	-	瞬間移動する
+blood	血
+bloody	-	血まみれの
+bone	骨
+bone meal	骨粉
+boney	-	骨ばった
+bop	ボップ
+bop cheek	ボップの頬肉
+bop sponge	ボップのスポンジ
+bounce	-	弾む
+bouncy	-	弾力のある
+brain	脳
+brainy	-	脳みそ入りの
+brine	塩漬け汁
+brineshroom	塩水キノコ
+briny	-	塩漬けの
+briny mushroom	塩漬けのキノコ
+brisk	-	きりっとした
+buff	-	たくましい
+calcified	-	石灰化した
+cane	ケイン
+char	焦げ
+cheek	頬肉
+chip	チップ
+chips	チップス
+cider	サイダー
+cloned	-	クローンの
+cloning draught	クローン薬液
+cold	-	冷たい
+cold mushroom	冷たいキノコ
+compact	-	ぎゅっと詰まった
+concentrated dreambeard gland paste	濃縮ドリームビアードの腺のペースト
+concentrated flamebeard gland paste	濃縮フレイムビアードの腺のペースト
+concentrated gallbeard gland paste	濃縮ゴールビアードの腺のペースト
+concentrated mazebeard gland paste	濃縮メイズビアードの腺のペースト
+concentrated nullbeard gland paste	濃縮ヌルビアードの腺のペースト
+concentrated sleetbeard gland paste	濃縮スリートビアードの腺のペースト
+concentrated stillbeard gland paste	濃縮スティルビアードの腺のペースト
+concentrated tartbeard gland paste	濃縮タートビアードの腺のペースト
+confusing	-	混乱を招く
+convalescent	-	養生の
+convalessence	コンヴァレッセンス
+cool	-	ひんやりした
+corrosive	-	腐食性の
+cracker	クラッカー
+crackling	-	ぱちぱち鳴る
+creep	-	忍び寄る
+crisp	-	ぱりっとした
+crunchy	-	かりかりの
+cube	キューブ
+cubic	-	立方体の
+cucumber	キュウリ
+curative	-	癒やしの
+darkling	-	薄闇の
+dawnglider tail	ドーングライダーの尾
+daydream	白昼夢
+daydreams	白昼夢
+degenerate	-	縮退した
+dense	-	高密度の
+dismembered	-	切り離された
+dissolved	-	溶けた
+divine	-	神聖な
+dream	夢
+dreams	夢
+dream smoke	夢の煙
+dreambeard	ドリームビアード
+dreambeard gland paste	ドリームビアードの腺のペースト
+dreamy	-	夢見心地の
+drowsing	-	まどろむ
+dusk	-	夕闇の
+dusky	-	ほの暗い
+dust	粉
+elder dreambeard	長老ドリームビアード
+elder flamebeard	長老フレイムビアード
+elder gallbeard	長老ゴールビアード
+elder mazebeard	長老メイズビアード
+elder nullbeard	長老ヌルビアード
+elder sleetbeard	長老スリートビアード
+elder stillbeard	長老スティルビアード
+elder tartbeard	長老タートビアード
+electric	-	電気の
+electric current	電流
+electricity	電気
+electron	電子
+elixir	霊薬
+erotic	-	なまめかしい
+ethereal	-	この世ならぬ
+everything	何もかも
+extremity	手足の先
+face	顔
+facial	-	顔の
+far	-	遠方の
+fermented	-	発酵させた
+fermented yondercane	発酵させたヨンダーケイン
+fermented yuckwheat	発酵させたヤックウィート
+fiber	繊維
+fibrous	-	繊維質の
+fire ant	ヒアリ
+fire ant gaster paste	ヒアリの腹部のペースト
+fire roasted	-	直火焼きの
+flamebeard	フレイムビアード
+flamebeard gland paste	フレイムビアードの腺のペースト
+flaming	-	燃えさかる
+flesh	肉
+flickering	-	ゆらめく
+flower	花
+flowers	花
+flowery	-	花の香りの
+flux	フラックス
+fragrant	-	香り高い
+freeze dried	-	凍結乾燥した
+freezing	-	凍えるような
+fresh	-	新鮮な
+freshwater	真水
+frozen	-	凍った
+fruit	果実
+fruity	-	果実味のある
+fungus	菌
+gallbeard	ゴールビアード
+gallbeard gland paste	ゴールビアードの腺のペースト
+gaster	アリの腹部
+gaster paste	アリの腹部のペースト
+glassy	-	ガラスのような
+glot	舌
+glowing	-	光を放つ
+glue	のり
+god	-	神の
+godly	-	神々しい
+goo	粘液
+gooey	-	ねっとりした
+grave moss	墓苔
+greens	青菜
+growth	-	成長の
+gum	ガム
+head	頭
+healing	-	癒やしの
+hearty	-	食べごたえのある
+heavy	-	ずっしり重い
+herbal	-	薬草の
+hoarshroom	霜キノコ
+hoarshrooms	霜キノコ
+homogenized	-	均質な
+honey	はちみつ
+honeyed	-	はちみつがけの
+hop	-	跳ねる
+hot	-	熱々の
+hulk honey	ハルクハニー
+hulking	-	巨体の
+ice	氷
+icy	-	氷のような
+jam	ジャム
+jerky	干し肉
+jolt	電撃
+jump	-	跳び上がる
+kelp	昆布
+lag	ラグ
+lagroot	ラグルート
+lah	ラー
+lava	溶岩
+lazy	-	けだるい
+leaf	葉
+leafy	-	葉の茂った
+life	-	命の
+lightning	稲妻
+lignin	リグニン
+limb	手足
+love	愛
+luminous	-	光る
+lust	情欲
+lusty	-	情欲をそそる
+magma	マグマ
+magmatic	-	マグマの
+mashed lag	ラグのマッシュ
+maze	-	迷路の
+mazebeard	メイズビアード
+mazebeard gland paste	メイズビアードの腺のペースト
+meat	肉
+meaty	-	肉々しい
+medicinal	-	薬効のある
+medicine	薬
+memory	記憶
+memories	記憶
+mimic	-	物まねの
+mind	-	心の
+mirror	-	鏡の
+mirror dust	鏡の粉
+mirrored	-	鏡張りの
+mnemonic	-	記憶を呼び覚ます
+moist	-	しっとりした
+molten	-	溶融した
+moss	苔
+mossy	-	苔むした
+motes of light	光の粒
+mulled	-	香料入りの温かい
+mushroom	キノコ
+mushrooms	キノコ
+mystery	謎	謎の
+nectar	甘露
+nettle	イラクサ
+nettles	イラクサ
+neutron	中性子
+neutrons	中性子
+nostalgic	-	懐かしい
+nothing	無
+null	-	無効の
+nullbeard	ヌルビアード
+nullbeard gland paste	ヌルビアードの腺のペースト
+nullity	虚無
+oil	油
+oily	-	油っこい
+ooze	黒い粘液
+oozing	-	にじみ出る
+open flame	直火
+ossified	-	骨と化した
+paste	ペースト
+pasty	-	ペースト状の
+petal	花びら
+petals	花びら
+phase	-	位相の
+phobic	-	恐怖症の
+phosphorescent	-	燐光を放つ
+pickle	ピクルス
+pickles	ピクルス
+pickle water	ピクルスの漬け汁
+pickled	-	酢漬けの
+pickled mushroom water	酢漬けキノコの漬け汁
+pickled mushrooms	酢漬けキノコ
+plasma	プラズマ
+poison	毒
+poisonous	-	毒のある
+poultice	湿布
+prickly	-	ちくちくする
+psychal	-	精神の
+psychal gland	精神腺
+psychal gland paste	精神腺のペースト
+psyche	精神
+puzzle	-	難問の
+puzzling	-	不可解な
+radiant	-	輝く
+reflective	-	照り返す
+rejuvenating	-	若返りの
+roasted	-	ローストした
+rubber	-	ゴムの
+rubbergum	ゴムガム
+salt	塩
+salted	-	塩を振った
+salty	-	塩辛い
+salve	サルヴ
+scale	うろこ
+scales	うろこ
+scaled	-	うろこに覆われた
+scum	藻くず
+scummy	-	藻くずだらけの
+seared	-	表面を焼いた
+seaweed	海藻
+severed	-	切断された
+shade	影
+shade oil	シェードオイル
+shade oil tonic	シェードオイル・トニック
+shadow	影
+shadowy	-	影に包まれた
+shady	-	薄暗い
+shimmering	-	きらめく
+silk	絹
+silky	-	絹のような
+skeletal	-	骸骨の
+skulk	スカルク
+skulking	-	忍び歩く
+sleep	眠り
+sleepy	-	眠たげな
+sleet	みぞれ
+sleetbeard	スリートビアード
+sleetbeard gland paste	スリートビアードの腺のペースト
+slime	スライム
+slimy	-	ぬるぬるの
+slink	-	忍び足の
+sludge	ヘドロ
+sludgey	-	どろどろの
+smoke	煙
+soggy	-	水っぽい
+sooth	-	鎮静の
+soothing	-	心安らぐ
+soul	-	魂の
+soul curd	魂の凝乳
+spark	火花
+sparks	火花
+spark tick plasma	スパークティックのプラズマ
+sparky	-	火花散る
+spectral	-	幽霊のような
+spice	香辛料
+spiced	-	香辛料入りの
+spicy	-	辛い
+spine	とげ
+spines	とげ
+spine fruit	とげの実
+spine fruit jam	とげの実のジャム
+spiny	-	とげだらけの
+sponge	スポンジ
+spooky	-	不気味な
+spring	-	ばねの
+springy	-	ぷりぷりの
+starapple	スターアップル
+starapples	スターアップル
+starapple jam	スターアップルのジャム
+starch	でんぷん
+starchy	-	でんぷん質の
+stem	茎
+sticky	-	べたつく
+still	-	静止した
+stillbeard	スティルビアード
+stillbeard gland paste	スティルビアードの腺のペースト
+stripped	-	細長く裂いた
+stun	-	気絶の
+stygian	-	漆黒の
+sweet	-	甘い
+sweetened	-	甘味をつけた
+talk	-	おしゃべりの
+talking	-	しゃべる
+tar	タール
+tarry	-	タールまみれの
+tart	-	甘酸っぱい
+tartbeard	タートビアード
+tartbeard gland paste	タートビアードの腺のペースト
+tasty	-	おいしい
+tele	-	転送の
+teleporting	-	転送する
+there	-	あちらの
+thorn	とげ
+thorny	-	とげのある
+thought	-	思考の
+thrice	-	三重の
+thrice cooked	-	三度火を通した
+toast	トースト
+toasted	-	こんがり焼いた
+tongue	舌
+tonic	トニック
+toxic	-	有毒な
+toxin	毒素
+twice	-	二重の
+twice cooked	-	二度火を通した
+unstable	-	不安定な
+vanta	ヴァンタ
+verdurous	-	青々とした
+vinewafer	ヴァインウエハース
+vinewafers	ヴァインウエハース
+visage	顔つき
+viscous	-	粘っこい
+vitalizing	-	活力のつく
+void	-	虚空の
+voider	ヴォイダー
+voider gland	ヴォイダーの腺
+voider gland paste	ヴォイダーの腺のペースト
+volt	ボルト
+voltaic	-	電圧の
+wafer	ウエハース
+wafers	ウエハース
+water	水
+watervine	ウォーターヴァイン
+watery	-	水気の多い
+wild	-	野生の
+wild rice	ワイルドライス
+yondercane	ヨンダーケイン
+yuck	-	まずい
+yucky	-	まずそうな
+yuckwheat	ヤックウィート
+# 名前の決まった料理
+apple matz	りんごのマッツァ
+bone babka	骨のバブカ
+cloaca surprise	クロアカ・サプライズ
+crystal delight	クリスタル・デライト
+goat in sweet leaf	ヤギの甘葉包み
+hot and spiny	ホット・アンド・スパイニー
+mah lah soup	マー・ラーのスープ
+mulled mushroom cider	温めたキノコのりんご酒
+the porridge	おかゆ
+tongue and cheek	タン・アンド・チーク

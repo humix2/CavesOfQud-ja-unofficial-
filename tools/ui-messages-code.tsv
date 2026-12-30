@@ -390,3 +390,13 @@
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) japes? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいおふざけを叫んだ。
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) goofs? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいばか話を叫んだ。
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) yells? an? (?:terrible|ghastly|corny|shameful|rude|painful|monstrous|horrid|puerile|childish|boring|ridiculous) tall tales? about (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)\.$	{0}は{1}をネタに、ひどいほら話を叫んだ。
+# 料理を覚えた（JournalRecipeNote.Reveal）
+^You learn to cook (.+)!$	{0}の作り方を覚えた！
+# サイバネティクスの端末（CyberneticsScreen*.cs）
+^Welcome, Aristocrat, to a becoming nook\. (.+?) (?:are|is) one step closer to the Grand Unification\. Please choose from the following options\.$	ようこそ変容の小部屋へ、貴族さま。{0}は大統一に一歩近づきました。以下からお選びください。
+^ ?Credits: (-?\d+)  License Tier: (-?\d+)  Points Used: (-?\d+)$	クレジット: {0}  ライセンス段階: {1}  使用ポイント: {2}
+^Remember, Aristocrat, your base license tier is \{\{C\|(-?\d+)\}\}\.$	お忘れなきよう、貴族さま。あなたの基本のライセンス段階は{{C|{0}}}です。
+^\{\{C\|(\d+)\}\} credits? for license tiers (\d+)-(\d+)$	ライセンス段階 {1}～{2}: {{C|{0}}} クレジット
+^\{\{C\|(\d+)\}\} credits for license tiers 25\+$	ライセンス段階 25 以上: {{C|{0}}} クレジット
+^Installing (.+?)(\.{5,})$	{0}を取り付け中{1}
+^Uninstalling (.+?)(\.{5,})$	{0}を取り外し中{1}
