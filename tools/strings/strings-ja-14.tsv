@@ -64,7 +64,7 @@ Spit	吐く
 =subject.Does:spit= a puddle of =liquidName=!	=subject.T=は=liquidName=の水たまりを吐き出した！
 Unroot	根を抜く
 =subject.Does:bask= in the sunlight and =subject.verb:absorb= the nourishing rays.	=subject.T=は日の光を浴び、滋養ある光線を吸収した。
-You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=effect.details=}}	食事の代謝が始まり、今日一日次の効果を得た:\n\n{{W|=effect.details=}}
+You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=effect.details=}}	食事の代謝が始まり、今日一日、次の効果を得た:\n\n{{W|=effect.details=}}
 Wilted	しおれ
 =subject.Does:impale= =subject.itself= on =object.the.name's= =quillsName= and =subject.verb:take= =damage= damage!	=subject.T=は=object.the.name=の=quillsName=に刺さり、=damage=のダメージを受けた！
 =subject.Poss#head= =head.isPlural:help:helps= =subject.them= shake off =effect.being.effected#definite=!	=subject.Poss#head=のおかげで=effect.being.effected#definite=を振り払った！
