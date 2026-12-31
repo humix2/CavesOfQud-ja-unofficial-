@@ -165,3 +165,20 @@ You teleport to a nearby location near your leader.	主の近くへテレポー�
 Become a finer Aristocrat. Upgrade your license tier with cybernetics credits.	より優れた貴族におなりなさい。サイバネティクス・クレジットでライセンスの段階を上げましょう。
 {{R|<No implants available>}}	{{R|<入れられるインプラントがない>}}
 {{R|<no implants installed>}}	{{R|<インプラントは入っていない>}}
+# キャラクター作成のまとめに出る体の種類（タグ BodyDisplayName）
+Ape	類人猿
+Bear	熊
+Beetle	甲虫
+Bird	鳥
+Bush	灌木
+Cat	猫
+Chameleon	カメレオン
+Crab	蟹
+Dog	犬
+Equine	馬
+Flower	花
+Frog	蛙
+Humanoid	人型
+Spider	蜘蛛
+Tree	樹木
+Vine	蔓
