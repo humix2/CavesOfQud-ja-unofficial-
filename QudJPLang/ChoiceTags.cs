@@ -12,7 +12,7 @@ namespace QudJPLang
         {
             { "Accept Quest", "クエストを受ける" },
             { "Accept Quest - level-based reward", "クエストを受ける - 報酬はレベルに応じる" },
-            { "Complete Quest Step", "クエストの段階を終える" },
+            { "Complete Quest Step", "クエストを進める" },
             { "Complete Quest", "クエストを終える" },
             { "Complete Quest - level-based reward", "クエストを終える - 報酬はレベルに応じる" },
             { "Select limb to infect", "感染させる肢を選ぶ" },
