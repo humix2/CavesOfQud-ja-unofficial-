@@ -69,7 +69,7 @@ Wilted	しおれ
 =subject.Does:impale= =subject.itself= on =object.the.name's= =quillsName= and =subject.verb:take= =damage= damage!	=subject.T=は=object.the.name=の=quillsName=に刺さり、=damage=のダメージを受けた！
 =subject.Poss#head= =head.isPlural:help:helps= =subject.them= shake off =effect.being.effected#definite=!	=subject.Poss#head=のおかげで=effect.being.effected#definite=を振り払った！
 It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?	真下の=object.the.name=はずいぶん深そうだ。本当に飛ぶのをやめますか？
-Worn around Wings	翼に着ける
+Worn around Wings	翼装備
 =subject.Does:pick= =fruit.a.name= from =object.the.name=.	=subject.T=は=object.the.name=から=fruit.a.name=をもいだ。
 =subject.Does:begin= radiating a pungent perfume!	=subject.T=は刺激的な香りを放ちはじめた！
 Emit Fragrance	香りを放つ

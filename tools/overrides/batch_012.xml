@@ -23,7 +23,7 @@
   <string Context="OptionsCheckboxControl checkbox control wasSelectedFalse" ID="=checked.checkbox.basic= =title=">=checked.checkbox.basic= =title=</string>
   <string Context="OptionsCheckboxControl checkbox control wasSelectedTrue" ID="{{=checkcolor=|=checked.checkbox.basic=}} {{W|=title=}}">{{=checkcolor=|=checked.checkbox.basic=}} {{W|=title=}}</string>
   <string Context="OptionsScreen PopupTitle" ID="Option: =selectedoptiontitlefield=">オプション: =selectedoptiontitlefield=</string>
-  <string Context="OriginalItemType Description Prefix" ID="This item is a named =originalItem=.&#10;">このアイテムは名付けられた=originalItem=だ。
+  <string Context="OriginalItemType Description Prefix" ID="This item is a named =originalItem=.&#10;">固有の名を持つ=originalItem=だ。
 </string>
   <string Context="OriginalItemType Snapshot =originalItem=" ID="=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=">=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=</string>
   <string Context="PartsGas RulesPostfix Always Nearby" ID="Repels gases near =part.operationalScope=. =part.statusSummary|addParens=">=part.operationalScope=付近のガスを払いのける。=part.statusSummary|addParens=</string>

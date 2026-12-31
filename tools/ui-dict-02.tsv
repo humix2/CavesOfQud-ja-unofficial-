@@ -1684,7 +1684,7 @@ give items	物を渡す
 glass	ガラス
 glotrot	グロットロット
 gold	金
-goo	どろどろ
+goo	ねば液
 gossip that's about them	彼ら自身についての噂話
 grave goods	副葬品
 grave moss	墓苔
@@ -1867,7 +1867,7 @@ slime-drenched	粘液まみれの
 slime-spitting	粘液吐き
 slimy	ぬめった
 slimy-finned	ぬめるひれの
-sludge	汚泥
+sludge	ヘドロ
 small	小さな
 smoke	吸う
 snail-encrusted	カタツムリまみれ
@@ -2005,7 +2005,7 @@ yuckwheat	ヤックウィート
 {{G|boosted immunity}}	{{G|免疫強化}}
 {{G|ecstatic}}	{{G|恍惚}}
 {{G|gooey}}	{{G|ねばねばした}}
-{{G|goo}}	{{G|どろどろ}}
+{{G|goo}}	{{G|ねば液}}
 {{G|green goo}}	{{G|緑のねば液}}
 {{G|six-fingered}}	{{G|六本指}}
 {{K|<search>}}	{{K|<検索>}}
@@ -2187,7 +2187,7 @@ yuckwheat	ヤックウィート
 {{w|honey}}	{{w|はちみつ}}
 {{w|itchy skin}}	{{w|かゆい皮膚}}
 {{w|metabolized effect}}	{{w|代謝された効果}}
-{{w|sludge}}	{{w|汚泥}}
+{{w|sludge}}	{{w|ヘドロ}}
 {{w|sludgy}}	{{w|ヘドロまみれの}}
 {{w|sticky}}	{{w|べたべたした}}
 {{y|Accept}}	{{y|決定}}
