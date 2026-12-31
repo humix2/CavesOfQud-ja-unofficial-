@@ -18,6 +18,14 @@ namespace QudJPLang
 
         private static readonly Regex Upgrade = new Regex(@"^Upgrade Your License \[(\{\{C\|\d+\}\}) credits?\]", RegexOptions.CultureInvariant);
 
+        // 1行に入る全角の文字数。この画面は自分では折り返さず、長い行は右端で切れる（英語は67桁、全角なら47文字で端に届く）
+        internal const int Columns = 42;
+
+        internal static string Wrap(string text)
+        {
+            return BookWrap.Wrap(text, Columns);
+        }
+
         internal static string Main(string text)
         {
             if (string.IsNullOrEmpty(text))
@@ -65,7 +73,7 @@ namespace QudJPLang
             }
             if (line.OptionID >= 0)
             {
-                line.Text = TerminalText.Option(line.Text);
+                line.Text = TerminalText.Wrap(TerminalText.Option(line.Text));
                 return;
             }
             TerminalScreen current = CyberneticsTerminal.Instance?.CurrentScreen;
@@ -75,7 +83,7 @@ namespace QudJPLang
                 string ja = TerminalText.Main(main);
                 if (ja != main)
                 {
-                    line.Text = ja;
+                    line.Text = TerminalText.Wrap(ja);
                 }
             }
         }
