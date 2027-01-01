@@ -75,8 +75,8 @@
   <string Context="Skill UI PowerEntryRequirement List" ID="=elements.join=">=elements.join=</string>
   <string Context="Skill UI Exclusion Ok" ID="Ex: {{g|=name=}}">排他: {{g|=name=}}</string>
   <string Context="Skill UI Exclusion Fail" ID="Ex: {{R|=name=}}">排他: {{R|=name=}}</string>
-  <string Context="Skill UI Console Prereq Ok" ID="Ex: {{G|=name=}}">排他: {{G|=name=}}</string>
-  <string Context="Skill UI Console Prereq Fail" ID="Ex: {{R|=name=}}">排他: {{R|=name=}}</string>
+  <string Context="Skill UI Console Prereq Ok" ID="Ex: {{G|=name=}}">必要: {{G|=name=}}</string>
+  <string Context="Skill UI Console Prereq Fail" ID="Ex: {{R|=name=}}">必要: {{R|=name=}}</string>
   <string Context="Skill UI Console Exclusion Ok" ID="Ex: {{g|=name=}}">排他: {{g|=name=}}</string>
   <string Context="Skill UI Console Exclusion Fail" ID="Ex: {{R|=name=}}">排他: {{R|=name=}}</string>
   <string Context="Skill UI Expander" ID="=expand.expanded=">=expand.expanded=</string>
