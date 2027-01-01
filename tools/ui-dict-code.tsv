@@ -182,3 +182,7 @@ Humanoid	人型
 Spider	蜘蛛
 Tree	樹木
 Vine	蔓
+It is powered off.	電源が切れている。
+They are powered off.	電源が切れている。
+{{C|It is powered off.}}	{{C|電源が切れている。}}
+{{C|They are powered off.}}	{{C|電源が切れている。}}

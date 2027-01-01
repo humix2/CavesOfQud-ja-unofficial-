@@ -398,3 +398,14 @@
 ^Speed while traveling on the world map in (.+) increased by (\S+)%\.(.*)$	ワールドマップで{0}を旅する速さが{1}%上がる。{2}
 ^Speed while traveling on the world map increased by (\S+)%\.(.*)$	ワールドマップを旅する速さが{0}%上がる。{1}
 ^Regains charge when worn(?: or |か)held in hand, much more quickly while in combat\.$	身につけるか手に持っていると充電され、戦闘中はずっと速く充電される。
+# 電源スイッチ（PowerSwitch。発電機・砲塔・力場の投射機など）。「whirs.」などの短い型より先に当てる
+^You press the power button on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}の電源ボタンを押した。
+^(?!You )(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:press|presses) the power button on (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}の電源ボタンを押した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:start|starts) up with a hum\.$	{0}が低くうなって動き出した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:shut|shuts) down with a whir\.$	{0}がウィーンと音を立てて止まった。
+^You touch (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) and recall \S+ passcode\. .+? (?:beep|beeps) warmly\.$	{0}に触れると、パスコードを思い出した。やさしい電子音が鳴った。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:recognize|recognizes) your (.+?)\.$	{0}が{1}を認識した。
+^(?:\S+ )?(?:is|are) powered off\.$	電源が切れている。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:is|are) utterly unresponsive\.$	{0}はまったく反応しない。
+^Activate ([^.{}\[\]]+)$	{0}を起動
+^Deactivate ([^.{}\[\]]+)$	{0}を停止
