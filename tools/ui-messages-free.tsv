@@ -73,7 +73,7 @@
 ^You don't penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\. \{\{y\|\[(.+?)\]\}\}$	{1}で{0}の装甲を貫けなかった。 {{y|[{2}]}}
 ^You don't penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor\. \{\{y\|\[(.+?)\]\}\}$	{0}の装甲を貫けなかった。 {{y|[{1}]}}
 ^You don't penetrate (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?)(?:'s|') armor\.$	{0}の装甲を貫けなかった。
-^You don't penetrate (?:itself|himself|herself|themselves|themself|hirself|yourself) armor\.$	自分の装甲を貫けなかった。
+^You don't penetrate (?:itself|himself|herself|themselves|themself|hirself|yourself|自分|[^ ]*自[身体]) armor\.$	自分の装甲を貫けなかった。
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:don't|doesn't) penetrate your armor with (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)! \[(.+?)\]$	{0}は{1}であなたの装甲を貫けなかった！ [{2}]
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:don't|doesn't) penetrate your armor! \[(.+?)\]$	{0}はあなたの装甲を貫けなかった！ [{1}]
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:don't|doesn't) penetrate your armor\.$	{0}はあなたの装甲を貫けなかった。
@@ -149,12 +149,12 @@
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:look|looks) you over and (?:metabolize|metabolizes) the love tonic with no effect\.$	{0}はあなたをじろじろ眺めたが、惚れ薬は代謝されてしまい効かなかった。
 ^(.+?) appear all around\.$	あたり一面に{0}が現れた。
 ^Several (.+?) appear nearby\.$	近くに{0}が何体か現れた。
-^You try to get yourself into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but fail\.$	{0}の中に入り込もうとしたが、うまくいかなかった。
-^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to get (?:itself|himself|herself|themselves|themself|hirself|yourself) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)\.$	{0}は{1}の中に入り込もうとしたが、うまくいかなかった。
-^You try to extricate yourself from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but fail!$	{0}から抜け出そうとしたが、うまくいかなかった！
-^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to extricate (?:itself|himself|herself|themselves|themself|hirself|yourself) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)!$	{0}は{1}から抜け出そうとしたが、うまくいかなかった！
-^You extricate yourself from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}から抜け出した。
-^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:extricate|extricates) (?:itself|himself|herself|themselves|themself|hirself|yourself) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}から抜け出した。
+^You try to get (?:yourself|自分) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but fail\.$	{0}の中に入り込もうとしたが、うまくいかなかった。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to get (?:itself|himself|herself|themselves|themself|hirself|yourself|自分|[^ ]*自[身体]) into (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)\.$	{0}は{1}の中に入り込もうとしたが、うまくいかなかった。
+^You try to extricate (?:yourself|自分) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but fail!$	{0}から抜け出そうとしたが、うまくいかなかった！
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to extricate (?:itself|himself|herself|themselves|themself|hirself|yourself|自分|[^ ]*自[身体]) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)!$	{0}は{1}から抜け出そうとしたが、うまくいかなかった！
+^You extricate (?:yourself|自分) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}から抜け出した。
+^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:extricate|extricates) (?:itself|himself|herself|themselves|themself|hirself|yourself|自分|[^ ]*自[身体]) from (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?)\.$	{0}は{1}から抜け出した。
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to engulf you, but (?:fail|fails)\.$	{0}はあなたを包み込もうとしたが、うまくいかなかった。
 ^(?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:try|tries) to engulf (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?), but (?:fail|fails)\.$	{0}は{1}を包み込もうとしたが、うまくいかなかった。
 ^Suddenly (?:[Tt]he |[Aa]n? |[Ss]ome )?(.+?) (?:start|starts) flailing around and battering you!$	突然、{0}が暴れ回り、あなたを打ちすえ始めた！
@@ -248,7 +248,7 @@
 ^(.+?) provided you with insightful commentary on (.+?)\.$	{0}が{1}について鋭い解説をしてくれた。
 ^You recovered the historic relic, (.+?)\.$	歴史的な遺物、{0}を取り戻した。
 ^Your larva gestated and you gained the (.+?) mutation\.$	幼生が育ち、変異「{0}」を得た。
-^You contracted (.+?) on your (.+?), endearing (?:itself|himself|herself|themselves|themself|hirself|yourself) to fungi across Qud\.$	{1}に{0}を患い、Qud じゅうの菌類に好かれるようになった。
+^You contracted (.+?) on your (.+?), endearing (?:itself|himself|herself|themselves|themself|hirself|yourself|自分|[^ ]*自[身体]) to fungi across Qud\.$	{1}に{0}を患い、Qud じゅうの菌類に好かれるようになった。
 ^You convinced (?:(?:[Tt]he|[Aa]n?|[Ss]ome|your|its|his|her|their|hir) )?(.+?) to join your cause\.$	{0}を説き伏せて仲間に加えた。
 ^You had the feeling of being watched, and learned that there's a sight older than sight\.$	見られている感覚を覚え、視覚よりも古い視覚があることを知った。
 ^You learned a cosmic truth, early among truths, about the locality of space and time as you knew them and an aether vaster than both\.$	数ある真理の中でも早くに知るべき宇宙の真理を知った。あなたの知る空間と時間の局所性と、その両方よりも広大なエーテルについての真理を。

@@ -59,6 +59,19 @@ namespace QudJPLang
 
         private static readonly Regex On = new Regex(@"^\[\{\{B\|(lying on|sitting on|enclosed in|engulfed by) (.+)\}\}\]$", RegexOptions.CultureInvariant);
 
+        // 電気やぜんまいの残量の札 "{{y|(capacitor: {{W|使いかけ}})}}"。残量の言葉は ChargeStatusPatch が訳す
+        private static readonly Regex Power = new Regex(@"^\{\{y\|\(([a-z ]+): (.+)\)\}\}$", RegexOptions.CultureInvariant);
+
+        private static readonly Dictionary<string, string> PowerNames = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "capacitor", "コンデンサー" },
+            { "biocapacitor", "生体コンデンサー" },
+            { "circuitry", "回路" },
+            { "clockwork", "ぜんまい" },
+            { "flywheel", "はずみ車" },
+            { "integrated power", "内蔵電源" },
+        };
+
         private static readonly Regex Cells = new Regex(@"^\{\{y\|\[(\d+) cells?\]\}\}$", RegexOptions.CultureInvariant);
 
         private static readonly Regex Seconds = new Regex(@"^\{\{y\|\[\{\{R\|(-?\d+) sec\}\}\]\}\}$", RegexOptions.CultureInvariant);
@@ -82,6 +95,12 @@ namespace QudJPLang
 
         public static string TagText(string text)
         {
+            if (text != null && text.StartsWith("{{y|(", StringComparison.Ordinal))
+            {
+                Match p = Power.Match(text);
+                string power;
+                return p.Success && PowerNames.TryGetValue(p.Groups[1].Value, out power) ? "{{y|(" + power + ": " + p.Groups[2].Value + ")}}" : text;
+            }
             if (string.IsNullOrEmpty(text) || text.IndexOf('[') < 0)
             {
                 return text;
