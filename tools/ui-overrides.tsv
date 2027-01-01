@@ -267,6 +267,20 @@ an unidentified anomaly	正体不明の異常
 # 警告つきの確認・行動できない理由・文字入力（12-23）
 Sort by	並べ替え
 Mod Configuration Differs	MOD の構成が異なります
+Incomplete Mod Configuration	MOD が足りません
+These mods are {{red|disabled}} in the save:{{red|	このセーブでは{{red|無効}}になっている MOD：{{red|
+These mods are {{green|enabled}} in the save:{{green|	このセーブでは{{green|有効}}になっている MOD：{{green|
+Restart using save game's mod configuration	セーブの MOD 構成に合わせて再起動する
+Load keeping current mod configuration	今の MOD 構成のままロードする
+Do you still wish to try to load this save?	それでもこのセーブをロードしてみますか？
+}}Do you still wish to try to load this save?	}}それでもこのセーブをロードしてみますか？
+Monday	月
+Tuesday	火
+Wednesday	水
+Thursday	木
+Friday	金
+Saturday	土
+Sunday	日
 Rename yourself	自分の名前を変える
 Rename your companion	仲間の名前を変える
 You can't fly underground!	地下では飛べない！

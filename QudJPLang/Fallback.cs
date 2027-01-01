@@ -470,9 +470,10 @@ namespace QudJPLang
                 {
                     // 行全体に色が付いている文（"&G+12% to natural healing rate" など）
                 }
-                else if (HasLatinWord(line))
+                else if (HasLatinWord(line) || line.StartsWith("{{y|:}} ", StringComparison.Ordinal))
                 {
                     // 名前や数値が入る文（メッセージ・ポップアップなど）は正規表現のパターンで
+                    // （「{{y|:}} 」は MOD の構成が違うときの窓の一覧の行頭。MOD の名前が日本語だけでも「・」に直す）
                     result = MessageTranslation.MatchPatterns(line);
                 }
                 // 訳文の中に差し込まれた数値の単位（「10 rounds続く」など）
