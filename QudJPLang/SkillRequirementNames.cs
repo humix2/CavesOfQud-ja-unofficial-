@@ -49,4 +49,37 @@ namespace QudJPLang
             }
         }
     }
+
+    // 技能を買う確認「〇〇を300 spで買いますか？」。これも内部の名前（Empty the Clips）を渡している。
+    // 同じ変数は購入の記録にも使われるので、文に渡す所だけ表示名に替える。
+    [HarmonyPatch(typeof(XRL.UI.SkillsAndPowersScreen), nameof(XRL.UI.SkillsAndPowersScreen.SelectNode))]
+    internal static class SkillPurchaseNamePatch
+    {
+        public static string Display(string name, XRL.UI.SPNode node)
+        {
+            if (!Japanese.Active || node == null)
+            {
+                return name;
+            }
+            IPartEntry entry = node.Power != null && node.Power.Name == name ? (IPartEntry)node.Power
+                : node.Skill ?? node.ParentNode?.Skill;
+            string ja = entry?.GetDisplayName();
+            return string.IsNullOrEmpty(ja) || entry.Name != name ? name : ja;
+        }
+
+        public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+        {
+            bool argument = false;
+            foreach (CodeInstruction code in instructions)
+            {
+                yield return code;
+                if (argument && code.IsLdloc())
+                {
+                    yield return new CodeInstruction(OpCodes.Ldarg_0);
+                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(SkillPurchaseNamePatch), nameof(Display)));
+                }
+                argument = code.opcode == OpCodes.Ldstr && "name".Equals(code.operand);
+            }
+        }
+    }
 }
