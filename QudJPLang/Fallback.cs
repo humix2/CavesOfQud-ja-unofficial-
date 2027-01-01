@@ -1043,9 +1043,9 @@ namespace QudJPLang
             { "water", "水" }, { "fresh water", "真水" }, { "salt", "塩" }, { "acid", "酸" }, { "algae", "藻" },
             { "asphalt", "アスファルト" }, { "blood", "血" }, { "brain brine", "脳髄汁" }, { "cider", "サイダー" },
             { "cloning draught", "クローン薬液" }, { "convalessence", "コンヴァレッセンス" }, { "gel", "ゲル" },
-            { "green goo", "緑のねば液" }, { "honey", "ハチミツ" }, { "ink", "インク" }, { "lava", "溶岩" },
+            { "green goo", "緑のねば液" }, { "honey", "はちみつ" }, { "ink", "インク" }, { "lava", "溶岩" },
             { "neutron flux", "中性子フラックス" }, { "oil", "油" }, { "black ooze", "黒い軟泥" },
-            { "primordial soup", "原始スープ" }, { "putrescence", "腐敗液" }, { "sap", "樹液" }, { "slime", "スライム" },
+            { "primordial soup", "原始スープ" }, { "putrescence", "腐敗液" }, { "sap", "樹液" }, { "slime", "粘液" },
             { "brown sludge", "茶色のヘドロ" }, { "sunslag", "サンスラグ" }, { "warm static", "ウォームスタティック" },
             { "molten wax", "溶けた蝋" }, { "wine", "ワイン" },
         };
@@ -1054,9 +1054,9 @@ namespace QudJPLang
         {
             { "acidic", "酸" }, { "algal", "藻" }, { "tarry", "タール" }, { "bloody", "血" }, { "nervous", "脳髄汁" },
             { "spiced", "サイダー" }, { "homogenized", "クローン薬液" }, { "luminous", "コンヴァレッセンス" }, { "unctuous", "ゲル" },
-            { "gooey", "ねば液" }, { "honeyed", "ハチミツ" }, { "inky", "インク" }, { "magmatic", "溶岩" },
+            { "gooey", "ねば液" }, { "honeyed", "はちみつ" }, { "inky", "インク" }, { "magmatic", "溶岩" },
             { "neutronic", "中性子" }, { "oily", "油" }, { "oozing", "黒い軟泥" }, { "soupy", "原始スープ" },
-            { "putrid", "腐敗液" }, { "salty", "塩" }, { "brackish", "塩" }, { "sugary", "樹液" }, { "slimy", "スライム" },
+            { "putrid", "腐敗液" }, { "salty", "塩" }, { "brackish", "塩" }, { "sugary", "樹液" }, { "slimy", "粘液" },
             { "sludgy", "ヘドロ" }, { "radiant", "サンスラグ" }, { "entropic", "ウォームスタティック" }, { "waxen", "蝋" },
             { "lush", "ワイン" }, { "dilute", "水" },
         };

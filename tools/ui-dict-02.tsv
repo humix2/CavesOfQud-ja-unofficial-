@@ -482,8 +482,8 @@ I see you and become lovesick	あなたを見て恋わずらいになる
 I think perhaps you could be mine	あなたは私のものになるかもしれないと思う
 I think that I might find my place	私の居場所が見つかる気がする
 I'm left with no recourse except to grieve.	残されたのは、ただ嘆くことだけ。
-I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートと蜂蜜をとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。
-I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートと蜂蜜をとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。~トニックをお探しかい、旅の方？ 今水を払うか、あとで血を払うか、好きなほうを選びな。~プリックリーブーンとヤックウィート、取引するよ。~へりくだりのパイが目当てなら、心を狩る連中を連れてきてないだろうね。~トニックは足りてるかい？
+I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートとはちみつをとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。
+I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~"Ease the pain, addle the brain." Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?	あんたの悩みに効く薬があるよ。~顔色が悪いね。もっとヤックウィートとはちみつをとらないと。~具合が悪いなら、ヤックウィートを入れて料理しな。病気は早めにつかまえれば退治できる。~「痛みは和らぐ、頭はぼやける」。ウィッチウッドの樹皮をかむときは気をつけな。~トニックをお探しかい、旅の方？ 今水を払うか、あとで血を払うか、好きなほうを選びな。~プリックリーブーンとヤックウィート、取引するよ。~へりくだりのパイが目当てなら、心を狩る連中を連れてきてないだろうね。~トニックは足りてるかい？
 If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?\n\nType 'ABANDON' to confirm.	セーブせずに終了すると、保存していない進行はすべて失われます。本当に終了して、進行を失いますか？\n\n確定するには「ABANDON」と入力してください。
 If, Then, Else	イフ、ゼン、エルス
 Immune to disease onset.	病気を発症しない。
@@ -2084,7 +2084,7 @@ yuckwheat	ヤックウィート
 {{Y|sizzling}}	{{Y|じゅうじゅう}}
 {{Y|tomb-tethered}}	{{Y|墓につながれた}}
 {{Y|unctuous}}	{{Y|ぬるぬるした}}
-{{Y|warm static}}	{{Y|ぬくい静電}}
+{{Y|warm static}}	{{Y|ウォームスタティック}}
 {{Y|waxen}}	{{Y|蝋の混じった}}
 {{Y|waxy}}	{{Y|蝋まみれの}}
 {{Y|wax}}	{{Y|蝋}}
@@ -2109,7 +2109,7 @@ yuckwheat	ヤックウィート
 {{c|jacked}}	{{c|ジャック付き}}
 {{c|mechanical}}	{{c|機械の}}
 {{c|metered}}	{{c|計量器付き}}
-{{c|primordial soup}}	{{c|原初のスープ}}
+{{c|primordial soup}}	{{c|原始スープ}}
 {{c|sleep mode}}	{{c|スリープモード}}
 {{c|soupy}}	{{c|どろりとした}}
 {{c|soup}}	{{c|スープ}}

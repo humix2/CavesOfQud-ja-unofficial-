@@ -476,7 +476,7 @@ Qud の村なら、たいてい監視官を置いてる。平和を乱すやつ�
 
 ### Nima Ruda | node:Wares#0 | text#0
 > Witchwood for pain, bandages for bleeding, yuckwheat and honey for when your guts act up. Coldcaps when I can find them. Why not take a look?
-痛みにはウィッチウッド、出血には包帯、おなかの調子が悪いときはヤックウィートと蜂蜜。手に入ればコールドキャップもあるわ。見ていかない？
+痛みにはウィッチウッド、出血には包帯、おなかの調子が悪いときはヤックウィートとはちみつ。手に入ればコールドキャップもあるわ。見ていかない？
 
 ### Nima Ruda | node:Story#0 | text#0
 > I grew up right here in Joppa, daughter of the Elder and all. Spent some years delving, but gave it up after a few near escapes and nearly deadly wounds. I'm better suited to herbalism anyway, and my father worries less.

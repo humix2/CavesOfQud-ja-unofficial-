@@ -212,7 +212,7 @@ namespace QudJPLang
             }
             if ((m = HoneyLoving.Match(t)).Success)
             {
-                return "蜂蜜好きで名高い" + m.Groups[1].Value;
+                return "はちみつ好きで名高い" + m.Groups[1].Value;
             }
             if ((m = Renowned.Match(t)).Success)
             {

@@ -246,7 +246,7 @@
 
 ### PaxKlanq2 | node:Soup#0 | text#0
 > Primordial soup 20 drams. Act as Creature circulatory liquid. Catalyzed and boom! Animating substance. Electromagnets induce sinusoidal flow.
-原初のスープ20ドラム。「生き物」の体をめぐる液になる。触媒入れて、どかん！ 命を吹きこむ物質。電磁石で、波打つ流れを起こす。
+原始スープ20ドラム。「生き物」の体をめぐる液になる。触媒入れて、どかん！ 命を吹きこむ物質。電磁石で、波打つ流れを起こす。
 
 ### PaxKlanq2 | node:Body#0 | text#0
 > Body of creature friend to form Creature after. Must follow you and be experience. No worry, friend not consumed in creation.
