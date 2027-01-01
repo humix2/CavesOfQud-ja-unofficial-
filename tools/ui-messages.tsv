@@ -7,7 +7,7 @@
 ^You sit (?:down )?on (?:[Aa] |[Aa]n |[Tt]he |[Ss]ome )?(.+?)\.$	{0}に座った。
 ^catastrophic (biocapacitor|capacitor|circuitry|clockwork|flywheel|integrated power) failure$	{0}の致命的な故障
 ^(?:Your|Its|His|Her|Their|あなたの|その) ?(biocapacitor|capacitor|circuitry|clockwork|flywheel|integrated power) failed catastrophically\.$	{0}が致命的な故障を起こした。
-^(?:The |the )?(.+?)(?:'s|'|の) ?(biocapacitor|capacitor|circuitry|clockwork|flywheel|integrated power) tears itself apart!$	{0}の{1}がばらばらに砕けた！
+^(?:The |the )?(.+?)(?:'s|'|の) ?flywheel tears itself apart!$	{0}のはずみ車がばらばらに壊れた！
 ^You make camp\.$	野営した。
 ^(?:The |the )?(.+?) winks out of existence!$	{0}はふっとかき消えた！
 ^You have finished the step, (.+?), of the quest (.+?)!$	クエスト「{1}」のステップ「{0}」を完了した！
