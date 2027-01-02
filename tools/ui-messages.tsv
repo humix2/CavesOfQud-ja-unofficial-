@@ -249,6 +249,10 @@
 ^You hear (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) above and stop (moving|resting|digging|gathering|attacking|acting|auto-exploring|exploring|waiting|disassembling)[.!]?$	頭上から{0}の物音が聞こえたので{1}をやめた。
 ^You hear (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) below and stop (moving|resting|digging|gathering|attacking|acting|auto-exploring|exploring|waiting|disassembling)[.!]?$	足元から{0}の物音が聞こえたので{1}をやめた。
 ^You hear (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) and stop (moving|resting|digging|gathering|attacking|acting|auto-exploring|exploring|waiting|disassembling)[.!]?$	{0}の物音が聞こえたので{1}をやめた。
+^(?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) (?:is|are) revealed ここに!$	すぐそばに隠れていた{0}が見つかった！
+^(?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) (?:is|are) revealed (北西に|北東に|南西に|南東に|北に|南に|東に|西に|上に|下に|近くに|どこかに)!$	{1}隠れていた{0}が見つかった！
+^(\S+)をやめた。you hear something shooting at (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) (北西に|北東に|南西に|南東に|北に|南に|東に|西に|上に|下に|近くに|どこかに)。$	{0}をやめた。{1}が何かに撃たれている音がした。
+^(\S+)をやめた。you don't want to step on (?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) (ここに|北西に|北東に|南西に|南東に|北に|南に|東に|西に|上に|下に|近くに|どこかに)。$	{0}をやめた。{2}ある{1}を踏みたくない。
 ^(?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) (?:is|are) revealed here!$	すぐそばに隠れていた{0}が見つかった！
 ^(?:[Aa]n? |[Tt]he |[Ss]ome )?(.+?) (?:is|are) revealed to the (north|south|east|west|northeast|northwest|southeast|southwest)!$	{1}に隠れていた{0}が見つかった！
 ^(?:The |the )?(.+?) to the (north|south|east|west|northeast|northwest|southeast|southwest) burrows a channel through the psychic aether and begins to sunder your mind!$	{1}の{0}が精神のエーテルに通り道を穿ち、あなたの精神を引き裂きはじめた！
