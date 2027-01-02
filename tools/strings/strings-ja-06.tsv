@@ -46,7 +46,7 @@ Arrow guidance is off.	矢の誘導をオフにした。
 Fitted with cleats: =saveVs.saveBonus#amount=	スパイク付き: =saveVs.saveBonus#amount=
 counterweighted(=level=)	つり合い調整(=level=)
 ***ERROR***	***エラー***
-Feathered: This item grants the wearer =amount.signed= reputation with birds.	羽根付き: 着用者は鳥類との評判 =amount.signed= を得る。
+Feathered: This item grants the wearer =amount.signed= reputation with birds.	羽根付き: 着用者は鳥類との評判=amount.signed=を得る。
 =target.Does:take= =amount= damage from the glass armor.	=target.T=はガラスの鎧で=amount=ダメージを受けた。
 =target.Does:take= =amount= damage from =origin.its= glass armor.	=target.T=は=origin.T=のガラスの鎧で=amount=ダメージを受けた。
 Homing: This weapon ignores DV.	誘導: この武器は DV を無視する。

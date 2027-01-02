@@ -114,7 +114,7 @@ Release Sea Breath	海の息吹を放つ
 {{P|Manage =set=}}	{{P|=set=を管理}}
 Are you sure you want to delete =loadoutname=?	=loadoutname= を削除しますか？
 =loadoutname= equipment set deleted.	装備セット =loadoutname= を削除した。
-Currently saved =number= parts\n=listofparts=	保存中の部位 =number=か所\n=listofparts=
+Currently saved =number= parts\n=listofparts=	保存中の部位=number=か所\n=listofparts=
 {{c|==== Created new equipment set: {{C|=loadoutname=}} ====}}	{{c|==== 装備セットを作成: {{C|=loadoutname=}} ====}}
 {{c|==== Updated your {{C|=loadoutname=}} equipment set ====}}	{{c|==== 装備セット {{C|=loadoutname=}} を更新した ====}}
 {{c|==== You switch to your {{C|=loadoutname=}} equipment set. ====}}	{{c|==== 装備セット {{C|=loadoutname=}} に切り替えた ====}}

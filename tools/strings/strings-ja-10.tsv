@@ -26,14 +26,14 @@ Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= att
 =subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} to each attribute	各能力値が{{rules|=value=}}=positive.if:上がった:下がった=
 =subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =value.pluralize:rank= of =mutation=	=mutation=のランクが{{rules|=value=}}=positive.if:上がった:下がった=
 Famished	飢餓
-Swarm Alpha: As long as =subject.thisCreature= =subject.verb:are= adjacent to =subject.its= target, =subject.it.does:grant= =bonus= to the swarm bonuses of each other swarmer who is adjacent to =subject.its= target.	群れの頭: 標的に隣接している間、同じ標的に隣接する他の群れる者それぞれの群れのボーナスに =bonus= を加える。
+Swarm Alpha: As long as =subject.thisCreature= =subject.verb:are= adjacent to =subject.its= target, =subject.it.does:grant= =bonus= to the swarm bonuses of each other swarmer who is adjacent to =subject.its= target.	群れの頭: 標的に隣接している間、同じ標的に隣接する他の群れる者それぞれの群れのボーナスに=bonus=を加える。
 Swarmer: =subject.ThisCreature= =subject.verb:receive= +1 to hit in melee and +1 to penetration rolls for each other hostile swarmer beyond the first who is in another square adjacent to =subject.its= target. (currently =bonus.signed=)	群れる者: 標的に隣接する別のマスにいる敵対的な群れる者が、1体目を超えて1体増えるごとに、近接の命中と貫通の判定に +1。（現在 =bonus.signed=）
 Change Domecast Orientation	ドームキャストの向きを変える
 The antenna is oriented for =eastWestMode.if:east/west:north/south= scanning.	アンテナは=eastWestMode.if:東西:南北=方向の走査に向いている。
 By astronomical calculation, you discover =mapNote.text= =dir.to.the.direction=!	天文計算により、=dir.to.the.direction==mapNote.text=を見つけた！
 Select Orientation	向きを選ぶ
 Choose an orientation for the Domecast antenna	ドームキャストのアンテナの向きを選んでください
-Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.\nReputation costs in the water ritual are reduced by =ritualCostReduction=%.\nYou may Proselytize =proselytizeLimitBonus.things:additional creature=.\nCompute power on the local lattice increases this implant's effectiveness.	初めての相手と水の儀式を行うたびに、評判を追加で =repBonus= 得る。相手と初めて交渉したあとにこのインプラントを取り付けた場合は、次にその相手と交渉したときに評判を =repBonus= 得る。\n水の儀式で消費する評判が =ritualCostReduction=% 減る。\n布教できる相手が =proselytizeLimitBonus= 体増える。\n周囲の格子の演算力が多いほど、このインプラントの効果が高まる。
+Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.\nReputation costs in the water ritual are reduced by =ritualCostReduction=%.\nYou may Proselytize =proselytizeLimitBonus.things:additional creature=.\nCompute power on the local lattice increases this implant's effectiveness.	初めての相手と水の儀式を行うたびに、評判を追加で=repBonus=得る。相手と初めて交渉したあとにこのインプラントを取り付けた場合は、次にその相手と交渉したときに評判を=repBonus=得る。\n水の儀式で消費する評判が =ritualCostReduction=% 減る。\n布教できる相手が=proselytizeLimitBonus=体増える。\n周囲の格子の演算力が多いほど、このインプラントの効果が高まる。
 On the auspicious =day= of =month=, =player.name= arrived in =villageName= and began =player.their= prodigious odyssey through Qud.	吉兆の=month=の=day=、=player.name=は=villageName=に着き、Qud をめぐる驚異の旅を始めた。
 On the =day= of =month=, a fallen cherub gifted his broken wings to the traveler =name=.	=month=の=day=、堕ちた智天使が旅人=name=に折れた翼を授けた。
 On the =day= of =month=, =name= stumbled upon the flattened remains of a vainglorious humanoid. From that day forth, =name= always kept some mechanical wings on =player.their= person.	=month=の=day=、=name=は虚栄に満ちた人型の潰れた亡骸に行き当たった。その日から、=name=は常に機械の翼を身に着けていた。
@@ -86,19 +86,19 @@ LimbIncompatible	部位が合わない
 PrimarySystemOffline	主系統停止
 ProcessInputInvalid	入力が不適切
 LocallyDefinedFailure	局所的な不具合
-When =conditions.andList=, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=	=conditions.andList=とき、半径 =radius= に=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
+When =conditions.andList=, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=	=conditions.andList=とき、半径=radius=に=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
 When =conditions.andList=, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens=	=conditions.andList=とき、=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
-While operational, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=	作動中は半径 =radius= に=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
+While operational, provides =darkvision.if:night vision:light= in radius =radius=. =part.statusSummary|addParens=	作動中は半径=radius=に=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
 While operational, provides =darkvision.if:night vision:light=. =part.statusSummary|addParens=	作動中は=darkvision.if:暗視:明かり=をもたらす。=part.statusSummary|addParens=
 Opening the ark will expose its nondeterministic core to the chamber's ambient normality and irrevocably damage Resheph. Continue?\n\nType =prompt= to confirm.	方舟を開くと、その非決定性の核が部屋に満ちる正常性にさらされ、レシェフは取り返しのつかない損傷を受ける。続けますか？\n\n確認のため =prompt= と入力してください。
 Bestows the {{|=effect.name=}} effect to =factionId.factionName= who can see this item.	これが見える=factionId.factionName=に{{|=effect.name=}}の効果を与える。
-=subject.Its= readout indicates that =subject.its= startup sequence will take an estimated =timeLeft.cardinal= more =timeLeft.pluralize:round=.	表示によると、起動シーケンスはあと約 =timeLeft= ラウンドかかる。
+=subject.Its= readout indicates that =subject.its= startup sequence will take an estimated =timeLeft.cardinal= more =timeLeft.pluralize:round=.	表示によると、起動シーケンスはあと約=timeLeft=ラウンドかかる。
 When activated, =chance=% chance of stopping ranged attacks. =part.statusSummary|when#notTinkering|addParens=	起動中は =chance=% の確率で遠隔攻撃を止める。=part.statusSummary|when#notTinkering|addParens=
 =chance=% chance of stopping ranged attacks. =part.statusSummary|when#notTinkering|addParens=	=chance=% の確率で遠隔攻撃を止める。=part.statusSummary|when#notTinkering|addParens=
-When implanted and powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	埋め込まれて電力が供給されているとき、周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
-When implanted, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	埋め込まれているとき、周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
-When powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	電力が供給されているとき、周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
-Provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	周囲の格子に演算力を =power= 単位もたらす。=part.statusSummary|addParens=
+When implanted and powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	埋め込まれて電力が供給されているとき、周囲の格子に演算力を=power=単位もたらす。=part.statusSummary|addParens=
+When implanted, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	埋め込まれているとき、周囲の格子に演算力を=power=単位もたらす。=part.statusSummary|addParens=
+When powered, provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	電力が供給されているとき、周囲の格子に演算力を=power=単位もたらす。=part.statusSummary|addParens=
+Provides =power.things:unit= of compute power to the local lattice. =part.statusSummary|addParens=	周囲の格子に演算力を=power=単位もたらす。=part.statusSummary|addParens=
 Light stammers in parallax to form the image of an object. =subject.description.short=	光が視差の中で揺らぎ、物の姿を形づくっている。=subject.description.short=
 Take =received.abs=% =received.threshold:0:more:less= damage =bothSignsAreSame.if:and:but= deal =dealt.abs=% =dealt.threshold:0:more:less= damage	受けるダメージ =received.threshold:0:+:-==received.abs=%、与えるダメージ =dealt.threshold:0:+:-==dealt.abs=%
 =usesCharge.if:When powered, destroys:Destroys= walls after =hitCount.things:penetrating hit=.	=usesCharge.if:電力が供給されているとき、==hitCount=回貫通すると壁を壊す。

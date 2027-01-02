@@ -19,8 +19,8 @@ Willowy: This item weighs much less than normal.	しなやか: ふつうより�
 Wired: Has electrical wiring.	配線: 電気の配線が組み込まれている。
 Wooly: This item grants resistance to heat and cold.	羊毛: 熱と冷気への耐性を与える。
 Grants you =mutationName= at level =tier=. If you already have =mutationName=, its level is increased by =tier=.	レベル=tier=の=mutationName=を得る。すでに=mutationName=を持っている場合は、レベルが=tier=上がる。
-+ This trait's rank is increased by =bonus= through advancement.	+ この特性のランクは成長により =bonus= 上がっている。
-+ This =possessiveTerm= rank is increased by =bonus= through advancement.	+ この=possessiveTerm=のランクは成長により =bonus= 上がっている。
++ This trait's rank is increased by =bonus= through advancement.	+ この特性のランクは成長により=bonus=上がっている。
++ This =possessiveTerm= rank is increased by =bonus= through advancement.	+ この=possessiveTerm=のランクは成長により=bonus=上がっている。
 =mutation.name= is incompatible with =exclusion.name=.	=mutation.name=は=exclusion.name=と両立しない。
 =object.Does:are|strip= already your follower. Do you want to beguile =object.them= anyway?	=object.T=はすでにあなたの仲間です。それでも魅了しますか？
 =subject.Does:shift= spacetime in the local region.	=subject.T=は周囲の時空をずらした。
@@ -56,7 +56,7 @@ Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.na
 Must have a natural weapon on a hand or foot.	手か足に生まれつきの武器が必要。
 Your =carapace.name= =carapace.verb:loosen=. =subject.The.name's= AV decreases by {{R|=tightFactor=}}.	=carapace.name=がゆるんだ。=subject.The.name=の AV が {{R|=tightFactor=}} 下がった。
 Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.	内蔵電源: 装備していると、発電でこれに電力を送れる。
-=subject.Does:recharge= =amount.things:unit= of electrical charge from the damage.	=subject.T=はダメージから電気を =amount= 単位充電した。
+=subject.Does:recharge= =amount.things:unit= of electrical charge from the damage.	=subject.T=はダメージから電気を=amount=単位充電した。
 That is out of range! (12 squares)	射程外だ！（12マス）
 =gas.name|title= Generation	=gas.name|title=生成
 You lack a liquid to spit!	吐き出す液体がない！

@@ -1,6 +1,6 @@
 # 文字列テーブルの手訳 01: チュートリアル・各画面の UI
 The Diaspora DLC needs to be installed to use this early access version of Caves of Qud.	この早期アクセス版の Caves of Qud を遊ぶには、DLC「Diaspora」のインストールが必要です。
-Let's take another look at weapon stats. Next to the {{c|→}} is 5. That means you'll usually penetrate the armor of a creature with AV equal to 5.\n\nYou can penetrate armor multiple times, though, and each time you penetrate, you deal the weapon's damage.\n\nLet's equip it.	もう一度、武器の性能を見てみましょう。{{c|→}} の横の数字は 5 です。これは、AV が 5 のクリーチャーならたいてい装甲を貫通できるという意味です。\n\n装甲は1回の攻撃で何度も貫通することがあり、貫通するたびに武器のダメージを与えます。\n\n装備してみましょう。
+Let's take another look at weapon stats. Next to the {{c|→}} is 5. That means you'll usually penetrate the armor of a creature with AV equal to 5.\n\nYou can penetrate armor multiple times, though, and each time you penetrate, you deal the weapon's damage.\n\nLet's equip it.	もう一度、武器の性能を見てみましょう。{{c|→}} の横の数字は5です。これは、AV が5のクリーチャーならたいてい装甲を貫通できるという意味です。\n\n装甲は1回の攻撃で何度も貫通することがあり、貫通するたびに武器のダメージを与えます。\n\n装備してみましょう。
 A battle axe. Get it.\n\nHit =commandKey:CmdUse=	バトルアックスです。拾いましょう。\n\n=commandKey:CmdUse= を押してください
 A battle axe. Get it.\n\nHit =commandKey:CmdGet=	バトルアックスです。拾いましょう。\n\n=commandKey:CmdGet= を押してください
 Looks like there was some sort of battle to the north. Let's grab the gear that was left behind.	北で何か戦いがあったようです。残された装備を拾っていきましょう。

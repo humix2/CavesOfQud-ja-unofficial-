@@ -7,7 +7,7 @@ Button repeat delay	ボタンのリピート開始までの時間
 Button repeat rate	ボタンのリピート速度
 Disable all idle tile-based animations	待機中のタイルアニメーションをすべて無効にする
 Show weights in brighter shade of grey	重さを明るめの灰色で表示する
-Holding shift shows second group of abilities	Shift を押している間、アビリティの 2 段目を表示する
+Holding shift shows second group of abilities	Shift を押している間、アビリティの2段目を表示する
 Enable equipment sets (experimental)	装備セットを有効にする（試験的）
 UI feature set that allows you to create named sets of equipment and quickly swap between them. {{C|This feature is experimental.}}	名前をつけた装備のセットを作り、すばやく切り替えられる UI 機能です。\n{{C|この機能は試験的なものです。}}
 Autoexplore Mode	自動探索モード

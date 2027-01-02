@@ -10,7 +10,7 @@ On activation, this item obliterates all nearby members of a faction chosen from
 A loud buzz is emitted. The failure glyph flashes on the side of =object.the.name=.	大きなブザー音が鳴った。=object.the.name=の側面に失敗の記号が点滅している。
 A loud buzz is emitted. The low power glyph flashes on the side of =object.the.name=.	大きなブザー音が鳴った。=object.the.name=の側面に電力不足の記号が点滅している。
 Graffiti is scrawled across the surface. It reads: \n\n"=text|color#foreground="\n	表面に落書きが書きなぐられている。こう読める: \n\n「=text|color#foreground=」\n
-=chance=% chance when disassembling an artifact that you receive =amount= extra =amount.pluralize:bit= of the highest tier	遺物を分解したとき、=chance=% の確率で最上位のビットを =amount= 個余分に得る
+=chance=% chance when disassembling an artifact that you receive =amount= extra =amount.pluralize:bit= of the highest tier	遺物を分解したとき、=chance=% の確率で最上位のビットを=amount=個余分に得る
 Severity of cooling effects reduced by =amount=%. Cold damage reduced by =amount=%.	冷却効果の強さが =amount=% 弱まる。冷気ダメージが =amount=% 減る。
 =subject.Does:do= not have enough charge to be imprinted with the current location.	=subject.T=には現在地を刻み込むだけの充電がない。
 =subject.Does:vibrate= as the current location is imprinted in =subject.its= geospatial core.	現在地が地理空間コアに刻み込まれ、=subject.T=が振動した。
@@ -23,8 +23,8 @@ Severity of cooling effects reduced by =amount=%. Cold damage reduced by =amount
 =subject.Does:are= not owned by you, and using =subject.them= will consume =subject.them=. Are you sure you want to do so?	=subject.T=はあなたの物ではなく、使うとなくなってしまいます。本当に使いますか？
 =subject.Does:seem= to be behaving as nothing more than an ordinary piece of paper.	=subject.T=はただの紙切れのようにしか振る舞わない。
 It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?	真下の=object.the.name=はずいぶん深そうだ。本当に飛ぶのをやめますか？
-=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of =liquid=	=liquid=が =minamount= ドラム以上ある所を移動するとき、=statistics[MoveSpeed].name= =amount.signed=
-=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of liquid	液体が =minamount= ドラム以上ある所を移動するとき、=statistics[MoveSpeed].name= =amount.signed=
+=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of =liquid=	=liquid=が=minamount=ドラム以上ある所を移動するとき、=statistics[MoveSpeed].name= =amount.signed=
+=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of liquid	液体が=minamount=ドラム以上ある所を移動するとき、=statistics[MoveSpeed].name= =amount.signed=
 =subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:pass= through =object.them=!	=subject.T=は=object.the.name:notAsPossessed=を迎撃したが、すり抜けてしまった！
 =subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:fail= to affect =object.them=!	=subject.T=は=object.the.name:notAsPossessed=を迎撃したが、効かなかった！
 In a chivalric rite of thanks to their creator, the first slynth transformed into a star and gifted itself to =name=.	創り主への騎士道的な感謝の儀として、最初のスリンスは星へと姿を変え、自らを=name=に捧げた。

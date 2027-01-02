@@ -38,9 +38,9 @@ Taking =number.all.these= =number.isplural:objects:object= will put you over you
 entire map	マップ全体
 radius =radius|color:C=	半径 =radius|color:C=
 =commandKey:V Negative= smaller  =commandKey:V Positive= larger	=commandKey:V Negative= 小さく  =commandKey:V Positive= 大きく
-{{K|[Space]/[5]}} Start =what= - =number= =number.pluralize:square= left - {{W|Escape}}-Cancel	{{K|[Space]/[5]}} =what=の始点 - 残り =number= マス - {{W|Escape}}-キャンセル
-{{W|[Space]/[5]}} Start =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Cancel	{{W|[Space]/[5]}} =what=の始点 - 残り =number|color:C= マス - {{W|Escape}}-キャンセル
-{{W|[Space]/[5]}} End =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Clear	{{W|[Space]/[5]}} =what=の終点 - 残り =number|color:C= マス - {{W|Escape}}-消去
+{{K|[Space]/[5]}} Start =what= - =number= =number.pluralize:square= left - {{W|Escape}}-Cancel	{{K|[Space]/[5]}} =what=の始点 - 残り=number=マス - {{W|Escape}}-キャンセル
+{{W|[Space]/[5]}} Start =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Cancel	{{W|[Space]/[5]}} =what=の始点 - 残り=number|color:C=マス - {{W|Escape}}-キャンセル
+{{W|[Space]/[5]}} End =what= - =number|color:C= =number.pluralize:square= left - {{W|Escape}}-Clear	{{W|[Space]/[5]}} =what=の終点 - 残り=number|color:C=マス - {{W|Escape}}-消去
 {{W|=skill.name=}} [{{C|=skill.cost=}}sp]	{{W|=skill.name=}} [{{C|=skill.cost=}}sp]
 {{W|=skill.name=}} [{{R|=skill.cost=}}sp]	{{W|=skill.name=}} [{{R|=skill.cost=}}sp]
 {{w|=skill.name=}} [{{C|=skill.cost=}}sp]	{{w|=skill.name=}} [{{C|=skill.cost=}}sp]
@@ -69,7 +69,7 @@ On the =day= of =month=, =name= uncorked the cosmic wine and imbibed the forbidd
 =subject.it.does:release= an electrical discharge per Electrical Generation at rank 5-6.	ランク5～6の発電と同じ放電を行う。
 whenever =subject.thisCreature= =subject.verb:take= electric damage, there's a 50% chance	電撃ダメージを受けるたびに、50% の確率で
 whenever =subject.thisCreature= =subject.verb:deal= electric damage, there's a 25% chance	電撃ダメージを与えるたびに、25% の確率で
-Can use =skillName=. If =subject.they= =subject.verb:already:have= =skillName=, gain a =bonus.signed= bonus on the Ego roll when using =skillName=.	=skillName=を使える。すでに=skillName=を持っている場合は、=skillName=を使うときの自我の判定に =bonus.signed= のボーナスを得る。
+Can use =skillName=. If =subject.they= =subject.verb:already:have= =skillName=, gain a =bonus.signed= bonus on the Ego roll when using =skillName=.	=skillName=を使える。すでに=skillName=を持っている場合は、=skillName=を使うときの自我の判定に=bonus.signed=のボーナスを得る。
 whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance	ダメージを受けるたびに、=tier=% の確率で
 whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance	ダメージを受けるたびに、8～10% の確率で
 whenever =subject.thisCreature= =subject.verb:take= damage, there's a 12-15% chance	ダメージを受けるたびに、12～15% の確率で

@@ -74,7 +74,7 @@ You create a new recipe for {{|=recipe.name=}}!	新しいレシピ{{|=recipe.nam
 You invented a mouthwatering dish called {{|=recipe.name=}}!	{{|=recipe.name=}}というよだれの出そうな料理を考案した！
 In a moment of divine inspiration, the Carbide Chef =player.name= invented the mouthwatering dish called {{|=recipe.name=}}.	神の啓示を受けた瞬間、カーバイドの料理人=player.name=は{{|=recipe.name=}}というよだれの出そうな料理を考案した。
 You start to metabolize the meal, gaining the following effect for the rest of the day:\n\n{{W|=effect=}}	食事の消化が始まり、今日いっぱい次の効果を得た:\n\n{{W|=effect=}}
-{{K|< =countMissing= hidden for missing ingredients >}}	{{K|< 材料不足で非表示 =countMissing=件 >}}
+{{K|< =countMissing= hidden for missing ingredients >}}	{{K|< 材料不足で非表示=countMissing=件 >}}
 Show =countMissing= hidden recipes missing ingredients	材料不足で非表示のレシピ=countMissing=件を表示
 =subject.Does:are= turned off.	=subject.T=は電源が切れている。
 =subject.Does:do= not have enough charge to operate.	=subject.T=は動かすのに充電が足りない。

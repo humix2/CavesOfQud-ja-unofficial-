@@ -105,7 +105,7 @@ you cannot open =object.the.name=	=object.the.name=を開けられない
 =subject.A.name= =subject.verb:detach= from =object.the.name=!	=subject.A.name=が=object.the.name=から離れた！
 =subject.Does:disarm= =object.the.name= of =object.its.item#weapon=!	=subject.T=が=object.the.name=の=object.its.item#weapon=を叩き落とした！
 Om nom nom! =mutation.name:withAnnotations= is gone! {{w|*belch*}}	むしゃむしゃ！ =mutation.name:withAnnotations=は消えた！ {{w|*げっぷ*}}
-=subject.Does:gain= =xp|rules= XP!	=subject.T=は =xp|rules= の経験値を得た！
+=subject.Does:gain= =xp|rules= XP!	=subject.T=は=xp|rules=の経験値を得た！
  {{K|-learned from =faction.the.name=}}	 {{K|-=faction.the.name=から学んだ}}
 =sanctuary|capitalize= =plural.if:are:is= now a sanctuary option for the slynth.	=sanctuary|capitalize=がスリンスの避難先の候補になった。
 You muse over the =numShared.pluralize:secret= with =object.name|strip= and gain some insight.	=object.name|strip=と秘密について思いを巡らし、いくらかの洞察を得た。
