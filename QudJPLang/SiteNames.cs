@@ -67,11 +67,34 @@ namespace QudJPLang
         // 「レシェフの祠、最後のスルタン」。英語は「shrine to 名前, 称号」の順でつなぐので（SultanShrine.cs）、称号を前に出す
         private static readonly Regex Shrine = new Regex(@"^([^、。\n]+)の祠、([^、。\n]+)$|(レシェフ)の祠、(最後のスルタン)", RegexOptions.CultureInvariant);
 
+        // 地域の名前（「駐屯地 州 Tuvuh」）。英語の並び（the Garrison Province of Tuvuh）に日本語の語が入った形でセーブに残っている。
+        // 語は tools/history/ja/06_history.txt の regions と同じもの
+        private const string Uses = "庭園|樹木園|果樹園|湖|泉|池|博物館|図書館|学寮|学園|神学校|廃物|ごみ|滓|領事館|大使館|市場|討論広場|家|住居|劇場|競馬場|音楽堂|円形闘技場|体育場|穀倉|サイロ|配管|水道|水路|牢獄|兵舎|駐屯地|神殿|祠|幕屋|酒場|居酒屋|倶楽部";
+        private const string Wealth = "貧民街|隔離街|下町|屋敷|ねぐら|住宅街|邸宅|館|宮殿|荘園|城";
+        private const string Governments = "専制国|共和国|都市国家|王国|貴族国|寡頭国|民主国|神権国|管区|地区|街区|州";
+        private const string Root = @"[A-Z][A-Za-z\u00C0-\u024F'’\-]+(?: [A-Z][A-Za-z\u00C0-\u024F'’\-]+)*";
+        private const string NotJa = @"(?![\u3005\u30A1-\u30FC\u4E00-\u9FFF])";
+
+        private static readonly Regex UseFirst = new Regex(@"(?:(?<![A-Za-z])[Tt]he )?(?<![\u30A1-\u30FC\u4E00-\u9FFF]) ?(" + Uses + ") (" + Governments + ") +(?:of +)?(" + Root + ")", RegexOptions.CultureInvariant);
+        private static readonly Regex UseLast = new Regex(@"(?:(?<![A-Za-z])[Tt]he )?(?<![A-Za-z\u00C0-\u024F'’\-])(" + Root + ") (?:(" + Uses + ")|(" + Wealth + "))" + NotJa + "(?! (?:" + Governments + "))", RegexOptions.CultureInvariant);
+        private static readonly Regex WorkLast = new Regex(@"(?<![A-Za-z\u00C0-\u024F'’\-])(" + Root + @"), ([^\s,、。「」{}|]{1,8})(郷|中洲)" + NotJa, RegexOptions.CultureInvariant);
+
+        private static string FixRegion(string text)
+        {
+            text = UseFirst.Replace(text, "$3の$1$2");
+            text = UseLast.Replace(text, m => m.Groups[1].Value + (m.Groups[3].Success ? "の" + m.Groups[3].Value : m.Groups[2].Value));
+            return text.IndexOf(", ", StringComparison.Ordinal) >= 0 ? WorkLast.Replace(text, "$2の$3、$1") : text;
+        }
+
         internal static string Fix(string text)
         {
             if (string.IsNullOrEmpty(text))
             {
                 return text;
+            }
+            if (text.IndexOf(' ') >= 0 && JapaneseWrap.HasJapanese(text))
+            {
+                text = FixRegion(text);
             }
             if (text.IndexOf('の') >= 0)
             {

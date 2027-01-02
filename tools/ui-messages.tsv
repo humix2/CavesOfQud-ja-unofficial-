@@ -8,6 +8,11 @@
 ^catastrophic (biocapacitor|capacitor|circuitry|clockwork|flywheel|integrated power) failure$	{0}の致命的な故障
 ^(?:Your|Its|His|Her|Their|あなたの|その) ?(biocapacitor|capacitor|circuitry|clockwork|flywheel|integrated power) failed catastrophically\.$	{0}が致命的な故障を起こした。
 ^(?:The |the )?(.+?)(?:'s|'|の) ?flywheel tears itself apart!$	{0}のはずみ車がばらばらに壊れた！
+^\{\{rules\|Requires:\}\} (.+)$	{{rules|必要な技能:}} {0}
+^(?:It|They|He|She) reads?, '(.+)'\.?$	「{0}」と書いてある。
+^(?:It|They|He|She) says?, '(.+)'\.?$	「{0}」と話している。
+^(?:It|They) bears? (判読できない走り書き)。$	{0}がある。
+^(?:It's|It is|They're|They are) (.+装飾が施されている)\.$	{0}。
 ^You make camp\.$	野営した。
 ^(?:The |the )?(.+?) winks out of existence!$	{0}はふっとかき消えた！
 ^You have finished the step, (.+?), of the quest (.+?)!$	クエスト「{1}」のステップ「{0}」を完了した！

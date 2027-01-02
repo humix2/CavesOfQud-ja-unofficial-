@@ -13,6 +13,11 @@ Create a new equipment set	新しい装備セットを作る
 {{C|Equipment sets can also be easily edited on main Equipment/Inventory screen by Shift+Clicking body parts to toggle them in/out of the current set.}}	{{C|装備セットは、装備・所持品のメイン画面で体の部位を Shift+クリックし、今のセットに出し入れすることでも簡単に編集できます。}}
 #
 # ---- 歴史文（地域の名前・遺物の名前・彫刻）。12-18 のパッチで文脈名と |title などの付け方が変わった
+@HistoricEvent InitializeRegion function-based name	=spice:history.regions.government.entity@government.nameArticle= =functionType|title= =governmentType|title= =spice:history.regions.government.entity@government.of= =generatedName=	=generatedName=の=functionType==governmentType=
+@HistoricEvent InitializeRegion function-based newName 35%	=generatedName|title= =functionType|title=	=generatedName==functionType=
+@HistoricEvent InitializeRegion wealth-based name	=spice:history.regions.organizingPrinciple.wealth.$organizingPrincipleType.titleArticle= =generatedName= =wealthType|title=	=generatedName=の=wealthType=
+@HistoricEvent InitializeRegion profession-based newName 40%	=generatedName=, =spice:professions.$organizingPrincipleType.singular|title==spice:commonPhrases.shortHearth.!random|title|initLower=	=spice:professions.$organizingPrincipleType.singular=の=spice:commonPhrases.shortHearth.!random=、=generatedName=
+@RelicGenerator Element Bestowal	=subject.It.is= =spice:instancesOf.stamped_VAR.!random=.	=spice:instancesOf.stamped_VAR.!random=。
 @HistoricEvent InitializeRegion function-based newName 40%	the =functionType|title= of =generatedName|title=	=generatedName=の=functionType=
 @HistoricEvent InitializeRegion profession-based name	the =spice:professions.$organizingPrincipleType.plural|title|'s= =governmentType|title= of =generatedName=	=generatedName=の=spice:professions.$organizingPrincipleType.singular==governmentType=
 @HistoricEvent InitializeRegion profession-based newName 30%	=generatedName=, =spice:commonPhrases.bygone.!random|title= =spice:commonPhrases.hearth.!random|title= of =spice:professions.$organizingPrincipleType.plural|title=	=spice:professions.$organizingPrincipleType.plural=の=spice:commonPhrases.bygone.!random==spice:commonPhrases.hearth.!random=、=generatedName=
