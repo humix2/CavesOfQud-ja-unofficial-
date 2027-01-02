@@ -22,3 +22,8 @@ tools/strings/untranslated-data.tsv
 
 # ワークショップの紹介画像（ゲームの画面を含む。手元にだけ置く）
 workshop/preview.png
+
+# セーブ枠の MOD（日本語化とは別の MOD。手元にだけ置く）
+QudSaveSlots/
+deploy-saveslots.ps1
+tools/compile-check-saveslots/
