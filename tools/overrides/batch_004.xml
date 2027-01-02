@@ -26,8 +26,8 @@
   <string Context="CookingDomainCloning_UnitMultipleClones" ID="Causes =subject.thisCreature= to multiply 1 to 3 times.">=subject.thisCreature=を1～3回増殖させる。</string>
   <string Context="CookingDomainCold_ColdResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= fortified against the cold.">=subject.T=は寒さへの備えを得た。</string>
   <string Context="CookingDomainCold_ColdResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 40-50 Cold Resist for 6 hours.">6時間の間、冷気耐性40～50を得る。</string>
-  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:freeze= an area with cryokinesis.">=subject.T=は冷却念動で一帯を凍らせた。</string>
-  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:freeze= an area per Cryokinesis at rank 5-6.">ランク5～6の冷却念動と同様に一帯を凍らせる。</string>
+  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:freeze= an area with cryokinesis.">=subject.T=はクライオキネシスで一帯を凍らせた。</string>
+  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:freeze= an area per Cryokinesis at rank 5-6.">ランク5～6のクライオキネシスと同様に一帯を凍らせる。</string>
   <string Context="CookingDomainCold_FreezingHandsCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:emit= a powerful ray of frost.">=subject.T=は強力な冷気の光線を放った。</string>
   <string Context="CookingDomainCold_FreezingHandsCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:emit= a ray of frost per Freezing Ray at rank 5-6.">ランク5～6の凍結線と同様に冷気の光線を放つ。</string>
   <string Context="CookingDomainCold_LargeColdResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to cold.">=subject.T=は寒さを受け付けなくなった。</string>
@@ -67,8 +67,8 @@
   <string Context="CookingDomainHeat_LargeHeatResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to the heat.">=subject.T=は暑さを受け付けなくなった。</string>
   <string Context="CookingDomainHeat_LargeHeatResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 125-175 Heat Resist for 50 turns.">50ターンの間、熱耐性125～175を得る。</string>
   <string Context="CookingDomainHeat_OnEnflamed Description" ID="whenever =subject.thisCreature= =subject.verb:are= set on fire,">=subject.thisCreature=が火をつけられるたび、</string>
-  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:toast= an area with pyrokinesis.">=subject.T=は発火念動で一帯を焼いた。</string>
-  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:toast= an area per Pyrokinesis at rank 5-6.">ランク5～6の発火念動と同様に一帯を焼く。</string>
+  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:toast= an area with pyrokinesis.">=subject.T=はパイロキネシスで一帯を焼いた。</string>
+  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:toast= an area per Pyrokinesis at rank 5-6.">ランク5～6のパイロキネシスと同様に一帯を焼く。</string>
   <string Context="CookingDomainHeat_UnitResist Description" ID="=bonus.signed= Heat Resistance">熱耐性 =bonus.signed=</string>
   <string Context="CookingDomainHightierRegen_Heal40to50_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:heal= 40-50 HP.">HPを40～50回復する。</string>
   <string Context="CookingDomainHightierRegen_Heal40to50_ProceduralCookingTriggeredAction Notification" ID="=subject.the.name's= wounds heal significantly.">=subject.the.name's=傷が大きく癒えた。</string>

@@ -36,7 +36,7 @@
   <string Context="Saving Throw Description: Highlight Number" ID="{{rules|=bonus.signed=}} to saves vs. =type.saveBonusTypeDescription=">=type.saveBonusTypeDescription=へのセーヴ {{rules|=bonus.signed=}}</string>
   <string Context="ScriptCallToArms Power Available" ID=" Available power: =available= amps "> 利用可能な電力: =available=アンペア</string>
   <string Context="ScriptCallToArms Power Insufficient" ID="[{{W|!!! WARNING: INSUFFICIENT POWER !!!}}]">[{{W|!!! 警告: 電力不足 !!!}}]</string>
-  <string Context="ScriptCallToArms Warnings3" ID="Otho yells, '{{W|=name=! Come back here!}}'">オトーが叫んだ、「{{W|=name=！ 戻ってこい！}}」</string>
+  <string Context="ScriptCallToArms Warnings3" ID="Otho yells, '{{W|=name=! Come back here!}}'">オソが叫んだ、「{{W|=name=！ 戻ってこい！}}」</string>
   <string Context="ScriptCallToArms Power Fail" ID="[{{R|!!! ERROR: POWER SYSTEMS HAVE FAILED !!!}}]">[{{R|!!! エラー: 電源システムが故障した !!!}}]</string>
   <string Context="ScriptCallToArms Result Conversation Start" ID="=name=, I've assessed the losses we suffered in the attack.">=name=、攻撃で受けた損害を見積もってみた。</string>
   <string Context="Setup game state: FungalCureLiquidDisplay" ID="=liquid.name|strip=">=liquid.name|strip=</string>

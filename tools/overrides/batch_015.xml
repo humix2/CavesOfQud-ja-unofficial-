@@ -98,7 +98,7 @@
   <string Context="ThermalAmp Rulespostfix ColdDamage" ID="{{=color=|=value.signed=% cold damage dealt}} =part.statusSummary|addParens=">{{=color=|与える冷気ダメージ =value.signed=%}} =part.statusSummary|addParens=</string>
   <string Context="ThickFur Extra Physical Feature" ID="thick fur">厚い毛皮</string>
   <string Context="Thinker Recharge not recharge" ID="=object.The.name= can't be recharged that way.">=object.The.name=はその方法では再充電できない。</string>
-  <string Context="ThinWorld ZoneFactory DisplayName" ID="Garden at the Gate to Brightsheol">ブライトシオルの門の庭</string>
+  <string Context="ThinWorld ZoneFactory DisplayName" ID="Garden at the Gate to Brightsheol">ブライトシェオルの門の庭</string>
   <string Context="Thurible SmokeThurible Announce" ID="=subject.Does:incense= =object.the.name=.">=subject.T=は=object.the.name=に香を焚きしめた。</string>
   <string Context="TimeDilation Start Message" ID="Time begins to distort around =subject.the.name=.">=subject.the.name=の周りで時間が歪み始めた。</string>
   <string Context="TimeDilationGrenade Detonate Message Log" ID="=subject.Does:discorporate=!">=subject.T=は実体を失った！</string>

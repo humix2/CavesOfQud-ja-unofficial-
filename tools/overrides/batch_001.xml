@@ -28,7 +28,7 @@
   <string ID=" {{K|-known by =faction.t:Joppa=}}"> {{K|-=faction.t:Joppa=が知っている}}</string>
   <string ID="the cradle of {{M|Girsh Rermadon}}">{{M|ギルシュ・レルマドン}}の揺籃</string>
   <string ID="You cannot budge =object.the.name=.">=object.the.name=はびくともしない。</string>
-  <string ID="the cradle of {{M|Girsh Bethsaida}}">{{M|ギルシュ・ベスサイダ}}の揺籃</string>
+  <string ID="the cradle of {{M|Girsh Bethsaida}}">{{M|ギルシュ・ベトサイダ}}の揺籃</string>
   <string ID="You cannot close =object.t==reason=.">=object.t=を閉じられない=reason=。</string>
   <string ID="the lair of {{M|Oboroqoru, Ape God}}">{{M|猿神オボロコル}}の巣穴</string>
   <string ID="Add how many =subject.name= to trade.">取引に加える=subject.name=の数は？</string>

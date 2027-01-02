@@ -117,7 +117,7 @@
   <string Context="Beguiling failure immune" ID="=object.Does:seem= utterly impervious to your charms.">=object.T=にはあなたの魅力がまったく通じないようだ。</string>
   <string Context="Beguiling failure lost contest" ID="You fail to outshine the current object of =object.the.name's= affection.">=object.the.name's=今の意中の相手を上回ることはできなかった。</string>
   <string Context="Berserker Effect Duration Player Message Log" ID="=duration.things:turn remains:turns remain= until your berserker rage ends.">狂戦士の激昂が終わるまで残り=duration.things:turn remains:turns remain=。</string>
-  <string Context="Bethsaida Lair Maker - CradleDisplayName" ID="The cradle of Bethsaida">ベスサイダの揺籃</string>
+  <string Context="Bethsaida Lair Maker - CradleDisplayName" ID="The cradle of Bethsaida">ベトサイダの揺籃</string>
   <string Context="Bethsaida Lair Maker - SplitOnDeath Message" ID="=subject.T= =verb:split= in two!">=subject.T=は二つに分裂した！</string>
   <string Context="BeyLahSurface Discovery Text" ID="You discovered the hidden village of Bey Lah.">隠れ里ベイ・ラーを発見した。</string>
   <string Context="BioAmmoLoader WeaponStatus AvailableRounds" ID="[=avail=]">[=avail=]</string>

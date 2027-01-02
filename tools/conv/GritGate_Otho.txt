@@ -120,7 +120,7 @@ Qud の洞窟の奥深く、決まった場所に置かれている古い石だ�
 
 ### Otho | node:Start#5 | text#0
 > Luck be with you in the lair of Bethsaida, =factionaddress:Barathrumites=.
-ベスサイダの巣窟で、幸運のあらんことを。
+ベトサイダの巣窟で、幸運のあらんことを。
 
 ### Otho | node:Start#5 / choice:>End#0 | direct
 > I will return with the data, Steward.
