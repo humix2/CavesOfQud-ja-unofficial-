@@ -628,6 +628,7 @@ flying	飛行中
 {{B|flying}}	{{B|飛行中}}
 {{freezing|freezing}}	{{freezing|凍えている}}
 {{freezing|frozen}}	{{freezing|凍結}}
+@Physics GetDisplayNameEvent FrozenAdjective	{{freezing|frozen}}	{{freezing|凍結した}}
 {{O|shimmering}}	{{O|ゆらめき}}
 healing	回復中
 greased	油まみれ
